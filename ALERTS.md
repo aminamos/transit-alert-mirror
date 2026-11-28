@@ -2,44 +2,107 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-84-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-1-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-50-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-86-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-4-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-49-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-33-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-65-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-66-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-11-28T12:51:42.364Z** across **Metro Transit**.*
+*Last synchronized: **2026-11-28T20:50:32.070Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (2) • **METRO Blue Line** (2) • **METRO C Line** (1) • **METRO E Line** (2) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **Route 2** (1) • **Route 3** (1) • **Route 3A** (1) • **Route 7** (2) • **Route 9** (3) • **Route 10** (3) • **Route 11** (3) • **Route 14** (1) • **Route 17** (2) • **Route 18** (8) • **Route 22** (1) • **Route 25** (3) • **Route 27** (3) • **Route 30** (1) • **Route 32** (1) • **Route 36** (2) • **Route 38** (2) • **Route 54** (3) • **Route 54M** (1) • **Route 61** (3) • **Route 62** (2) • **Route 63** (2) • **Route 64** (3) • **Route 65** (1) • **Route 67** (4) • **Route 68** (4) • **Route 71** (2) • **Route 71K** (1) • **Route 72** (1) • **Route 74** (3) • **Route 75** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (2) • **Route 225** (1) • **Route 227** (1) • **Route 275** (2) • **Route 294** (3) • **Route 363** (2) • **Route 470** (1) • **Route 480** (1) • **Route 537** (1) • **Route 538** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (2) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (2) • **METRO Blue Line** (2) • **METRO D Line** (2) • **METRO E Line** (2) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **Route 2** (1) • **Route 3** (1) • **Route 3A** (1) • **Route 7** (2) • **Route 9** (3) • **Route 10** (2) • **Route 11** (2) • **Route 14** (1) • **Route 17** (1) • **Route 18** (7) • **Route 22** (1) • **Route 25** (2) • **Route 27** (3) • **Route 30** (2) • **Route 32** (1) • **Route 36** (2) • **Route 38** (2) • **Route 54** (3) • **Route 54M** (1) • **Route 61** (3) • **Route 62** (2) • **Route 63** (2) • **Route 64** (3) • **Route 65** (1) • **Route 67** (4) • **Route 68** (4) • **Route 71** (2) • **Route 71K** (1) • **Route 72** (1) • **Route 74** (3) • **Route 75** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 219** (1) • **Route 223** (2) • **Route 225** (1) • **Route 227** (1) • **Route 275** (2) • **Route 294** (3) • **Route 363** (2) • **Route 470** (1) • **Route 480** (1) • **Route 537** (1) • **Route 538** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (2) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
 
-### 🚨 METRO C Line: Service Canceled
+### 🚨 METRO D Line: Service Advisory
 
-- **Affected Routes**: `METRO C Line`
-- **Direction**: Both Directions
+- **Affected Routes**: `METRO D Line`
+- **Direction**: Southbound
 - **Severity**: `Critical`
-- **Corridors & Intersections**: departing 7th St & Park St
+- **Corridors & Intersections**: 13 PM will start from 7th St & Olson St
+- **Closed Stops**: Stop #56823, Stop #56903, Stop #56904, Stop #56905, Stop #56906, Stop #11146, Stop #11161, Stop #56907 *(+6 more)*
 
-**Summary**: C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 5:15 AM and two other trips canceled today
+**Summary**: Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 2:13 PM will start from 7th St & Olson Station at 2:37 PM today due to mechanical issue. Previous stops will be missed
 
-[Official Agency Advisory](https://www.metrotransit.org/route/cline)
+[Official Agency Advisory](https://www.metrotransit.org/route/dline)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 5:15 AM and two other trips canceled today
+**Header**: Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 2:13 PM will start from 7th St & Olson Station at 2:37 PM today due to mechanical issue. Previous stops will be missed
+
+</details>
+
+---
+
+### 🚨 METRO D Line: Service Advisory
+
+- **Affected Routes**: `METRO D Line`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+- **Corridors & Intersections**: 33 PM will start from 7th St & Olson St
+- **Closed Stops**: Stop #9589, Stop #9611, Stop #9173, Stop #9577, Stop #56908, Stop #11161, Stop #56906, Stop #56907 *(+6 more)*
+
+**Summary**: Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 2:33 PM will start from 7th St & Olson Station at 2:57 PM today. Previous stops will be missed
+
+[Official Agency Advisory](https://www.metrotransit.org/route/dline)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 2:33 PM will start from 7th St & Olson Station at 2:57 PM today. Previous stops will be missed
+
+</details>
+
+---
+
+### 🚨 Route 30: Service Canceled
+
+- **Affected Routes**: `Route 30`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 30 trip departing Westgate Station - Gate B at 3:36 PM and five other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/30)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 30 trip departing Westgate Station - Gate B at 3:36 PM and five other trips canceled today
 
 ```text
-Affected northbound trips:
-departing 7th St & Park Station at 6:07 AM
+Affected eastbound trips:
+departing Golden Valley Rd Turn & Xerxes Ave N at 4:23 PM
+departing Golden Valley Rd Turn & Xerxes Ave N at 6:24 PM
+departing Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM
 
-Affected southbound trips:
-departing Brooklyn Ctr Transit Ctr Gate I at 5:15 AM
-departing Brooklyn Ctr Transit Ctr Gate I at 6:57 AM
+Affected westbound trips:
+departing Westgate Station - Gate B at 3:36 PM
+departing Westgate Station - Gate B at 5:36 PM
+departing Westgate Station - Gate B at 7:36 PM
 ```
+
+</details>
+
+---
+
+### 🚨 Route 219: Southbound 1:15 PM Trip Canceled (Maplewood Mall Transit Center & Gate A)
+
+- **Affected Routes**: `Route 219`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+
+**Summary**: Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 1:15 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/219)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 1:15 PM canceled today
 
 </details>
 
@@ -398,52 +461,6 @@ Nicollet Mall & 11th St S - Stop #17990 (northbound)
 Get on/off buses at:
 Leamington Ramp & Lower - Gate #7 - Stop #19337 (eastbound)
 2nd Ave S & Convention Center - Stop #41911 (southbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 10, Route 11, Route 17, Route 18, Route 25: Detour via Regular Corridor
-
-- **Affected Routes**: `Route 10` `Route 11` `Route 17` `Route 18` `Route 25`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Closed Stops**: Nicollet Mall & 11th St S (Stop #17990), Nicollet Mall & 9th St S (Stop #17992), Nicollet Mall & 7th St S (Stop #17994), Nicollet Mall & 9th St S (Stop #17982), Nicollet Mall & 11th St S (Stop #17984), Stop #17988, Stop #53099, Stop #17996 *(+2 more)*
-
-**Summary**: Routes 10, 11, 17, 18 and 25 detoured off Nicollet Mall from 6th St to 12th St from Fri Nov 27 at 7:00 AM to Sat Nov 28 at 8:00 AM due to Winter Kick Off 2026 event. Board at: Nicollet Mall & Alice Rainville Pl - Stop #17988 (northbound); Hennepin & 8th St Station - Stop #53099 (northbound); Nicollet Mall & 5th St S - Stop #17996 (northbound).
-
-> 💡 **Rider Action**: Board at: Nicollet Mall & Alice Rainville Pl - Stop #17988 (northbound); Hennepin & 8th St Station - Stop #53099 (northbound); Nicollet Mall & 5th St S - Stop #17996 (northbound)
-
-> 🔄 **Detour Path**: eastbound buses will travel regular route on Nicollet Mall to 12th St, right on 12th St, left on Marquette Ave, left on 11th St, right on Hennepin Ave, right on 6th St, left on Nicollet Mall, and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/10)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Routes 10, 11, 17, 18 and 25 detoured off Nicollet Mall from 6th St to 12th St from Fri Nov 27 at 7:00 AM to Sat Nov 28 at 8:00 AM due to Winter Kick Off 2026 event
-
-```text
-Get on/off northbound/eastbound buses at:
-Nicollet Mall & Alice Rainville Pl - Stop #17988 (northbound)
-Hennepin & 8th St Station - Stop #53099 (northbound)
-Nicollet Mall & 5th St S - Stop #17996 (northbound)
-
-Get on/off southbound/westbound buses at:
-Nicollet Mall & 7th St S - Stop #17980 (southbound)
-Nicollet Mall & Alice Rainville Place - Stop #17986 (southbound)
-
-Northbound/eastbound buses will travel regular route on Nicollet Mall to 12th St, right on 12th St, left on Marquette Ave, left on 11th St, right on Hennepin Ave, right on 6th St, left on Nicollet Mall, and resume regular route.
-
-Southbound/westbound buses will travel regular route on Nicollet Mall to 7th St, right on 7th St, left on Hennepin Ave, left on 12th St, right on Nicollet Mall, and resume regular route.
-
-Affected stops:
-Nicollet Mall & 11th St S - Stop #17990 (northbound)
-Nicollet Mall & 9th St S - Stop #17992 (northbound)
-Nicollet Mall & 7th St S - Stop #17994 (northbound)
-Nicollet Mall & 9th St S - Stop #17982 (southbound)
-Nicollet Mall & 11th St S - Stop #17984 (southbound)
 ```
 
 </details>
