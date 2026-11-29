@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "generatedAt": "2026-11-29T10:10:03.847Z",
-    "totalAlerts": 82,
+    "generatedAt": "2026-11-29T19:06:24.960Z",
+    "totalAlerts": 83,
     "criticalCount": 0,
-    "moderateCount": 49,
+    "moderateCount": 50,
     "minorCount": 33,
     "affectedRoutesCount": 64,
     "agencies": [
@@ -71,7 +71,7 @@
       },
       "cause": "OTHER_CAUSE",
       "effect": "OTHER_EFFECT",
-      "updatedAt": "2026-11-29T06:00:00.000Z",
+      "updatedAt": "2026-11-29T14:30:01.000Z",
       "rawHeader": "METRO Blue Line and Green Line service advisory: Transfer between trains at Government Plaza Station during the Vikings game on 11/29 from 9am - 5pm",
       "rawDescription": "Due to street closures around U.S. Bank Stadium Station during the Vikings game, please transfer between the METRO Blue and Green lines at Government Plaza Station instead.\r\n\nAffected stops:\r\nU.S. Bank Stadium Station (eastbound)\r\nU.S. Bank Stadium Station (northbound)\r\nU.S. Bank Stadium Station (southbound)\r\nU.S. Bank Stadium Station (westbound)"
     },
@@ -526,6 +526,44 @@
       "updatedAt": "2026-11-23T14:21:00.000Z",
       "rawHeader": "3rd Ave S & 11th St S - Stop #19277 (southbound) is closed for Routes 10 and 25 until further notice",
       "rawDescription": "Get on/off buses at:\r\nLeamington Ramp & Lower - Gate #7 - Stop #19337 (eastbound)\r\n2nd Ave S & Convention Center - Stop #41911 (southbound)"
+    },
+    {
+      "id": "55705",
+      "agency": "Metro Transit",
+      "severity": "Moderate",
+      "title": "Route 14: Stop Closed at Bloomington Ave S & 26th St E",
+      "summary": "Bloomington Ave S & 26th St E - Stop #15623 (southbound) is closed for Route 14 until further notice. Board at: Bloomington Ave S & Lake St E - Stop #15614 (northbound).",
+      "affectedRoutes": [
+        "Route 14"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "Bloomington Ave S & 26th St E",
+        "Bloomington Ave S & Lake St E"
+      ],
+      "closedStopIds": [
+        "15623",
+        "15614"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "15623"
+        },
+        {
+          "id": "15614"
+        }
+      ],
+      "riderAlternative": "Board at: Bloomington Ave S & Lake St E - Stop #15614 (northbound)",
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-11-29T10:41:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/14",
+      "updatedAt": "2026-11-29T10:41:30.000Z",
+      "rawHeader": "Bloomington Ave S & 26th St E - Stop #15623 (southbound) is closed for Route 14 until further notice",
+      "rawDescription": "Get on/off buses at:\r\nBloomington Ave S & Lake St E - Stop #15614 (northbound)"
     },
     {
       "id": "48754",
@@ -2366,11 +2404,11 @@
         "53982",
         "80956",
         "80957",
-        "81104",
         "81106",
         "81118",
-        "80959",
+        "81104",
         "80958",
+        "80959",
         "80817",
         "53983",
         "53981"
@@ -2482,19 +2520,19 @@
           "id": "80957"
         },
         {
-          "id": "81104"
-        },
-        {
           "id": "81106"
         },
         {
           "id": "81118"
         },
         {
-          "id": "80959"
+          "id": "81104"
         },
         {
           "id": "80958"
+        },
+        {
+          "id": "80959"
         },
         {
           "id": "80817"
