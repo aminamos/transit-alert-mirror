@@ -4,44 +4,35 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Sat, 28 Nov 2026 20:50:32 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 01:56:50 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] METRO D Line: Service Advisory</title>
-      <link>https://www.metrotransit.org/route/dline</link>
-      <guid isPermaLink="false">Metro Transit-55692-2026-11-28T20:05:01.000Z</guid>
-      <pubDate>Sat, 28 Nov 2026 20:05:01 GMT</pubDate>
-      <category>Critical</category>
-      <category>METRO D Line</category>
-      <description>Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 2:13 PM will start from 7th St &amp; Olson Station at 2:37 PM today due to mechanical issue. Previous stops will be missed</description>
-    </item>
-    <item>
-      <title>[Critical] METRO D Line: Service Advisory</title>
-      <link>https://www.metrotransit.org/route/dline</link>
-      <guid isPermaLink="false">Metro Transit-55693-2026-11-28T20:33:33.000Z</guid>
-      <pubDate>Sat, 28 Nov 2026 20:33:33 GMT</pubDate>
-      <category>Critical</category>
-      <category>METRO D Line</category>
-      <description>Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 2:33 PM will start from 7th St &amp; Olson Station at 2:57 PM today. Previous stops will be missed</description>
-    </item>
-    <item>
       <title>[Critical] Route 30: Service Canceled</title>
       <link>https://www.metrotransit.org/route/30</link>
-      <guid isPermaLink="false">Metro Transit-55690-2026-11-28T18:49:23.000Z</guid>
-      <pubDate>Sat, 28 Nov 2026 18:49:23 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55690-2026-11-28T21:06:01.000Z</guid>
+      <pubDate>Sat, 28 Nov 2026 21:06:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 30</category>
       <description>Route 30 trip departing Westgate Station - Gate B at 3:36 PM and five other trips canceled today</description>
     </item>
     <item>
-      <title>[Critical] Route 219: Southbound 1:15 PM Trip Canceled (Maplewood Mall Transit Center &amp; Gate A)</title>
-      <link>https://www.metrotransit.org/route/219</link>
-      <guid isPermaLink="false">Metro Transit-55691-2026-11-28T19:59:36.000Z</guid>
-      <pubDate>Sat, 28 Nov 2026 19:59:36 GMT</pubDate>
+      <title>[Critical] Route 83: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/83</link>
+      <guid isPermaLink="false">Metro Transit-55697-2026-11-28T22:34:41.000Z</guid>
+      <pubDate>Sat, 28 Nov 2026 22:34:41 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 219</category>
-      <description>Southbound Route 219 trip departing Maplewood Mall Transit Center &amp; Gate A at 1:15 PM canceled today</description>
+      <category>Route 83</category>
+      <description>Route 83 trip departing Rosedale Transit Center Gate B at 4:57 PM and two other trips canceled today</description>
+    </item>
+    <item>
+      <title>[Critical] Route 94: Westbound 6:54 PM Trip Canceled (Union Depot &amp; Gate A1)</title>
+      <link>https://www.metrotransit.org/route/94</link>
+      <guid isPermaLink="false">Metro Transit-55700-2026-11-29T01:16:20.000Z</guid>
+      <pubDate>Sun, 29 Nov 2026 01:16:20 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 94</category>
+      <description>Westbound Route 94 trip departing Union Depot &amp; Gate A1 at 6:54 PM canceled today due to mechanical issue</description>
     </item>
     <item>
       <title>[Moderate] METRO A Line: Detour via 46th St (Hiawatha Ave to 36th Ave S)</title>
