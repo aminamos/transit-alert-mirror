@@ -4,18 +4,9 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Mon, 30 Nov 2026 01:52:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:25:33 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
-    <item>
-      <title>[Critical] METRO D Line: Southbound 5:59 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate F)</title>
-      <link>https://www.metrotransit.org/route/dline</link>
-      <guid isPermaLink="false">Metro Transit-55717-2026-11-30T00:01:54.000Z</guid>
-      <pubDate>Mon, 30 Nov 2026 00:01:54 GMT</pubDate>
-      <category>Critical</category>
-      <category>METRO D Line</category>
-      <description>Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 5:59 PM canceled today due to traffic</description>
-    </item>
     <item>
       <title>[Moderate] METRO A Line: Detour via 46th St (Hiawatha Ave to 36th Ave S)</title>
       <link>https://www.metrotransit.org/route/aline</link>
@@ -33,15 +24,6 @@
       <category>Moderate</category>
       <category>METRO Blue Line</category>
       <description>Both elevators at Franklin Ave Station unavailable until further notice due to mechanical issues</description>
-    </item>
-    <item>
-      <title>[Moderate] METRO Blue Line: Service Advisory</title>
-      <link>https://www.metrotransit.org/route/blue</link>
-      <guid isPermaLink="false">Metro Transit-55719-2026-11-30T01:47:36.000Z</guid>
-      <pubDate>Mon, 30 Nov 2026 01:47:36 GMT</pubDate>
-      <category>Moderate</category>
-      <category>METRO Blue Line</category>
-      <description>Buses replacing Blue Line between Fort Snelling and 46th St Stations until later today due to collision</description>
     </item>
     <item>
       <title>[Moderate] METRO E Line: Detour via 44th St &amp; Abbott St</title>
@@ -244,8 +226,8 @@
     <item>
       <title>[Moderate] Route 67: Detour via Thomas Ave &amp; Western Ave</title>
       <link>https://www.metrotransit.org/route/67</link>
-      <guid isPermaLink="false">Metro Transit-55371-2026-11-23T07:30:01.000Z</guid>
-      <pubDate>Mon, 23 Nov 2026 07:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55371-2026-11-30T08:00:01.000Z</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:01 GMT</pubDate>
       <category>Moderate</category>
       <category>Route 67</category>
       <description>Route 67 detoured off Thomas Ave from Western Ave to Como Ave beginning Mon Nov 23 at 2:00 AM until further notice due to utility work. Board at: Thomas Ave &amp; Western Ave - Stop #18837 (eastbound); Como Ave &amp; Marion St - Stop #972 (eastbound); Como Ave &amp; Rice St - Stop #973 (eastbound). | Action: Board at: Thomas Ave &amp; Western Ave - Stop #18837 (eastbound); Como Ave &amp; Marion St - Stop #972 (eastbound); Como Ave &amp; Rice St - Stop #973 (eastbound)</description>
@@ -253,8 +235,8 @@
     <item>
       <title>[Moderate] Route 67: Stop Closed at Franklin Ave E &amp; 31st Ave S</title>
       <link>https://github.com/aminamos/transit-alert-mirror</link>
-      <guid isPermaLink="false">Metro Transit-55608-2026-11-29T06:00:01.000Z</guid>
-      <pubDate>Sun, 29 Nov 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55608-2026-11-30T06:00:01.000Z</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:01 GMT</pubDate>
       <category>Moderate</category>
       <category>Route 67</category>
       <description>Franklin Ave E &amp; 31st Ave S - Stop #16558 (westbound) is closed for Route 67 beginning Mon Nov 30 at 8:00 AM until further notice due to construction. Board at: Franklin Ave SE &amp; 27th Ave SE - Stop #16534 (westbound); Franklin Ave E &amp; Riverside Ave - Stop #57627 (westbound). | Action: Board at: Franklin Ave SE &amp; 27th Ave SE - Stop #16534 (westbound); Franklin Ave E &amp; Riverside Ave - Stop #57627 (westbound)</description>
