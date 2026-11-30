@@ -4,9 +4,18 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Sun, 29 Nov 2026 19:06:24 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:52:56 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
+    <item>
+      <title>[Critical] METRO D Line: Southbound 5:59 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate F)</title>
+      <link>https://www.metrotransit.org/route/dline</link>
+      <guid isPermaLink="false">Metro Transit-55717-2026-11-30T00:01:54.000Z</guid>
+      <pubDate>Mon, 30 Nov 2026 00:01:54 GMT</pubDate>
+      <category>Critical</category>
+      <category>METRO D Line</category>
+      <description>Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 5:59 PM canceled today due to traffic</description>
+    </item>
     <item>
       <title>[Moderate] METRO A Line: Detour via 46th St (Hiawatha Ave to 36th Ave S)</title>
       <link>https://www.metrotransit.org/route/aline</link>
@@ -15,15 +24,6 @@
       <category>Moderate</category>
       <category>METRO A Line</category>
       <description>METRO A Line detoured off 46th St from Hiawatha Ave to 36th Ave S beginning Mon Sep 21 until further notice due to construction</description>
-    </item>
-    <item>
-      <title>[Moderate] METRO Blue Line, METRO Green Line: Service Advisory</title>
-      <link>https://github.com/aminamos/transit-alert-mirror</link>
-      <guid isPermaLink="false">Metro Transit-52271-2026-11-29T14:30:01.000Z</guid>
-      <pubDate>Sun, 29 Nov 2026 14:30:01 GMT</pubDate>
-      <category>Moderate</category>
-      <category>METRO Blue Line, METRO Green Line</category>
-      <description>METRO Blue Line and Green Line service advisory: Transfer between trains at Government Plaza Station during the Vikings game on 11/29 from 9am - 5pm</description>
     </item>
     <item>
       <title>[Moderate] METRO Blue Line: Service Advisory</title>
@@ -35,6 +35,15 @@
       <description>Both elevators at Franklin Ave Station unavailable until further notice due to mechanical issues</description>
     </item>
     <item>
+      <title>[Moderate] METRO Blue Line: Service Advisory</title>
+      <link>https://www.metrotransit.org/route/blue</link>
+      <guid isPermaLink="false">Metro Transit-55719-2026-11-30T01:47:36.000Z</guid>
+      <pubDate>Mon, 30 Nov 2026 01:47:36 GMT</pubDate>
+      <category>Moderate</category>
+      <category>METRO Blue Line</category>
+      <description>Buses replacing Blue Line between Fort Snelling and 46th St Stations until later today due to collision</description>
+    </item>
+    <item>
       <title>[Moderate] METRO E Line: Detour via 44th St &amp; Abbott St</title>
       <link>https://www.metrotransit.org/route/eline</link>
       <guid isPermaLink="false">Metro Transit-55556-2026-11-29T06:00:01.000Z</guid>
@@ -42,15 +51,6 @@
       <category>Moderate</category>
       <category>METRO E Line</category>
       <description>METRO E Line detoured off 44th St from Xerxes Ave to Sheridan Ave and off Sheridan Ave from 44th St to 42nd St from 9:00 AM to 3:00 PM on Sat Dec 5 due to Reindeer Days event. Board at: 44th St &amp; Abbott Station - Stop #6195 (eastbound); Sheridan Ave S &amp; 42nd St W - Stop #6203 (northbound); Sheridan &amp; 39th St Station - Stop #6206 (northbound). | Action: Board at: 44th St &amp; Abbott Station - Stop #6195 (eastbound); Sheridan Ave S &amp; 42nd St W - Stop #6203 (northbound); Sheridan &amp; 39th St Station - Stop #6206 (northbound)</description>
-    </item>
-    <item>
-      <title>[Moderate] Route 3, Route 3A: Detour via Maryland Ave &amp; Western Ave</title>
-      <link>https://www.metrotransit.org/route/3</link>
-      <guid isPermaLink="false">Metro Transit-54943-2026-11-18T17:09:05.000Z</guid>
-      <pubDate>Wed, 18 Nov 2026 17:09:05 GMT</pubDate>
-      <category>Moderate</category>
-      <category>Route 3, Route 3A</category>
-      <description>Route 3A detoured off Maryland Ave from Matilda St to Rice St and off Rice St from Maryland Ave to Como Ave beginning Thu Nov 5 at 6:00 AM until further notice due to construction. Board at: Maryland Ave &amp; Western Ave - Stop #5567 (eastbound); Temporary stop on Maryland Ave &amp; Matilda St (eastbound); Temporary stop on Galtier St &amp; Cook Ave (southbound). | Action: Board at: Maryland Ave &amp; Western Ave - Stop #5567 (eastbound); Temporary stop on Maryland Ave &amp; Matilda St (eastbound); Temporary stop on Galtier St &amp; Cook Ave (southbound)</description>
     </item>
     <item>
       <title>[Moderate] Route 7: Detour via 46th St (Hiawatha Ave to 36th Ave S)</title>
@@ -224,15 +224,6 @@
       <description>Route 61 returns to Arcade St. Board at: Arcade St &amp; Magnolia Ave - Stop #13823 (southbound); Arcade St &amp; Case Ave - Stop #13827 (southbound); Arcade St &amp; York Ave - Stop #10288 (southbound). | Action: Board at: Arcade St &amp; Magnolia Ave - Stop #13823 (southbound); Arcade St &amp; Case Ave - Stop #13827 (southbound); Arcade St &amp; York Ave - Stop #10288 (southbound)</description>
     </item>
     <item>
-      <title>[Moderate] Route 62: Detour via Rice St &amp; Charles Ave</title>
-      <link>https://www.metrotransit.org/route/62</link>
-      <guid isPermaLink="false">Metro Transit-54944-2026-11-18T17:10:04.000Z</guid>
-      <pubDate>Wed, 18 Nov 2026 17:10:04 GMT</pubDate>
-      <category>Moderate</category>
-      <category>Route 62</category>
-      <description>Route 62 detoured off Rice St from Como Ave to Maryland Ave beginning Thu Nov 5 at 6:00 AM until further notice due to construction. Board at: Rice St &amp; Charles Ave - Stop #10488 (northbound); Como Ave &amp; Rice St - Stop #49895 (westbound); Temporary stop on Atwater St &amp; Galtier St (eastbound). | Action: Board at: Rice St &amp; Charles Ave - Stop #10488 (northbound); Como Ave &amp; Rice St - Stop #49895 (westbound); Temporary stop on Atwater St &amp; Galtier St (eastbound)</description>
-    </item>
-    <item>
       <title>[Moderate] Route 63: Stop Closed at Grand Ave &amp; Victoria St</title>
       <link>https://www.metrotransit.org/route/63</link>
       <guid isPermaLink="false">Metro Transit-49835-2026-11-09T16:24:45.000Z</guid>
@@ -303,15 +294,6 @@
       <category>Moderate</category>
       <category>Route 68, Route 75</category>
       <description>Robert St S &amp; Wentworth Ave - Stop #426 (northbound) is closed for Routes 68 and 75 until further notice due to construction. Board at: Robert St S &amp; Lothenbach Ave - Stop #425 (northbound); Robert St S &amp; Thompson Ave E - Stop #9859 (northbound). | Action: Board at: Robert St S &amp; Lothenbach Ave - Stop #425 (northbound); Robert St S &amp; Thompson Ave E - Stop #9859 (northbound)</description>
-    </item>
-    <item>
-      <title>[Moderate] Route 71, Route 71K: Detour via Marketplace Dr &amp; Little Canada - St</title>
-      <link>https://www.metrotransit.org/route/71</link>
-      <guid isPermaLink="false">Metro Transit-54784-2026-11-20T18:17:55.000Z</guid>
-      <pubDate>Fri, 20 Nov 2026 18:17:55 GMT</pubDate>
-      <category>Moderate</category>
-      <category>Route 71, Route 71K</category>
-      <description>Route 71K detoured off Little Canada Rd from Co Rd C to Rice St until further notice due to construction. Board at: Marketplace Dr &amp; Little Canada - Stop #45305 (southbound); Little Canada Rd &amp; Centerville Rd - Stop #41063 (eastbound). | Action: Board at: Marketplace Dr &amp; Little Canada - Stop #45305 (southbound); Little Canada Rd &amp; Centerville Rd - Stop #41063 (eastbound)</description>
     </item>
     <item>
       <title>[Moderate] Route 74: Detour via 46th St (Hiawatha Ave to 36th Ave S)</title>

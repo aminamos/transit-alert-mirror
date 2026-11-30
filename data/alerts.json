@@ -1,16 +1,42 @@
 {
   "metadata": {
-    "generatedAt": "2026-11-29T19:06:24.960Z",
-    "totalAlerts": 83,
-    "criticalCount": 0,
-    "moderateCount": 50,
+    "generatedAt": "2026-11-30T01:52:56.710Z",
+    "totalAlerts": 81,
+    "criticalCount": 1,
+    "moderateCount": 47,
     "minorCount": 33,
-    "affectedRoutesCount": 64,
+    "affectedRoutesCount": 61,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
+    {
+      "id": "55717",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "METRO D Line: Southbound 5:59 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate F)",
+      "summary": "Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 5:59 PM canceled today due to traffic",
+      "affectedRoutes": [
+        "METRO D Line"
+      ],
+      "direction": "Southbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-11-30T00:01:00.000Z",
+        "end": "2026-11-30T02:11:00.000Z"
+      },
+      "cause": "OTHER_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/dline",
+      "updatedAt": "2026-11-30T00:01:54.000Z",
+      "rawHeader": "Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 5:59 PM canceled today due to traffic",
+      "rawDescription": ""
+    },
     {
       "id": "52943",
       "agency": "Metro Transit",
@@ -38,42 +64,6 @@
       "updatedAt": "2026-09-28T08:00:01.000Z",
       "rawHeader": "METRO A Line detoured off 46th St from Hiawatha Ave to 36th Ave S beginning Mon Sep 21 until further notice due to construction",
       "rawDescription": "No stops missed.\r\n\nNorthbound buses will depart 46th St Station and turn right on 46th St, right on 34th Ave S, right on 42nd St, right on Hiawatha Ave, left on 46th St, and resume regular route.\r\n\nSouthbound buses will travel regular route on 46th St to Hiawatha Ave, right on Hiawatha, left on 42nd St, left on 34th Ave S, left on 46th St, left on 36th Ave S into 46th St Station, and resume regular route."
-    },
-    {
-      "id": "52271",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "METRO Blue Line, METRO Green Line: Service Advisory",
-      "summary": "METRO Blue Line and Green Line service advisory: Transfer between trains at Government Plaza Station during the Vikings game on 11/29 from 9am - 5pm",
-      "affectedRoutes": [
-        "METRO Blue Line",
-        "METRO Green Line"
-      ],
-      "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [
-        "56330",
-        "56338"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "56330"
-        },
-        {
-          "id": "56338"
-        }
-      ],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-11-29T15:00:00.000Z",
-        "end": "2026-11-29T23:00:00.000Z"
-      },
-      "cause": "OTHER_CAUSE",
-      "effect": "OTHER_EFFECT",
-      "updatedAt": "2026-11-29T14:30:01.000Z",
-      "rawHeader": "METRO Blue Line and Green Line service advisory: Transfer between trains at Government Plaza Station during the Vikings game on 11/29 from 9am - 5pm",
-      "rawDescription": "Due to street closures around U.S. Bank Stadium Station during the Vikings game, please transfer between the METRO Blue and Green lines at Government Plaza Station instead.\r\n\nAffected stops:\r\nU.S. Bank Stadium Station (eastbound)\r\nU.S. Bank Stadium Station (northbound)\r\nU.S. Bank Stadium Station (southbound)\r\nU.S. Bank Stadium Station (westbound)"
     },
     {
       "id": "54762",
@@ -109,6 +99,68 @@
       "updatedAt": "2026-11-05T16:02:01.000Z",
       "rawHeader": "Both elevators at Franklin Ave Station unavailable until further notice due to mechanical issues",
       "rawDescription": "Due to mechanical issues, both elevators at Franklin Ave Station are unavailable. The station is accessible by ramp on the north side of the station."
+    },
+    {
+      "id": "55719",
+      "agency": "Metro Transit",
+      "severity": "Moderate",
+      "title": "METRO Blue Line: Service Advisory",
+      "summary": "Buses replacing Blue Line between Fort Snelling and 46th St Stations until later today due to collision",
+      "affectedRoutes": [
+        "METRO Blue Line"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "50th St & Minnehaha Park St"
+      ],
+      "closedStopIds": [
+        "51430",
+        "51431",
+        "51432",
+        "51433",
+        "51415",
+        "51416",
+        "51417",
+        "51418"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "51430"
+        },
+        {
+          "id": "51431"
+        },
+        {
+          "id": "51432"
+        },
+        {
+          "id": "51433"
+        },
+        {
+          "id": "51415"
+        },
+        {
+          "id": "51416"
+        },
+        {
+          "id": "51417"
+        },
+        {
+          "id": "51418"
+        }
+      ],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-11-30T01:32:00.000Z",
+        "end": "2026-11-30T03:52:18.000Z"
+      },
+      "cause": "ACCIDENT",
+      "effect": "DETOUR",
+      "url": "https://www.metrotransit.org/route/blue",
+      "updatedAt": "2026-11-30T01:47:36.000Z",
+      "rawHeader": "Buses replacing Blue Line between Fort Snelling and 46th St Stations until later today due to collision",
+      "rawDescription": "Affected stops:\r\nFort Snelling Station (northbound)\r\nVA Medical Center Station (northbound)\r\n50th St / Minnehaha Park Station (northbound)\r\n46th St Station (northbound)\r\n46th St Station (southbound)\r\n50th St / Minnehaha Park Station (southbound)\r\nVA Medical Center Station (southbound)\r\nFort Snelling Station (southbound)"
     },
     {
       "id": "55556",
@@ -177,169 +229,6 @@
       "updatedAt": "2026-11-29T06:00:01.000Z",
       "rawHeader": "METRO E Line detoured off 44th St from Xerxes Ave to Sheridan Ave and off Sheridan Ave from 44th St to 42nd St from 9:00 AM to 3:00 PM on Sat Dec 5 due to Reindeer Days event",
       "rawDescription": "For northbound E Line get on/off buses at:\r\n44th St & Abbott Station - Stop #6195 (eastbound)\r\nSheridan Ave S & 42nd St W - Stop #6203 (northbound)\r\nSheridan & 39th St Station - Stop #6206 (northbound)\r\n\nFor southbound E Line get on/off buses at:\r\n39th St & Sheridan Station - Stop #1117 (westbound)\r\nSheridan Ave S & 42nd St W - Stop #6378 (southbound)\r\n44th St & Abbott Station - Stop #6386 (westbound)\r\n\nNorthbound buses will travel regular route on 44th St to Xerxes Ave, left on Xerxes, right on 42nd St, left on Sheridan Ave, and resume regular route.\r\n\nSouthbound buses will travel regular route on Sheridan Ave to 42nd St, right on 42nd St, left on Xerxes Ave, right on 44th St, and resume regular route.\r\n\nAffected stops:\r\nSheridan & 43rd St Station - Stop #6202 (northbound)\r\nSheridan & 43rd St Station - Stop #6379 (southbound)"
-    },
-    {
-      "id": "54943",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 3, Route 3A: Detour via Maryland Ave & Western Ave",
-      "summary": "Route 3A detoured off Maryland Ave from Matilda St to Rice St and off Rice St from Maryland Ave to Como Ave beginning Thu Nov 5 at 6:00 AM until further notice due to construction. Board at: Maryland Ave & Western Ave - Stop #5567 (eastbound); Temporary stop on Maryland Ave & Matilda St (eastbound); Temporary stop on Galtier St & Cook Ave (southbound).",
-      "affectedRoutes": [
-        "Route 3",
-        "Route 3A"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Maryland Ave & Western Ave",
-        "Maryland Ave & Matilda St",
-        "Galtier St & Cook Ave",
-        "Galtier St & Front Ave",
-        "Galtier St & Atwater St"
-      ],
-      "closedStopIds": [
-        "5571",
-        "5575",
-        "10473",
-        "10476",
-        "10479",
-        "10480",
-        "10482",
-        "10483",
-        "10484",
-        "10489",
-        "10490",
-        "10491",
-        "10494",
-        "10496",
-        "10498",
-        "10501",
-        "47074",
-        "5579",
-        "5567",
-        "10488",
-        "49895",
-        "5583",
-        "80935"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "5571",
-          "name": "Maryland Ave & Galtier St",
-          "direction": "eastbound"
-        },
-        {
-          "id": "5575",
-          "name": "Maryland Ave & Rice St",
-          "direction": "eastbound"
-        },
-        {
-          "id": "10473",
-          "name": "Rice St & Geranium Ave",
-          "direction": "southbound"
-        },
-        {
-          "id": "10476",
-          "name": "Rice St & Lawson Ave",
-          "direction": "southbound"
-        },
-        {
-          "id": "10479",
-          "name": "Rice St & Litchfield St",
-          "direction": "southbound"
-        },
-        {
-          "id": "10480",
-          "name": "Rice St & Milford St",
-          "direction": "southbound"
-        },
-        {
-          "id": "10482",
-          "name": "Rice St & Sycamore St",
-          "direction": "southbound"
-        },
-        {
-          "id": "10483",
-          "name": "Rice St & Pennsylvania Ave",
-          "direction": "southbound"
-        },
-        {
-          "id": "10484",
-          "name": "Rice St & Como Ave",
-          "direction": "southbound"
-        },
-        {
-          "id": "10489",
-          "name": "Rice St & Como Ave",
-          "direction": "northbound"
-        },
-        {
-          "id": "10490",
-          "name": "Rice St & Pennsylvania Ave",
-          "direction": "northbound"
-        },
-        {
-          "id": "10491",
-          "name": "Rice St & Sycamore St",
-          "direction": "northbound"
-        },
-        {
-          "id": "10494",
-          "name": "Rice St & Manitoba Ave",
-          "direction": "northbound"
-        },
-        {
-          "id": "10496",
-          "name": "Rice St & Front Ave",
-          "direction": "northbound"
-        },
-        {
-          "id": "10498",
-          "name": "Rice St & Lawson Ave",
-          "direction": "northbound"
-        },
-        {
-          "id": "10501",
-          "name": "Rice St & Geranium Ave",
-          "direction": "northbound"
-        },
-        {
-          "id": "47074",
-          "name": "Maryland Ave & Rice St",
-          "direction": "westbound"
-        },
-        {
-          "id": "5579",
-          "name": "Maryland Ave & Galtier St",
-          "direction": "westbound"
-        },
-        {
-          "id": "5567"
-        },
-        {
-          "id": "10488"
-        },
-        {
-          "id": "49895"
-        },
-        {
-          "id": "5583"
-        },
-        {
-          "id": "80935"
-        }
-      ],
-      "riderAlternative": "Board at: Maryland Ave & Western Ave - Stop #5567 (eastbound); Temporary stop on Maryland Ave & Matilda St (eastbound); Temporary stop on Galtier St & Cook Ave (southbound)",
-      "detourDetails": "buses will travel regular route on Maryland Ave to Matilda St, right on Matilda, left on Jessamine Ave, right on Galtier St, right on Atwater St, left on Western Ave, left on Como Ave, right on Rice St, and resume regular route.",
-      "activePeriod": {
-        "start": "2026-11-05T12:00:00.000Z",
-        "textDescription": "Beginning Thu Nov 5 at 6:00 AM until further notice"
-      },
-      "cause": "CONSTRUCTION",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/3",
-      "updatedAt": "2026-11-18T17:09:05.000Z",
-      "rawHeader": "Route 3A detoured off Maryland Ave from Matilda St to Rice St and off Rice St from Maryland Ave to Como Ave beginning Thu Nov 5 at 6:00 AM until further notice due to construction",
-      "rawDescription": "For eastbound Route 3 get on/off buses at:\r\nMaryland Ave & Western Ave - Stop #5567 (eastbound)\r\nTemporary stop on Maryland Ave & Matilda St (eastbound)\r\nTemporary stop on Galtier St & Cook Ave (southbound)\r\nTemporary stop on Galtier St & Front Ave (southbound)\r\nTemporary stop on Galtier St & Atwater St (southbound)\r\nComo Ave & Rice St - Stop #973 (eastbound)\r\nRice St & Charles Ave - Stop #974 (southbound)\r\n\nFor westbound Route 3 get on/off buses at:\r\nRice St & Charles Ave - Stop #10488 (northbound)\r\nComo Ave & Rice St - Stop #49895 (westbound)\r\nTemporary stop on Atwater St & Galtier St (eastbound)\r\nTemporary stop on Galtier St & Front Ave (northbound)\r\nTemporary stop on Matilda St & Maryland Ave (northbound)\r\nMaryland Ave & Western Ave - Stop #5583 (westbound)\r\n\nEastbound 3A buses will travel regular route on Maryland Ave to Matilda St, right on Matilda, left on Jessamine Ave, right on Galtier St, right on Atwater St, left on Western Ave, left on Como Ave, right on Rice St, and resume regular route.\r\n\nWestbound 3A buses will travel regular route on Rice St to Como Ave, left on Como, right on Western Ave, right on Atwater St, left on Galtier St, left on Jessamine Ave, right on Matilda St, left on Maryland Ave, and resume regular route.\r\n\nAffected stops:\r\nMaryland Ave & Galtier St - Stop #5571 (eastbound)\r\nMaryland Ave & Rice St - Stop #5575 (eastbound)\r\nRice St & Geranium Ave - Stop #10473 (southbound)\r\nRice St & Lawson Ave - Stop #10476 (southbound)\r\nRice St & Litchfield St - Stop #10479 (southbound)\r\nRice St & Milford St - Stop #10480 (southbound)\r\nRice St & Sycamore St - Stop #10482 (southbound)\r\nRice St & Pennsylvania Ave - Stop #10483 (southbound)\r\nRice St & Como Ave - Stop #10484 (southbound)\r\nRice St & Como Ave - Stop #10489 (northbound)\r\nRice St & Pennsylvania Ave - Stop #10490 (northbound)\r\nRice St & Sycamore St - Stop #10491 (northbound)\r\nRice St & Manitoba Ave - Stop #10494 (northbound)\r\nRice St & Front Ave - Stop #10496 (northbound)\r\nRice St & Lawson Ave - Stop #10498 (northbound)\r\nRice St & Geranium Ave - Stop #10501 (northbound)\r\nMaryland Ave & Rice St - Stop #47074 (westbound)\r\nMaryland Ave & Galtier St - Stop #5579 (westbound)"
     },
     {
       "id": "52942",
@@ -1205,6 +1094,7 @@
         "10291",
         "11850",
         "43282",
+        "81118",
         "53984",
         "53982",
         "80817",
@@ -1212,7 +1102,6 @@
         "80956",
         "80957",
         "81106",
-        "81118",
         "81105",
         "80958",
         "80959",
@@ -1220,8 +1109,8 @@
         "81104",
         "80715",
         "80716",
-        "53983",
-        "53981"
+        "53981",
+        "53983"
       ],
       "closedStopDetails": [
         {
@@ -1258,6 +1147,9 @@
           "id": "43282"
         },
         {
+          "id": "81118"
+        },
+        {
           "id": "53984"
         },
         {
@@ -1277,9 +1169,6 @@
         },
         {
           "id": "81106"
-        },
-        {
-          "id": "81118"
         },
         {
           "id": "81105"
@@ -1303,10 +1192,10 @@
           "id": "80716"
         },
         {
-          "id": "53983"
+          "id": "53981"
         },
         {
-          "id": "53981"
+          "id": "53983"
         }
       ],
       "riderAlternative": "Board at: 5th St E & Sibley St - Stop #11839 (eastbound); 7th St E & Wall St - Stop #57215 (eastbound); 7th St E & Maria Ave - Stop #11849 (eastbound)",
@@ -1446,20 +1335,20 @@
         "10247",
         "13794",
         "13798",
-        "53981",
         "53983",
-        "80958",
+        "53981",
         "81104",
+        "80958",
         "80959",
         "81105",
         "81118",
         "81106",
+        "80817",
+        "53984",
         "80957",
         "80939",
         "80956",
-        "80817",
-        "53982",
-        "53984"
+        "53982"
       ],
       "closedStopDetails": [
         {
@@ -1547,16 +1436,16 @@
           "id": "13798"
         },
         {
-          "id": "53981"
-        },
-        {
           "id": "53983"
         },
         {
-          "id": "80958"
+          "id": "53981"
         },
         {
           "id": "81104"
+        },
+        {
+          "id": "80958"
         },
         {
           "id": "80959"
@@ -1571,6 +1460,12 @@
           "id": "81106"
         },
         {
+          "id": "80817"
+        },
+        {
+          "id": "53984"
+        },
+        {
           "id": "80957"
         },
         {
@@ -1580,13 +1475,7 @@
           "id": "80956"
         },
         {
-          "id": "80817"
-        },
-        {
           "id": "53982"
-        },
-        {
-          "id": "53984"
         }
       ],
       "riderAlternative": "Board at: Arcade St & Magnolia Ave - Stop #13823 (southbound); Arcade St & Case Ave - Stop #13827 (southbound); Arcade St & York Ave - Stop #10288 (southbound)",
@@ -1600,152 +1489,6 @@
       "updatedAt": "2026-11-26T15:02:34.000Z",
       "rawHeader": "Route 61 returns to Arcade St",
       "rawDescription": "Effective Tuesday November 24, Route 61 buses will return to regular routing on Arcade St. Buses will follow the regular route as follows.\r\n\nEastbound 61 buses will travel regular route on Arcade St to Sims Ave, continue on Arcade to 7th St E, right on 7th St, left on Wall St, and continue regular route.\r\n\nWestbound 61 buses will travel regular route on 5th St to Wall St, left on Wall, right on 7th St, left on Arcade St to Sims Ave, and continue regular route.\r\n\nFor eastbound Route 61 get on/off buses at:\r\nArcade St & Magnolia Ave - Stop #13823 (southbound)\r\nArcade St & Case Ave - Stop #13827 (southbound)\r\nArcade St & York Ave - Stop #10288 (southbound)\r\nArcade St & Neid Lane - Stop #10289 (southbound)\r\nArcade St & Minnehaha Ave - Stop #10291 (southbound)\r\n7th St E & Hope St - Stop #10294 (westbound)\r\n7th St E & Eichenwald St - Stop #10295 (westbound)\r\n7th St E & Bates Ave - Stop #10297 (westbound)\r\n7th St E & Maria Ave - Stop #11850 (westbound)\r\n7th St E & Payne Ave - Stop #11852 (westbound)\r\n7th St E & Kittson St - Stop #11853 (westbound)\r\n7th St E & Willius St - Stop #20011 (westbound)\r\n7th St E & Olive St - Stop #57415 (westbound)\r\nWall St & 7th St / 6th St - Stop #43282 (southbound)\r\n\nFor westbound Route 61 get on/off buses at:\r\n5th St E & Sibley St - Stop #11839 (eastbound)\r\n7th St E & Wall St - Stop #57215 (eastbound)\r\n7th St E & Lafayette Rd - Stop #11845 (eastbound)\r\n7th St E & Kittson St - Stop #11846 (eastbound)\r\n7th St E & Payne Ave - Stop #11847 (eastbound)\r\n7th St E & Maria Ave - Stop #11849 (eastbound)\r\n7th St E & Bates Ave - Stop #10239 (eastbound)\r\n7th St E & Eichenwald St - Stop #10241 (eastbound)\r\n7th St E & Hope St - Stop #10242 (eastbound)\r\nArcade St & Minnehaha Ave - Stop #51089 (northbound)\r\nArcade St & Neid Lane - Stop #10246 (northbound)\r\nArcade St & York Ave - Stop #10247 (northbound)\r\nArcade St & Case Ave - Stop #13794 (northbound)\r\nArcade St & Magnolia Ave - Stop #13798 (northbound)"
-    },
-    {
-      "id": "54944",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 62: Detour via Rice St & Charles Ave",
-      "summary": "Route 62 detoured off Rice St from Como Ave to Maryland Ave beginning Thu Nov 5 at 6:00 AM until further notice due to construction. Board at: Rice St & Charles Ave - Stop #10488 (northbound); Como Ave & Rice St - Stop #49895 (westbound); Temporary stop on Atwater St & Galtier St (eastbound).",
-      "affectedRoutes": [
-        "Route 62"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Rice St & Charles Ave",
-        "Como Ave & Rice St",
-        "Atwater St & Galtier St",
-        "Galtier St & Cook Ave",
-        "Rice St & Ivy Ave"
-      ],
-      "closedStopIds": [
-        "10489",
-        "10490",
-        "10491",
-        "10494",
-        "10496",
-        "10498",
-        "10501",
-        "10503",
-        "10471",
-        "10473",
-        "10476",
-        "10479",
-        "10480",
-        "10482",
-        "10483",
-        "10484",
-        "10488",
-        "49895",
-        "10507",
-        "10470"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "10489",
-          "name": "Rice St & Como Ave",
-          "direction": "northbound"
-        },
-        {
-          "id": "10490",
-          "name": "Rice St & Pennsylvania Ave",
-          "direction": "northbound"
-        },
-        {
-          "id": "10491",
-          "name": "Rice St & Sycamore St",
-          "direction": "northbound"
-        },
-        {
-          "id": "10494",
-          "name": "Rice St & Manitoba Ave",
-          "direction": "northbound"
-        },
-        {
-          "id": "10496",
-          "name": "Rice St & Front Ave",
-          "direction": "northbound"
-        },
-        {
-          "id": "10498",
-          "name": "Rice St & Lawson Ave",
-          "direction": "northbound"
-        },
-        {
-          "id": "10501",
-          "name": "Rice St & Geranium Ave",
-          "direction": "northbound"
-        },
-        {
-          "id": "10503",
-          "name": "Rice St & Maryland Ave",
-          "direction": "northbound"
-        },
-        {
-          "id": "10471",
-          "name": "Rice St & Maryland Ave",
-          "direction": "southbound"
-        },
-        {
-          "id": "10473",
-          "name": "Rice St & Geranium Ave",
-          "direction": "southbound"
-        },
-        {
-          "id": "10476",
-          "name": "Rice St & Lawson Ave",
-          "direction": "southbound"
-        },
-        {
-          "id": "10479",
-          "name": "Rice St & Litchfield St",
-          "direction": "southbound"
-        },
-        {
-          "id": "10480",
-          "name": "Rice St & Milford St",
-          "direction": "southbound"
-        },
-        {
-          "id": "10482",
-          "name": "Rice St & Sycamore St",
-          "direction": "southbound"
-        },
-        {
-          "id": "10483",
-          "name": "Rice St & Pennsylvania Ave",
-          "direction": "southbound"
-        },
-        {
-          "id": "10484",
-          "name": "Rice St & Como Ave",
-          "direction": "southbound"
-        },
-        {
-          "id": "10488"
-        },
-        {
-          "id": "49895"
-        },
-        {
-          "id": "10507"
-        },
-        {
-          "id": "10470"
-        }
-      ],
-      "riderAlternative": "Board at: Rice St & Charles Ave - Stop #10488 (northbound); Como Ave & Rice St - Stop #49895 (westbound); Temporary stop on Atwater St & Galtier St (eastbound)",
-      "detourDetails": "Northbound buses will travel regular route on Rice St to Como Ave, left on Como, right on Western Ave, right on Atwater St, left on Galtier St, left on Jessamine Ave, right on Matilda St, right on Maryland Ave, left on Rice St, and resume regular route.",
-      "activePeriod": {
-        "start": "2026-11-05T12:00:00.000Z",
-        "textDescription": "Beginning Thu Nov 5 at 6:00 AM until further notice"
-      },
-      "cause": "CONSTRUCTION",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/62",
-      "updatedAt": "2026-11-18T17:10:04.000Z",
-      "rawHeader": "Route 62 detoured off Rice St from Como Ave to Maryland Ave beginning Thu Nov 5 at 6:00 AM until further notice due to construction",
-      "rawDescription": "For northbound Route 62 get on/off buses at:\r\nRice St & Charles Ave - Stop #10488 (northbound)\r\nComo Ave & Rice St - Stop #49895 (westbound)\r\nTemporary stop on Atwater St & Galtier St (eastbound)\r\nTemporary stop on Galtier St & Cook Ave (northbound)\r\nRice St & Ivy Ave - Stop #10507 (northbound)\r\n\nFor southbound Route 62 get on/off buses at:\r\nRice St & Orange Ave - Stop #10470 (southbound)\r\nTemporary stop on Galtier St & Cook Ave (southbound)\r\nTemporary stop on Galtier St & Front Ave (southbound)\r\nTemporary stop on Galtier St & Atwater St (southbound)\r\nComo Ave & Rice St - Stop #973 (eastbound)\r\nRice St & Charles Ave - Stop #974 (southbound)\r\n\nNorthbound buses will travel regular route on Rice St to Como Ave, left on Como, right on Western Ave, right on Atwater St, left on Galtier St, left on Jessamine Ave, right on Matilda St, right on Maryland Ave, left on Rice St, and resume regular route.\r\n\nSouthbound buses will travel regular route on Rice St to Maryland Ave, right on Maryland Ave, left on Matilda St, left on Jessamine St, right on Galtier St, right on Atwater St, left on Western Ave, left on Como Ave, right on Rice St, and resume regular route.\r\n\nAffected stops:\r\nRice St & Como Ave - Stop #10489 (northbound)\r\nRice St & Pennsylvania Ave - Stop #10490 (northbound)\r\nRice St & Sycamore St - Stop #10491 (northbound)\r\nRice St & Manitoba Ave - Stop #10494 (northbound)\r\nRice St & Front Ave - Stop #10496 (northbound)\r\nRice St & Lawson Ave - Stop #10498 (northbound)\r\nRice St & Geranium Ave - Stop #10501 (northbound)\r\nRice St & Maryland Ave - Stop #10503 (northbound)\r\nRice St & Maryland Ave - Stop #10471 (southbound)\r\nRice St & Geranium Ave - Stop #10473 (southbound)\r\nRice St & Lawson Ave - Stop #10476 (southbound)\r\nRice St & Litchfield St - Stop #10479 (southbound)\r\nRice St & Milford St - Stop #10480 (southbound)\r\nRice St & Sycamore St - Stop #10482 (southbound)\r\nRice St & Pennsylvania Ave - Stop #10483 (southbound)\r\nRice St & Como Ave - Stop #10484 (southbound)"
     },
     {
       "id": "49835",
@@ -2232,96 +1975,6 @@
       "updatedAt": "2026-11-27T17:40:01.000Z",
       "rawHeader": "Robert St S & Wentworth Ave - Stop #426 (northbound) is closed for Routes 68 and 75 until further notice due to construction",
       "rawDescription": "Get on/off buses at:\r\nRobert St S & Lothenbach Ave - Stop #425 (northbound)\r\nRobert St S & Thompson Ave E - Stop #9859 (northbound)"
-    },
-    {
-      "id": "54784",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 71, Route 71K: Detour via Marketplace Dr & Little Canada - St",
-      "summary": "Route 71K detoured off Little Canada Rd from Co Rd C to Rice St until further notice due to construction. Board at: Marketplace Dr & Little Canada - Stop #45305 (southbound); Little Canada Rd & Centerville Rd - Stop #41063 (eastbound).",
-      "affectedRoutes": [
-        "Route 71",
-        "Route 71K"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Marketplace Dr & Little Canada - St",
-        "Little Canada Rd & Centerville Rd",
-        "Little Canada Rd & Park View Court - St",
-        "Little Canada Rd & Jackson St",
-        "Little Canada Rd & Marketplace - St"
-      ],
-      "closedStopIds": [
-        "49784",
-        "45314",
-        "49178",
-        "49179",
-        "45306",
-        "49785",
-        "45313",
-        "45307",
-        "45305",
-        "41063"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "49784",
-          "name": "Little Canada Rd & Park View Court",
-          "direction": "westbound"
-        },
-        {
-          "id": "45314",
-          "name": "Little Canada Rd & Jackson St",
-          "direction": "westbound"
-        },
-        {
-          "id": "49178",
-          "name": "Little Canada Rd & Marketplace",
-          "direction": "westbound"
-        },
-        {
-          "id": "49179",
-          "name": "Little Canada Rd & Middle St",
-          "direction": "westbound"
-        },
-        {
-          "id": "45306",
-          "name": "Little Canada Rd & Jackson St",
-          "direction": "eastbound"
-        },
-        {
-          "id": "49785",
-          "name": "Little Canada Rd & Park View Court",
-          "direction": "eastbound"
-        },
-        {
-          "id": "45313",
-          "name": "Little Canada Rd & Fleur Royale Condos",
-          "direction": "westbound"
-        },
-        {
-          "id": "45307",
-          "name": "Little Canada Rd & Co Rd C",
-          "direction": "eastbound"
-        },
-        {
-          "id": "45305"
-        },
-        {
-          "id": "41063"
-        }
-      ],
-      "riderAlternative": "Board at: Marketplace Dr & Little Canada - Stop #45305 (southbound); Little Canada Rd & Centerville Rd - Stop #41063 (eastbound)",
-      "detourDetails": "buses will travel the regular route.",
-      "activePeriod": {
-        "start": "2026-10-30T15:34:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "OTHER_EFFECT",
-      "url": "https://www.metrotransit.org/route/71",
-      "updatedAt": "2026-11-20T18:17:55.000Z",
-      "rawHeader": "Route 71K detoured off Little Canada Rd from Co Rd C to Rice St until further notice due to construction",
-      "rawDescription": "Updated to remove northbound detour 11/20 at 12:15 PM\r\n\nFor southbound Route 71 get on/off buses at:\r\nMarketplace Dr & Little Canada - Stop #45305 (southbound)\r\nLittle Canada Rd & Centerville Rd - Stop #41063 (eastbound)\r\n\nNorthbound Route 71K buses will travel the regular route.\r\n\nSouthbound 71 buses departing The Marketplace Center will travel regular route on Marketplace Dr to Little Canada Rd, right on Little Canada Rd, right on Rice St, right on South Owasso Blvd, right on Country Dr, left on Little Canada Rd, and resume regular route.\r\n\nAffected stops:\r\nLittle Canada Rd & Park View Court - Stop #49784 (westbound)\r\nLittle Canada Rd & Jackson St - Stop #45314 (westbound)\r\nLittle Canada Rd & Marketplace - Stop #49178 (westbound)\r\nLittle Canada Rd & Middle St - Stop #49179 (westbound)\r\nLittle Canada Rd & Jackson St - Stop #45306 (eastbound)\r\nLittle Canada Rd & Park View Court - Stop #49785 (eastbound)\r\nLittle Canada Rd & Fleur Royale Condos - Stop #45313 (westbound)\r\nLittle Canada Rd & Co Rd C - Stop #45307 (eastbound)"
     },
     {
       "id": "52941",
