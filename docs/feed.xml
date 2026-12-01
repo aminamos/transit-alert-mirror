@@ -4,89 +4,62 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Tue, 01 Dec 2026 01:45:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:02:34 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] Route 22, Route 22C: Northbound 6:52 PM Trip Canceled (VA Medical Center &amp; Visitors Entrance)</title>
-      <link>https://www.metrotransit.org/route/22</link>
-      <guid isPermaLink="false">Metro Transit-55764-2026-12-01T01:00:01.000Z</guid>
-      <pubDate>Tue, 01 Dec 2026 01:00:01 GMT</pubDate>
+      <title>[Critical] Route 30: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/30</link>
+      <guid isPermaLink="false">Metro Transit-55775-2026-12-01T12:44:17.000Z</guid>
+      <pubDate>Tue, 01 Dec 2026 12:44:17 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 22, Route 22C</category>
-      <description>Northbound Route 22C trip departing VA Medical Center &amp; Visitors Entrance at 6:52 PM canceled today due to mechanical issue</description>
+      <category>Route 30</category>
+      <description>Route 30 trip departing Westgate Station - Gate B at 7:07 AM and five other trips canceled today</description>
     </item>
     <item>
       <title>[Critical] Route 30: Service Canceled</title>
       <link>https://www.metrotransit.org/route/30</link>
-      <guid isPermaLink="false">Metro Transit-55748-2026-11-30T18:34:02.000Z</guid>
-      <pubDate>Mon, 30 Nov 2026 18:34:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55783-2026-12-01T18:34:01.000Z</guid>
+      <pubDate>Tue, 01 Dec 2026 18:34:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 30</category>
       <description>Route 30 trip departing Westgate Station - Gate B at 1:04 PM and seven other trips canceled today</description>
     </item>
     <item>
-      <title>[Critical] Route 63: Westbound 6:29 PM Trip Canceled (Sun Ray Transit Center &amp; Gate A)</title>
-      <link>https://www.metrotransit.org/route/63</link>
-      <guid isPermaLink="false">Metro Transit-55767-2026-12-01T01:18:49.000Z</guid>
-      <pubDate>Tue, 01 Dec 2026 01:18:49 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 63</category>
-      <description>Westbound Route 63 trip departing Sun Ray Transit Center &amp; Gate A at 6:29 PM canceled from 6th &amp; Cedar at 6:54 PM today due to maintenance work</description>
-    </item>
-    <item>
       <title>[Critical] Route 71: Service Canceled</title>
       <link>https://www.metrotransit.org/route/71</link>
-      <guid isPermaLink="false">Metro Transit-55755-2026-11-30T22:09:14.000Z</guid>
-      <pubDate>Mon, 30 Nov 2026 22:09:14 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55782-2026-12-01T18:08:02.000Z</guid>
+      <pubDate>Tue, 01 Dec 2026 18:08:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 71</category>
-      <description>Route 71 trip departing McMenemy St &amp; Roselawn Ave at 4:09 PM and five other trips canceled today</description>
+      <description>Route 71 trip departing Inver Hills College &amp; Shelter at 12:38 PM and three other trips canceled today</description>
     </item>
     <item>
-      <title>[Critical] Route 83: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/83</link>
-      <guid isPermaLink="false">Metro Transit-55760-2026-11-30T23:37:31.000Z</guid>
-      <pubDate>Mon, 30 Nov 2026 23:37:31 GMT</pubDate>
+      <title>[Critical] Route 80: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/80</link>
+      <guid isPermaLink="false">Metro Transit-55774-2026-12-01T12:42:55.000Z</guid>
+      <pubDate>Tue, 01 Dec 2026 12:42:55 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 83</category>
-      <description>Route 83 trips departing Rosedale Transit Center Gate B at 5:46 PM and departing Montreal Cir &amp; Summit Brewing at 6:32 PM canceled today</description>
+      <category>Route 80</category>
+      <description>Route 80 trip departing Sun Ray Transit Center &amp; Gate E at 7:12 AM and thirteen other trips canceled today</description>
     </item>
     <item>
-      <title>[Critical] Route 323: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/323</link>
-      <guid isPermaLink="false">Metro Transit-55763-2026-12-01T00:19:22.000Z</guid>
-      <pubDate>Tue, 01 Dec 2026 00:19:22 GMT</pubDate>
+      <title>[Critical] Route 219: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/219</link>
+      <guid isPermaLink="false">Metro Transit-55785-2026-12-01T17:56:50.000Z</guid>
+      <pubDate>Tue, 01 Dec 2026 17:56:50 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 323</category>
-      <description>Route 323 trip departing Sun Ray Transit Center &amp; Gate C at 6:46 PM and twelve other trips canceled today</description>
+      <category>Route 219</category>
+      <description>Route 219 trip departing Sun Ray Transit Center &amp; Gate B at 10:43 AM and eight other trips canceled today</description>
     </item>
     <item>
-      <title>[Critical] Route 540: Westbound 6:55 PM Trip Canceled (MOA Transit Station Gate G)</title>
-      <link>https://www.metrotransit.org/route/540</link>
-      <guid isPermaLink="false">Metro Transit-55765-2026-12-01T01:16:12.000Z</guid>
-      <pubDate>Tue, 01 Dec 2026 01:16:12 GMT</pubDate>
+      <title>[Critical] Route 802: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/802</link>
+      <guid isPermaLink="false">Metro Transit-55781-2026-12-01T17:13:01.000Z</guid>
+      <pubDate>Tue, 01 Dec 2026 17:13:01 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 540</category>
-      <description>Westbound Route 540 trip departing MOA Transit Station Gate G at 6:55 PM canceled due to maintenance work</description>
-    </item>
-    <item>
-      <title>[Critical] Route 542: Eastbound 7:28 PM Trip Canceled (American Blvd &amp; Social Security Admin)</title>
-      <link>https://www.metrotransit.org/route/542</link>
-      <guid isPermaLink="false">Metro Transit-55766-2026-12-01T01:17:07.000Z</guid>
-      <pubDate>Tue, 01 Dec 2026 01:17:07 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 542</category>
-      <description>Eastbound Route 542 trip departing American Blvd &amp; Social Security Admin at 7:28 PM canceled today due to maintenance work</description>
-    </item>
-    <item>
-      <title>[Critical] Route 725: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/725</link>
-      <guid isPermaLink="false">Metro Transit-55756-2026-11-30T22:10:46.000Z</guid>
-      <pubDate>Mon, 30 Nov 2026 22:10:46 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 725</category>
-      <description>Route 725 trip departing 5th St NW &amp; 1st Ave NW at 4:16 PM and five other trips canceled today</description>
+      <category>Route 802</category>
+      <description>Route 802 trip departing Anoka Tech College &amp; Main Entrance at 11:43 AM and six other trips canceled today</description>
     </item>
     <item>
       <title>[Moderate] METRO A Line: Detour via 46th St (Hiawatha Ave to 36th Ave S)</title>
@@ -269,19 +242,10 @@
       <description>38th St E &amp; 3rd Ave S - Stop #12626 (eastbound) is closed for Route 38 beginning Mon Nov 16 at 4:00 AM until further notice. Board at: 38th St W &amp; Nicollet Ave S - Stop #17516 (eastbound); 38th St E &amp; 4th Ave S - Stop #12622 (eastbound). | Action: Board at: 38th St W &amp; Nicollet Ave S - Stop #17516 (eastbound); 38th St E &amp; 4th Ave S - Stop #12622 (eastbound)</description>
     </item>
     <item>
-      <title>[Moderate] Route 54, Route 64: Stop Closed at Maryland Ave &amp; Earl St</title>
-      <link>https://www.metrotransit.org/route/54</link>
-      <guid isPermaLink="false">Metro Transit-54217-2026-10-22T16:40:02.000Z</guid>
-      <pubDate>Thu, 22 Oct 2026 16:40:02 GMT</pubDate>
-      <category>Moderate</category>
-      <category>Route 54, Route 64</category>
-      <description>Maryland Ave &amp; Earl St - Stop #12919 (eastbound) is closed for Routes 54 and 64 until further notice due to construction. Board at: Maryland Ave &amp; Cypress St - Stop #12918 (eastbound). | Action: Board at: Maryland Ave &amp; Cypress St - Stop #12918 (eastbound)</description>
-    </item>
-    <item>
       <title>[Moderate] Route 54M Returns to Arcade St</title>
       <link>https://www.metrotransit.org/route/54</link>
-      <guid isPermaLink="false">Metro Transit-55579-2026-11-24T18:51:26.000Z</guid>
-      <pubDate>Tue, 24 Nov 2026 18:51:26 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55579-2026-12-01T18:51:01.000Z</guid>
+      <pubDate>Tue, 01 Dec 2026 18:51:01 GMT</pubDate>
       <category>Moderate</category>
       <category>Route 54, Route 54M</category>
       <description>Route 54M returns to Arcade St. Board at: 5th St E &amp; Sibley St - Stop #11839 (eastbound); 7th St E &amp; Wall St - Stop #57215 (eastbound); 7th St E &amp; Maria Ave - Stop #11849 (eastbound). | Action: Board at: 5th St E &amp; Sibley St - Stop #11839 (eastbound); 7th St E &amp; Wall St - Stop #57215 (eastbound); 7th St E &amp; Maria Ave - Stop #11849 (eastbound)</description>
@@ -289,8 +253,8 @@
     <item>
       <title>[Moderate] Route 54, Route 61, Route 74: Detour via 5th St &amp; Robert St</title>
       <link>https://github.com/aminamos/transit-alert-mirror</link>
-      <guid isPermaLink="false">Metro Transit-55737-2026-11-30T15:09:59.000Z</guid>
-      <pubDate>Mon, 30 Nov 2026 15:09:59 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55737-2026-12-01T14:16:58.000Z</guid>
+      <pubDate>Tue, 01 Dec 2026 14:16:58 GMT</pubDate>
       <category>Moderate</category>
       <category>Route 54, Route 61, Route 74</category>
       <description>Routes 54, 61 and 74 detoured off Wacouta St from 5th St to 6th St until further notice due to utility work. Board at: 5th St &amp; Robert Station - Stop #57418 (eastbound); 7th St E &amp; Wall St - Stop #57215 (eastbound). | Action: Board at: 5th St &amp; Robert Station - Stop #57418 (eastbound); 7th St E &amp; Wall St - Stop #57215 (eastbound)</description>
@@ -352,8 +316,8 @@
     <item>
       <title>[Moderate] Route 67: Detour via Thomas Ave &amp; Farrington St</title>
       <link>https://www.metrotransit.org/route/67</link>
-      <guid isPermaLink="false">Metro Transit-55616-2026-11-26T06:00:01.000Z</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55616-2026-12-01T06:00:01.000Z</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:01 GMT</pubDate>
       <category>Moderate</category>
       <category>Route 67</category>
       <description>Route 67 detoured off Thomas Ave from Farrington St to Galtier St beginning Wed Dec 2 at 6:30 AM until further notice due to construction. Board at: Thomas Ave &amp; Farrington St - Stop #18839 (eastbound); Marion St &amp; Como Ave - Stop #18843 (northbound). | Action: Board at: Thomas Ave &amp; Farrington St - Stop #18839 (eastbound); Marion St &amp; Como Ave - Stop #18843 (northbound)</description>
@@ -413,6 +377,15 @@
       <description>Co Rd C &amp; Victoria St - Stop #45337 (westbound) is closed for Route 223 until further notice due to construction. Board at: Temporary stop on Co Rd C just before Victoria St (westbound); Co Rd C &amp; Avon St - Stop #45335 (westbound). | Action: Board at: Temporary stop on Co Rd C just before Victoria St (westbound); Co Rd C &amp; Avon St - Stop #45335 (westbound)</description>
     </item>
     <item>
+      <title>[Moderate] Route 250, Route 264, Route 270: Detour via the I-35W frontage road (University Ave SE to 4th St SE)</title>
+      <link>https://github.com/aminamos/transit-alert-mirror</link>
+      <guid isPermaLink="false">Metro Transit-55778-2026-12-01T14:41:48.000Z</guid>
+      <pubDate>Tue, 01 Dec 2026 14:41:48 GMT</pubDate>
+      <category>Moderate</category>
+      <category>Route 250, Route 264, Route 270</category>
+      <description>Routes 250, 264 and 270 detoured off the I-35W frontage road from University Ave SE to 4th St SE until further notice due to construction</description>
+    </item>
+    <item>
       <title>[Moderate] Route 275, Route 860: Detour via 5th St &amp; Minnesota St</title>
       <link>https://github.com/aminamos/transit-alert-mirror</link>
       <guid isPermaLink="false">Metro Transit-44827-2026-09-03T18:43:10.000Z</guid>
@@ -424,20 +397,11 @@
     <item>
       <title>[Moderate] Route 275, Route 294, Route 363, Route 480, Route 860: Stop Closed at 6th St &amp; Wabasha St</title>
       <link>https://www.metrotransit.org/route/275</link>
-      <guid isPermaLink="false">Metro Transit-55416-2026-11-24T12:30:03.000Z</guid>
-      <pubDate>Tue, 24 Nov 2026 12:30:03 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55416-2026-12-01T13:00:01.000Z</guid>
+      <pubDate>Tue, 01 Dec 2026 13:00:01 GMT</pubDate>
       <category>Moderate</category>
       <category>Route 275, Route 294, Route 363, Route 480, Route 860</category>
       <description>6th St &amp; Wabasha St - Stop #11862 (westbound) is closed for Routes 275, 294, 363, 480 and 860 beginning Tue Nov 24 at 7:00 AM until further notice due to construction. Board at: 6th St &amp; Minnesota St - Stop #52097 (westbound); 6th St &amp; Washington St / 7th St - Stop #3264 (westbound). | Action: Board at: 6th St &amp; Minnesota St - Stop #52097 (westbound); 6th St &amp; Washington St / 7th St - Stop #3264 (westbound)</description>
-    </item>
-    <item>
-      <title>[Moderate] Route 294: Detour via Stillwater Blvd &amp; Pine St W</title>
-      <link>https://www.metrotransit.org/route/294</link>
-      <guid isPermaLink="false">Metro Transit-50995-2026-09-03T18:43:56.000Z</guid>
-      <pubDate>Thu, 03 Sep 2026 18:43:56 GMT</pubDate>
-      <category>Moderate</category>
-      <category>Route 294</category>
-      <description>Route 294 detoured off Stillwater Blvd from Pine St to Greeley St beginning at 9 PM until further notice due to construction. Board at: Stillwater Blvd &amp; Pine St W - Stop #47078 (northbound); Temporary Stop from Pine St W and Pine Trl St S; Temporary Stop from Pine St W and Seeley St S. | Action: Board at: Stillwater Blvd &amp; Pine St W - Stop #47078 (northbound); Temporary Stop from Pine St W and Pine Trl St S; Temporary Stop from Pine St W and Seeley St S</description>
     </item>
     <item>
       <title>[Moderate] Route 470: Stop Closed at 3rd Ave S &amp; 11th St S</title>
@@ -586,8 +550,8 @@
     <item>
       <title>[Minor] Route 27: Service Advisory</title>
       <link>https://www.metrotransit.org/route/27</link>
-      <guid isPermaLink="false">Metro Transit-55469-2026-11-24T16:30:01.000Z</guid>
-      <pubDate>Tue, 24 Nov 2026 16:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55469-2026-12-01T17:00:01.000Z</guid>
+      <pubDate>Tue, 01 Dec 2026 17:00:01 GMT</pubDate>
       <category>Minor</category>
       <category>Route 27</category>
       <description>Lake St W &amp; Blaisdell Ave S - Stop #16845 (eastbound) is permanently eliminated for Route 27 beginning Tue Nov 24 at 11:00 AM. Board at: Lake St W &amp; Grand Ave S - Stop #16841 (eastbound). | Action: Board at: Lake St W &amp; Grand Ave S - Stop #16841 (eastbound)</description>

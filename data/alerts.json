@@ -1,45 +1,47 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-01T01:45:23.539Z",
-    "totalAlerts": 88,
-    "criticalCount": 9,
-    "moderateCount": 46,
+    "generatedAt": "2026-12-01T19:02:34.885Z",
+    "totalAlerts": 84,
+    "criticalCount": 6,
+    "moderateCount": 45,
     "minorCount": 33,
-    "affectedRoutesCount": 67,
+    "affectedRoutesCount": 70,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
     {
-      "id": "55764",
+      "id": "55775",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 22, Route 22C: Northbound 6:52 PM Trip Canceled (VA Medical Center & Visitors Entrance)",
-      "summary": "Northbound Route 22C trip departing VA Medical Center & Visitors Entrance at 6:52 PM canceled today due to mechanical issue",
+      "title": "Route 30: Service Canceled",
+      "summary": "Route 30 trip departing Westgate Station - Gate B at 7:07 AM and five other trips canceled today",
       "affectedRoutes": [
-        "Route 22",
-        "Route 22C"
+        "Route 30"
       ],
-      "direction": "Northbound",
-      "intersections": [],
+      "direction": "Both Directions",
+      "intersections": [
+        "53 AM\ndeparting Knox Ave N & Golden Valley Rd",
+        "56 AM\ndeparting Knox Ave N & Golden Valley Rd"
+      ],
       "closedStopIds": [],
       "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-01T00:59:00.000Z",
-        "end": "2026-12-01T03:09:00.000Z"
+        "start": "2026-12-01T13:07:00.000Z",
+        "end": "2026-12-01T19:36:00.000Z"
       },
-      "cause": "TECHNICAL_PROBLEM",
+      "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/22",
-      "updatedAt": "2026-12-01T01:00:01.000Z",
-      "rawHeader": "Northbound Route 22C trip departing VA Medical Center & Visitors Entrance at 6:52 PM canceled today due to mechanical issue",
-      "rawDescription": ""
+      "url": "https://www.metrotransit.org/route/30",
+      "updatedAt": "2026-12-01T12:44:17.000Z",
+      "rawHeader": "Route 30 trip departing Westgate Station - Gate B at 7:07 AM and five other trips canceled today",
+      "rawDescription": "Affected eastbound trips:\r\ndeparting Golden Valley Rd Turn & Xerxes Ave N at 7:53 AM\r\ndeparting Knox Ave N & Golden Valley Rd at 9:56 AM\r\ndeparting Knox Ave N & Golden Valley Rd at 11:56 AM\r\n\nAffected westbound trips:\r\ndeparting Westgate Station - Gate B at 7:07 AM\r\ndeparting Westgate Station - Gate B at 9:06 AM\r\ndeparting Westgate Station - Gate B at 11:04 AM"
     },
     {
-      "id": "55748",
+      "id": "55783",
       "agency": "Metro Transit",
       "severity": "Critical",
       "title": "Route 30: Service Canceled",
@@ -58,235 +60,50 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-11-30T19:04:00.000Z",
-        "end": "2026-12-01T03:35:00.000Z"
+        "start": "2026-12-01T19:04:00.000Z",
+        "end": "2026-12-02T03:35:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/30",
-      "updatedAt": "2026-11-30T18:34:02.000Z",
+      "updatedAt": "2026-12-01T18:34:01.000Z",
       "rawHeader": "Route 30 trip departing Westgate Station - Gate B at 1:04 PM and seven other trips canceled today",
       "rawDescription": "Affected eastbound trips:\r\ndeparting Knox Ave N & Golden Valley Rd at 1:56 PM\r\ndeparting Knox Ave N & Golden Valley Rd at 3:54 PM\r\ndeparting Knox Ave N & Golden Valley Rd at 5:56 PM\r\ndeparting Golden Valley Rd Turn & Xerxes Ave N at 7:55 PM\r\n\nAffected westbound trips:\r\ndeparting Westgate Station - Gate B at 1:04 PM\r\ndeparting Westgate Station - Gate B at 3:04 PM\r\ndeparting Westgate Station - Gate B at 5:04 PM\r\ndeparting Westgate Station - Gate B at 7:05 PM"
     },
     {
-      "id": "55767",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 63: Westbound 6:29 PM Trip Canceled (Sun Ray Transit Center & Gate A)",
-      "summary": "Westbound Route 63 trip departing Sun Ray Transit Center & Gate A at 6:29 PM canceled from 6th & Cedar at 6:54 PM today due to maintenance work",
-      "affectedRoutes": [
-        "Route 63"
-      ],
-      "direction": "Westbound",
-      "intersections": [],
-      "closedStopIds": [
-        "15795",
-        "15874",
-        "15876",
-        "15877",
-        "11861",
-        "56249",
-        "52760",
-        "3264",
-        "3270",
-        "3271",
-        "3273",
-        "3274",
-        "3276",
-        "48718",
-        "3078",
-        "3081",
-        "3084",
-        "3085",
-        "3087",
-        "3089",
-        "3091",
-        "3095",
-        "3099",
-        "3179",
-        "3181",
-        "3183",
-        "18683",
-        "18685",
-        "18686",
-        "11863",
-        "16952",
-        "16953",
-        "18640",
-        "52847",
-        "56941",
-        "56942",
-        "56944",
-        "56947"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "15795"
-        },
-        {
-          "id": "15874"
-        },
-        {
-          "id": "15876"
-        },
-        {
-          "id": "15877"
-        },
-        {
-          "id": "11861"
-        },
-        {
-          "id": "56249"
-        },
-        {
-          "id": "52760"
-        },
-        {
-          "id": "3264"
-        },
-        {
-          "id": "3270"
-        },
-        {
-          "id": "3271"
-        },
-        {
-          "id": "3273"
-        },
-        {
-          "id": "3274"
-        },
-        {
-          "id": "3276"
-        },
-        {
-          "id": "48718"
-        },
-        {
-          "id": "3078"
-        },
-        {
-          "id": "3081"
-        },
-        {
-          "id": "3084"
-        },
-        {
-          "id": "3085"
-        },
-        {
-          "id": "3087"
-        },
-        {
-          "id": "3089"
-        },
-        {
-          "id": "3091"
-        },
-        {
-          "id": "3095"
-        },
-        {
-          "id": "3099"
-        },
-        {
-          "id": "3179"
-        },
-        {
-          "id": "3181"
-        },
-        {
-          "id": "3183"
-        },
-        {
-          "id": "18683"
-        },
-        {
-          "id": "18685"
-        },
-        {
-          "id": "18686"
-        },
-        {
-          "id": "11863"
-        },
-        {
-          "id": "16952"
-        },
-        {
-          "id": "16953"
-        },
-        {
-          "id": "18640"
-        },
-        {
-          "id": "52847"
-        },
-        {
-          "id": "56941"
-        },
-        {
-          "id": "56942"
-        },
-        {
-          "id": "56944"
-        },
-        {
-          "id": "56947"
-        }
-      ],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-01T01:17:00.000Z",
-        "end": "2026-12-01T02:28:00.000Z"
-      },
-      "cause": "MAINTENANCE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/63",
-      "updatedAt": "2026-12-01T01:18:49.000Z",
-      "rawHeader": "Westbound Route 63 trip departing Sun Ray Transit Center & Gate A at 6:29 PM canceled from 6th & Cedar at 6:54 PM today due to maintenance work",
-      "rawDescription": ""
-    },
-    {
-      "id": "55755",
+      "id": "55782",
       "agency": "Metro Transit",
       "severity": "Critical",
       "title": "Route 71: Service Canceled",
-      "summary": "Route 71 trip departing McMenemy St & Roselawn Ave at 4:09 PM and five other trips canceled today",
+      "summary": "Route 71 trip departing Inver Hills College & Shelter at 12:38 PM and three other trips canceled today",
       "affectedRoutes": [
         "Route 71"
       ],
       "direction": "Both Directions",
-      "intersections": [
-        "Route 71 trip departing McMenemy St & Roselawn Ave",
-        "departing McMenemy St & Roselawn Ave",
-        "09 PM\ndeparting McMenemy St & Roselawn Ave",
-        "11 PM\ndeparting McMenemy St & Roselawn Ave"
-      ],
+      "intersections": [],
       "closedStopIds": [],
       "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-11-30T22:09:00.000Z",
-        "end": "2026-12-01T04:53:00.000Z"
+        "start": "2026-12-01T18:38:00.000Z",
+        "end": "2026-12-02T00:45:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/71",
-      "updatedAt": "2026-11-30T22:09:14.000Z",
-      "rawHeader": "Route 71 trip departing McMenemy St & Roselawn Ave at 4:09 PM and five other trips canceled today",
-      "rawDescription": "Affected northbound trips:\r\ndeparting Concord Exchange & Armour Ave at 5:16 PM\r\ndeparting Concord Exchange & Armour Ave at 7:16 PM\r\ndeparting Concord Exchange & Armour Ave at 9:16 PM\r\n\nAffected southbound trips:\r\ndeparting McMenemy St & Roselawn Ave at 4:09 PM\r\ndeparting McMenemy St & Roselawn Ave at 6:11 PM\r\ndeparting McMenemy St & Roselawn Ave at 8:12 PM"
+      "updatedAt": "2026-12-01T18:08:02.000Z",
+      "rawHeader": "Route 71 trip departing Inver Hills College & Shelter at 12:38 PM and three other trips canceled today",
+      "rawDescription": "Affected northbound trips:\r\ndeparting Inver Hills College & Shelter at 12:38 PM\r\ndeparting Inver Hills College & Shelter at 3:38 PM\r\n\nAffected southbound trips:\r\ndeparting Market Place Dr & The Marketplace Ctr at 2:12 PM\r\ndeparting Market Place Dr & The Marketplace Ctr at 5:13 PM"
     },
     {
-      "id": "55760",
+      "id": "55774",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 83: Service Canceled",
-      "summary": "Route 83 trips departing Rosedale Transit Center Gate B at 5:46 PM and departing Montreal Cir & Summit Brewing at 6:32 PM canceled today",
+      "title": "Route 80: Service Canceled",
+      "summary": "Route 80 trip departing Sun Ray Transit Center & Gate E at 7:12 AM and thirteen other trips canceled today",
       "affectedRoutes": [
-        "Route 83"
+        "Route 80"
       ],
       "direction": "Both Directions",
       "intersections": [],
@@ -295,24 +112,24 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-11-30T23:46:00.000Z",
-        "end": "2026-12-01T02:07:00.000Z"
+        "start": "2026-12-01T13:12:00.000Z",
+        "end": "2026-12-01T21:04:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/83",
-      "updatedAt": "2026-11-30T23:37:31.000Z",
-      "rawHeader": "Route 83 trips departing Rosedale Transit Center Gate B at 5:46 PM and departing Montreal Cir & Summit Brewing at 6:32 PM canceled today",
-      "rawDescription": ""
+      "url": "https://www.metrotransit.org/route/80",
+      "updatedAt": "2026-12-01T12:42:55.000Z",
+      "rawHeader": "Route 80 trip departing Sun Ray Transit Center & Gate E at 7:12 AM and thirteen other trips canceled today",
+      "rawDescription": "Affected northbound trips:\r\ndeparting Sun Ray Transit Center & Gate E at 7:12 AM\r\ndeparting Sun Ray Transit Center & Gate E at 8:12 AM\r\ndeparting Sun Ray Transit Center & Gate E at 9:12 AM\r\ndeparting Sun Ray Transit Center & Gate E at 10:12 AM\r\ndeparting Sun Ray Transit Center & Gate E at 11:12 AM\r\ndeparting Sun Ray Transit Center & Gate E at 12:12 PM\r\ndeparting Sun Ray Transit Center & Gate E at 1:12 PM\r\n\nAffected southbound trips:\r\ndeparting Maplewood Mall Transit Center & Gate F at 7:42 AM\r\ndeparting Maplewood Mall Transit Center & Gate F at 8:42 AM\r\ndeparting Maplewood Mall Transit Center & Gate F at 9:42 AM\r\ndeparting Maplewood Mall Transit Center & Gate F at 10:42 AM\r\ndeparting Maplewood Mall Transit Center & Gate F at 11:42 AM\r\ndeparting Maplewood Mall Transit Center & Gate F at 12:42 PM\r\ndeparting Maplewood Mall Transit Center & Gate F at 1:42 PM"
     },
     {
-      "id": "55763",
+      "id": "55785",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 323: Service Canceled",
-      "summary": "Route 323 trip departing Sun Ray Transit Center & Gate C at 6:46 PM and twelve other trips canceled today",
+      "title": "Route 219: Service Canceled",
+      "summary": "Route 219 trip departing Sun Ray Transit Center & Gate B at 10:43 AM and eight other trips canceled today",
       "affectedRoutes": [
-        "Route 323"
+        "Route 219"
       ],
       "direction": "Both Directions",
       "intersections": [],
@@ -321,98 +138,41 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-01T00:46:00.000Z",
-        "end": "2026-12-01T08:04:00.000Z"
+        "start": "2026-12-01T17:56:00.000Z",
+        "end": "2026-12-02T02:33:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/323",
-      "updatedAt": "2026-12-01T00:19:22.000Z",
-      "rawHeader": "Route 323 trip departing Sun Ray Transit Center & Gate C at 6:46 PM and twelve other trips canceled today",
-      "rawDescription": "Affected eastbound trips:\r\ndeparting Sun Ray Transit Center & Gate C at 6:46 PM\r\ndeparting Sun Ray Transit Center & Gate C at 7:46 PM\r\ndeparting Sun Ray Transit Center & Gate C at 8:46 PM\r\ndeparting Sun Ray Transit Center & Gate C at 9:45 PM\r\ndeparting Sun Ray Transit Center & Gate C at 10:45 PM\r\ndeparting Sun Ray Transit Center & Gate C at 11:45 PM\r\ndeparting Sun Ray Transit Center & Gate C at 12:45 AM\r\n\nAffected westbound trips:\r\ndeparting Woodlane Dr Station Gate B at 7:14 PM\r\ndeparting Woodlane Dr Station Gate B at 8:14 PM\r\ndeparting Woodlane Dr Station Gate B at 9:14 PM\r\ndeparting Woodlane Dr Station Gate B at 10:15 PM\r\ndeparting Woodlane Dr Station Gate B at 11:21 PM\r\ndeparting Woodlane Dr Station Gate B at 12:21 AM"
+      "url": "https://www.metrotransit.org/route/219",
+      "updatedAt": "2026-12-01T17:56:50.000Z",
+      "rawHeader": "Route 219 trip departing Sun Ray Transit Center & Gate B at 10:43 AM and eight other trips canceled today",
+      "rawDescription": "Affected northbound trips:\r\ndeparting Sun Ray Transit Center & Gate B at 10:43 AM\r\ndeparting Sun Ray Transit Center & Gate B at 12:43 PM\r\ndeparting Sun Ray Transit Center & Gate B at 2:43 PM\r\ndeparting Sun Ray Transit Center & Gate B at 4:43 PM\r\ndeparting Sun Ray Transit Center & Gate B at 6:43 PM\r\n\nAffected southbound trips:\r\ndeparting Maplewood Mall Transit Center & Gate A at 11:42 AM\r\ndeparting Maplewood Mall Transit Center & Gate A at 1:42 PM\r\ndeparting Maplewood Mall Transit Center & Gate A at 3:42 PM\r\ndeparting Maplewood Mall Transit Center & Gate A at 5:42 PM"
     },
     {
-      "id": "55765",
+      "id": "55781",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 540: Westbound 6:55 PM Trip Canceled (MOA Transit Station Gate G)",
-      "summary": "Westbound Route 540 trip departing MOA Transit Station Gate G at 6:55 PM canceled due to maintenance work",
+      "title": "Route 802: Service Canceled",
+      "summary": "Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today",
       "affectedRoutes": [
-        "Route 540"
-      ],
-      "direction": "Westbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-01T01:15:00.000Z",
-        "end": "2026-12-01T02:27:00.000Z"
-      },
-      "cause": "MAINTENANCE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/540",
-      "updatedAt": "2026-12-01T01:16:12.000Z",
-      "rawHeader": "Westbound Route 540 trip departing MOA Transit Station Gate G at 6:55 PM canceled due to maintenance work",
-      "rawDescription": ""
-    },
-    {
-      "id": "55766",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 542: Eastbound 7:28 PM Trip Canceled (American Blvd & Social Security Admin)",
-      "summary": "Eastbound Route 542 trip departing American Blvd & Social Security Admin at 7:28 PM canceled today due to maintenance work",
-      "affectedRoutes": [
-        "Route 542"
-      ],
-      "direction": "Eastbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-01T01:28:00.000Z",
-        "end": "2026-12-01T02:56:00.000Z"
-      },
-      "cause": "MAINTENANCE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/542",
-      "updatedAt": "2026-12-01T01:17:07.000Z",
-      "rawHeader": "Eastbound Route 542 trip departing American Blvd & Social Security Admin at 7:28 PM canceled today due to maintenance work",
-      "rawDescription": ""
-    },
-    {
-      "id": "55756",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 725: Service Canceled",
-      "summary": "Route 725 trip departing 5th St NW & 1st Ave NW at 4:16 PM and five other trips canceled today",
-      "affectedRoutes": [
-        "Route 725"
+        "Route 802"
       ],
       "direction": "Both Directions",
-      "intersections": [
-        "Route 725 trip departing 5th St NW & 1st Ave N",
-        "departing 5th St NW & 1st Ave N",
-        "16 PM\ndeparting 5th St NW & 1st Ave N",
-        "21 PM\ndeparting 5th St NW & 1st Ave N"
-      ],
+      "intersections": [],
       "closedStopIds": [],
       "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-11-30T22:16:00.000Z",
-        "end": "2026-12-01T04:55:00.000Z"
+        "start": "2026-12-01T17:43:00.000Z",
+        "end": "2026-12-02T01:24:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/725",
-      "updatedAt": "2026-11-30T22:10:46.000Z",
-      "rawHeader": "Route 725 trip departing 5th St NW & 1st Ave NW at 4:16 PM and five other trips canceled today",
-      "rawDescription": "Affected eastbound trips:\r\ndeparting 5th St NW & 1st Ave NW at 4:16 PM\r\ndeparting 5th St NW & 1st Ave NW at 6:21 PM\r\ndeparting 5th St NW & 1st Ave NW at 8:26 PM\r\n\nAffected westbound trips:\r\ndeparting Northtown Transit Ctr Gate D at 5:15 PM\r\ndeparting Northtown Transit Ctr Gate D at 7:15 PM\r\ndeparting Northtown Transit Ctr Gate D at 9:15 PM"
+      "url": "https://www.metrotransit.org/route/802",
+      "updatedAt": "2026-12-01T17:13:01.000Z",
+      "rawHeader": "Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today",
+      "rawDescription": "Affected northbound trips:\r\ndeparting Northtown Transit Ctr Gate E at 12:34 PM\r\ndeparting Northtown Transit Ctr Gate E at 2:34 PM\r\ndeparting Northtown Transit Ctr Gate E at 4:34 PM\r\n\nAffected southbound trips:\r\ndeparting Anoka Tech College & Main Entrance at 11:43 AM\r\ndeparting Anoka Tech College & Main Entrance at 1:42 PM\r\ndeparting Anoka Tech College & Main Entrance at 3:42 PM\r\ndeparting Anoka Tech College & Main Entrance at 5:45 PM"
     },
     {
       "id": "52943",
@@ -1556,45 +1316,6 @@
       "rawDescription": "Get on/off buses at:\r\n38th St W & Nicollet Ave S - Stop #17516 (eastbound)\r\n38th St E & 4th Ave S - Stop #12622 (eastbound)"
     },
     {
-      "id": "54217",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 54, Route 64: Stop Closed at Maryland Ave & Earl St",
-      "summary": "Maryland Ave & Earl St - Stop #12919 (eastbound) is closed for Routes 54 and 64 until further notice due to construction. Board at: Maryland Ave & Cypress St - Stop #12918 (eastbound).",
-      "affectedRoutes": [
-        "Route 54",
-        "Route 64"
-      ],
-      "direction": "Eastbound",
-      "intersections": [
-        "Maryland Ave & Earl St",
-        "Maryland Ave & Cypress St"
-      ],
-      "closedStopIds": [
-        "12919",
-        "12918"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "12919"
-        },
-        {
-          "id": "12918"
-        }
-      ],
-      "riderAlternative": "Board at: Maryland Ave & Cypress St - Stop #12918 (eastbound)",
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-10-15T16:40:00.000Z"
-      },
-      "cause": "CONSTRUCTION",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/54",
-      "updatedAt": "2026-10-22T16:40:02.000Z",
-      "rawHeader": "Maryland Ave & Earl St - Stop #12919 (eastbound) is closed for Routes 54 and 64 until further notice due to construction",
-      "rawDescription": "Get on/off buses at:\r\nMaryland Ave & Cypress St - Stop #12918 (eastbound)"
-    },
-    {
       "id": "55579",
       "agency": "Metro Transit",
       "severity": "Moderate",
@@ -1628,15 +1349,15 @@
         "53982",
         "81106",
         "81118",
-        "53984",
         "80939",
+        "53984",
         "80956",
         "80957",
         "80958",
-        "80959",
         "80997",
         "81104",
         "81105",
+        "80959",
         "53981",
         "80715",
         "80716",
@@ -1689,10 +1410,10 @@
           "id": "81118"
         },
         {
-          "id": "53984"
+          "id": "80939"
         },
         {
-          "id": "80939"
+          "id": "53984"
         },
         {
           "id": "80956"
@@ -1704,9 +1425,6 @@
           "id": "80958"
         },
         {
-          "id": "80959"
-        },
-        {
           "id": "80997"
         },
         {
@@ -1714,6 +1432,9 @@
         },
         {
           "id": "81105"
+        },
+        {
+          "id": "80959"
         },
         {
           "id": "53981"
@@ -1736,7 +1457,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/54",
-      "updatedAt": "2026-11-24T18:51:26.000Z",
+      "updatedAt": "2026-12-01T18:51:01.000Z",
       "rawHeader": "Route 54M returns to Arcade St",
       "rawDescription": "Effective Tuesday November 24, Route 54M buses will return to regular routing on Arcade St. Buses will follow the regular route as follows.\r\n\nEastbound 54M buses will travel regular route on 5th St to Wall St, left on Wall, right on 7th St, left on Arcade St to Sims Ave, and continue regular route.\r\n\nWestbound 54 buses that depart Maplewood Mall will travel regular route on Arcade St to Sims Ave, continue on Arcade to 7th St E, right on 7th St, left on Wall St, and continue regular route.\r\n\nFor eastbound Route 54 get on/off buses at:\r\n5th St E & Sibley St - Stop #11839 (eastbound)\r\n7th St E & Wall St - Stop #57215 (eastbound)\r\n7th St E & Maria Ave - Stop #11849 (eastbound)\r\nArcade St & Minnehaha Ave - Stop #51089 (northbound)\r\nArcade St & York Ave - Stop #10247 (northbound)\r\nArcade St & Maryland Ave - Stop #42053 (northbound)\r\n\nFor westbound Route 54 get on/off buses at:\r\nArcade St & Rose Ave E - Stop #56680 (southbound)\r\nArcade St & York Ave - Stop #10288 (southbound)\r\nArcade St & Minnehaha Ave - Stop #10291 (southbound)\r\n7th St E & Maria Ave - Stop #11850 (westbound)\r\nWall St & 7th St / 6th St - Stop #43282 (southbound)"
     },
@@ -1790,7 +1511,7 @@
       },
       "cause": "MAINTENANCE",
       "effect": "DETOUR",
-      "updatedAt": "2026-11-30T15:09:59.000Z",
+      "updatedAt": "2026-12-01T14:16:58.000Z",
       "rawHeader": "Routes 54, 61 and 74 detoured off Wacouta St from 5th St to 6th St until further notice due to utility work",
       "rawDescription": "Update 11/30 at 9:10 AM: change to get on/off stops and affected stops.\r\n\nGet on/off eastbound Route 54 buses at:\r\n5th St & Robert Station - Stop #57418 (eastbound)\r\n7th St E & Wall St - Stop #57215 (eastbound)\r\n\nGet on/off eastbound Route 74 buses at:\r\n5th St & Jackson St - Stop #11838 (eastbound)\r\n7th St E & Wall St - Stop #57215 (eastbound)\r\n\nGet on/off westbound Route 61 buses at:\r\n5th St & Jackson St - Stop #11838 (eastbound)\r\n7th St E & Wall St - Stop #57215 (eastbound)\r\n\nEastbound Route 54 and 74 buses and westbound Route 61 buses will travel the regular route on 5th St to Sibley St, left on Sibley St, right on 7th St to Wacouta St, continue on 7th St and resume the regular route.\r\n\nWestbound Route 54 and 74 buses and eastbound Route 61 buses are not affected.\r\n\nAffected stops:\r\nWacouta St & 5th St / 6th St - Stop #11842 (northbound)\r\n5th St E & Sibley St - Stop #11839 (eastbound)"
     },
@@ -1886,20 +1607,20 @@
         "10247",
         "13794",
         "13798",
-        "53981",
         "53983",
+        "80959",
         "80958",
         "81105",
         "81104",
-        "80959",
+        "53981",
         "80957",
         "80939",
         "80956",
         "81106",
         "81118",
+        "53982",
         "53984",
-        "80817",
-        "53982"
+        "80817"
       ],
       "closedStopDetails": [
         {
@@ -1987,10 +1708,10 @@
           "id": "13798"
         },
         {
-          "id": "53981"
+          "id": "53983"
         },
         {
-          "id": "53983"
+          "id": "80959"
         },
         {
           "id": "80958"
@@ -2002,7 +1723,7 @@
           "id": "81104"
         },
         {
-          "id": "80959"
+          "id": "53981"
         },
         {
           "id": "80957"
@@ -2020,13 +1741,13 @@
           "id": "81118"
         },
         {
+          "id": "53982"
+        },
+        {
           "id": "53984"
         },
         {
           "id": "80817"
-        },
-        {
-          "id": "53982"
         }
       ],
       "riderAlternative": "Board at: Arcade St & Magnolia Ave - Stop #13823 (southbound); Arcade St & Case Ave - Stop #13827 (southbound); Arcade St & York Ave - Stop #10288 (southbound)",
@@ -2273,7 +1994,7 @@
       "cause": "CONSTRUCTION",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/67",
-      "updatedAt": "2026-11-26T06:00:01.000Z",
+      "updatedAt": "2026-12-01T06:00:01.000Z",
       "rawHeader": "Route 67 detoured off Thomas Ave from Farrington St to Galtier St beginning Wed Dec 2 at 6:30 AM until further notice due to construction",
       "rawDescription": "Get on/off eastbound buses at:\r\nThomas Ave & Farrington St - Stop #18839 (eastbound)\r\nMarion St & Como Ave - Stop #18843 (northbound)\r\n\nNo westbound stops missed.\r\n\nEastbound buses will travel regular route on Thomas Ave to Farrington St, right on Farrington St, left on Edmund Ave, left on Galtier St, right on Thomas Ave and resume regular route.\r\n\nWestbound buses will travel regular route.\r\n\nAffected direction: Eastbound\r\n\nAffected stops:\r\nThomas Ave & Galtier St - Stop #18841 (eastbound)"
     },
@@ -2474,17 +2195,17 @@
         "10247",
         "13794",
         "13798",
+        "53984",
         "53982",
         "81106",
         "81118",
-        "53984",
         "80956",
         "80957",
         "81104",
         "80958",
         "80959",
-        "53983",
         "53981",
+        "53983",
         "80817"
       ],
       "closedStopDetails": [
@@ -2582,6 +2303,9 @@
           "id": "13798"
         },
         {
+          "id": "53984"
+        },
+        {
           "id": "53982"
         },
         {
@@ -2589,9 +2313,6 @@
         },
         {
           "id": "81118"
-        },
-        {
-          "id": "53984"
         },
         {
           "id": "80956"
@@ -2609,10 +2330,10 @@
           "id": "80959"
         },
         {
-          "id": "53983"
+          "id": "53981"
         },
         {
-          "id": "53981"
+          "id": "53983"
         },
         {
           "id": "80817"
@@ -2714,6 +2435,34 @@
       "rawDescription": "Get on/off buses at:\r\nTemporary stop on Co Rd C just before Victoria St (westbound)\r\nCo Rd C & Avon St - Stop #45335 (westbound)"
     },
     {
+      "id": "55778",
+      "agency": "Metro Transit",
+      "severity": "Moderate",
+      "title": "Route 250, Route 264, Route 270: Detour via the I-35W frontage road (University Ave SE to 4th St SE)",
+      "summary": "Routes 250, 264 and 270 detoured off the I-35W frontage road from University Ave SE to 4th St SE until further notice due to construction",
+      "affectedRoutes": [
+        "Route 250",
+        "Route 264",
+        "Route 270"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "the I-35W frontage road (University Ave SE to 4th St SE)"
+      ],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": "northbound buses will travel the regular route on University Ave to the I-35W frontage road, continue on University Ave, left on 11th Ave SE, left on 4th St SE, right onto I-35W northbound, and resume the regular route.",
+      "activePeriod": {
+        "start": "2026-12-01T14:41:00.000Z"
+      },
+      "cause": "CONSTRUCTION",
+      "effect": "OTHER_EFFECT",
+      "updatedAt": "2026-12-01T14:41:48.000Z",
+      "rawHeader": "Routes 250, 264 and 270 detoured off the I-35W frontage road from University Ave SE to 4th St SE until further notice due to construction",
+      "rawDescription": "Please expect delays near I-35W due to the frontage road being closed.\r\n\nEastbound and northbound buses will travel the regular route on University Ave to the I-35W frontage road, continue on University Ave, left on 11th Ave SE, left on 4th St SE, right onto I-35W northbound, and resume the regular route.\r\n\nWestbound and southbound buses are not affected."
+    },
+    {
       "id": "44827",
       "agency": "Metro Transit",
       "severity": "Moderate",
@@ -2811,167 +2560,9 @@
       "cause": "CONSTRUCTION",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/275",
-      "updatedAt": "2026-11-24T12:30:03.000Z",
+      "updatedAt": "2026-12-01T13:00:01.000Z",
       "rawHeader": "6th St & Wabasha St - Stop #11862 (westbound) is closed for Routes 275, 294, 363, 480 and 860 beginning Tue Nov 24 at 7:00 AM until further notice due to construction",
       "rawDescription": "Get on/off buses at:\r\n6th St & Minnesota St - Stop #52097 (westbound)\r\n6th St & Washington St / 7th St - Stop #3264 (westbound)"
-    },
-    {
-      "id": "50995",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 294: Detour via Stillwater Blvd & Pine St W",
-      "summary": "Route 294 detoured off Stillwater Blvd from Pine St to Greeley St beginning at 9 PM until further notice due to construction. Board at: Stillwater Blvd & Pine St W - Stop #47078 (northbound); Temporary Stop from Pine St W and Pine Trl St S; Temporary Stop from Pine St W and Seeley St S.",
-      "affectedRoutes": [
-        "Route 294"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Stillwater Blvd & Pine St W",
-        "Temporary Stop from Pine St W & Pine Trl St S",
-        "Temporary Stop from Pine St W & Seeley St S",
-        "Temporary Stop from Pine St W & Grove St S",
-        "Temporary Stop from Pine St W & Sherburne St S"
-      ],
-      "closedStopIds": [
-        "6608",
-        "6611",
-        "6612",
-        "6613",
-        "6615",
-        "6617",
-        "6618",
-        "6621",
-        "6587",
-        "6590",
-        "6591",
-        "6592",
-        "6593",
-        "6594",
-        "6595",
-        "6596",
-        "6598",
-        "6601",
-        "47078",
-        "6622",
-        "6585",
-        "6602"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "6608",
-          "name": "Stillwater Blvd & Oak St W",
-          "direction": "northbound"
-        },
-        {
-          "id": "6611",
-          "name": "Olive St W & Pine Tree Trail",
-          "direction": "eastbound"
-        },
-        {
-          "id": "6612",
-          "name": "Olive St W & Seeley St S",
-          "direction": "eastbound"
-        },
-        {
-          "id": "6613",
-          "name": "Olive St W & Brick St S",
-          "direction": "eastbound"
-        },
-        {
-          "id": "6615",
-          "name": "Olive St W & Grove St S",
-          "direction": "eastbound"
-        },
-        {
-          "id": "6617",
-          "name": "Olive St W & Sherburne St S",
-          "direction": "eastbound"
-        },
-        {
-          "id": "6618",
-          "name": "Olive St W & Owens St S",
-          "direction": "eastbound"
-        },
-        {
-          "id": "6621",
-          "name": "Greeley St S & Oak St W",
-          "direction": "southbound"
-        },
-        {
-          "id": "6587",
-          "name": "Greeley St S & Oak St W",
-          "direction": "northbound"
-        },
-        {
-          "id": "6590",
-          "name": "Olive St W & Sherburne St S",
-          "direction": "westbound"
-        },
-        {
-          "id": "6591",
-          "name": "Olive St W & Center St S",
-          "direction": "westbound"
-        },
-        {
-          "id": "6592",
-          "name": "Olive St W & Grove St S",
-          "direction": "westbound"
-        },
-        {
-          "id": "6593",
-          "name": "Olive St W & Hemlock St S",
-          "direction": "westbound"
-        },
-        {
-          "id": "6594",
-          "name": "Olive St W & Brick St S",
-          "direction": "westbound"
-        },
-        {
-          "id": "6595",
-          "name": "Olive St W & Seeley St S",
-          "direction": "westbound"
-        },
-        {
-          "id": "6596",
-          "name": "Olive St W & Pine Tree Trail",
-          "direction": "westbound"
-        },
-        {
-          "id": "6598",
-          "name": "Stillwater Blvd & Fairmeadows Rd",
-          "direction": "southbound"
-        },
-        {
-          "id": "6601",
-          "name": "Stillwater Blvd & Pine St W",
-          "direction": "southbound"
-        },
-        {
-          "id": "47078"
-        },
-        {
-          "id": "6622"
-        },
-        {
-          "id": "6585"
-        },
-        {
-          "id": "6602"
-        }
-      ],
-      "riderAlternative": "Board at: Stillwater Blvd & Pine St W - Stop #47078 (northbound); Temporary Stop from Pine St W and Pine Trl St S; Temporary Stop from Pine St W and Seeley St S",
-      "detourDetails": "Eastbound buses will travel regular route on Stillwater Blvd N to Pine St W, right on Pine St, continue to Greeley St S and resume regular route.",
-      "activePeriod": {
-        "start": "2026-07-31T14:35:00.000Z",
-        "textDescription": "Beginning at 9 PM until further notice"
-      },
-      "cause": "CONSTRUCTION",
-      "effect": "OTHER_EFFECT",
-      "url": "https://www.metrotransit.org/route/294",
-      "updatedAt": "2026-09-03T18:43:56.000Z",
-      "rawHeader": "Route 294 detoured off Stillwater Blvd from Pine St to Greeley St beginning at 9 PM until further notice due to construction",
-      "rawDescription": "Update 6/16/26 at 4pm: westbound buses are now detoured.\r\n\nFor eastbound Route 294 get on/off buses at:\r\nStillwater Blvd & Pine St W - Stop #47078 (northbound)\r\nTemporary Stop from Pine St W and Pine Trl St S\r\nTemporary Stop from Pine St W and Seeley St S\r\nTemporary Stop from Pine St W and Grove St S \r\nTemporary Stop from Pine St W and Sherburne St S \r\nTemporary Stop from Pine St W and Owens St S \r\nPine St W & William St S - Stop #6622 (eastbound)\r\n\nFor westbound Route 294 get on/off buses at:\r\nPine St W & William St S - Stop #6585 (westbound)\r\nTemporary Stop from Pine St W and Sherburne St S \r\nTemporary Stop from Pine St W and Seeley St S\r\nTemporary Stop from Pine St W and Grove St S \r\nTemporary Stop from Pine St W and Pine Trl St S\r\nTemporary Stop from Pine St W and Owens St S \r\nStillwater Blvd & Croixwood Blvd - Stop #6602 (southbound)\r\n\nEastbound buses will travel regular route on Stillwater Blvd N to Pine St W, right on Pine St, continue to Greeley St S and resume regular route. \r\n\nWestbound buses will travel regular route on Pine St to Greeley St, continue on Pine St to Stillwater Blvd, left on Stillwater Blvd and resume regular route.\r\n\nAffected stops:\r\nStillwater Blvd & Oak St W - Stop #6608 (northbound)\r\nOlive St W & Pine Tree Trail - Stop #6611 (eastbound)\r\nOlive St W & Seeley St S - Stop #6612 (eastbound)\r\nOlive St W & Brick St S - Stop #6613 (eastbound)\r\nOlive St W & Grove St S - Stop #6615 (eastbound)\r\nOlive St W & Sherburne St S - Stop #6617 (eastbound)\r\nOlive St W & Owens St S - Stop #6618 (eastbound)\r\nGreeley St S & Oak St W - Stop #6621 (southbound)\r\nGreeley St S & Oak St W - Stop #6587 (northbound)\r\nOlive St W & Sherburne St S - Stop #6590 (westbound)\r\nOlive St W & Center St S - Stop #6591 (westbound)\r\nOlive St W & Grove St S - Stop #6592 (westbound)\r\nOlive St W & Hemlock St S - Stop #6593 (westbound)\r\nOlive St W & Brick St S - Stop #6594 (westbound)\r\nOlive St W & Seeley St S - Stop #6595 (westbound)\r\nOlive St W & Pine Tree Trail - Stop #6596 (westbound)\r\nStillwater Blvd & Fairmeadows Rd - Stop #6598 (southbound)\r\nStillwater Blvd & Pine St W - Stop #6601 (southbound)"
     },
     {
       "id": "55557",
@@ -3575,7 +3166,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "OTHER_EFFECT",
       "url": "https://www.metrotransit.org/route/27",
-      "updatedAt": "2026-11-24T16:30:01.000Z",
+      "updatedAt": "2026-12-01T17:00:01.000Z",
       "rawHeader": "Lake St W & Blaisdell Ave S - Stop #16845 (eastbound) is permanently eliminated for Route 27 beginning Tue Nov 24 at 11:00 AM",
       "rawDescription": "Get on/off buses at:\r\nLake St W & Grand Ave S - Stop #16841 (eastbound)\r\n\nAffected stops:\r\nLake St W & Blaisdell Ave S - Stop #16845 (eastbound)"
     },
