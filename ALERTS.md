@@ -2,21 +2,257 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-79-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-0-red)](#-critical-disruptions)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-88-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-9-red)](#-critical-disruptions)
 [![Moderate](https://img.shields.io/badge/Moderate-46-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-33-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-60-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-67-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-11-30T11:25:33.546Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-01T01:45:23.539Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (2) • **METRO Blue Line** (1) • **METRO E Line** (2) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 7** (2) • **Route 9** (3) • **Route 10** (2) • **Route 11** (2) • **Route 14** (2) • **Route 17** (1) • **Route 18** (7) • **Route 22** (1) • **Route 25** (2) • **Route 27** (3) • **Route 30** (1) • **Route 32** (1) • **Route 36** (2) • **Route 38** (2) • **Route 54** (3) • **Route 54M** (1) • **Route 61** (3) • **Route 62** (1) • **Route 63** (2) • **Route 64** (3) • **Route 65** (1) • **Route 67** (4) • **Route 68** (4) • **Route 71** (1) • **Route 72** (1) • **Route 74** (3) • **Route 75** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (2) • **Route 225** (1) • **Route 227** (1) • **Route 275** (2) • **Route 294** (3) • **Route 363** (2) • **Route 470** (1) • **Route 480** (1) • **Route 537** (1) • **Route 538** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (2) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (2) • **METRO Blue Line** (1) • **METRO C Line** (1) • **METRO D Line** (1) • **METRO E Line** (2) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 4** (1) • **Route 4B** (1) • **Route 5** (1) • **Route 7** (2) • **Route 9** (3) • **Route 10** (1) • **Route 11** (1) • **Route 14** (1) • **Route 18** (6) • **Route 22** (2) • **Route 22C** (1) • **Route 25** (1) • **Route 27** (3) • **Route 30** (2) • **Route 32** (1) • **Route 36** (2) • **Route 38** (2) • **Route 54** (5) • **Route 54M** (1) • **Route 61** (4) • **Route 62** (1) • **Route 63** (5) • **Route 64** (3) • **Route 65** (1) • **Route 67** (3) • **Route 68** (3) • **Route 71** (2) • **Route 72** (2) • **Route 74** (5) • **Route 75** (1) • **Route 83** (2) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (1) • **Route 275** (2) • **Route 294** (2) • **Route 323** (1) • **Route 363** (1) • **Route 470** (1) • **Route 480** (1) • **Route 537** (1) • **Route 538** (1) • **Route 540** (3) • **Route 542** (2) • **Route 578** (2) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 725** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
 
-*No critical suspensions or cancellations at this time.*
+### 🚨 Route 22, Route 22C: Northbound 6:52 PM Trip Canceled (VA Medical Center & Visitors Entrance)
+
+- **Affected Routes**: `Route 22` `Route 22C`
+- **Direction**: Northbound
+- **Severity**: `Critical`
+
+**Summary**: Northbound Route 22C trip departing VA Medical Center & Visitors Entrance at 6:52 PM canceled today due to mechanical issue
+
+[Official Agency Advisory](https://www.metrotransit.org/route/22)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Northbound Route 22C trip departing VA Medical Center & Visitors Entrance at 6:52 PM canceled today due to mechanical issue
+
+</details>
+
+---
+
+### 🚨 Route 30: Service Canceled
+
+- **Affected Routes**: `Route 30`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: departing Knox Ave N & Golden Valley Rd; 56 PM
+departing Knox Ave N & Golden Valley Rd; 54 PM
+departing Knox Ave N & Golden Valley Rd
+
+**Summary**: Route 30 trip departing Westgate Station - Gate B at 1:04 PM and seven other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/30)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 30 trip departing Westgate Station - Gate B at 1:04 PM and seven other trips canceled today
+
+```text
+Affected eastbound trips:
+departing Knox Ave N & Golden Valley Rd at 1:56 PM
+departing Knox Ave N & Golden Valley Rd at 3:54 PM
+departing Knox Ave N & Golden Valley Rd at 5:56 PM
+departing Golden Valley Rd Turn & Xerxes Ave N at 7:55 PM
+
+Affected westbound trips:
+departing Westgate Station - Gate B at 1:04 PM
+departing Westgate Station - Gate B at 3:04 PM
+departing Westgate Station - Gate B at 5:04 PM
+departing Westgate Station - Gate B at 7:05 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 63: Westbound 6:29 PM Trip Canceled (Sun Ray Transit Center & Gate A)
+
+- **Affected Routes**: `Route 63`
+- **Direction**: Westbound
+- **Severity**: `Critical`
+- **Closed Stops**: Stop #15795, Stop #15874, Stop #15876, Stop #15877, Stop #11861, Stop #56249, Stop #52760, Stop #3264 *(+30 more)*
+
+**Summary**: Westbound Route 63 trip departing Sun Ray Transit Center & Gate A at 6:29 PM canceled from 6th & Cedar at 6:54 PM today due to maintenance work
+
+[Official Agency Advisory](https://www.metrotransit.org/route/63)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Westbound Route 63 trip departing Sun Ray Transit Center & Gate A at 6:29 PM canceled from 6th & Cedar at 6:54 PM today due to maintenance work
+
+</details>
+
+---
+
+### 🚨 Route 71: Service Canceled
+
+- **Affected Routes**: `Route 71`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: Route 71 trip departing McMenemy St & Roselawn Ave; departing McMenemy St & Roselawn Ave; 09 PM
+departing McMenemy St & Roselawn Ave; 11 PM
+departing McMenemy St & Roselawn Ave
+
+**Summary**: Route 71 trip departing McMenemy St & Roselawn Ave at 4:09 PM and five other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/71)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 71 trip departing McMenemy St & Roselawn Ave at 4:09 PM and five other trips canceled today
+
+```text
+Affected northbound trips:
+departing Concord Exchange & Armour Ave at 5:16 PM
+departing Concord Exchange & Armour Ave at 7:16 PM
+departing Concord Exchange & Armour Ave at 9:16 PM
+
+Affected southbound trips:
+departing McMenemy St & Roselawn Ave at 4:09 PM
+departing McMenemy St & Roselawn Ave at 6:11 PM
+departing McMenemy St & Roselawn Ave at 8:12 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 83: Service Canceled
+
+- **Affected Routes**: `Route 83`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 83 trips departing Rosedale Transit Center Gate B at 5:46 PM and departing Montreal Cir & Summit Brewing at 6:32 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/83)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 83 trips departing Rosedale Transit Center Gate B at 5:46 PM and departing Montreal Cir & Summit Brewing at 6:32 PM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 323: Service Canceled
+
+- **Affected Routes**: `Route 323`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 323 trip departing Sun Ray Transit Center & Gate C at 6:46 PM and twelve other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/323)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 323 trip departing Sun Ray Transit Center & Gate C at 6:46 PM and twelve other trips canceled today
+
+```text
+Affected eastbound trips:
+departing Sun Ray Transit Center & Gate C at 6:46 PM
+departing Sun Ray Transit Center & Gate C at 7:46 PM
+departing Sun Ray Transit Center & Gate C at 8:46 PM
+departing Sun Ray Transit Center & Gate C at 9:45 PM
+departing Sun Ray Transit Center & Gate C at 10:45 PM
+departing Sun Ray Transit Center & Gate C at 11:45 PM
+departing Sun Ray Transit Center & Gate C at 12:45 AM
+
+Affected westbound trips:
+departing Woodlane Dr Station Gate B at 7:14 PM
+departing Woodlane Dr Station Gate B at 8:14 PM
+departing Woodlane Dr Station Gate B at 9:14 PM
+departing Woodlane Dr Station Gate B at 10:15 PM
+departing Woodlane Dr Station Gate B at 11:21 PM
+departing Woodlane Dr Station Gate B at 12:21 AM
+```
+
+</details>
+
+---
+
+### 🚨 Route 540: Westbound 6:55 PM Trip Canceled (MOA Transit Station Gate G)
+
+- **Affected Routes**: `Route 540`
+- **Direction**: Westbound
+- **Severity**: `Critical`
+
+**Summary**: Westbound Route 540 trip departing MOA Transit Station Gate G at 6:55 PM canceled due to maintenance work
+
+[Official Agency Advisory](https://www.metrotransit.org/route/540)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Westbound Route 540 trip departing MOA Transit Station Gate G at 6:55 PM canceled due to maintenance work
+
+</details>
+
+---
+
+### 🚨 Route 542: Eastbound 7:28 PM Trip Canceled (American Blvd & Social Security Admin)
+
+- **Affected Routes**: `Route 542`
+- **Direction**: Eastbound
+- **Severity**: `Critical`
+
+**Summary**: Eastbound Route 542 trip departing American Blvd & Social Security Admin at 7:28 PM canceled today due to maintenance work
+
+[Official Agency Advisory](https://www.metrotransit.org/route/542)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Eastbound Route 542 trip departing American Blvd & Social Security Admin at 7:28 PM canceled today due to maintenance work
+
+</details>
+
+---
+
+### 🚨 Route 725: Service Canceled
+
+- **Affected Routes**: `Route 725`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: Route 725 trip departing 5th St NW & 1st Ave N; departing 5th St NW & 1st Ave N; 16 PM
+departing 5th St NW & 1st Ave N; 21 PM
+departing 5th St NW & 1st Ave N
+
+**Summary**: Route 725 trip departing 5th St NW & 1st Ave NW at 4:16 PM and five other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/725)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 725 trip departing 5th St NW & 1st Ave NW at 4:16 PM and five other trips canceled today
+
+```text
+Affected eastbound trips:
+departing 5th St NW & 1st Ave NW at 4:16 PM
+departing 5th St NW & 1st Ave NW at 6:21 PM
+departing 5th St NW & 1st Ave NW at 8:26 PM
+
+Affected westbound trips:
+departing Northtown Transit Ctr Gate D at 5:15 PM
+departing Northtown Transit Ctr Gate D at 7:15 PM
+departing Northtown Transit Ctr Gate D at 9:15 PM
+```
+
+</details>
+
+---
 
 ## ⚠️ Moderate Detours & Changes
 
@@ -75,6 +311,91 @@ Due to mechanical issues, both elevators at Franklin Ave Station are unavailable
 
 ---
 
+### ⚠️ METRO C Line: Detour via 43rd Ave N & Penn Ave
+
+- **Affected Routes**: `METRO C Line`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Corridors & Intersections**: 43rd Ave N & Penn Ave
+- **Closed Stops**: Penn & 43rd Ave Station (Stop #56528), Stop #9577, Stop #9674
+
+**Summary**: METRO C Line detoured off Penn Ave from 43rd Ave N to 44th Ave N and off Osseo Rd from 44th Ave N to 46th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event. Board at: Osseo & 47th Ave Station - Stop #9577 (southbound); Temporary stop on 43rd Ave N & Penn Ave (westbound); Penn & Dowling Station - Stop #9674 (southbound).
+
+> 💡 **Rider Action**: Board at: Osseo & 47th Ave Station - Stop #9577 (southbound); Temporary stop on 43rd Ave N & Penn Ave (westbound); Penn & Dowling Station - Stop #9674 (southbound)
+
+> 🔄 **Detour Path**: Northbound buses will travel regular route on Penn Ave to 43rd Ave N, right on 43rd Ave, left on Knox Ave, left on 44th Ave N, right on Knox Ave, left on 45th Ave N, right on Osseo Rd, and resume regular route.
+
+[Official Agency Advisory](https://www.metrotransit.org/route/cline)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: METRO C Line detoured off Penn Ave from 43rd Ave N to 44th Ave N and off Osseo Rd from 44th Ave N to 46th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event
+
+```text
+No northbound stations missed.
+
+Get on/off southbound buses at:
+Osseo & 47th Ave Station - Stop #9577 (southbound)
+Temporary stop on 43rd Ave N & Penn Ave (westbound)
+Penn & Dowling Station - Stop #9674 (southbound)
+
+Northbound buses will travel regular route on Penn Ave to 43rd Ave N, right on 43rd Ave, left on Knox Ave, left on 44th Ave N, right on Knox Ave, left on 45th Ave N, right on Osseo Rd, and resume regular route.
+
+Southbound buses will travel regular route on Osseo Rd to 46th Ave N, left on 46th Ave, right on Knox Ave, left on 44th Ave N, right on Knox Ave, right on 43rd Ave N, left on Penn Ave, and resume regular route.
+
+Affected stops:
+Penn & 43rd Ave Station - Stop #56528 (southbound)
+```
+
+</details>
+
+---
+
+### ⚠️ METRO D Line: Detour via 44th Ave & Girard St
+
+- **Affected Routes**: `METRO D Line`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Corridors & Intersections**: 44th Ave & Girard St; Osseo Rd & Russell Ave N; 44th Ave & Penn St
+- **Closed Stops**: 44th Ave & Penn Station (Stop #9646), 44th Ave & Penn Station (Stop #9589), Stop #8948, Stop #9652, Stop #9658, Stop #9577, Stop #56903
+
+**Summary**: METRO D Line detoured off 44th Ave N from Knox Ave to Osseo Rd and off Osseo Rd from 44th Ave N to 46th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event. Board at: 44th Ave & Girard Station - Stop #8948 (westbound); Osseo Rd & Russell Ave N - Stop #9652 (northbound); Osseo & 47th Ave Station - Stop #9658 (northbound).
+
+> 💡 **Rider Action**: Board at: 44th Ave & Girard Station - Stop #8948 (westbound); Osseo Rd & Russell Ave N - Stop #9652 (northbound); Osseo & 47th Ave Station - Stop #9658 (northbound)
+
+> 🔄 **Detour Path**: Northbound buses will travel regular route on 44th Ave N to Knox Ave, right on Knox, left on 45th Ave N, right on Osseo Rd, and resume regular route.
+
+[Official Agency Advisory](https://www.metrotransit.org/route/dline)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: METRO D Line detoured off 44th Ave N from Knox Ave to Osseo Rd and off Osseo Rd from 44th Ave N to 46th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event
+
+```text
+For northbound D Line get on/off buses at:
+44th Ave & Girard Station - Stop #8948 (westbound)
+Osseo Rd & Russell Ave N - Stop #9652 (northbound)
+Osseo & 47th Ave Station - Stop #9658 (northbound)
+
+For southbound D Line get on/off buses at:
+Osseo & 47th Ave Station - Stop #9577 (southbound)
+44th Ave & Girard Station - Stop #56903 (eastbound)
+
+Northbound buses will travel regular route on 44th Ave N to Knox Ave, right on Knox, left on 45th Ave N, right on Osseo Rd, and resume regular route.
+
+Southbound buses will travel regular route on Osseo Rd to 46th Ave N, left on 46th Ave, right on Knox Ave, left on 44th Ave N, and resume regular route.
+
+Affected stops:
+44th Ave & Penn Station - Stop #9646 (westbound)
+44th Ave & Penn Station - Stop #9589 (eastbound)
+```
+
+</details>
+
+---
+
 ### ⚠️ METRO E Line: Detour via 44th St & Abbott St
 
 - **Affected Routes**: `METRO E Line`
@@ -114,6 +435,103 @@ Southbound buses will travel regular route on Sheridan Ave to 42nd St, right on 
 Affected stops:
 Sheridan & 43rd St Station - Stop #6202 (northbound)
 Sheridan & 43rd St Station - Stop #6379 (southbound)
+```
+
+</details>
+
+---
+
+### ⚠️ Route 4, Route 4B: Detour via Route 4B detoured off 37th Ave & 37th Pl from Hart Blvd
+
+- **Affected Routes**: `Route 4` `Route 4B`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Corridors & Intersections**: Route 4B detoured off 37th Ave & 37th Pl from Hart Blvd; Stinson Blvd & off St; 37th Ave NE & Hayes St; left on Arthur St & continue onto Hart Blvd; 37th Ave NE & Cleveland Ave
+- **Closed Stops**: 37th Ave NE & Cleveland Ave (Hart Blvd) (Stop #16000), 37th Place NE & 37th Ave / McKinley St (Stop #49097), 37th Place NE & Stinson Blvd (Stop #47083), Stinson Blvd & 39th Ave NE (Stop #11691), Stinson Blvd & 39th Ave NE (Stop #11684), Stinson Blvd & 37th Place NE (Stop #15998), 37th Place NE & McKinley St NE (Stop #15991), 37th Place NE & 37th Ave NE (Stop #15992) *(+5 more)*
+
+**Summary**: Route 4B detoured off 37th Ave/37th Pl from Hart Blvd to Stinson Blvd and off Stinson Blvd from 37th Ave to 39th Ave from 6:30 PM to 10:30 PM on Mon Dec 14 due to Holiday Train event. Board at: 37th Ave NE & Hayes St - Stop #16001 (eastbound); 39th Ave NE & Apache Lane (W) - Stop #15712 (eastbound).
+
+> 💡 **Rider Action**: Board at: 37th Ave NE & Hayes St - Stop #16001 (eastbound); 39th Ave NE & Apache Lane (W) - Stop #15712 (eastbound)
+
+> 🔄 **Detour Path**: Northbound buses will travel regular route on 37th Ave NE to Hart Blvd/Cleveland St, left on Hart and continue onto Arthur St, right on 40th Ave NE, right on Stinson Blvd, left on 39th Ave NE, and resume regular route.
+
+[Official Agency Advisory](https://www.metrotransit.org/route/4)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 4B detoured off 37th Ave/37th Pl from Hart Blvd to Stinson Blvd and off Stinson Blvd from 37th Ave to 39th Ave from 6:30 PM to 10:30 PM on Mon Dec 14 due to Holiday Train event
+
+```text
+For northbound Route 4 get on/off buses at:
+37th Ave NE & Hayes St - Stop #16001 (eastbound)
+39th Ave NE & Apache Lane (W) - Stop #15712 (eastbound)
+
+For southbound Route 4 get on/off buses at:
+39th Ave NE & Apache Lane (W) - Stop #15711 (westbound)
+37th Ave NE & Hayes St - Stop #16002 (westbound)
+
+Northbound buses will travel regular route on 37th Ave NE to Hart Blvd/Cleveland St, left on Hart and continue onto Arthur St, right on 40th Ave NE, right on Stinson Blvd, left on 39th Ave NE, and resume regular route.
+
+Southbound buses will travel regular route on 39th Ave NE to Stinson Blvd, right on Stinson, left on 40th Ave NE, left on Arthur St and continue onto Hart Blvd, right on 37th Ave NE, and resume regular route.
+
+Affected stops:
+37th Ave NE & Cleveland Ave (Hart Blvd) - Stop #16000 (eastbound)
+37th Place NE & 37th Ave / McKinley St - Stop #49097 (eastbound)
+37th Place NE & Stinson Blvd - Stop #47083 (eastbound)
+Stinson Blvd & 39th Ave NE - Stop #11691 (northbound)
+Stinson Blvd & 39th Ave NE - Stop #11684 (southbound)
+Stinson Blvd & 37th Place NE - Stop #15998 (southbound)
+37th Place NE & McKinley St NE - Stop #15991 (westbound)
+37th Place NE & 37th Ave NE - Stop #15992 (westbound)
+37th Ave NE & Hart Blvd (Cleveland Ave) - Stop #15999 (westbound)
+```
+
+</details>
+
+---
+
+### ⚠️ Route 5: Detour via 44th Ave N & James Ave N
+
+- **Affected Routes**: `Route 5`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Corridors & Intersections**: 44th Ave N & James Ave N; Osseo Rd & Russell Ave N; 44th Ave N & Morgan Ave N; 44th Ave & Penn St; Osseo Rd & Sheridan Ave N
+- **Closed Stops**: 44th Ave N & Morgan Ave N (Stop #9642), 44th Ave & Penn Station (Stop #9646), Osseo Rd & Sheridan Ave N (Stop #9582), Osseo Rd & Victory Memorial Dr (Stop #9584), 44th Ave & Penn Station (Stop #9589), 44th Ave N & Morgan Ave N (Stop #9593), Stop #9636, Stop #9652 *(+2 more)*
+
+**Summary**: Route 5 detoured off 44th Ave N from Knox Ave to Osseo Rd and off Osseo Rd from 44th Ave N to 47th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event. Board at: 44th Ave N & James Ave N - Stop #9636 (westbound); Osseo Rd & Russell Ave N - Stop #9652 (northbound).
+
+> 💡 **Rider Action**: Board at: 44th Ave N & James Ave N - Stop #9636 (westbound); Osseo Rd & Russell Ave N - Stop #9652 (northbound)
+
+> 🔄 **Detour Path**: Northbound buses will travel regular route on 44th Ave N to Knox Ave, right on Knox, left on 45th Ave N, right on Osseo Rd, and resume regular route.
+
+[Official Agency Advisory](https://www.metrotransit.org/route/5)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 5 detoured off 44th Ave N from Knox Ave to Osseo Rd and off Osseo Rd from 44th Ave N to 47th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event
+
+```text
+For northbound Route 5 get on/off buses at:
+44th Ave N & James Ave N - Stop #9636 (westbound)
+Osseo Rd & Russell Ave N - Stop #9652 (northbound)
+
+For southbound Route 5 get on/off buses at:
+Osseo & 47th Ave Station - Stop #9577 (southbound)
+44th Ave N & James Ave N - Stop #9599 (eastbound)
+
+Northbound buses will travel regular route on 44th Ave N to Knox Ave, right on Knox, left on 45th Ave N, right on Osseo Rd, and resume regular route.
+
+Southbound buses will travel regular route on Osseo Rd to 46th Ave N, left on 46th Ave, right on Knox Ave, left on 44th Ave N, and resume regular route.
+
+Affected stops:
+44th Ave N & Morgan Ave N - Stop #9642 (westbound)
+44th Ave & Penn Station - Stop #9646 (westbound)
+Osseo Rd & Sheridan Ave N - Stop #9582 (southbound)
+Osseo Rd & Victory Memorial Dr - Stop #9584 (southbound)
+44th Ave & Penn Station - Stop #9589 (eastbound)
+44th Ave N & Morgan Ave N - Stop #9593 (eastbound)
 ```
 
 </details>
@@ -211,48 +629,6 @@ Westbound buses will depart 46th St Station and turn right on 46th St, right on 
 
 ---
 
-### ⚠️ Route 10, Route 11, Route 17, Route 18, Route 25: Detour via Nicollet Mall (11th St to 12th St)
-
-- **Affected Routes**: `Route 10` `Route 11` `Route 17` `Route 18` `Route 25`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: Nicollet Mall (11th St to 12th St)
-- **Closed Stops**: Nicollet Mall & 11th St S (Stop #17990), Stop #17988, Stop #17992
-
-**Summary**: Routes 10, 11, 17, 18 and 25 detoured off Nicollet Mall from 11th St to 12th St until further notice due to construction. Board at: Nicollet Mall & Alice Rainville Pl - Stop #17988 (northbound); Nicollet Mall & 9th St S - Stop #17992 (northbound).
-
-> 💡 **Rider Action**: Board at: Nicollet Mall & Alice Rainville Pl - Stop #17988 (northbound); Nicollet Mall & 9th St S - Stop #17992 (northbound)
-
-> 🔄 **Detour Path**: eastbound buses will travel regular route on Nicollet Mall to 12th St, right on 12th St, left on Marquette Ave, left on 11th St, right on Nicollet Mall, and resume regular route.
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Routes 10, 11, 17, 18 and 25 detoured off Nicollet Mall from 11th St to 12th St until further notice due to construction
-
-```text
-Updated 11/10 at 11:30 AM to reflect additional northbound detour.
-
-Note: This detour will only be in effect when the road is blocked. If road is open, buses will follow regular route.
-
-Get on/off northbound/eastbound buses at:
-Nicollet Mall & Alice Rainville Pl - Stop #17988 (northbound)
-Nicollet Mall & 9th St S - Stop #17992 (northbound)
-
-No southbound/westbound stops missed.
-
-Northbound/eastbound buses will travel regular route on Nicollet Mall to 12th St, right on 12th St, left on Marquette Ave, left on 11th St, right on Nicollet Mall, and resume regular route.
-
-Southbound/westbound buses will travel regular route on Nicollet Mall to 11th St, right on 11th St, left on LaSalle Ave, left on 12th St, right on Nicollet Mall, and resume regular route.
-
-Affected stops:
-Nicollet Mall & 11th St S - Stop #17990 (northbound)
-```
-
-</details>
-
----
-
 ### ⚠️ Route 10, Route 25: Stop Closed at 3rd Ave S & 11th St S
 
 - **Affected Routes**: `Route 10` `Route 25`
@@ -274,34 +650,6 @@ Nicollet Mall & 11th St S - Stop #17990 (northbound)
 Get on/off buses at:
 Leamington Ramp & Lower - Gate #7 - Stop #19337 (eastbound)
 2nd Ave S & Convention Center - Stop #41911 (southbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 14: Stop Closed at Bloomington Ave S & 26th St E
-
-- **Affected Routes**: `Route 14`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: Bloomington Ave S & 26th St E; Bloomington Ave S & Lake St E
-- **Closed Stops**: Stop #15623, Stop #15614
-
-**Summary**: Bloomington Ave S & 26th St E - Stop #15623 (southbound) is closed for Route 14 until further notice. Board at: Bloomington Ave S & Lake St E - Stop #15614 (northbound).
-
-> 💡 **Rider Action**: Board at: Bloomington Ave S & Lake St E - Stop #15614 (northbound)
-
-[Official Agency Advisory](https://www.metrotransit.org/route/14)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Bloomington Ave S & 26th St E - Stop #15623 (southbound) is closed for Route 14 until further notice
-
-```text
-Get on/off buses at:
-Bloomington Ave S & Lake St E - Stop #15614 (northbound)
 ```
 
 </details>
@@ -752,45 +1100,78 @@ Wall St & 7th St / 6th St - Stop #43282 (southbound)
 
 ---
 
-### ⚠️ Route 61: Detour via Larpenteur Ave & McMenemy St
+### ⚠️ Route 54, Route 61, Route 74: Detour via 5th St & Robert St
 
-- **Affected Routes**: `Route 61`
+- **Affected Routes**: `Route 54` `Route 61` `Route 74`
 - **Direction**: Both Directions
 - **Severity**: `Moderate`
-- **Corridors & Intersections**: Larpenteur Ave & McMenemy St; Arlington Ave & Jackson St; Arlington Ave & Sylvan St; Jackson St & Wheelock Pkwy; Jackson St & Arlington Ave
-- **Closed Stops**: Larpenteur Ave & Hwy 35E / Adolphus (Stop #50156), Jackson St & Wheelock Pkwy (Stop #49677), Jackson St & #1577 (Stop #49678), Jackson St & #1494 Unit D (Stop #49679), Jackson St & Arlington Ave (Stop #49680), Stop #41057, Stop #49682, Stop #1577 *(+1 more)*
+- **Corridors & Intersections**: 5th St & Robert St; 7th St E & Wall St; 5th St & Jackson St; Wacouta St & 5th St; 5th St E & Sibley St
+- **Closed Stops**: Stop #57418, Stop #57215, Stop #11838, Stop #11842, Stop #11839
 
-**Summary**: Route 61 detoured off Larpenteur Ave from L'Orient St to Jackson St and off Jackson St from Larpenteur Ave to Arlington Ave until further notice due to construction. Board at: Larpenteur Ave & McMenemy St - Stop #41057 (westbound); Temporary stop on Arlington Ave & Jackson St (westbound); Arlington Ave & Sylvan St - Stop #49682 (westbound).
+**Summary**: Routes 54, 61 and 74 detoured off Wacouta St from 5th St to 6th St until further notice due to utility work. Board at: 5th St & Robert Station - Stop #57418 (eastbound); 7th St E & Wall St - Stop #57215 (eastbound).
 
-> 💡 **Rider Action**: Board at: Larpenteur Ave & McMenemy St - Stop #41057 (westbound); Temporary stop on Arlington Ave & Jackson St (westbound); Arlington Ave & Sylvan St - Stop #49682 (westbound)
+> 💡 **Rider Action**: Board at: 5th St & Robert Station - Stop #57418 (eastbound); 7th St E & Wall St - Stop #57215 (eastbound)
 
-> 🔄 **Detour Path**: Westbound buses will travel the regular route on Larpenteur Ave to L'Orient St, left on L'Orient St, right on Arlington Ave to Jackson St, continue on Arlington Ave, and resume the regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/61)
+> 🔄 **Detour Path**: buses will travel the regular route on 5th St to Sibley St, left on Sibley St, right on 7th St to Wacouta St, continue on 7th St and resume the regular route.
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 61 detoured off Larpenteur Ave from L'Orient St to Jackson St and off Jackson St from Larpenteur Ave to Arlington Ave until further notice due to construction.
+**Header**: Routes 54, 61 and 74 detoured off Wacouta St from 5th St to 6th St until further notice due to utility work
 
 ```text
-Added map 9/30 at 11 AM.
+Update 11/30 at 9:10 AM: change to get on/off stops and affected stops.
 
-Get on/off buses at:
-Larpenteur Ave & McMenemy St - Stop #41057 (westbound)
-Temporary stop on Arlington Ave & Jackson St (westbound)
-Arlington Ave & Sylvan St - Stop #49682 (westbound)
+Get on/off eastbound Route 54 buses at:
+5th St & Robert Station - Stop #57418 (eastbound)
+7th St E & Wall St - Stop #57215 (eastbound)
 
-Westbound buses will travel the regular route on Larpenteur Ave to L'Orient St, left on L'Orient St, right on Arlington Ave to Jackson St, continue on Arlington Ave, and resume the regular route.
+Get on/off eastbound Route 74 buses at:
+5th St & Jackson St - Stop #11838 (eastbound)
+7th St E & Wall St - Stop #57215 (eastbound)
 
-Eastbound buses are not affected.
+Get on/off westbound Route 61 buses at:
+5th St & Jackson St - Stop #11838 (eastbound)
+7th St E & Wall St - Stop #57215 (eastbound)
+
+Eastbound Route 54 and 74 buses and westbound Route 61 buses will travel the regular route on 5th St to Sibley St, left on Sibley St, right on 7th St to Wacouta St, continue on 7th St and resume the regular route.
+
+Westbound Route 54 and 74 buses and eastbound Route 61 buses are not affected.
 
 Affected stops:
-Larpenteur Ave & Hwy 35E / Adolphus - Stop #50156 (westbound)
-Jackson St & Wheelock Pkwy - Stop #49677 (southbound)
-Jackson St & #1577 - Stop #49678 (southbound)
-Jackson St & #1494 Unit D - Stop #49679 (southbound)
-Jackson St & Arlington Ave - Stop #49680 (southbound)
+Wacouta St & 5th St / 6th St - Stop #11842 (northbound)
+5th St E & Sibley St - Stop #11839 (eastbound)
+```
+
+</details>
+
+---
+
+### ⚠️ Route 54, Route 61, Route 63, Route 72, Route 74: Stop Closed at 5th St E & Sibley St
+
+- **Affected Routes**: `Route 54` `Route 61` `Route 63` `Route 72` `Route 74`
+- **Direction**: Eastbound
+- **Severity**: `Moderate`
+- **Corridors & Intersections**: 5th St E & Sibley St; 5th St & Robert St; 5th St & Jackson St
+- **Closed Stops**: Stop #11839, Stop #57418, Stop #11838
+
+**Summary**: 5th St E & Sibley St - Stop #11839 (eastbound) is permanently closed for Routes 54, 61, 63, 72 and 74. Board at: 5th St & Robert Station - Stop #57418 (eastbound).
+
+> 💡 **Rider Action**: Board at: 5th St & Robert Station - Stop #57418 (eastbound)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: 5th St E & Sibley St - Stop #11839 (eastbound) is permanently closed for Routes 54, 61, 63, 72 and 74
+
+```text
+Due to the reopening of the Kellogg Blvd bridge, the stop on 5th St & Sibley will become an express bus-only stop. Local buses will not stop here.
+
+For Route 54, get on/off buses at:
+5th St & Robert Station - Stop #57418 (eastbound)
+
+For Routes 61, 63, 72 and 74, get on/off buses at:
+5th St & Jackson St - Stop #11838 (eastbound)
 ```
 
 </details>
@@ -891,6 +1272,46 @@ Grand Ave & Chatsworth St - Stop #3078 (westbound)
 
 ---
 
+### ⚠️ Route 63: Detour via 6th St & Washington St
+
+- **Affected Routes**: `Route 63`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Corridors & Intersections**: 6th St & Washington St; 7th St W & 5th St; Smith Ave & Sherman St; Smith Ave N & Chestnut St
+- **Closed Stops**: Smith & Kellogg Station (Stop #52760), Smith Ave N & Chestnut St (Stop #52847), Stop #3264, Stop #47485, Stop #3270
+
+**Summary**: Route 63 detoured off Smith Ave from 6th St to Walnut St from 7:00 AM to 5:00 PM on Mon Dec 14. Board at: 6th St & Washington St / 7th St - Stop #3264 (westbound); 7th St W & 5th St / Kellogg Blvd - Stop #47485 (westbound); Smith Ave & Sherman St - Stop #3270 (westbound).
+
+> 💡 **Rider Action**: Board at: 6th St & Washington St / 7th St - Stop #3264 (westbound); 7th St W & 5th St / Kellogg Blvd - Stop #47485 (westbound); Smith Ave & Sherman St - Stop #3270 (westbound)
+
+> 🔄 **Detour Path**: Westbound buses will travel the regular route on 6th St to 7th St, left on 7th St, right on Walnut St, left on Smith Ave, and resume the regular route.
+
+[Official Agency Advisory](https://www.metrotransit.org/route/63)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 63 detoured off Smith Ave from 6th St to Walnut St from 7:00 AM to 5:00 PM on Mon Dec 14
+
+```text
+Get on/off buses at:
+6th St & Washington St / 7th St - Stop #3264 (westbound)
+7th St W & 5th St / Kellogg Blvd - Stop #47485 (westbound)
+Smith Ave & Sherman St - Stop #3270 (westbound)
+
+Eastbound buses are not affected.
+
+Westbound buses will travel the regular route on 6th St to 7th St, left on 7th St, right on Walnut St, left on Smith Ave, and resume the regular route.
+
+Affected stops:
+Smith & Kellogg Station - Stop #52760 (westbound)
+Smith Ave N & Chestnut St - Stop #52847 (westbound)
+```
+
+</details>
+
+---
+
 ### ⚠️ Route 64: Detour via 5th St & Jackson St
 
 - **Affected Routes**: `Route 64`
@@ -925,58 +1346,6 @@ Affected direction: Eastbound
 
 Affected stops:
 Wacouta St & 5th St / 6th St - Stop #11842 (northbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 67: Detour via Thomas Ave & Western Ave
-
-- **Affected Routes**: `Route 67`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Schedule**: Beginning Mon Nov 23 at 2:00 AM until further notice
-- **Corridors & Intersections**: Thomas Ave & Western Ave; Como Ave & Marion St; Como Ave & Rice St; Thomas Ave & Arundel St; right on Thomas Ave & resume regular route.
-
-Affected st
-- **Closed Stops**: Thomas Ave & Farrington St (Stop #18839), Thomas Ave & Galtier St (Stop #18841), Marion St & Como Ave (Stop #18843), Thomas Ave & Galtier St (Stop #18845), Thomas Ave & Farrington St (Stop #18847), Thomas Ave & Western Ave (Stop #18849), Stop #18837, Stop #49895 *(+1 more)*
-
-**Summary**: Route 67 detoured off Thomas Ave from Western Ave to Como Ave beginning Mon Nov 23 at 2:00 AM until further notice due to utility work. Board at: Thomas Ave & Western Ave - Stop #18837 (eastbound); Como Ave & Marion St - Stop #972 (eastbound); Como Ave & Rice St - Stop #973 (eastbound).
-
-> 💡 **Rider Action**: Board at: Thomas Ave & Western Ave - Stop #18837 (eastbound); Como Ave & Marion St - Stop #972 (eastbound); Como Ave & Rice St - Stop #973 (eastbound)
-
-> 🔄 **Detour Path**: Eastbound buses will travel regular route on Thomas Ave to Western Ave, left on Western Ave, right on Minnehaha Ave, right on Como Ave, continue on Como Ave to Marion St and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/67)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 67 detoured off Thomas Ave from Western Ave to Como Ave beginning Mon Nov 23 at 2:00 AM until further notice due to utility work
-
-```text
-Get on/off eastbound buses at:
-Thomas Ave & Western Ave - Stop #18837 (eastbound)
-Como Ave & Marion St - Stop #972 (eastbound)
-Como Ave & Rice St - Stop #973 (eastbound)
-
-Get on/off westbound buses at:
-Como Ave & Rice St - Stop #49895 (westbound)
-Como Ave & Marion St - Stop #826 (westbound)
-Thomas Ave & Arundel St - Stop #18850 (westbound)
-
-Eastbound buses will travel regular route on Thomas Ave to Western Ave, left on Western Ave, right on Minnehaha Ave, right on Como Ave, continue on Como Ave to Marion St and resume regular route.
-
-Westbound buses will travel regular route on Como Ave to Marion St, continue on Como Ave to Minnehaha Ave, left on Minnehaha Ave, left on Western Ave, right on Thomas Ave and resume regular route.
-
-Affected stops:
-Thomas Ave & Farrington St - Stop #18839 (eastbound)
-Thomas Ave & Galtier St - Stop #18841 (eastbound)
-Marion St & Como Ave - Stop #18843 (northbound)
-Thomas Ave & Galtier St - Stop #18845 (westbound)
-Thomas Ave & Farrington St - Stop #18847 (westbound)
-Thomas Ave & Western Ave - Stop #18849 (westbound)
 ```
 
 </details>
@@ -1105,56 +1474,6 @@ Sycamore St & Jackson St - Stop #40146 (westbound)
 
 ---
 
-### ⚠️ Route 68: Detour via Route 68 detoured off Jackson St & Timberlake Rd
-
-- **Affected Routes**: `Route 68`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: Route 68 detoured off Jackson St & Timberlake Rd; Larpenteur Ave & Jackson St; Arlington Ave E & Klainert St; Jackson St & Wheelock Pkwy; Timberlake Rd N & Klainert St
-- **Closed Stops**: Jackson St & Wheelock Pkwy (Stop #49677), Timberlake Rd N & #1581 (Stop #18095), Timberlake Rd & Biglow Lane (N) (Stop #18096), Timberlake Rd N & Klainert St (Stop #18098), Timberlake Rd S & #1479 (Stop #43773), Arlington Ave E & Jackson St (Stop #40095), Arlington Ave E & #179 (Stop #51606), Arlington Ave E & LOrient St (Stop #40108) *(+6 more)*
-
-**Summary**: Route 68 detoured off Jackson St/Timberlake Rd from Larpenteur Ave to Arlington Ave until further notice due to construction. Board at: Larpenteur Ave & Jackson St - Stop #49947 (eastbound); Arlington Ave E & Klainert St - Stop #81115 (westbound); LOrient St & #1301 - Stop #49948 (southbound).
-
-> 💡 **Rider Action**: Board at: Larpenteur Ave & Jackson St - Stop #49947 (eastbound); Arlington Ave E & Klainert St - Stop #81115 (westbound); LOrient St & #1301 - Stop #49948 (southbound)
-
-> 🔄 **Detour Path**: Northbound buses will travel regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/68)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 68 detoured off Jackson St/Timberlake Rd from Larpenteur Ave to Arlington Ave until further notice due to construction
-
-```text
-Get on/off southbound buses at:
-Larpenteur Ave & Jackson St - Stop #49947 (eastbound)
-Arlington Ave E & Klainert St - Stop #81115 (westbound)
-LOrient St & #1301 - Stop #49948 (southbound)
-
-No northbound bus stops missed.
-
-Northbound buses will travel regular route.
-
-Southbound buses will travel regular route on Larpenteur Ave to Jackson St, continue on Larpenteur Ave to L'Orient St, right on L'Orient St, right on Arlington Ave, left on L'Orient St and resume regular route.
-
-Affected direction: Southbound
-
-Affected stops:
-Jackson St & Wheelock Pkwy - Stop #49677 (southbound)
-Timberlake Rd N & #1581 - Stop #18095 (eastbound)
-Timberlake Rd & Biglow Lane (N) - Stop #18096 (southbound)
-Timberlake Rd N & Klainert St - Stop #18098 (southbound)
-Timberlake Rd S & #1479 - Stop #43773 (westbound)
-Arlington Ave E & Jackson St - Stop #40095 (eastbound)
-Arlington Ave E & #179 - Stop #51606 (eastbound)
-Arlington Ave E & LOrient St - Stop #40108 (eastbound)
-```
-
-</details>
-
----
-
 ### ⚠️ Route 68, Route 75: Stop Closed at Robert St S & Wentworth Ave
 
 - **Affected Routes**: `Route 68` `Route 75`
@@ -1243,7 +1562,7 @@ Eastbound 74 buses will travel regular route on 5th St to Wall St, left on Wall,
 
 Eastbound PM school trips from Johnson High School will travel the regular route on Arcade St to Sims Ave, continue on Arcade to Minnehaha Ave, left on Minnehaha Ave to Forest St, and continue regular route.
 
-Westbound 74 buses that depart Maplewood Mall will travel regular route on Minnehaha Ave to Forest St, continue on Minnehaha to 7th St E, left on 7th St, left on Wall St, and continue regular route.
+Westbound 74 buses that depart Sun Ray Transit Center will travel regular route on Minnehaha Ave to Forest St, continue on Minnehaha to 7th St E, left on 7th St, left on Wall St, and continue regular route.
 
 Westbound AM school trips to Johnson High School will travel regular route Minnehaha Ave to Forest St, continue on Minnehaha Ave to Arcade St, right on Arcade St to Sims Ave, and continue regular route.
 
@@ -1344,51 +1663,6 @@ Get on/off buses at:
 Get on/off buses at:
 Temporary stop on Co Rd C just before Victoria St (westbound)
 Co Rd C & Avon St - Stop #45335 (westbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 223: Detour via Marketplace Dr & Little Canada - St
-
-- **Affected Routes**: `Route 223`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: Marketplace Dr & Little Canada - St; Little Canada Rd & Middle St; Centerville Rd & Racine Dr; Little Canada Rd & Jackson St; Little Canada Rd & Co Rd
-- **Closed Stops**: Little Canada Rd & Jackson St (Stop #45306), Little Canada Rd & Co Rd C (Stop #45307), Little Canada Rd & Jackson St (Stop #45314), Little Canada Rd & Marketplace (Stop #49178), Little Canada Rd & Middle St (Stop #49179), Stop #45305, Stop #48188
-
-**Summary**: Route 223 detoured off Little Canada Rd from Rice St to Co Rd C until further notice due to construction. Board at: Marketplace Dr & Little Canada - Stop #45305 (southbound); Little Canada Rd & Middle St - Stop #49179 (westbound); Centerville Rd & Racine Dr - Stop #48188 (northbound).
-
-> 💡 **Rider Action**: Board at: Marketplace Dr & Little Canada - Stop #45305 (southbound); Little Canada Rd & Middle St - Stop #49179 (westbound); Centerville Rd & Racine Dr - Stop #48188 (northbound)
-
-> 🔄 **Detour Path**: Eastbound buses will travel regular route on Marketplace Dr to Little Canada Rd, right on Little Canada Rd, right on Rice St, right on South Owasso Blvd, right on Country Dr, left on Little Canada Rd, and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/223)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 223 detoured off Little Canada Rd from Rice St to Co Rd C until further notice due to construction
-
-```text
-Updated to remove westbound detour 11/20 at 12:20 PM.
-
-For eastbound Route 223 get on/off buses at:
-Marketplace Dr & Little Canada - Stop #45305 (southbound)
-Little Canada Rd & Middle St - Stop #49179 (westbound)
-Centerville Rd & Racine Dr - Stop #48188 (northbound)
-
-Eastbound buses will travel regular route on Marketplace Dr to Little Canada Rd, right on Little Canada Rd, right on Rice St, right on South Owasso Blvd, right on Country Dr, left on Little Canada Rd, and resume regular route.
-
-Westbound buses will the travel regular route.
-
-Affected stops:
-Little Canada Rd & Jackson St - Stop #45306 (eastbound)
-Little Canada Rd & Co Rd C - Stop #45307 (eastbound)
-Little Canada Rd & Jackson St - Stop #45314 (westbound)
-Little Canada Rd & Marketplace - Stop #49178 (westbound)
-Little Canada Rd & Middle St - Stop #49179 (westbound)
 ```
 
 </details>
@@ -1531,43 +1805,6 @@ Olive St W & Seeley St S - Stop #6595 (westbound)
 Olive St W & Pine Tree Trail - Stop #6596 (westbound)
 Stillwater Blvd & Fairmeadows Rd - Stop #6598 (southbound)
 Stillwater Blvd & Pine St W - Stop #6601 (southbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 294, Route 363: Service Advisory
-
-- **Affected Routes**: `Route 294` `Route 363`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: 6th St & Jackson St; 6th St E & Wall St
-- **Closed Stops**: 6th St E & Wall St (Stop #53892), Stop #11858
-
-**Summary**: Routes 294 and 363 return to Kellogg Blvd due to completion of Kellogg Bridge construction. Board at: 6th St & Jackson St - Stop #11858 (westbound).
-
-> 💡 **Rider Action**: Board at: 6th St & Jackson St - Stop #11858 (westbound)
-
-> 🔄 **Detour Path**: Eastbound buses will travel regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/294)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Routes 294 and 363 return to Kellogg Blvd due to completion of Kellogg Bridge construction
-
-```text
-Get on/off buses at:
-6th St & Jackson St - Stop #11858 (westbound)
-
-Eastbound buses will travel regular route.
-
-Westbound buses will travel on westbound I-94 and exit at Mounds Blvd, left on Kellogg Blvd, right on Sibley St, left on 6th St, and continue regular route.
-
-Affected stops:
-6th St E & Wall St - Stop #53892 (westbound)
 ```
 
 </details>
