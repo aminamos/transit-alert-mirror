@@ -2,19 +2,38 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-84-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-6-red)](#-critical-disruptions)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-83-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-5-red)](#-critical-disruptions)
 [![Moderate](https://img.shields.io/badge/Moderate-45-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-33-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-70-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-69-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-01T19:02:34.885Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-02T16:00:33.420Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (2) • **METRO Blue Line** (1) • **METRO C Line** (1) • **METRO D Line** (1) • **METRO E Line** (2) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 4** (1) • **Route 4B** (1) • **Route 5** (1) • **Route 7** (2) • **Route 9** (3) • **Route 10** (1) • **Route 11** (1) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 25** (1) • **Route 27** (3) • **Route 30** (3) • **Route 32** (1) • **Route 36** (2) • **Route 38** (2) • **Route 54** (4) • **Route 54M** (1) • **Route 61** (4) • **Route 62** (1) • **Route 63** (4) • **Route 64** (2) • **Route 65** (1) • **Route 67** (3) • **Route 68** (3) • **Route 71** (2) • **Route 72** (2) • **Route 74** (5) • **Route 75** (1) • **Route 80** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 219** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 470** (1) • **Route 480** (1) • **Route 537** (1) • **Route 538** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (2) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 802** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (2) • **METRO Blue Line** (1) • **METRO C Line** (1) • **METRO D Line** (1) • **METRO E Line** (2) • **METRO Gold Line** (1) • **Route 2** (2) • **Route 4** (1) • **Route 4B** (1) • **Route 5** (1) • **Route 7** (2) • **Route 9** (3) • **Route 10** (1) • **Route 11** (1) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 25** (1) • **Route 27** (3) • **Route 30** (2) • **Route 32** (1) • **Route 36** (2) • **Route 38** (2) • **Route 54** (4) • **Route 54M** (1) • **Route 61** (4) • **Route 62** (1) • **Route 63** (4) • **Route 64** (2) • **Route 65** (1) • **Route 67** (3) • **Route 68** (3) • **Route 71** (1) • **Route 72** (2) • **Route 74** (5) • **Route 75** (1) • **Route 83** (2) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 470** (1) • **Route 480** (1) • **Route 537** (1) • **Route 538** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (2) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 721** (1) • **Route 722** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
+
+### 🚨 Route 2: Westbound 8:19 AM Trip Canceled (2nd Ave SE & 7th St SE)
+
+- **Affected Routes**: `Route 2`
+- **Direction**: Westbound
+- **Severity**: `Critical`
+
+**Summary**: Westbound Route 2 trip departing 2nd Ave SE & 7th St SE at 8:19 AM canceled today due to mechanical issue
+
+[Official Agency Advisory](https://www.metrotransit.org/route/2)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Westbound Route 2 trip departing 2nd Ave SE & 7th St SE at 8:19 AM canceled today due to mechanical issue
+
+</details>
+
+---
 
 ### 🚨 Route 30: Service Canceled
 
@@ -50,171 +69,77 @@ departing Westgate Station - Gate B at 11:04 AM
 
 ---
 
-### 🚨 Route 30: Service Canceled
+### 🚨 Route 83: Service Canceled
 
-- **Affected Routes**: `Route 30`
+- **Affected Routes**: `Route 83`
 - **Direction**: Both Directions
 - **Severity**: `Critical`
-- **Corridors & Intersections**: departing Knox Ave N & Golden Valley Rd; 56 PM
-departing Knox Ave N & Golden Valley Rd; 54 PM
-departing Knox Ave N & Golden Valley Rd
 
-**Summary**: Route 30 trip departing Westgate Station - Gate B at 1:04 PM and seven other trips canceled today
+**Summary**: Route 83 trip departing Montreal Cir & Summit Brewing at 6:32 AM and seven other trips canceled today
 
-[Official Agency Advisory](https://www.metrotransit.org/route/30)
+[Official Agency Advisory](https://www.metrotransit.org/route/83)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 30 trip departing Westgate Station - Gate B at 1:04 PM and seven other trips canceled today
+**Header**: Route 83 trip departing Montreal Cir & Summit Brewing at 6:32 AM and seven other trips canceled today
 
 ```text
-Affected eastbound trips:
-departing Knox Ave N & Golden Valley Rd at 1:56 PM
-departing Knox Ave N & Golden Valley Rd at 3:54 PM
-departing Knox Ave N & Golden Valley Rd at 5:56 PM
-departing Golden Valley Rd Turn & Xerxes Ave N at 7:55 PM
+Affected northbound trips:
+departing Montreal Cir & Summit Brewing at 6:32 AM
+departing Montreal Cir & Summit Brewing at 8:01 AM
+departing Montreal Cir & Summit Brewing at 9:32 AM
+departing Montreal Cir & Summit Brewing at 11:02 AM
 
-Affected westbound trips:
-departing Westgate Station - Gate B at 1:04 PM
-departing Westgate Station - Gate B at 3:04 PM
-departing Westgate Station - Gate B at 5:04 PM
-departing Westgate Station - Gate B at 7:05 PM
+Affected southbound trips:
+departing Rosedale Transit Center Gate B at 7:16 AM
+departing Rosedale Transit Center Gate B at 8:46 AM
+departing Rosedale Transit Center Gate B at 10:17 AM
+departing Rosedale Transit Center Gate B at 11:47 AM
 ```
 
 </details>
 
 ---
 
-### 🚨 Route 71: Service Canceled
+### 🚨 Route 721: Service Advisory
 
-- **Affected Routes**: `Route 71`
+- **Affected Routes**: `Route 721`
 - **Direction**: Both Directions
 - **Severity**: `Critical`
 
-**Summary**: Route 71 trip departing Inver Hills College & Shelter at 12:38 PM and three other trips canceled today
+**Summary**: Route 721 trips departing Brooklyn Ctr Transit Ctr Gate A at 9:00 AM and departing Hennepin Technical College & Main Door at 9:28 AM restored today
 
-[Official Agency Advisory](https://www.metrotransit.org/route/71)
+[Official Agency Advisory](https://www.metrotransit.org/route/721)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 71 trip departing Inver Hills College & Shelter at 12:38 PM and three other trips canceled today
+**Header**: Route 721 trips departing Brooklyn Ctr Transit Ctr Gate A at 9:00 AM and departing Hennepin Technical College & Main Door at 9:28 AM restored today
 
 ```text
-Affected northbound trips:
-departing Inver Hills College & Shelter at 12:38 PM
-departing Inver Hills College & Shelter at 3:38 PM
-
-Affected southbound trips:
-departing Market Place Dr & The Marketplace Ctr at 2:12 PM
-departing Market Place Dr & The Marketplace Ctr at 5:13 PM
+Updated at 9:18 AM to restore both canceled trips.
 ```
 
 </details>
 
 ---
 
-### 🚨 Route 80: Service Canceled
+### 🚨 Route 722: Service Canceled
 
-- **Affected Routes**: `Route 80`
+- **Affected Routes**: `Route 722`
 - **Direction**: Both Directions
 - **Severity**: `Critical`
+- **Corridors & Intersections**: 00 AM and departing Humboldt Ave N & 69th Ave N
 
-**Summary**: Route 80 trip departing Sun Ray Transit Center & Gate E at 7:12 AM and thirteen other trips canceled today
+**Summary**: Route 722 trips departing Brooklyn Ctr Transit Ctr Gate J at 9:00 AM and departing Humboldt Ave N & 69th Ave N at 9:10 AM canceled today due to police activity
 
-[Official Agency Advisory](https://www.metrotransit.org/route/80)
+[Official Agency Advisory](https://www.metrotransit.org/route/722)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 80 trip departing Sun Ray Transit Center & Gate E at 7:12 AM and thirteen other trips canceled today
-
-```text
-Affected northbound trips:
-departing Sun Ray Transit Center & Gate E at 7:12 AM
-departing Sun Ray Transit Center & Gate E at 8:12 AM
-departing Sun Ray Transit Center & Gate E at 9:12 AM
-departing Sun Ray Transit Center & Gate E at 10:12 AM
-departing Sun Ray Transit Center & Gate E at 11:12 AM
-departing Sun Ray Transit Center & Gate E at 12:12 PM
-departing Sun Ray Transit Center & Gate E at 1:12 PM
-
-Affected southbound trips:
-departing Maplewood Mall Transit Center & Gate F at 7:42 AM
-departing Maplewood Mall Transit Center & Gate F at 8:42 AM
-departing Maplewood Mall Transit Center & Gate F at 9:42 AM
-departing Maplewood Mall Transit Center & Gate F at 10:42 AM
-departing Maplewood Mall Transit Center & Gate F at 11:42 AM
-departing Maplewood Mall Transit Center & Gate F at 12:42 PM
-departing Maplewood Mall Transit Center & Gate F at 1:42 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 219: Service Canceled
-
-- **Affected Routes**: `Route 219`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 219 trip departing Sun Ray Transit Center & Gate B at 10:43 AM and eight other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/219)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 219 trip departing Sun Ray Transit Center & Gate B at 10:43 AM and eight other trips canceled today
-
-```text
-Affected northbound trips:
-departing Sun Ray Transit Center & Gate B at 10:43 AM
-departing Sun Ray Transit Center & Gate B at 12:43 PM
-departing Sun Ray Transit Center & Gate B at 2:43 PM
-departing Sun Ray Transit Center & Gate B at 4:43 PM
-departing Sun Ray Transit Center & Gate B at 6:43 PM
-
-Affected southbound trips:
-departing Maplewood Mall Transit Center & Gate A at 11:42 AM
-departing Maplewood Mall Transit Center & Gate A at 1:42 PM
-departing Maplewood Mall Transit Center & Gate A at 3:42 PM
-departing Maplewood Mall Transit Center & Gate A at 5:42 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 802: Service Canceled
-
-- **Affected Routes**: `Route 802`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/802)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today
-
-```text
-Affected northbound trips:
-departing Northtown Transit Ctr Gate E at 12:34 PM
-departing Northtown Transit Ctr Gate E at 2:34 PM
-departing Northtown Transit Ctr Gate E at 4:34 PM
-
-Affected southbound trips:
-departing Anoka Tech College & Main Entrance at 11:43 AM
-departing Anoka Tech College & Main Entrance at 1:42 PM
-departing Anoka Tech College & Main Entrance at 3:42 PM
-departing Anoka Tech College & Main Entrance at 5:45 PM
-```
+**Header**: Route 722 trips departing Brooklyn Ctr Transit Ctr Gate J at 9:00 AM and departing Humboldt Ave N & 69th Ave N at 9:10 AM canceled today due to police activity
 
 </details>
 
@@ -429,6 +354,8 @@ Sheridan & 43rd St Station - Stop #6379 (southbound)
 **Header**: Route 4B detoured off 37th Ave/37th Pl from Hart Blvd to Stinson Blvd and off Stinson Blvd from 37th Ave to 39th Ave from 6:30 PM to 10:30 PM on Mon Dec 14 due to Holiday Train event
 
 ```text
+Added map 12/1/26 at 3 pm.
+
 For northbound Route 4 get on/off buses at:
 37th Ave NE & Hayes St - Stop #16001 (eastbound)
 39th Ave NE & Apache Lane (W) - Stop #15712 (eastbound)
@@ -479,6 +406,8 @@ Stinson Blvd & 37th Place NE - Stop #15998 (southbound)
 **Header**: Route 5 detoured off 44th Ave N from Knox Ave to Osseo Rd and off Osseo Rd from 44th Ave N to 47th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event
 
 ```text
+Added map 12/1/26 at 3 pm. 
+
 For northbound Route 5 get on/off buses at:
 44th Ave N & James Ave N - Stop #9636 (westbound)
 Osseo Rd & Russell Ave N - Stop #9652 (northbound)
