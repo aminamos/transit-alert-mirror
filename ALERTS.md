@@ -2,216 +2,445 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-84-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-7-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-43-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-93-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-42-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-34-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-69-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-72-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-03T18:42:41.005Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-04T09:53:19.156Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (2) • **METRO B Line** (1) • **METRO Blue Line** (1) • **METRO C Line** (1) • **METRO D Line** (1) • **METRO E Line** (2) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 4** (1) • **Route 4B** (1) • **Route 5** (1) • **Route 7** (4) • **Route 9** (4) • **Route 11** (1) • **Route 14** (2) • **Route 18** (6) • **Route 22** (2) • **Route 27** (3) • **Route 30** (1) • **Route 32** (1) • **Route 36** (2) • **Route 38** (2) • **Route 54** (4) • **Route 54M** (1) • **Route 61** (4) • **Route 62** (1) • **Route 63** (4) • **Route 64** (2) • **Route 65** (1) • **Route 67** (2) • **Route 68** (3) • **Route 71** (2) • **Route 72** (3) • **Route 74** (5) • **Route 75** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (2) • **Route 114** (1) • **Route 156** (1) • **Route 219** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 480** (1) • **Route 537** (1) • **Route 538** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (2) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 802** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (2) • **METRO Blue Line** (1) • **METRO C Line** (1) • **METRO D Line** (1) • **METRO E Line** (2) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 4** (1) • **Route 4B** (1) • **Route 5** (1) • **Route 7** (3) • **Route 9** (4) • **Route 11** (1) • **Route 14** (2) • **Route 18** (6) • **Route 22** (2) • **Route 27** (3) • **Route 30** (1) • **Route 32** (1) • **Route 36** (2) • **Route 38** (2) • **Route 54** (4) • **Route 54M** (1) • **Route 61** (4) • **Route 62** (1) • **Route 63** (4) • **Route 64** (2) • **Route 65** (1) • **Route 67** (1) • **Route 68** (3) • **Route 71** (1) • **Route 72** (2) • **Route 74** (5) • **Route 75** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (2) • **Route 114** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 538** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (2) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
 
-### 🚨 METRO B Line: Eastbound 12:13 PM Trip Canceled (Lake St W & France Ave S)
+### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
-- **Affected Routes**: `METRO B Line`
-- **Direction**: Eastbound
+- **Affected Routes**: `Route 440`
+- **Direction**: Northbound
 - **Severity**: `Critical`
 
-**Summary**: Eastbound B Line trip departing Lake St W & France Ave S at 12:13 PM canceled
+**Summary**: Northbound Route 440 trip departing Cedar Ave & Apple Valley Station Northbound Platform at 7:01 AM canceled on weekdays through Fri Jan 1
 
-[Official Agency Advisory](https://www.metrotransit.org/route/bline)
+[Official Agency Advisory](https://www.metrotransit.org/route/440)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Eastbound B Line trip departing Lake St W & France Ave S at 12:13 PM canceled
+**Header**: Northbound Route 440 trip departing Cedar Ave & Apple Valley Stn NB Platform at 7:01 AM canceled on weekdays through Fri Jan 1
+
+```text
+MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
+
+Please review the affected trips and check your route schedule for alternative travel options.
+```
 
 </details>
 
 ---
 
-### 🚨 Route 7: Service Advisory
+### 🚨 Route 446: Northbound 6:26 AM Trip Canceled (Diffley Rd & Braddock Tr)
 
-- **Affected Routes**: `Route 7`
+- **Affected Routes**: `Route 446`
+- **Direction**: Northbound
+- **Severity**: `Critical`
+
+**Summary**: Northbound Route 446 trip departing Diffley Rd & Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1
+
+[Official Agency Advisory](https://www.metrotransit.org/route/446)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Northbound Route 446 trip departing Diffley Rd & Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1
+
+```text
+MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
+
+Please review the affected trips and check your route schedule for alternative travel options.
+```
+
+</details>
+
+---
+
+### 🚨 Route 446: Southbound 7:40 AM Trip Canceled (46th St Station & Gate J)
+
+- **Affected Routes**: `Route 446`
 - **Direction**: Southbound
 - **Severity**: `Critical`
-- **Corridors & Intersections**: 19 AM will start from Minnehaha Ave S & 38th St E
-- **Closed Stops**: Stop #13231, Stop #13239, Stop #56703, Stop #56704, Stop #56706, Stop #57010, Stop #57011, Stop #57023 *(+36 more)*
 
-**Summary**: Southbound Route 7 trip departing Plymouth Ave & Theo Wirth Pkwy at 11:19 AM will start from Minnehaha Ave S & 38th St E at 12:00 PM today due to maintenance work
+**Summary**: Southbound Route 446 trip departing 46th St Station & Gate J at 7:40 AM canceled on weekdays through Fri Jan 1
 
-[Official Agency Advisory](https://www.metrotransit.org/route/7)
+[Official Agency Advisory](https://www.metrotransit.org/route/446)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Southbound Route 7 trip departing Plymouth Ave & Theo Wirth Pkwy at 11:19 AM will start from Minnehaha Ave S & 38th St E at 12:00 PM today due to maintenance work
+**Header**: Southbound Route 446 trip departing 46th St Station & Gate J at 7:40 AM canceled on weekdays through Fri Jan 1
 
 ```text
-Updated at 11:30 AM to restore a portion of the previously canceled trip.
+MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
+
+Please review the affected trips and check your route schedule for alternative travel options.
 ```
 
 </details>
 
 ---
 
-### 🚨 Route 71: Service Canceled
+### 🚨 Route 460: Northbound 7:08 AM Trip Canceled (Savage Park & Ride & Huntington Ave)
 
-- **Affected Routes**: `Route 71`
-- **Direction**: Both Directions
+- **Affected Routes**: `Route 460`
+- **Direction**: Northbound
 - **Severity**: `Critical`
 
-**Summary**: Route 71 trip departing Inver Hills College & Shelter at 12:38 PM and three other trips canceled today
+**Summary**: Northbound Route 460 trip departing Savage Park & Ride & Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1
 
-[Official Agency Advisory](https://www.metrotransit.org/route/71)
+[Official Agency Advisory](https://www.metrotransit.org/route/460)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 71 trip departing Inver Hills College & Shelter at 12:38 PM and three other trips canceled today
+**Header**: Northbound Route 460 trip departing Savage P&R & Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1
 
 ```text
-Affected northbound trips:
-departing Inver Hills College & Shelter at 12:38 PM
-departing Inver Hills College & Shelter at 3:38 PM
+MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
 
+Please review the affected trips and check your route schedule for alternative travel options.
+```
+
+</details>
+
+---
+
+### 🚨 Route 460: Service Canceled
+
+- **Affected Routes**: `Route 460`
+- **Direction**: Northbound
+- **Severity**: `Critical`
+
+**Summary**: Northbound Route 460 trips departing Burnsville Transit Station Bay C at 7:00 AM and departing Burnsville Transit Station Bay C at 8:30 AM canceled every Monday through Thursday through Thu Dec 31
+
+[Official Agency Advisory](https://www.metrotransit.org/route/460)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Northbound Route 460 trips departing Burnsville Transit Station Bay C at 7:00 AM and departing Burnsville Transit Station Bay C at 8:30 AM canceled every Monday through Thursday through Thu Dec 31
+
+```text
+MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
+
+Please review the affected trips and check your route schedule for alternative travel options.
+```
+
+</details>
+
+---
+
+### 🚨 Route 460: Service Canceled
+
+- **Affected Routes**: `Route 460`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+
+**Summary**: Southbound Route 460 trip departing Gateway Ramp & Platform at 3:36 PM, at 4:15 PM, and at 4:50 PM canceled every Monday through Thursday through Thu Dec 31
+
+[Official Agency Advisory](https://www.metrotransit.org/route/460)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound Route 460 trip departing Gateway Ramp & Platform at 3:36 PM, at 4:15 PM, and at 4:50 PM canceled every Monday through Thursday through Thu Dec 31
+
+```text
 Affected southbound trips:
-departing Market Place Dr & The Marketplace Ctr at 2:12 PM
-departing Market Place Dr & The Marketplace Ctr at 5:13 PM
+departing Gateway Ramp & Platform at 3:36 PM
+departing Gateway Ramp & Platform at 4:15 PM
+departing Gateway Ramp & Platform at 4:50 PM
+
+MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
+
+Please review the affected trips and check your route schedule for alternative travel options.
 ```
 
 </details>
 
 ---
 
-### 🚨 Route 72: Service Canceled
+### 🚨 Route 470: Northbound 7:25 AM Trip Canceled (Rosemount Transit Station & Park & Ride)
 
-- **Affected Routes**: `Route 72`
-- **Direction**: Both Directions
+- **Affected Routes**: `Route 470`
+- **Direction**: Northbound
 - **Severity**: `Critical`
-- **Corridors & Intersections**: departing Pascal St N & Central Ave W
 
-**Summary**: Route 72 trip departing Sun Ray Transit Center & Gate D at 7:21 PM and two other trips canceled today
+**Summary**: Northbound Route 470 trip departing Rosemount Transit Station & Park & Ride at 7:25 AM canceled every Monday through Thursday through Thu Dec 31
 
-[Official Agency Advisory](https://www.metrotransit.org/route/72)
+[Official Agency Advisory](https://www.metrotransit.org/route/470)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 72 trip departing Sun Ray Transit Center & Gate D at 7:21 PM and two other trips canceled today
+**Header**: Northbound Route 470 trip departing Rosemount Transit Station & P&R at 7:25 AM canceled every Monday through Thursday through Thu Dec 31
 
 ```text
-Affected eastbound trips:
-departing Pascal St N & Central Ave W at 8:23 PM
+MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
 
-Affected westbound trips:
-departing Sun Ray Transit Center & Gate D at 7:21 PM
-departing Sun Ray Transit Center & Gate D at 9:21 PM
+Please review the affected trips and check your route schedule for alternative travel options.
 ```
 
 </details>
 
 ---
 
-### 🚨 Route 219: Service Canceled
+### 🚨 Route 470: Southbound 4:45 PM Trip Canceled (4th Ave S & 3rd St S)
 
-- **Affected Routes**: `Route 219`
-- **Direction**: Both Directions
+- **Affected Routes**: `Route 470`
+- **Direction**: Southbound
 - **Severity**: `Critical`
 
-**Summary**: Route 219 trip departing Sun Ray Transit Center & Gate B at 12:43 PM and six other trips canceled today
+**Summary**: Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31
 
-[Official Agency Advisory](https://www.metrotransit.org/route/219)
+[Official Agency Advisory](https://www.metrotransit.org/route/470)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 219 trip departing Sun Ray Transit Center & Gate B at 12:43 PM and six other trips canceled today
+**Header**: Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31
 
 ```text
-Affected northbound trips:
-departing Sun Ray Transit Center & Gate B at 12:43 PM
-departing Sun Ray Transit Center & Gate B at 2:43 PM
-departing Sun Ray Transit Center & Gate B at 4:43 PM
-departing Sun Ray Transit Center & Gate B at 6:43 PM
+MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
 
-Affected southbound trips:
-departing Maplewood Mall Transit Center & Gate A at 1:42 PM
-departing Maplewood Mall Transit Center & Gate A at 3:42 PM
-departing Maplewood Mall Transit Center & Gate A at 5:42 PM
+Please review the affected trips and check your route schedule for alternative travel options.
 ```
 
 </details>
 
 ---
 
-### 🚨 Route 802: Service Canceled
+### 🚨 Route 470: Southbound 3:42 PM Trip Canceled (Gateway Ramp & Platform)
 
-- **Affected Routes**: `Route 802`
-- **Direction**: Both Directions
+- **Affected Routes**: `Route 470`
+- **Direction**: Southbound
 - **Severity**: `Critical`
 
-**Summary**: Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today
+**Summary**: Southbound Route 470 trip departing Gateway Ramp & Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31
 
-[Official Agency Advisory](https://www.metrotransit.org/route/802)
+[Official Agency Advisory](https://www.metrotransit.org/route/470)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today
+**Header**: Southbound Route 470 trip departing Gateway Ramp & Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31
 
 ```text
-Affected northbound trips:
-departing Northtown Transit Ctr Gate E at 12:34 PM
-departing Northtown Transit Ctr Gate E at 2:34 PM
-departing Northtown Transit Ctr Gate E at 4:34 PM
+MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
 
-Affected southbound trips:
-departing Anoka Tech College & Main Entrance at 11:43 AM
-departing Anoka Tech College & Main Entrance at 1:42 PM
-departing Anoka Tech College & Main Entrance at 3:42 PM
-departing Anoka Tech College & Main Entrance at 5:45 PM
+Please review the affected trips and check your route schedule for alternative travel options.
 ```
 
 </details>
 
 ---
 
-### 🚨 Route 805: Service Canceled
+### 🚨 Route 475: Northbound 6:35 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
-- **Affected Routes**: `Route 805`
-- **Direction**: Both Directions
+- **Affected Routes**: `Route 475`
+- **Direction**: Northbound
 - **Severity**: `Critical`
-- **Corridors & Intersections**: Route 805 trip departing 1st Ave S & Monroe St; departing 1st Ave S & Monroe St; 38 AM
-departing 1st Ave S & Monroe St; 38 PM
-departing 1st Ave S & Monroe St; 36 PM
-departing 1st Ave S & Monroe St
 
-**Summary**: Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today
+**Summary**: Northbound Route 475 trip departing Cedar Ave & Apple Valley Station Northbound Platform at 6:35 AM canceled weekdays through Fri Jan 1
 
-[Official Agency Advisory](https://www.metrotransit.org/route/805)
+[Official Agency Advisory](https://www.metrotransit.org/route/475)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today
+**Header**: Northbound Route 475 trip departing Cedar Ave & Apple Valley Stn NB Platform at 6:35 AM canceled weekdays through Fri Jan 1
 
 ```text
-Affected northbound trips:
-departing Northtown Transit Ctr Gate D at 12:34 PM
-departing Northtown Transit Ctr Gate D at 2:34 PM
-departing Northtown Transit Ctr Gate D at 4:34 PM
+MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
 
-Affected southbound trips:
-departing 1st Ave S & Monroe St at 11:38 AM
-departing 1st Ave S & Monroe St at 1:38 PM
-departing 1st Ave S & Monroe St at 3:36 PM
-departing 1st Ave S & Monroe St at 5:38 PM
+Please review the affected trips and check your route schedule for alternative travel options.
+```
+
+</details>
+
+---
+
+### 🚨 Route 477: Southbound 4:31 PM Trip Canceled (Gateway Ramp & Platform)
+
+- **Affected Routes**: `Route 477`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+
+**Summary**: Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1
+
+[Official Agency Advisory](https://www.metrotransit.org/route/477)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1
+
+```text
+MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
+
+Please review the affected trips and check your route schedule for alternative travel options.
+```
+
+</details>
+
+---
+
+### 🚨 Route 477: Service Canceled
+
+- **Affected Routes**: `Route 477`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+
+**Summary**: Southbound Route 477 trips departing Gateway Ramp & Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31
+
+[Official Agency Advisory](https://www.metrotransit.org/route/477)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound Route 477 trips departing Gateway Ramp & Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31
+
+```text
+MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
+
+Please review the affected trips and check your route schedule for alternative travel options.
+```
+
+</details>
+
+---
+
+### 🚨 Route 480: Service Canceled
+
+- **Affected Routes**: `Route 480`
+- **Direction**: Northbound
+- **Severity**: `Critical`
+- **Corridors & Intersections**: 54 AM and departing Cedar Ave & Apple Valley St
+
+**Summary**: Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave & Apple Valley Station Northbound Platform at 7:19 AM canceled weekdays through Fri Jan 1
+
+[Official Agency Advisory](https://www.metrotransit.org/route/480)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave & Apple Valley Stn NB Platform at 7:19 AM canceled weekdays through Fri Jan 1
+
+```text
+MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
+
+Please review the affected trips and check your route schedule for alternative travel options.
+```
+
+</details>
+
+---
+
+### 🚨 Route 480: Southbound 3:45 PM Trip Canceled (Union Depot & Gate A1)
+
+- **Affected Routes**: `Route 480`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+
+**Summary**: Southbound Route 480 trip departing Union Depot & Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31
+
+[Official Agency Advisory](https://www.metrotransit.org/route/480)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound Route 480 trip departing Union Depot & Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31
+
+```text
+MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
+
+Please review the affected trips and check your route schedule for alternative travel options.
+```
+
+</details>
+
+---
+
+### 🚨 Route 480: Southbound 4:15 PM Trip Canceled (Union Depot & Gate A1)
+
+- **Affected Routes**: `Route 480`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+
+**Summary**: Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1
+
+[Official Agency Advisory](https://www.metrotransit.org/route/480)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1
+
+```text
+MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
+
+Please review the affected trips and check your route schedule for alternative travel options.
+```
+
+</details>
+
+---
+
+### 🚨 Route 490: Service Canceled
+
+- **Affected Routes**: `Route 490`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+
+**Summary**: Southbound Route 490 trips departing Oak St SE & 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31
+
+[Official Agency Advisory](https://www.metrotransit.org/route/490)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound Route 490 trips departing Oak St SE & 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31
+
+```text
+MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
+
+Please review the affected trips and check your route schedule for alternative travel options.
+```
+
+</details>
+
+---
+
+### 🚨 Route 490: Southbound 4:33 PM Trip Canceled (Oak St SE & 4th St SE)
+
+- **Affected Routes**: `Route 490`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+
+**Summary**: Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1
+
+[Official Agency Advisory](https://www.metrotransit.org/route/490)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1
+
+```text
+MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
+
+Please review the affected trips and check your route schedule for alternative travel options.
 ```
 
 </details>
@@ -275,40 +504,46 @@ Due to mechanical issues, both elevators at Franklin Ave Station are unavailable
 
 ---
 
-### ⚠️ METRO C Line: Detour via 43rd Ave N & Penn Ave
+### ⚠️ METRO C Line: Detour via Penn Ave & 42nd Ave N
 
 - **Affected Routes**: `METRO C Line`
 - **Direction**: Both Directions
 - **Severity**: `Moderate`
-- **Corridors & Intersections**: 43rd Ave N & Penn Ave
-- **Closed Stops**: Penn & 43rd Ave Station (Stop #56528), Stop #9577, Stop #9674
+- **Corridors & Intersections**: Penn Ave & 42nd Ave N; 42rd Ave N & Penn Ave
+- **Closed Stops**: Stop #9673, Stop #9658, Stop #9577, Stop #9674, Stop #56527, Stop #56528
 
-**Summary**: METRO C Line detoured off Penn Ave from 43rd Ave N to 44th Ave N and off Osseo Rd from 44th Ave N to 46th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event. Board at: Osseo & 47th Ave Station - Stop #9577 (southbound); Temporary stop on 43rd Ave N & Penn Ave (westbound); Penn & Dowling Station - Stop #9674 (southbound).
+**Summary**: METRO C Line detoured off Penn Ave from 42nd Ave N to 44th Ave N and off Osseo Rd from 44th Ave N to 46th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event. Board at: Penn & Dowling Station - Stop #9673 (northbound); Temporary stop on Penn Ave & 42nd Ave N (northbound); Osseo & 47th Ave Station - Stop #9658 (northbound).
 
-> 💡 **Rider Action**: Board at: Osseo & 47th Ave Station - Stop #9577 (southbound); Temporary stop on 43rd Ave N & Penn Ave (westbound); Penn & Dowling Station - Stop #9674 (southbound)
+> 💡 **Rider Action**: Board at: Penn & Dowling Station - Stop #9673 (northbound); Temporary stop on Penn Ave & 42nd Ave N (northbound); Osseo & 47th Ave Station - Stop #9658 (northbound)
 
-> 🔄 **Detour Path**: Northbound buses will travel regular route on Penn Ave to 43rd Ave N, right on 43rd Ave, left on Knox Ave, left on 44th Ave N, right on Knox Ave, left on 45th Ave N, right on Osseo Rd, and resume regular route.
+> 🔄 **Detour Path**: Northbound buses will travel regular route on Penn Ave to 42nd Ave N, right on 42nd Ave, left on Morgan Ave, right on 43rd Ave N, left on Knox Ave, left on 44th Ave N, right on Knox Ave, left on 45th Ave N, right on Osseo Rd, and resume regular route.
 
 [Official Agency Advisory](https://www.metrotransit.org/route/cline)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: METRO C Line detoured off Penn Ave from 43rd Ave N to 44th Ave N and off Osseo Rd from 44th Ave N to 46th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event
+**Header**: METRO C Line detoured off Penn Ave from 42nd Ave N to 44th Ave N and off Osseo Rd from 44th Ave N to 46th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event
 
 ```text
-No northbound stations missed.
+Updated detour routing, affected stops, and get on/off stops 12/3 2:45 pm.
 
-Get on/off southbound buses at:
+For northbound C Line get on/off buses at:
+Penn & Dowling Station - Stop #9673 (northbound)
+Temporary stop on Penn Ave & 42nd Ave N (northbound)
+Osseo & 47th Ave Station - Stop #9658 (northbound)
+
+For southbound C Line get on/off buses at:
 Osseo & 47th Ave Station - Stop #9577 (southbound)
-Temporary stop on 43rd Ave N & Penn Ave (westbound)
+Temporary stop on 42rd Ave N & Penn Ave (westbound)
 Penn & Dowling Station - Stop #9674 (southbound)
 
-Northbound buses will travel regular route on Penn Ave to 43rd Ave N, right on 43rd Ave, left on Knox Ave, left on 44th Ave N, right on Knox Ave, left on 45th Ave N, right on Osseo Rd, and resume regular route.
+Northbound buses will travel regular route on Penn Ave to 42nd Ave N, right on 42nd Ave, left on Morgan Ave, right on 43rd Ave N, left on Knox Ave, left on 44th Ave N, right on Knox Ave, left on 45th Ave N, right on Osseo Rd, and resume regular route.
 
-Southbound buses will travel regular route on Osseo Rd to 46th Ave N, left on 46th Ave, right on Knox Ave, left on 44th Ave N, right on Knox Ave, right on 43rd Ave N, left on Penn Ave, and resume regular route.
+Southbound buses will travel regular route on Osseo Rd to 46th Ave N, left on 46th Ave, right on Logan Ave, left on 45th Ave N, right on Knox Ave, left on 44th Ave N, right on Knox Ave, right on 43rd Ave N, left on Morgan Ave, right on 42nd Ave N, left on Penn Ave, and resume regular route.
 
 Affected stops:
+Penn & 43rd Ave Station - Stop #56527 (northbound)
 Penn & 43rd Ave Station - Stop #56528 (southbound)
 ```
 
@@ -1285,49 +1520,6 @@ Affected direction: Eastbound
 
 Affected stops:
 Wacouta St & 5th St / 6th St - Stop #11842 (northbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 67: Detour via Thomas Ave & Farrington St
-
-- **Affected Routes**: `Route 67`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Schedule**: Beginning Wed Dec 2 at 6:30 AM until further notice
-- **Corridors & Intersections**: Thomas Ave & Farrington St; Marion St & Como Ave; Thomas Ave & Galtier St; Thomas Ave (Farrington St to Galtier St)
-- **Closed Stops**: Thomas Ave & Galtier St (Stop #18841), Stop #18839, Stop #18843
-
-**Summary**: Route 67 detoured off Thomas Ave from Farrington St to Galtier St beginning Wed Dec 2 at 6:30 AM until further notice due to construction. Board at: Thomas Ave & Farrington St - Stop #18839 (eastbound); Marion St & Como Ave - Stop #18843 (northbound).
-
-> 💡 **Rider Action**: Board at: Thomas Ave & Farrington St - Stop #18839 (eastbound); Marion St & Como Ave - Stop #18843 (northbound)
-
-> 🔄 **Detour Path**: Eastbound buses will travel regular route on Thomas Ave to Farrington St, right on Farrington St, left on Edmund Ave, left on Galtier St, right on Thomas Ave and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/67)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 67 detoured off Thomas Ave from Farrington St to Galtier St beginning Wed Dec 2 at 6:30 AM until further notice due to construction
-
-```text
-Get on/off eastbound buses at:
-Thomas Ave & Farrington St - Stop #18839 (eastbound)
-Marion St & Como Ave - Stop #18843 (northbound)
-
-No westbound stops missed.
-
-Eastbound buses will travel regular route on Thomas Ave to Farrington St, right on Farrington St, left on Edmund Ave, left on Galtier St, right on Thomas Ave and resume regular route.
-
-Westbound buses will travel regular route.
-
-Affected direction: Eastbound
-
-Affected stops:
-Thomas Ave & Galtier St - Stop #18841 (eastbound)
 ```
 
 </details>
