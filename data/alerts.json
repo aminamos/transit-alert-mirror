@@ -1,371 +1,16 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-05T01:39:58.899Z",
-    "totalAlerts": 105,
-    "criticalCount": 29,
-    "moderateCount": 42,
+    "generatedAt": "2026-12-05T10:29:25.334Z",
+    "totalAlerts": 87,
+    "criticalCount": 17,
+    "moderateCount": 36,
     "minorCount": 34,
-    "affectedRoutesCount": 76,
+    "affectedRoutesCount": 69,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
-    {
-      "id": "55973",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO B Line: Westbound 6:04 PM Trip Canceled (Union Depot & Gate A1)",
-      "summary": "Westbound B Line trip departing Union Depot & Gate A1 at 6:04 PM canceled today due to medical emergency",
-      "affectedRoutes": [
-        "METRO B Line"
-      ],
-      "direction": "Westbound",
-      "intersections": [],
-      "closedStopIds": [
-        "16855",
-        "16871",
-        "16882",
-        "16904",
-        "16913",
-        "16933",
-        "16949",
-        "47529",
-        "3523",
-        "3525",
-        "3528",
-        "40954",
-        "57314",
-        "57334",
-        "57336",
-        "57337",
-        "57353",
-        "57357",
-        "57358",
-        "57362"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "16855"
-        },
-        {
-          "id": "16871"
-        },
-        {
-          "id": "16882"
-        },
-        {
-          "id": "16904"
-        },
-        {
-          "id": "16913"
-        },
-        {
-          "id": "16933"
-        },
-        {
-          "id": "16949"
-        },
-        {
-          "id": "47529"
-        },
-        {
-          "id": "3523"
-        },
-        {
-          "id": "3525"
-        },
-        {
-          "id": "3528"
-        },
-        {
-          "id": "40954"
-        },
-        {
-          "id": "57314"
-        },
-        {
-          "id": "57334"
-        },
-        {
-          "id": "57336"
-        },
-        {
-          "id": "57337"
-        },
-        {
-          "id": "57353"
-        },
-        {
-          "id": "57357"
-        },
-        {
-          "id": "57358"
-        },
-        {
-          "id": "57362"
-        }
-      ],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-05T00:52:00.000Z",
-        "end": "2026-12-05T02:11:00.000Z"
-      },
-      "cause": "MEDICAL_EMERGENCY",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/bline",
-      "updatedAt": "2026-12-05T00:52:40.000Z",
-      "rawHeader": "Westbound B Line trip departing Union Depot & Gate A1 at 6:04 PM canceled today due to medical emergency",
-      "rawDescription": ""
-    },
-    {
-      "id": "55970",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO Gold Line: Eastbound 6:11 PM Trip Canceled (Smith & 5th St Station)",
-      "summary": "Eastbound Gold Line trip departing Smith & 5th St Station at 6:11 PM canceled today due to mechanical issue",
-      "affectedRoutes": [
-        "METRO Gold Line"
-      ],
-      "direction": "Eastbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-05T00:25:00.000Z",
-        "end": "2026-12-05T01:45:00.000Z"
-      },
-      "cause": "TECHNICAL_PROBLEM",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/gold",
-      "updatedAt": "2026-12-05T00:25:33.000Z",
-      "rawHeader": "Eastbound Gold Line trip departing Smith & 5th St Station at 6:11 PM canceled today due to mechanical issue",
-      "rawDescription": ""
-    },
-    {
-      "id": "55971",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO Gold Line: Eastbound 6:11 PM Trip Canceled (Smith & 5th St Station)",
-      "summary": "Eastbound Gold Line trip departing Smith & 5th St Station at 6:11 PM canceled today due to mechanical issue",
-      "affectedRoutes": [
-        "METRO Gold Line"
-      ],
-      "direction": "Eastbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-05T00:31:00.000Z",
-        "end": "2026-12-05T01:45:00.000Z"
-      },
-      "cause": "TECHNICAL_PROBLEM",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/gold",
-      "updatedAt": "2026-12-05T00:31:50.000Z",
-      "rawHeader": "Eastbound Gold Line trip departing Smith & 5th St Station at 6:11 PM canceled today due to mechanical issue",
-      "rawDescription": ""
-    },
-    {
-      "id": "55934",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 10: Service Canceled",
-      "summary": "Route 10 trip departing 53rd Ave NE & Petco at 1:42 PM and eleven other trips canceled today",
-      "affectedRoutes": [
-        "Route 10"
-      ],
-      "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-04T21:21:00.000Z",
-        "end": "2026-12-05T02:15:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/10",
-      "updatedAt": "2026-12-04T21:21:50.000Z",
-      "rawHeader": "Route 10 trip departing 53rd Ave NE & Petco at 1:42 PM and eleven other trips canceled today",
-      "rawDescription": "Affected northbound trips:\r\ndeparting Leamington Ramp & Lower - Gate #7 at 2:12 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 2:41 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 3:21 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 4:21 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 4:51 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 6:13 PM\r\n\nAffected southbound trips:\r\ndeparting 53rd Ave NE & Petco at 1:42 PM\r\ndeparting 53rd Ave NE & Petco at 3:10 PM\r\ndeparting 22nd Ave NE & Edison High - Gate A at 3:19 PM\r\ndeparting 53rd Ave NE & Petco at 3:41 PM\r\ndeparting Northtown Transit Ctr Gate A at 4:46 PM\r\ndeparting Northtown Transit Ctr Gate A at 5:48 PM"
-    },
-    {
-      "id": "55910",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 30: Service Canceled",
-      "summary": "Route 30 trip departing Westgate Station - Gate B at 9:06 AM and eleven other trips canceled today",
-      "affectedRoutes": [
-        "Route 30"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "departing Knox Ave N & Golden Valley Rd",
-        "56 AM\ndeparting Knox Ave N & Golden Valley Rd",
-        "56 PM\ndeparting Knox Ave N & Golden Valley Rd",
-        "54 PM\ndeparting Knox Ave N & Golden Valley Rd"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-04T16:32:00.000Z",
-        "end": "2026-12-05T03:35:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/30",
-      "updatedAt": "2026-12-04T16:33:04.000Z",
-      "rawHeader": "Route 30 trip departing Westgate Station - Gate B at 9:06 AM and eleven other trips canceled today",
-      "rawDescription": "Updated at 10:32 AM to cancel additional trips.\r\n\nAffected eastbound trips:\r\ndeparting Knox Ave N & Golden Valley Rd at 9:56 AM\r\ndeparting Knox Ave N & Golden Valley Rd at 11:56 AM\r\ndeparting Knox Ave N & Golden Valley Rd at 1:56 PM\r\ndeparting Knox Ave N & Golden Valley Rd at 3:54 PM\r\ndeparting Knox Ave N & Golden Valley Rd at 5:56 PM\r\ndeparting Golden Valley Rd Turn & Xerxes Ave N at 7:55 PM\r\n\nAffected westbound trips:\r\ndeparting Westgate Station - Gate B at 9:06 AM\r\ndeparting Westgate Station - Gate B at 11:04 AM\r\ndeparting Westgate Station - Gate B at 1:04 PM\r\ndeparting Westgate Station - Gate B at 3:04 PM\r\ndeparting Westgate Station - Gate B at 5:04 PM\r\ndeparting Westgate Station - Gate B at 7:05 PM"
-    },
-    {
-      "id": "55906",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 72: Service Canceled",
-      "summary": "Route 72 trip departing Pascal St N & Central Ave W at 9:52 AM and eight other trips canceled today",
-      "affectedRoutes": [
-        "Route 72"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Route 72 trip departing Pascal St N & Central Ave W",
-        "departing Pascal St N & Central Ave W",
-        "52 AM\ndeparting Pascal St N & Central Ave W",
-        "50 PM\ndeparting Pascal St N & Central Ave W",
-        "49 PM\ndeparting Pascal St N & Central Ave W"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-04T16:38:00.000Z",
-        "end": "2026-12-05T05:35:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/72",
-      "updatedAt": "2026-12-04T16:38:48.000Z",
-      "rawHeader": "Route 72 trip departing Pascal St N & Central Ave W at 9:52 AM and eight other trips canceled today",
-      "rawDescription": "Updated at 10:38 AM to cancel additional trips.\r\n\nAffected eastbound trips:\r\ndeparting Pascal St N & Central Ave W at 9:52 AM\r\ndeparting Pascal St N & Central Ave W at 11:52 AM\r\ndeparting Pascal St N & Central Ave W at 1:50 PM\r\ndeparting Pascal St N & Central Ave W at 3:49 PM\r\ndeparting Pascal St N & Central Ave W at 8:53 PM\r\n\nAffected westbound trips:\r\ndeparting Sun Ray Transit Center & Gate D at 10:50 AM\r\ndeparting Sun Ray Transit Center & Gate D at 12:50 PM\r\ndeparting Sun Ray Transit Center & Gate D at 2:47 PM\r\ndeparting Sun Ray Transit Center & Gate D at 9:51 PM"
-    },
-    {
-      "id": "55969",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 72: Service Canceled",
-      "summary": "Route 72 trips departing Pascal St N & Central Ave W at 5:20 PM and departing Sun Ray Transit Center & Gate D at 6:20 PM canceled today",
-      "affectedRoutes": [
-        "Route 72"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Route 72 trips departing Pascal St N & Central Ave W"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-05T00:03:00.000Z",
-        "end": "2026-12-05T02:05:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/72",
-      "updatedAt": "2026-12-05T00:04:01.000Z",
-      "rawHeader": "Route 72 trips departing Pascal St N & Central Ave W at 5:20 PM and departing Sun Ray Transit Center & Gate D at 6:20 PM canceled today",
-      "rawDescription": ""
-    },
-    {
-      "id": "55972",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 219: Northbound 6:13 PM Trip Canceled (Sun Ray Transit Center & Gate B)",
-      "summary": "Northbound Route 219 trip departing Sun Ray Transit Center & Gate B at 6:13 PM canceled today due to mechanical issue",
-      "affectedRoutes": [
-        "Route 219"
-      ],
-      "direction": "Northbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-05T00:38:00.000Z",
-        "end": "2026-12-05T02:03:00.000Z"
-      },
-      "cause": "TECHNICAL_PROBLEM",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/219",
-      "updatedAt": "2026-12-05T00:38:38.000Z",
-      "rawHeader": "Northbound Route 219 trip departing Sun Ray Transit Center & Gate B at 6:13 PM canceled today due to mechanical issue",
-      "rawDescription": ""
-    },
-    {
-      "id": "55924",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 223: Service Canceled",
-      "summary": "Route 223 trip departing Maplewood Mall Transit Center & Gate A at 6:11 PM and two other trips canceled today",
-      "affectedRoutes": [
-        "Route 223"
-      ],
-      "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-05T00:11:00.000Z",
-        "end": "2026-12-05T03:13:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/223",
-      "updatedAt": "2026-12-04T23:41:01.000Z",
-      "rawHeader": "Route 223 trip departing Maplewood Mall Transit Center & Gate A at 6:11 PM and two other trips canceled today",
-      "rawDescription": "Affected eastbound trips:\r\ndeparting Rosedale Transit Center Gate F at 6:46 PM\r\n\nAffected westbound trips:\r\ndeparting Maplewood Mall Transit Center & Gate A at 6:11 PM\r\ndeparting Maplewood Mall Transit Center & Gate A at 7:41 PM"
-    },
-    {
-      "id": "55946",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 323: Service Canceled",
-      "summary": "Route 323 trip departing Sun Ray Transit Center & Gate C at 3:28 PM and eighteen other trips canceled today",
-      "affectedRoutes": [
-        "Route 323"
-      ],
-      "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-04T21:28:00.000Z",
-        "end": "2026-12-05T07:34:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/323",
-      "updatedAt": "2026-12-04T20:58:01.000Z",
-      "rawHeader": "Route 323 trip departing Sun Ray Transit Center & Gate C at 3:28 PM and eighteen other trips canceled today",
-      "rawDescription": "Affected eastbound trips:\r\ndeparting Sun Ray Transit Center & Gate C at 3:28 PM\r\ndeparting Sun Ray Transit Center & Gate C at 4:18 PM\r\ndeparting Sun Ray Transit Center & Gate C at 5:18 PM\r\ndeparting Sun Ray Transit Center & Gate C at 6:16 PM\r\ndeparting Sun Ray Transit Center & Gate C at 7:16 PM\r\ndeparting Sun Ray Transit Center & Gate C at 8:16 PM\r\ndeparting Sun Ray Transit Center & Gate C at 9:15 PM\r\ndeparting Sun Ray Transit Center & Gate C at 10:15 PM\r\ndeparting Sun Ray Transit Center & Gate C at 11:15 PM\r\ndeparting Sun Ray Transit Center & Gate C at 12:15 AM\r\n\nAffected westbound trips:\r\ndeparting Woodlane Dr Station Gate B at 3:48 PM\r\ndeparting Woodlane Dr Station Gate B at 4:49 PM\r\ndeparting Woodlane Dr Station Gate B at 5:51 PM\r\ndeparting Woodlane Dr Station Gate B at 6:44 PM\r\ndeparting Woodlane Dr Station Gate B at 7:44 PM\r\ndeparting Woodlane Dr Station Gate B at 8:44 PM\r\ndeparting Woodlane Dr Station Gate B at 9:45 PM\r\ndeparting Woodlane Dr Station Gate B at 10:51 PM\r\ndeparting Woodlane Dr Station Gate B at 11:51 PM"
-    },
     {
       "id": "55857",
       "agency": "Metro Transit",
@@ -811,62 +456,6 @@
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
     {
-      "id": "55964",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 540: Service Canceled",
-      "summary": "Route 540 trip departing Normandale Lake Blvd & 83rd St / 84th St at 5:00 PM and two other trips canceled today",
-      "affectedRoutes": [
-        "Route 540"
-      ],
-      "direction": "Eastbound",
-      "intersections": [
-        "departing Normandale Lake Blvd & 83rd St",
-        "00 PM\ndeparting Normandale Lake Blvd & 83rd St",
-        "32 PM\ndeparting Normandale Lake Blvd & 83rd St"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-04T23:24:00.000Z",
-        "end": "2026-12-05T03:39:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/540",
-      "updatedAt": "2026-12-04T23:24:50.000Z",
-      "rawHeader": "Route 540 trip departing Normandale Lake Blvd & 83rd St / 84th St at 5:00 PM and two other trips canceled today",
-      "rawDescription": "Affected eastbound trips:\r\ndeparting Normandale Lake Blvd & 83rd St / 84th St at 5:00 PM\r\ndeparting Normandale Lake Blvd & 83rd St / 84th St at 6:32 PM\r\ndeparting Normandale Lake Blvd & 83rd St / 84th St at 8:02 PM"
-    },
-    {
-      "id": "55965",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 542: Service Canceled",
-      "summary": "Westbound Route 542 trips departing MOA Transit Station Gate G at 6:07 PM and departing MOA Transit Station Gate G at 7:37 PM canceled today",
-      "affectedRoutes": [
-        "Route 542"
-      ],
-      "direction": "Westbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-05T00:07:00.000Z",
-        "end": "2026-12-05T03:01:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/542",
-      "updatedAt": "2026-12-04T23:37:01.000Z",
-      "rawHeader": "Westbound Route 542 trips departing MOA Transit Station Gate G at 6:07 PM and departing MOA Transit Station Gate G at 7:37 PM canceled today",
-      "rawDescription": ""
-    },
-    {
       "id": "52943",
       "agency": "Metro Transit",
       "severity": "Moderate",
@@ -926,7 +515,7 @@
       },
       "cause": "OTHER_CAUSE",
       "effect": "OTHER_EFFECT",
-      "updatedAt": "2026-12-04T17:30:02.000Z",
+      "updatedAt": "2026-12-05T06:00:01.000Z",
       "rawHeader": "METRO Blue Line and Green Line service advisory: Transfer between trains at Government Plaza Station during the Vikings game on 12/6 from 11:30am - 7:30pm",
       "rawDescription": "Due to street closures around U.S. Bank Stadium Station during the Vikings game, please transfer between the METRO Blue and Green lines at Government Plaza Station instead.\r\n\nAffected stops:\r\nU.S. Bank Stadium Station (eastbound)\r\nU.S. Bank Stadium Station (northbound)\r\nU.S. Bank Stadium Station (southbound)\r\nU.S. Bank Stadium Station (westbound)"
     },
@@ -964,125 +553,6 @@
       "updatedAt": "2026-11-05T16:02:01.000Z",
       "rawHeader": "Both elevators at Franklin Ave Station unavailable until further notice due to mechanical issues",
       "rawDescription": "Due to mechanical issues, both elevators at Franklin Ave Station are unavailable. The station is accessible by ramp on the north side of the station."
-    },
-    {
-      "id": "55736",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "METRO C Line: Detour via Penn Ave & 42nd Ave N",
-      "summary": "METRO C Line detoured off Penn Ave from 42nd Ave N to 44th Ave N and off Osseo Rd from 44th Ave N to 46th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event. Board at: Penn & Dowling Station - Stop #9673 (northbound); Temporary stop on Penn Ave & 42nd Ave N (northbound); Osseo & 47th Ave Station - Stop #9658 (northbound).",
-      "affectedRoutes": [
-        "METRO C Line"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Penn Ave & 42nd Ave N",
-        "42rd Ave N & Penn Ave"
-      ],
-      "closedStopIds": [
-        "9673",
-        "9658",
-        "9577",
-        "9674",
-        "56527",
-        "56528"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "9673"
-        },
-        {
-          "id": "9658"
-        },
-        {
-          "id": "9577"
-        },
-        {
-          "id": "9674"
-        },
-        {
-          "id": "56527"
-        },
-        {
-          "id": "56528"
-        }
-      ],
-      "riderAlternative": "Board at: Penn & Dowling Station - Stop #9673 (northbound); Temporary stop on Penn Ave & 42nd Ave N (northbound); Osseo & 47th Ave Station - Stop #9658 (northbound)",
-      "detourDetails": "Northbound buses will travel regular route on Penn Ave to 42nd Ave N, right on 42nd Ave, left on Morgan Ave, right on 43rd Ave N, left on Knox Ave, left on 44th Ave N, right on Knox Ave, left on 45th Ave N, right on Osseo Rd, and resume regular route.",
-      "activePeriod": {
-        "start": "2026-12-05T00:00:00.000Z",
-        "end": "2026-12-05T05:00:00.000Z"
-      },
-      "cause": "OTHER_CAUSE",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/cline",
-      "updatedAt": "2026-12-04T23:30:01.000Z",
-      "rawHeader": "METRO C Line detoured off Penn Ave from 42nd Ave N to 44th Ave N and off Osseo Rd from 44th Ave N to 46th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event",
-      "rawDescription": "Updated detour routing, affected stops, and get on/off stops 12/3 2:45 pm.\r\n\nFor northbound C Line get on/off buses at:\r\nPenn & Dowling Station - Stop #9673 (northbound)\r\nTemporary stop on Penn Ave & 42nd Ave N (northbound)\r\nOsseo & 47th Ave Station - Stop #9658 (northbound)\r\n\nFor southbound C Line get on/off buses at:\r\nOsseo & 47th Ave Station - Stop #9577 (southbound)\r\nTemporary stop on 42rd Ave N & Penn Ave (westbound)\r\nPenn & Dowling Station - Stop #9674 (southbound)\r\n\nNorthbound buses will travel regular route on Penn Ave to 42nd Ave N, right on 42nd Ave, left on Morgan Ave, right on 43rd Ave N, left on Knox Ave, left on 44th Ave N, right on Knox Ave, left on 45th Ave N, right on Osseo Rd, and resume regular route.\r\n\nSouthbound buses will travel regular route on Osseo Rd to 46th Ave N, left on 46th Ave, right on Logan Ave, left on 45th Ave N, right on Knox Ave, left on 44th Ave N, right on Knox Ave, right on 43rd Ave N, left on Morgan Ave, right on 42nd Ave N, left on Penn Ave, and resume regular route.\r\n\nAffected stops:\r\nPenn & 43rd Ave Station - Stop #56527 (northbound)\r\nPenn & 43rd Ave Station - Stop #56528 (southbound)"
-    },
-    {
-      "id": "55735",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "METRO D Line: Detour via 44th Ave & Girard St",
-      "summary": "METRO D Line detoured off 44th Ave N from Knox Ave to Osseo Rd and off Osseo Rd from 44th Ave N to 46th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event. Board at: 44th Ave & Girard Station - Stop #8948 (westbound); Osseo Rd & Russell Ave N - Stop #9652 (northbound); Osseo & 47th Ave Station - Stop #9658 (northbound).",
-      "affectedRoutes": [
-        "METRO D Line"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "44th Ave & Girard St",
-        "Osseo Rd & Russell Ave N",
-        "44th Ave & Penn St"
-      ],
-      "closedStopIds": [
-        "9646",
-        "9589",
-        "8948",
-        "9652",
-        "9658",
-        "9577",
-        "56903"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "9646",
-          "name": "44th Ave & Penn Station",
-          "direction": "westbound"
-        },
-        {
-          "id": "9589",
-          "name": "44th Ave & Penn Station",
-          "direction": "eastbound"
-        },
-        {
-          "id": "8948"
-        },
-        {
-          "id": "9652"
-        },
-        {
-          "id": "9658"
-        },
-        {
-          "id": "9577"
-        },
-        {
-          "id": "56903"
-        }
-      ],
-      "riderAlternative": "Board at: 44th Ave & Girard Station - Stop #8948 (westbound); Osseo Rd & Russell Ave N - Stop #9652 (northbound); Osseo & 47th Ave Station - Stop #9658 (northbound)",
-      "detourDetails": "Northbound buses will travel regular route on 44th Ave N to Knox Ave, right on Knox, left on 45th Ave N, right on Osseo Rd, and resume regular route.",
-      "activePeriod": {
-        "start": "2026-12-05T00:00:00.000Z",
-        "end": "2026-12-05T05:00:00.000Z"
-      },
-      "cause": "OTHER_CAUSE",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/dline",
-      "updatedAt": "2026-12-05T00:42:02.000Z",
-      "rawHeader": "METRO D Line detoured off 44th Ave N from Knox Ave to Osseo Rd and off Osseo Rd from 44th Ave N to 46th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event",
-      "rawDescription": "Updated 6:41 PM 12/4 to revise southbound detour.\r\n\nFor northbound D Line get on/off buses at:\r\n44th Ave & Girard Station - Stop #8948 (westbound)\r\nOsseo Rd & Russell Ave N - Stop #9652 (northbound)\r\nOsseo & 47th Ave Station - Stop #9658 (northbound)\r\n\nFor southbound D Line get on/off buses at:\r\nOsseo & 47th Ave Station - Stop #9577 (southbound)\r\n44th Ave & Girard Station - Stop #56903 (eastbound)\r\n\nNorthbound buses will travel regular route on 44th Ave N to Knox Ave, right on Knox, left on 45th Ave N, right on Osseo Rd, and resume regular route.\r\n\nSouthbound buses will travel regular route on Osseo Rd to 46th Ave N, left on 46th Ave, right on Logan Ave, left on Memorial Pkwy, right on Knox Ave, left on 44th Ave N, and resume regular route.\r\n\nAffected stops:\r\n44th Ave & Penn Station - Stop #9646 (westbound)\r\n44th Ave & Penn Station - Stop #9589 (eastbound)"
     },
     {
       "id": "55556",
@@ -1148,7 +618,7 @@
       "cause": "OTHER_CAUSE",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/eline",
-      "updatedAt": "2026-12-04T06:00:02.000Z",
+      "updatedAt": "2026-12-05T06:00:02.000Z",
       "rawHeader": "METRO E Line detoured off 44th St from Xerxes Ave to Sheridan Ave and off Sheridan Ave from 44th St to 42nd St from 9:00 AM to 3:00 PM on Sat Dec 5 due to Reindeer Days event",
       "rawDescription": "For northbound E Line get on/off buses at:\r\n44th St & Abbott Station - Stop #6195 (eastbound)\r\nSheridan Ave S & 42nd St W - Stop #6203 (northbound)\r\nSheridan & 39th St Station - Stop #6206 (northbound)\r\n\nFor southbound E Line get on/off buses at:\r\n39th St & Sheridan Station - Stop #1117 (westbound)\r\nSheridan Ave S & 42nd St W - Stop #6378 (southbound)\r\n44th St & Abbott Station - Stop #6386 (westbound)\r\n\nNorthbound buses will travel regular route on 44th St to Xerxes Ave, left on Xerxes, right on 42nd St, left on Sheridan Ave, and resume regular route.\r\n\nSouthbound buses will travel regular route on Sheridan Ave to 42nd St, right on 42nd St, left on Xerxes Ave, right on 44th St, and resume regular route.\r\n\nAffected stops:\r\nSheridan & 43rd St Station - Stop #6202 (northbound)\r\nSheridan & 43rd St Station - Stop #6379 (southbound)"
     },
@@ -1256,92 +726,6 @@
       "updatedAt": "2026-12-01T21:05:35.000Z",
       "rawHeader": "Route 4B detoured off 37th Ave/37th Pl from Hart Blvd to Stinson Blvd and off Stinson Blvd from 37th Ave to 39th Ave from 6:30 PM to 10:30 PM on Mon Dec 14 due to Holiday Train event",
       "rawDescription": "Added map 12/1/26 at 3 pm.\r\n\nFor northbound Route 4 get on/off buses at:\r\n37th Ave NE & Hayes St - Stop #16001 (eastbound)\r\n39th Ave NE & Apache Lane (W) - Stop #15712 (eastbound)\r\n\nFor southbound Route 4 get on/off buses at:\r\n39th Ave NE & Apache Lane (W) - Stop #15711 (westbound)\r\n37th Ave NE & Hayes St - Stop #16002 (westbound)\r\n\nNorthbound buses will travel regular route on 37th Ave NE to Hart Blvd/Cleveland St, left on Hart and continue onto Arthur St, right on 40th Ave NE, right on Stinson Blvd, left on 39th Ave NE, and resume regular route.\r\n\nSouthbound buses will travel regular route on 39th Ave NE to Stinson Blvd, right on Stinson, left on 40th Ave NE, left on Arthur St and continue onto Hart Blvd, right on 37th Ave NE, and resume regular route.\r\n\nAffected stops:\r\n37th Ave NE & Cleveland Ave (Hart Blvd) - Stop #16000 (eastbound)\r\n37th Place NE & 37th Ave / McKinley St - Stop #49097 (eastbound)\r\n37th Place NE & Stinson Blvd - Stop #47083 (eastbound)\r\nStinson Blvd & 39th Ave NE - Stop #11691 (northbound)\r\nStinson Blvd & 39th Ave NE - Stop #11684 (southbound)\r\nStinson Blvd & 37th Place NE - Stop #15998 (southbound)\r\n37th Place NE & McKinley St NE - Stop #15991 (westbound)\r\n37th Place NE & 37th Ave NE - Stop #15992 (westbound)\r\n37th Ave NE & Hart Blvd (Cleveland Ave) - Stop #15999 (westbound)"
-    },
-    {
-      "id": "55734",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 5: Detour via 44th Ave N & James Ave N",
-      "summary": "Route 5 detoured off 44th Ave N from Knox Ave to Osseo Rd and off Osseo Rd from 44th Ave N to 47th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event. Board at: 44th Ave N & James Ave N - Stop #9636 (westbound); Osseo Rd & Russell Ave N - Stop #9652 (northbound).",
-      "affectedRoutes": [
-        "Route 5"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "44th Ave N & James Ave N",
-        "Osseo Rd & Russell Ave N",
-        "44th Ave N & Morgan Ave N",
-        "44th Ave & Penn St",
-        "Osseo Rd & Sheridan Ave N"
-      ],
-      "closedStopIds": [
-        "9642",
-        "9646",
-        "9582",
-        "9584",
-        "9589",
-        "9593",
-        "9636",
-        "9652",
-        "9577",
-        "9599"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "9642",
-          "name": "44th Ave N & Morgan Ave N",
-          "direction": "westbound"
-        },
-        {
-          "id": "9646",
-          "name": "44th Ave & Penn Station",
-          "direction": "westbound"
-        },
-        {
-          "id": "9582",
-          "name": "Osseo Rd & Sheridan Ave N",
-          "direction": "southbound"
-        },
-        {
-          "id": "9584",
-          "name": "Osseo Rd & Victory Memorial Dr",
-          "direction": "southbound"
-        },
-        {
-          "id": "9589",
-          "name": "44th Ave & Penn Station",
-          "direction": "eastbound"
-        },
-        {
-          "id": "9593",
-          "name": "44th Ave N & Morgan Ave N",
-          "direction": "eastbound"
-        },
-        {
-          "id": "9636"
-        },
-        {
-          "id": "9652"
-        },
-        {
-          "id": "9577"
-        },
-        {
-          "id": "9599"
-        }
-      ],
-      "riderAlternative": "Board at: 44th Ave N & James Ave N - Stop #9636 (westbound); Osseo Rd & Russell Ave N - Stop #9652 (northbound)",
-      "detourDetails": "Northbound buses will travel regular route on 44th Ave N to Knox Ave, right on Knox, left on 45th Ave N, right on Osseo Rd, and resume regular route.",
-      "activePeriod": {
-        "start": "2026-12-05T00:00:00.000Z",
-        "end": "2026-12-05T05:00:00.000Z"
-      },
-      "cause": "OTHER_CAUSE",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/5",
-      "updatedAt": "2026-12-05T00:46:04.000Z",
-      "rawHeader": "Route 5 detoured off 44th Ave N from Knox Ave to Osseo Rd and off Osseo Rd from 44th Ave N to 47th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event",
-      "rawDescription": "Updated 6:45 PM 12/4 to revise southbound detour.\r\n\nFor northbound Route 5 get on/off buses at:\r\n44th Ave N & James Ave N - Stop #9636 (westbound)\r\nOsseo Rd & Russell Ave N - Stop #9652 (northbound)\r\n\nFor southbound Route 5 get on/off buses at:\r\nOsseo & 47th Ave Station - Stop #9577 (southbound)\r\n44th Ave N & James Ave N - Stop #9599 (eastbound)\r\n\nNorthbound buses will travel regular route on 44th Ave N to Knox Ave, right on Knox, left on 45th Ave N, right on Osseo Rd, and resume regular route.\r\n\nSouthbound buses will travel regular route on Osseo Rd to 46th Ave N, left on 46th Ave, right on Logan Ave, left on Memorial Pkwy, right on Knox Ave, left on 44th Ave N, and resume regular route.\r\n\nAffected stops:\r\n44th Ave N & Morgan Ave N - Stop #9642 (westbound)\r\n44th Ave & Penn Station - Stop #9646 (westbound)\r\nOsseo Rd & Sheridan Ave N - Stop #9582 (southbound)\r\nOsseo Rd & Victory Memorial Dr - Stop #9584 (southbound)\r\n44th Ave & Penn Station - Stop #9589 (eastbound)\r\n44th Ave N & Morgan Ave N - Stop #9593 (eastbound)"
     },
     {
       "id": "52942",
@@ -1630,146 +1014,6 @@
       "rawDescription": "Get on/off buses at:\r\nNicollet Ave S & 32nd St W - Stop #1212 (southbound)\r\nTemporary stop Nicollet Ave S & 34th St W (southbound)\r\nNicollet Ave S & 35th St W - Stop #1216 (southbound)"
     },
     {
-      "id": "55611",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 18: Service Advisory",
-      "summary": "Route 18 returns to Nicollet Ave between Lake St and Cecil Newman Lane on Tue Nov 24 at 11:00 AM. Board at: Nicollet Ave S & 31st St E - Stop #1887 (northbound); Nicollet Ave S & Lake St E - Stop #52937 (northbound); Nicollet Ave S & 28th St E - Stop #1890 (northbound).",
-      "affectedRoutes": [
-        "Route 18"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Nicollet Ave S & 31st St E",
-        "Nicollet Ave S & Lake St E",
-        "Nicollet Ave S & 28th St E",
-        "Nicollet Ave S & 28th St W",
-        "Nicollet Ave S & Lake St W"
-      ],
-      "closedStopIds": [
-        "1888",
-        "1889",
-        "14850",
-        "42211",
-        "1887",
-        "52937",
-        "1890",
-        "1208",
-        "52934",
-        "1212"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "1888",
-          "name": "1st Ave S & 31st St / Lake St E",
-          "direction": "northbound"
-        },
-        {
-          "id": "1889",
-          "name": "1st Ave S & Lake St",
-          "direction": "northbound"
-        },
-        {
-          "id": "14850",
-          "name": "Blaisdell Ave S & Lake St",
-          "direction": "southbound"
-        },
-        {
-          "id": "42211",
-          "name": "31st St W & Blaisdell / Nicollet",
-          "direction": "eastbound"
-        },
-        {
-          "id": "1887"
-        },
-        {
-          "id": "52937"
-        },
-        {
-          "id": "1890"
-        },
-        {
-          "id": "1208"
-        },
-        {
-          "id": "52934"
-        },
-        {
-          "id": "1212"
-        }
-      ],
-      "riderAlternative": "Board at: Nicollet Ave S & 31st St E - Stop #1887 (northbound); Nicollet Ave S & Lake St E - Stop #52937 (northbound); Nicollet Ave S & 28th St E - Stop #1890 (northbound)",
-      "detourDetails": "Northbound buses will travel on Nicollet Ave to 31st St, continue on Nicollet Ave to Cecil Newman and resume regular route.",
-      "activePeriod": {
-        "start": "2026-11-25T19:00:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/18",
-      "updatedAt": "2026-12-02T19:00:01.000Z",
-      "rawHeader": "Route 18 returns to Nicollet Ave between Lake St and Cecil Newman Lane on Tue Nov 24 at 11:00 AM",
-      "rawDescription": "For northbound Route 18 get on/off buses at:\r\nNicollet Ave S & 31st St E - Stop #1887 (northbound)\r\nNicollet Ave S & Lake St E - Stop #52937 (northbound)\r\nNicollet Ave S & 28th St E - Stop #1890 (northbound)\r\n\nFor southbound Route 18 get on/off buses at:\r\nNicollet Ave S & 28th St W - Stop #1208 (southbound)\r\nNicollet Ave S & Lake St W - Stop #52934 (southbound)\r\nNicollet Ave S & 32nd St W - Stop #1212 (southbound)\r\n\nNorthbound buses will travel on Nicollet Ave to 31st St, continue on Nicollet Ave to Cecil Newman and resume regular route.\r\n\nSouthbound buses will travel on Nicollet Ave to 29th St, continue on Nicollet Ave to 31st St and resume regular route.\r\n\nAffected stops:\r\n1st Ave S & 31st St / Lake St E - Stop #1888 (northbound)\r\n1st Ave S & Lake St - Stop #1889 (northbound)\r\nBlaisdell Ave S & Lake St - Stop #14850 (southbound)\r\n31st St W & Blaisdell / Nicollet - Stop #42211 (eastbound)"
-    },
-    {
-      "id": "55941",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 18: Detour via 18 buses departing 2nd Ave & American Blvd",
-      "summary": "Route 18 detoured off Nicollet Ave from 70th St to 77th St beginning Wed Sep 9 at 4:00 AM through Fri Dec 4 due to construction. Board at: 2nd Ave S Loop & American Blvd - Stop #51852 (18 buses departing 2nd Ave/American Blvd only); Nicollet Ave & 77th St - Stop #1436 (northbound); Portland & 77th St Station - Stop #620 (northbound).",
-      "affectedRoutes": [
-        "Route 18"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "18 buses departing 2nd Ave & American Blvd",
-        "Nicollet Ave & 77th St",
-        "Nicollet Ave S & 69th St E",
-        "Nicollet Ave S & 69th St W",
-        "Nicollet Ave S & 78th St W"
-      ],
-      "closedStopIds": [
-        "51852",
-        "1436",
-        "56922",
-        "1444",
-        "1352",
-        "1361"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "51852"
-        },
-        {
-          "id": "1436"
-        },
-        {
-          "id": "56922"
-        },
-        {
-          "id": "1444"
-        },
-        {
-          "id": "1352"
-        },
-        {
-          "id": "1361"
-        }
-      ],
-      "riderAlternative": "Board at: 2nd Ave S Loop & American Blvd - Stop #51852 (18 buses departing 2nd Ave/American Blvd only); Nicollet Ave & 77th St - Stop #1436 (northbound); Portland & 77th St Station - Stop #620 (northbound)",
-      "detourDetails": "buses will travel regular route on Nicollet Ave to 70th St, left on 70th St, right on Portland Ave, right on 77th St, left on Nicollet Ave and resume regular route.",
-      "activePeriod": {
-        "start": "2026-12-04T19:02:00.000Z",
-        "end": "2026-12-05T09:00:00.000Z",
-        "textDescription": "Beginning Wed Sep 9 at 4:00 AM through Fri Dec 4"
-      },
-      "cause": "CONSTRUCTION",
-      "effect": "OTHER_EFFECT",
-      "url": "https://www.metrotransit.org/route/18",
-      "updatedAt": "2026-12-04T19:02:55.000Z",
-      "rawHeader": "Route 18 detoured off Nicollet Ave from 70th St to 77th St beginning Wed Sep 9 at 4:00 AM through Fri Dec 4 due to construction",
-      "rawDescription": "Updated detour, affected stops, and get on/off stops 9/22 9:45 am.\r\n\nFor northbound Route 18 get on/off buses at:\r\n2nd Ave S Loop & American Blvd - Stop #51852 (18 buses departing 2nd Ave/American Blvd only)\r\nNicollet Ave & 77th St - Stop #1436 (northbound)\r\nPortland & 77th St Station - Stop #620 (northbound)\r\nPortland & 73rd St Station - Stop #56922 (northbound)\r\nNicollet Ave S & 69th St E - Stop #1444 (northbound)\r\n\nFor southbound Route 18 get on/off buses at:\r\nNicollet Ave S & 69th St W - Stop #1352 (southbound)\r\nPortland & 73rd St Station - Stop #444 (southbound)\r\nNicollet Ave S & 78th St W - Stop #1361 (southbound)\r\n2nd Ave S Loop & American Blvd - Stop #51852 (18D only)\r\n\nNorthbound buses that depart 104th St/Bloomington Frwy will travel regular route on Nicollet Ave to 77th St, right on 77th St, left on Portland Ave, left on 70th St, right on Nicollet Ave and resume regular route.\r\n\nNorthbound buses that depart 2nd Ave/American Blvd will travel regular route on 2nd Ave to American Blvd, right on American Blvd, right on Nicollet Ave, right on 77th St, left on Portland Ave, left on 70th St, right on Nicollet Ave, and resume regular route.\r\n\nSouthbound 18E buses will travel regular route on Nicollet Ave to 70th St, left on 70th St, right on Portland Ave, right on 77th St, left on Nicollet Ave and resume regular route.\r\n\nSouthbound 18D buses will travel regular route on Nicollet Ave to 70th St, left on 70th St, right on Portland Ave, right on 77th St, left on Nicollet Ave, left on American Blvd, left on 2nd Ave, left into turnaround and layover.\r\n\nAffected stops:\r\nAll northbound stops on Nicollet Ave from 76th St to 70th St\r\nAll southbound stops on Nicollet Ave from 70th St to 77th St"
-    },
-    {
       "id": "55933",
       "agency": "Metro Transit",
       "severity": "Moderate",
@@ -1812,91 +1056,9 @@
       "cause": "CONSTRUCTION",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/22",
-      "updatedAt": "2026-12-04T17:25:21.000Z",
+      "updatedAt": "2026-12-05T06:00:02.000Z",
       "rawHeader": "Route 22 detoured off Lyndale Ave from 41st Ave N to 40th Ave N beginning Sun Dec 6 at 5:00 AM until further notice due to construction",
       "rawDescription": "Get on/off buses at:\r\nLyndale Ave N & 41st Ave N - Stop #11632 (southbound)\r\nLyndale Ave N & Dowling Ave N - Stop #11635 (southbound)\r\n\nNorthbound buses will travel regular route.\r\n\nSouthbound buses will travel regular route on Lyndale Ave to 41st Ave N, right on 41st Ave, left on Aldrich Ave, left on 40th Ave N, right on Lyndale Ave, and resume regular route.\r\n\nAffected direction: Southbound\r\n\nAffected stops:\r\nLyndale Ave N & 40th Ave N - Stop #11633 (southbound)"
-    },
-    {
-      "id": "55610",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 27: Service Advisory",
-      "summary": "Route 27 returns to Nicollet Ave between Lake St and Cecil Newman Ln beginning Tue Nov 24 at 11:00 AM. Board at: Lake St W & Grand Ave S - Stop #16841 (eastbound); Nicollet Ave S & Lake St E - Stop #52937 (northbound); Nicollet Ave S & 28th St E - Stop #1890 (northbound).",
-      "affectedRoutes": [
-        "Route 27"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Lake St W & Grand Ave S",
-        "Nicollet Ave S & Lake St E",
-        "Nicollet Ave S & 28th St E",
-        "Nicollet Ave S & 26th St W",
-        "Nicollet Ave S & 28th St W"
-      ],
-      "closedStopIds": [
-        "1889",
-        "80911",
-        "14850",
-        "80924",
-        "16841",
-        "52937",
-        "1890",
-        "1206",
-        "1208",
-        "57358"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "1889",
-          "name": "1st Ave S & Lake St",
-          "direction": "northbound"
-        },
-        {
-          "id": "80911",
-          "name": "Blaisdell Ave & 28th St W",
-          "direction": "southbound"
-        },
-        {
-          "id": "14850",
-          "name": "Blaisdell Ave S & Lake St",
-          "direction": "southbound"
-        },
-        {
-          "id": "80924",
-          "name": "26th St E & Nicollet Ave",
-          "direction": "westbound"
-        },
-        {
-          "id": "16841"
-        },
-        {
-          "id": "52937"
-        },
-        {
-          "id": "1890"
-        },
-        {
-          "id": "1206"
-        },
-        {
-          "id": "1208"
-        },
-        {
-          "id": "57358"
-        }
-      ],
-      "riderAlternative": "Board at: Lake St W & Grand Ave S - Stop #16841 (eastbound); Nicollet Ave S & Lake St E - Stop #52937 (northbound); Nicollet Ave S & 28th St E - Stop #1890 (northbound)",
-      "detourDetails": "Eastbound buses will travel regular route on Lake St to Nicollet Ave, right on 28th St, and resume regular route.",
-      "activePeriod": {
-        "start": "2026-11-25T18:59:00.000Z",
-        "textDescription": "Beginning Tue Nov 24 at 11:00 AM"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/27",
-      "updatedAt": "2026-12-02T18:59:01.000Z",
-      "rawHeader": "Route 27 returns to Nicollet Ave between Lake St and Cecil Newman Ln beginning Tue Nov 24 at 11:00 AM",
-      "rawDescription": "Update on 11/24 at 12:40pm: eastbound get on/off stops\r\n\nFor eastbound Route 27 get on/off buses at:\r\nLake St W & Grand Ave S - Stop #16841 (eastbound)\r\nNicollet Ave S & Lake St E - Stop #52937 (northbound)\r\nNicollet Ave S & 28th St E - Stop #1890 (northbound)\r\n\nFor westbound Route 27 get on/off buses at:\r\nNicollet Ave S & 26th St W - Stop #1206 (southbound)\r\nNicollet Ave S & 28th St W - Stop #1208 (southbound)\r\nLake & Nicollet Station - Stop #57358 (westbound)\r\n\nEastbound buses will travel regular route on Lake St to Nicollet Ave, right on 28th St, and resume regular route.\r\n\nWestbound buses will travel regular route on 26th St to Nicollet Ave, left on Nicollet Ave, right on Lake St and resume regular route.\r\n\nAffected stops:\r\n1st Ave S & Lake St - Stop #1889 (northbound)\r\nBlaisdell Ave & 28th St W - Stop #80911 (southbound)\r\nBlaisdell Ave S & Lake St - Stop #14850 (southbound)\r\n26th St E & Nicollet Ave - Stop #80924 (westbound)"
     },
     {
       "id": "55555",
@@ -1974,7 +1136,7 @@
       "cause": "OTHER_CAUSE",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/36",
-      "updatedAt": "2026-12-04T06:00:02.000Z",
+      "updatedAt": "2026-12-05T06:00:02.000Z",
       "rawHeader": "Route 36 detoured off 44th St from Xerxes Ave to Sheridan Ave and off Sheridan Ave from 44th St to 42nd St from 9:00 AM to 3:00 PM on Sat Dec 5 due to Reindeer Days event",
       "rawDescription": "For northbound Route 36 get on/off buses at:\r\nXerxes Ave S & 44th St W - Stop #6249 (northbound)\r\nSheridan Ave S & 42nd St W - Stop #6203 (northbound)\r\n\nFor southbound Route 36 get on/off buses at:\r\nSheridan Ave S & 42nd St W - Stop #6378 (southbound)\r\nXerxes Ave S & 46th St W - Stop #6208 (southbound)\r\n\nNorthbound buses will travel regular route on Xerxes Ave to 44th St, continue on Xerxes to 42nd St, right on 42nd St, left on Sheridan Ave, and resume regular route.\r\n\nSouthbound buses will travel regular route on Sheridan Ave to 42nd St, right on 42nd St, left on Xerxes Ave to 44th St, and resume regular route.\r\n\nAffected stops:\r\n44th St W & Upton Ave S - Stop #6201 (eastbound)\r\nSheridan & 43rd St Station - Stop #6202 (northbound)\r\nSheridan & 43rd St Station - Stop #6379 (southbound)\r\n44th St W & Upton Ave S - Stop #6380 (westbound)\r\n44th St W & Xerxes Ave S - Stop #6383 (westbound)"
     },
@@ -2051,22 +1213,22 @@
         "10291",
         "11850",
         "43282",
+        "53982",
+        "53984",
         "80817",
         "80939",
         "80956",
         "80957",
-        "53984",
-        "53982",
-        "81118",
         "81106",
-        "80958",
-        "80959",
+        "81118",
         "81105",
-        "53983",
-        "53981",
+        "80959",
         "80997",
         "81104",
-        "80716"
+        "80958",
+        "80716",
+        "53981",
+        "53983"
       ],
       "closedStopDetails": [
         {
@@ -2103,6 +1265,12 @@
           "id": "43282"
         },
         {
+          "id": "53982"
+        },
+        {
+          "id": "53984"
+        },
+        {
           "id": "80817"
         },
         {
@@ -2115,31 +1283,16 @@
           "id": "80957"
         },
         {
-          "id": "53984"
-        },
-        {
-          "id": "53982"
+          "id": "81106"
         },
         {
           "id": "81118"
         },
         {
-          "id": "81106"
-        },
-        {
-          "id": "80958"
-        },
-        {
-          "id": "80959"
-        },
-        {
           "id": "81105"
         },
         {
-          "id": "53983"
-        },
-        {
-          "id": "53981"
+          "id": "80959"
         },
         {
           "id": "80997"
@@ -2148,7 +1301,16 @@
           "id": "81104"
         },
         {
+          "id": "80958"
+        },
+        {
           "id": "80716"
+        },
+        {
+          "id": "53981"
+        },
+        {
+          "id": "53983"
         }
       ],
       "riderAlternative": "Board at: 5th St E & Sibley St - Stop #11839 (eastbound); 7th St E & Wall St - Stop #57215 (eastbound); 7th St E & Maria Ave - Stop #11849 (eastbound)",
@@ -2310,19 +1472,19 @@
         "13794",
         "13798",
         "53983",
-        "81104",
-        "80958",
         "53981",
+        "80958",
         "80959",
+        "81104",
         "81105",
-        "81106",
         "81118",
-        "53982",
+        "81106",
         "80957",
         "80817",
         "80939",
         "80956",
-        "53984"
+        "53984",
+        "53982"
       ],
       "closedStopDetails": [
         {
@@ -2413,28 +1575,25 @@
           "id": "53983"
         },
         {
-          "id": "81104"
+          "id": "53981"
         },
         {
           "id": "80958"
         },
         {
-          "id": "53981"
+          "id": "80959"
         },
         {
-          "id": "80959"
+          "id": "81104"
         },
         {
           "id": "81105"
         },
         {
-          "id": "81106"
-        },
-        {
           "id": "81118"
         },
         {
-          "id": "53982"
+          "id": "81106"
         },
         {
           "id": "80957"
@@ -2450,6 +1609,9 @@
         },
         {
           "id": "53984"
+        },
+        {
+          "id": "53982"
         }
       ],
       "riderAlternative": "Board at: Arcade St & Magnolia Ave - Stop #13823 (southbound); Arcade St & Case Ave - Stop #13827 (southbound); Arcade St & York Ave - Stop #10288 (southbound)",
@@ -2851,18 +2013,18 @@
         "10247",
         "13794",
         "13798",
+        "53982",
         "53984",
         "80956",
         "80957",
-        "81104",
-        "53982",
         "81106",
         "81118",
-        "80959",
-        "53983",
-        "53981",
+        "81104",
         "80958",
-        "80817"
+        "80959",
+        "80817",
+        "53981",
+        "53983"
       ],
       "closedStopDetails": [
         {
@@ -2959,6 +2121,9 @@
           "id": "13798"
         },
         {
+          "id": "53982"
+        },
+        {
           "id": "53984"
         },
         {
@@ -2968,31 +2133,28 @@
           "id": "80957"
         },
         {
-          "id": "81104"
-        },
-        {
-          "id": "53982"
-        },
-        {
           "id": "81106"
         },
         {
           "id": "81118"
         },
         {
-          "id": "80959"
-        },
-        {
-          "id": "53983"
-        },
-        {
-          "id": "53981"
+          "id": "81104"
         },
         {
           "id": "80958"
         },
         {
+          "id": "80959"
+        },
+        {
           "id": "80817"
+        },
+        {
+          "id": "53981"
+        },
+        {
+          "id": "53983"
         }
       ],
       "riderAlternative": "Board at: 5th St E & Sibley St - Stop #11839 (eastbound); 7th St E & Wall St - Stop #57215 (eastbound); 7th St E & Lafayette Rd - Stop #11845 (eastbound)",
@@ -3473,7 +2635,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/aline",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on the METRO A Line",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for the METRO A Line: \r\nSchedule will be adjusted due to completion of 46th St. SE & Hiawatha Ave. construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -3499,7 +2661,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/eline",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on the METRO E Line",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for the METRO E Line: \r\nNorthbound weekday trips will depart Southdale Transit Center 2-6 minutes earlier between 9:50 a.m. and 6:30 p.m.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -3525,7 +2687,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/2",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 2",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 2: \r\nSchedule will be adjusted due to the completion of Franklin Ave. construction.\r\nBuses will return to Franklin Ave. between Lyndale Ave. and Chicago Ave.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -3551,7 +2713,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/7",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 7",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 7: \r\nSchedule will be adjusted due to completion of 46th St. E & Hiawatha Ave. construction and to better reflect current travel time.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -3577,7 +2739,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/9",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 9",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 9: \r\nSchedule will be adjusted due to completion of 46th St. E & Hiawatha Ave. construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -3655,7 +2817,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/18",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 18",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 18: \r\nBuses will travel on Nicollet Ave. between 31st St. and 29th St./Cecil Newman Ln.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -3681,7 +2843,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/22",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 22",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 22: \r\nSchedule will be adjusted due to the suspension of construction of Cedar Ave. between Lake St. E. and Franklin Ave. E. during winter.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -3748,7 +2910,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/27",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 27",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 27: \r\nBuses will travel on Nicollet Ave from Lake St. to 26th/28th St.\r\nBuses will no longer travel on 1st Ave S, Blaisdell Ave, or W 29th St.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -3774,7 +2936,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/30",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 30",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 30: \r\nSchedule will be adjusted due to completion of Hwy 280 construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -3800,7 +2962,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/32",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 32",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 32: \r\nSchedule will be adjusted due to completion of Rosedale Transit Center construction.\r\nSame service, simpler name - \"B\" and \"F\" route letters will be removed.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -3826,7 +2988,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/38",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 38",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 38: \r\nSchedule will be adjusted to better reflect travel time"
     },
@@ -3852,7 +3014,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/54",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 54",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 54: \r\nSchedule will be adjusted due to completion of E. 7th St. and Arcade St. construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -3878,7 +3040,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/61",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 61",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 61: \r\nSchedule will be adjusted due to completion of E. 7th St. and Arcade St. construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -3904,7 +3066,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/62",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 62",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 62: \r\nSchedule will be adjusted due to completion of Rice St. construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -3930,7 +3092,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/63",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 63",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 63: \r\nSchedule will be adjusted due to completion of E. 7th St. construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -3956,7 +3118,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/63",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 64",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 64: \r\nSchedule will be adjusted due to completion of E. 7th St. construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -3982,7 +3144,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/65",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 65",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 65: \r\nRoute will begin running every 30 minutes on Sundays.\r\n\nSchedule will be adjusted due to completion of both the Rosedale Transit Center and Dale St. construction projects.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -4008,7 +3170,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/67",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 67",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 67: \r\n    Schedule will be adjusted to better reflect travel time.\r\n\n    All westbound trips will depart 5 minutes earlier.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -4034,7 +3196,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/68",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 68",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 68: \r\nBuses will travel on L'Orient St. between Pennsylvania Ave. and Cayuga St.\r\nA new stop will be added at L'Orient St. and Cayuga St.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -4060,7 +3222,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/71",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 71",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 71: \r\n71K trips will be replaced by new 71E with service to Co. Rd. E Park & Ride via Edgerton St.\r\n\nBuses will no longer travel along Little Canada Rd.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -4086,7 +3248,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/72",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 72",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 72: \r\nSchedule will be adjusted due to completion of E. 7th St. construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -4112,7 +3274,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/74",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 74",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 74: \r\nSchedule will be adjusted due to completion of 46th St. & Hiawatha Ave. and E. 7th St. construction projects.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -4138,7 +3300,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/83",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 83",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 83: \r\nSchedule will be adjusted for better connections at Rosedale Transit Center.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -4164,7 +3326,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/87",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 87",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 87: \r\nRoute will begin running every 30 minutes on Sundays.\r\nSchedule will be adjusted due to completion of Rosedale Transit Center construction.\r\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -4243,7 +3405,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "STOP_MOVED",
       "url": "https://www.metrotransit.org/route/114",
-      "updatedAt": "2026-12-04T06:00:02.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "36th St W & Hennepin Ave - Stop #41337 (eastbound) is permanently moving for Route 114 beginning Sat Dec 5",
       "rawDescription": "Get on/off buses at:\r\nHennepin & 36th St Station - Stop #1111 (southbound)"
     },
@@ -4269,7 +3431,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/225",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 225",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 225: \r\nSchedule will be adjusted for better connections at Rosedale Transit Center.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -4295,7 +3457,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/227",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 227",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 227: \r\nSchedule will be adjusted for better connections at Rosedale Transit Center.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -4321,7 +3483,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/540",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 540/542",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 540: \r\nSchedule will be adjusted to better reflect travel time.\r\n\nIn Normandale Office Park, buses will travel via American Blvd./Norman Center Dr. to W. 83rd St. to Normandale Lake Blvd.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -4347,7 +3509,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/645",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 645",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 645: \r\nEastbound buses will travel on Wayzata Blvd. between General Mills Blvd. and Louisiana Ave. Park & Ride.\r\n\nStops will be added along Wayzata Blvd.\r\n\nTimepoint at Wayzata Blvd. & General Mills Blvd. will be removed.\r\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -4373,7 +3535,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/801",
-      "updatedAt": "2026-12-04T06:00:01.000Z",
+      "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 801",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 801: \r\nSchedule will be adjusted for better connections at Rosedale Transit Center.\r\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     }
