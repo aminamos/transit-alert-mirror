@@ -4,80 +4,44 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Fri, 04 Dec 2026 18:54:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:39:58 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] METRO C Line: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/cline</link>
-      <guid isPermaLink="false">Metro Transit-55897-2026-12-04T17:36:39.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 17:36:39 GMT</pubDate>
+      <title>[Critical] METRO B Line: Westbound 6:04 PM Trip Canceled (Union Depot &amp; Gate A1)</title>
+      <link>https://www.metrotransit.org/route/bline</link>
+      <guid isPermaLink="false">Metro Transit-55973-2026-12-05T00:52:40.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 00:52:40 GMT</pubDate>
       <category>Critical</category>
-      <category>METRO C Line</category>
-      <description>C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 10:19 AM and seventeen other trips canceled today</description>
+      <category>METRO B Line</category>
+      <description>Westbound B Line trip departing Union Depot &amp; Gate A1 at 6:04 PM canceled today due to medical emergency</description>
     </item>
     <item>
-      <title>[Critical] Route 2: Westbound 11:39 AM Trip Canceled (University &amp; 15th Ave Station)</title>
-      <link>https://www.metrotransit.org/route/2</link>
-      <guid isPermaLink="false">Metro Transit-55940-2026-12-04T18:28:02.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 18:28:02 GMT</pubDate>
+      <title>[Critical] METRO Gold Line: Eastbound 6:11 PM Trip Canceled (Smith &amp; 5th St Station)</title>
+      <link>https://www.metrotransit.org/route/gold</link>
+      <guid isPermaLink="false">Metro Transit-55970-2026-12-05T00:25:33.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 00:25:33 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 2</category>
-      <description>Westbound Route 2 trip departing University &amp; 15th Ave Station at 11:39 AM canceled today due to mechanical issue</description>
+      <category>METRO Gold Line</category>
+      <description>Eastbound Gold Line trip departing Smith &amp; 5th St Station at 6:11 PM canceled today due to mechanical issue</description>
     </item>
     <item>
-      <title>[Critical] Route 7: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/7</link>
-      <guid isPermaLink="false">Metro Transit-55918-2026-12-04T15:53:57.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 15:53:57 GMT</pubDate>
+      <title>[Critical] METRO Gold Line: Eastbound 6:11 PM Trip Canceled (Smith &amp; 5th St Station)</title>
+      <link>https://www.metrotransit.org/route/gold</link>
+      <guid isPermaLink="false">Metro Transit-55971-2026-12-05T00:31:50.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 00:31:50 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 7</category>
-      <description>Route 7 trip departing Plymouth Ave &amp; Theo Wirth Pkwy at 10:19 AM and two other trips canceled today</description>
+      <category>METRO Gold Line</category>
+      <description>Eastbound Gold Line trip departing Smith &amp; 5th St Station at 6:11 PM canceled today due to mechanical issue</description>
     </item>
     <item>
       <title>[Critical] Route 10: Service Canceled</title>
       <link>https://www.metrotransit.org/route/10</link>
-      <guid isPermaLink="false">Metro Transit-55934-2026-12-04T17:44:27.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 17:44:27 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55934-2026-12-04T21:21:50.000Z</guid>
+      <pubDate>Fri, 04 Dec 2026 21:21:50 GMT</pubDate>
       <category>Critical</category>
       <category>Route 10</category>
-      <description>Route 10 trip departing 53rd Ave NE &amp; Petco at 11:14 AM and twelve other trips canceled today</description>
-    </item>
-    <item>
-      <title>[Critical] Route 11, Route 11A: Southbound 11:41 AM Trip Canceled (Columbia Heights Transit Center C)</title>
-      <link>https://www.metrotransit.org/route/11</link>
-      <guid isPermaLink="false">Metro Transit-55936-2026-12-04T17:35:27.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 17:35:27 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 11, Route 11A</category>
-      <description>Southbound Route 11A trip departing Columbia Heights Transit Center C at 11:41 AM canceled today due to mechanical issue</description>
-    </item>
-    <item>
-      <title>[Critical] Route 14: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/14</link>
-      <guid isPermaLink="false">Metro Transit-55919-2026-12-04T17:42:52.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 17:42:52 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 14</category>
-      <description>Route 14 trip departing 66th St E &amp; Richfield Pkwy / 16th Ave at 11:07 AM and six other trips canceled today</description>
-    </item>
-    <item>
-      <title>[Critical] Route 14: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/14</link>
-      <guid isPermaLink="false">Metro Transit-55937-2026-12-04T17:54:50.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 17:54:50 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 14</category>
-      <description>Route 14 trip departing 66th St E &amp; Richfield Pkwy / 16th Ave at 11:07 AM and four other trips canceled today</description>
-    </item>
-    <item>
-      <title>[Critical] Route 18: Northbound 11:56 AM Trip Canceled (Nicollet Ave S &amp; 46th St E)</title>
-      <link>https://www.metrotransit.org/route/18</link>
-      <guid isPermaLink="false">Metro Transit-55939-2026-12-04T18:24:44.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 18:24:44 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 18</category>
-      <description>Northbound Route 18 trip departing Nicollet Ave S &amp; 46th St E at 11:56 AM canceled today due to police activity</description>
+      <description>Route 10 trip departing 53rd Ave NE &amp; Petco at 1:42 PM and eleven other trips canceled today</description>
     </item>
     <item>
       <title>[Critical] Route 30: Service Canceled</title>
@@ -89,24 +53,6 @@
       <description>Route 30 trip departing Westgate Station - Gate B at 9:06 AM and eleven other trips canceled today</description>
     </item>
     <item>
-      <title>[Critical] Route 32: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/32</link>
-      <guid isPermaLink="false">Metro Transit-55915-2026-12-04T17:17:04.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 17:17:04 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 32</category>
-      <description>Route 32 trip departing Robbinsdale Transit Center &amp; Gate C at 10:15 AM and eleven other trips canceled today</description>
-    </item>
-    <item>
-      <title>[Critical] Route 71: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/71</link>
-      <guid isPermaLink="false">Metro Transit-55923-2026-12-04T18:08:02.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 18:08:02 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 71</category>
-      <description>Route 71 trip departing Inver Hills College &amp; Shelter at 12:38 PM and three other trips canceled today</description>
-    </item>
-    <item>
       <title>[Critical] Route 72: Service Canceled</title>
       <link>https://www.metrotransit.org/route/72</link>
       <guid isPermaLink="false">Metro Transit-55906-2026-12-04T16:38:48.000Z</guid>
@@ -116,13 +62,40 @@
       <description>Route 72 trip departing Pascal St N &amp; Central Ave W at 9:52 AM and eight other trips canceled today</description>
     </item>
     <item>
+      <title>[Critical] Route 72: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/72</link>
+      <guid isPermaLink="false">Metro Transit-55969-2026-12-05T00:04:01.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 00:04:01 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 72</category>
+      <description>Route 72 trips departing Pascal St N &amp; Central Ave W at 5:20 PM and departing Sun Ray Transit Center &amp; Gate D at 6:20 PM canceled today</description>
+    </item>
+    <item>
+      <title>[Critical] Route 219: Northbound 6:13 PM Trip Canceled (Sun Ray Transit Center &amp; Gate B)</title>
+      <link>https://www.metrotransit.org/route/219</link>
+      <guid isPermaLink="false">Metro Transit-55972-2026-12-05T00:38:38.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 00:38:38 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 219</category>
+      <description>Northbound Route 219 trip departing Sun Ray Transit Center &amp; Gate B at 6:13 PM canceled today due to mechanical issue</description>
+    </item>
+    <item>
       <title>[Critical] Route 223: Service Canceled</title>
       <link>https://www.metrotransit.org/route/223</link>
-      <guid isPermaLink="false">Metro Transit-55924-2026-12-04T16:37:34.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 16:37:34 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55924-2026-12-04T23:41:01.000Z</guid>
+      <pubDate>Fri, 04 Dec 2026 23:41:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 223</category>
       <description>Route 223 trip departing Maplewood Mall Transit Center &amp; Gate A at 6:11 PM and two other trips canceled today</description>
+    </item>
+    <item>
+      <title>[Critical] Route 323: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/323</link>
+      <guid isPermaLink="false">Metro Transit-55946-2026-12-04T20:58:01.000Z</guid>
+      <pubDate>Fri, 04 Dec 2026 20:58:01 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 323</category>
+      <description>Route 323 trip departing Sun Ray Transit Center &amp; Gate C at 3:28 PM and eighteen other trips canceled today</description>
     </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
@@ -217,8 +190,8 @@
     <item>
       <title>[Critical] Route 477: Southbound 4:31 PM Trip Canceled (Gateway Ramp &amp; Platform)</title>
       <link>https://www.metrotransit.org/route/477</link>
-      <guid isPermaLink="false">Metro Transit-55868-2026-12-04T06:00:02.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55868-2026-12-05T00:40:01.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 00:40:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 477</category>
       <description>Southbound Route 477 trip departing Gateway Ramp &amp; Platform at 4:31 PM canceled weekdays through Fri Jan 1</description>
@@ -253,8 +226,8 @@
     <item>
       <title>[Critical] Route 480: Southbound 4:15 PM Trip Canceled (Union Depot &amp; Gate A1)</title>
       <link>https://www.metrotransit.org/route/480</link>
-      <guid isPermaLink="false">Metro Transit-55873-2026-12-04T06:00:02.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55873-2026-12-05T00:23:01.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 00:23:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 480</category>
       <description>Southbound Route 480 trip departing Union Depot &amp; Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1</description>
@@ -271,56 +244,29 @@
     <item>
       <title>[Critical] Route 490: Southbound 4:33 PM Trip Canceled (Oak St SE &amp; 4th St SE)</title>
       <link>https://www.metrotransit.org/route/490</link>
-      <guid isPermaLink="false">Metro Transit-55875-2026-12-04T06:00:02.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55875-2026-12-05T01:12:01.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 01:12:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 490</category>
       <description>Southbound Route 490 trip departing Oak St SE &amp; 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1</description>
     </item>
     <item>
-      <title>[Critical] Route 723: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/723</link>
-      <guid isPermaLink="false">Metro Transit-55916-2026-12-04T15:42:48.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 15:42:48 GMT</pubDate>
+      <title>[Critical] Route 540: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/540</link>
+      <guid isPermaLink="false">Metro Transit-55964-2026-12-04T23:24:50.000Z</guid>
+      <pubDate>Fri, 04 Dec 2026 23:24:50 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 723</category>
-      <description>Route 723 trip departing Brooklyn Ctr Transit Ctr Gate A at 2:00 PM and four other trips canceled today</description>
+      <category>Route 540</category>
+      <description>Route 540 trip departing Normandale Lake Blvd &amp; 83rd St / 84th St at 5:00 PM and two other trips canceled today</description>
     </item>
     <item>
-      <title>[Critical] Route 724: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/724</link>
-      <guid isPermaLink="false">Metro Transit-55901-2026-12-04T12:52:33.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 12:52:33 GMT</pubDate>
+      <title>[Critical] Route 542: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/542</link>
+      <guid isPermaLink="false">Metro Transit-55965-2026-12-04T23:37:01.000Z</guid>
+      <pubDate>Fri, 04 Dec 2026 23:37:01 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 724</category>
-      <description>Route 724 trip departing Brooklyn Ctr Transit Ctr Gate C at 7:15 AM and sixteen other trips canceled today</description>
-    </item>
-    <item>
-      <title>[Critical] Route 724: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/724</link>
-      <guid isPermaLink="false">Metro Transit-55917-2026-12-04T15:43:17.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 15:43:17 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 724</category>
-      <description>Route 724 trips departing Starlite Transit Center &amp; Gate A at 3:45 PM and departing Brooklyn Ctr Transit Ctr Gate C at 4:15 PM canceled today</description>
-    </item>
-    <item>
-      <title>[Critical] Route 802: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/802</link>
-      <guid isPermaLink="false">Metro Transit-55921-2026-12-04T17:13:01.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 17:13:01 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 802</category>
-      <description>Route 802 trip departing Anoka Tech College &amp; Main Entrance at 11:43 AM and six other trips canceled today</description>
-    </item>
-    <item>
-      <title>[Critical] Route 805: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/805</link>
-      <guid isPermaLink="false">Metro Transit-55922-2026-12-04T17:08:01.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 17:08:01 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 805</category>
-      <description>Route 805 trip departing 1st Ave S &amp; Monroe St at 11:38 AM and six other trips canceled today</description>
+      <category>Route 542</category>
+      <description>Westbound Route 542 trips departing MOA Transit Station Gate G at 6:07 PM and departing MOA Transit Station Gate G at 7:37 PM canceled today</description>
     </item>
     <item>
       <title>[Moderate] METRO A Line: Detour via 46th St (Hiawatha Ave to 36th Ave S)</title>
@@ -352,8 +298,8 @@
     <item>
       <title>[Moderate] METRO C Line: Detour via Penn Ave &amp; 42nd Ave N</title>
       <link>https://www.metrotransit.org/route/cline</link>
-      <guid isPermaLink="false">Metro Transit-55736-2026-12-04T06:00:02.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55736-2026-12-04T23:30:01.000Z</guid>
+      <pubDate>Fri, 04 Dec 2026 23:30:01 GMT</pubDate>
       <category>Moderate</category>
       <category>METRO C Line</category>
       <description>METRO C Line detoured off Penn Ave from 42nd Ave N to 44th Ave N and off Osseo Rd from 44th Ave N to 46th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event. Board at: Penn &amp; Dowling Station - Stop #9673 (northbound); Temporary stop on Penn Ave &amp; 42nd Ave N (northbound); Osseo &amp; 47th Ave Station - Stop #9658 (northbound). | Action: Board at: Penn &amp; Dowling Station - Stop #9673 (northbound); Temporary stop on Penn Ave &amp; 42nd Ave N (northbound); Osseo &amp; 47th Ave Station - Stop #9658 (northbound)</description>
@@ -361,8 +307,8 @@
     <item>
       <title>[Moderate] METRO D Line: Detour via 44th Ave &amp; Girard St</title>
       <link>https://www.metrotransit.org/route/dline</link>
-      <guid isPermaLink="false">Metro Transit-55735-2026-12-04T06:00:02.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55735-2026-12-05T00:42:02.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 00:42:02 GMT</pubDate>
       <category>Moderate</category>
       <category>METRO D Line</category>
       <description>METRO D Line detoured off 44th Ave N from Knox Ave to Osseo Rd and off Osseo Rd from 44th Ave N to 46th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event. Board at: 44th Ave &amp; Girard Station - Stop #8948 (westbound); Osseo Rd &amp; Russell Ave N - Stop #9652 (northbound); Osseo &amp; 47th Ave Station - Stop #9658 (northbound). | Action: Board at: 44th Ave &amp; Girard Station - Stop #8948 (westbound); Osseo Rd &amp; Russell Ave N - Stop #9652 (northbound); Osseo &amp; 47th Ave Station - Stop #9658 (northbound)</description>
@@ -388,8 +334,8 @@
     <item>
       <title>[Moderate] Route 5: Detour via 44th Ave N &amp; James Ave N</title>
       <link>https://www.metrotransit.org/route/5</link>
-      <guid isPermaLink="false">Metro Transit-55734-2026-12-04T06:00:02.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55734-2026-12-05T00:46:04.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 00:46:04 GMT</pubDate>
       <category>Moderate</category>
       <category>Route 5</category>
       <description>Route 5 detoured off 44th Ave N from Knox Ave to Osseo Rd and off Osseo Rd from 44th Ave N to 47th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event. Board at: 44th Ave N &amp; James Ave N - Stop #9636 (westbound); Osseo Rd &amp; Russell Ave N - Stop #9652 (northbound). | Action: Board at: 44th Ave N &amp; James Ave N - Stop #9636 (westbound); Osseo Rd &amp; Russell Ave N - Stop #9652 (northbound)</description>
@@ -458,6 +404,15 @@
       <description>Route 18 returns to Nicollet Ave between Lake St and Cecil Newman Lane on Tue Nov 24 at 11:00 AM. Board at: Nicollet Ave S &amp; 31st St E - Stop #1887 (northbound); Nicollet Ave S &amp; Lake St E - Stop #52937 (northbound); Nicollet Ave S &amp; 28th St E - Stop #1890 (northbound). | Action: Board at: Nicollet Ave S &amp; 31st St E - Stop #1887 (northbound); Nicollet Ave S &amp; Lake St E - Stop #52937 (northbound); Nicollet Ave S &amp; 28th St E - Stop #1890 (northbound)</description>
     </item>
     <item>
+      <title>[Moderate] Route 18: Detour via 18 buses departing 2nd Ave &amp; American Blvd</title>
+      <link>https://www.metrotransit.org/route/18</link>
+      <guid isPermaLink="false">Metro Transit-55941-2026-12-04T19:02:55.000Z</guid>
+      <pubDate>Fri, 04 Dec 2026 19:02:55 GMT</pubDate>
+      <category>Moderate</category>
+      <category>Route 18</category>
+      <description>Route 18 detoured off Nicollet Ave from 70th St to 77th St beginning Wed Sep 9 at 4:00 AM through Fri Dec 4 due to construction. Board at: 2nd Ave S Loop &amp; American Blvd - Stop #51852 (18 buses departing 2nd Ave/American Blvd only); Nicollet Ave &amp; 77th St - Stop #1436 (northbound); Portland &amp; 77th St Station - Stop #620 (northbound). | Action: Board at: 2nd Ave S Loop &amp; American Blvd - Stop #51852 (18 buses departing 2nd Ave/American Blvd only); Nicollet Ave &amp; 77th St - Stop #1436 (northbound); Portland &amp; 77th St Station - Stop #620 (northbound)</description>
+    </item>
+    <item>
       <title>[Moderate] Route 22: Detour via Lyndale Ave N &amp; 41st Ave N</title>
       <link>https://www.metrotransit.org/route/22</link>
       <guid isPermaLink="false">Metro Transit-55933-2026-12-04T17:25:21.000Z</guid>
@@ -476,15 +431,6 @@
       <description>Route 27 returns to Nicollet Ave between Lake St and Cecil Newman Ln beginning Tue Nov 24 at 11:00 AM. Board at: Lake St W &amp; Grand Ave S - Stop #16841 (eastbound); Nicollet Ave S &amp; Lake St E - Stop #52937 (northbound); Nicollet Ave S &amp; 28th St E - Stop #1890 (northbound). | Action: Board at: Lake St W &amp; Grand Ave S - Stop #16841 (eastbound); Nicollet Ave S &amp; Lake St E - Stop #52937 (northbound); Nicollet Ave S &amp; 28th St E - Stop #1890 (northbound)</description>
     </item>
     <item>
-      <title>[Moderate] Route 36, Route 538, Route 578: Stop Closed at York Ave S &amp; Hazelton Rd</title>
-      <link>https://github.com/aminamos/transit-alert-mirror</link>
-      <guid isPermaLink="false">Metro Transit-42305-2025-12-15T14:06:01.000Z</guid>
-      <pubDate>Mon, 15 Dec 2025 14:06:01 GMT</pubDate>
-      <category>Moderate</category>
-      <category>Route 36, Route 538, Route 578</category>
-      <description>York Ave S &amp; Hazelton Rd - Stop #2029 (northbound) is closed for Routes 36, 538 and 578 until further notice due to construction. Board at: York Ave S &amp; 70th St W - Stop #50601 (northbound). | Action: Board at: York Ave S &amp; 70th St W - Stop #50601 (northbound)</description>
-    </item>
-    <item>
       <title>[Moderate] Route 36: Detour via Xerxes Ave S &amp; 44th St W</title>
       <link>https://www.metrotransit.org/route/36</link>
       <guid isPermaLink="false">Metro Transit-55555-2026-12-04T06:00:02.000Z</guid>
@@ -501,15 +447,6 @@
       <category>Moderate</category>
       <category>Route 38</category>
       <description>38th St E &amp; 3rd Ave S - Stop #12626 (eastbound) is closed for Route 38 beginning Mon Nov 16 at 4:00 AM until further notice. Board at: 38th St W &amp; Nicollet Ave S - Stop #17516 (eastbound); 38th St E &amp; 4th Ave S - Stop #12622 (eastbound). | Action: Board at: 38th St W &amp; Nicollet Ave S - Stop #17516 (eastbound); 38th St E &amp; 4th Ave S - Stop #12622 (eastbound)</description>
-    </item>
-    <item>
-      <title>[Moderate] Route 46: Detour via 50th St W &amp; Bryant Ave S</title>
-      <link>https://www.metrotransit.org/route/46</link>
-      <guid isPermaLink="false">Metro Transit-55905-2026-12-04T14:08:33.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 14:08:33 GMT</pubDate>
-      <category>Moderate</category>
-      <category>Route 46</category>
-      <description>Route 46 detoured off Lyndale Ave from 50th St to 46th St and off 46th St from Lyndale Ave to Nicollet Ave until later today due to police activity. Board at: 50th St W &amp; Bryant Ave S - Stop #40385 (eastbound); 46th St E &amp; Nicollet Ave S - Stop #2872 (eastbound). | Action: Board at: 50th St W &amp; Bryant Ave S - Stop #40385 (eastbound); 46th St E &amp; Nicollet Ave S - Stop #2872 (eastbound)</description>
     </item>
     <item>
       <title>[Moderate] Route 54M Returns to Arcade St</title>
@@ -575,6 +512,15 @@
       <description>Route 64 detoured off 5th St from Sibley St to Wacouta St until further notice due to utility work. Board at: 5th St &amp; Jackson St - Stop #11838 (eastbound); 7th St E &amp; Wall St - Stop #57215 (eastbound). | Action: Board at: 5th St &amp; Jackson St - Stop #11838 (eastbound); 7th St E &amp; Wall St - Stop #57215 (eastbound)</description>
     </item>
     <item>
+      <title>[Moderate] Route 64: Stop Closed at Larpenteur Ave &amp; Birmingham St</title>
+      <link>https://www.metrotransit.org/route/64</link>
+      <guid isPermaLink="false">Metro Transit-55959-2026-12-04T21:57:13.000Z</guid>
+      <pubDate>Fri, 04 Dec 2026 21:57:13 GMT</pubDate>
+      <category>Moderate</category>
+      <category>Route 64</category>
+      <description>Larpenteur Ave &amp; Birmingham St - Stop #42002 (eastbound) is closed for Route 64 beginning Sat Dec 19 at 4:00 AM until further notice due to construction. Board at: Larpenteur Ave &amp; Clarence St - Stop #42001 (eastbound); Larpenteur Ave &amp; Barclay St - Stop #42004 (eastbound). | Action: Board at: Larpenteur Ave &amp; Clarence St - Stop #42001 (eastbound); Larpenteur Ave &amp; Barclay St - Stop #42004 (eastbound)</description>
+    </item>
+    <item>
       <title>[Moderate] Route 68: Detour via Jackson St &amp; Sims Ave</title>
       <link>https://www.metrotransit.org/route/68</link>
       <guid isPermaLink="false">Metro Transit-49088-2026-11-23T18:23:24.000Z</guid>
@@ -595,8 +541,8 @@
     <item>
       <title>[Moderate] Route 74: Detour via 46th St (Hiawatha Ave to 36th Ave S)</title>
       <link>https://www.metrotransit.org/route/74</link>
-      <guid isPermaLink="false">Metro Transit-52941-2026-09-28T08:00:01.000Z</guid>
-      <pubDate>Mon, 28 Sep 2026 08:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-52941-2026-12-04T19:08:20.000Z</guid>
+      <pubDate>Fri, 04 Dec 2026 19:08:20 GMT</pubDate>
       <category>Moderate</category>
       <category>Route 74</category>
       <description>Route 74 detoured off 46th St from Hiawatha Ave to 36th Ave S beginning Mon Sep 21 until further notice due to construction</description>
@@ -609,15 +555,6 @@
       <category>Moderate</category>
       <category>Route 74</category>
       <description>Route 74 returns to Arcade St. Board at: 5th St E &amp; Sibley St - Stop #11839 (eastbound); 7th St E &amp; Wall St - Stop #57215 (eastbound); 7th St E &amp; Lafayette Rd - Stop #11845 (eastbound). | Action: Board at: 5th St E &amp; Sibley St - Stop #11839 (eastbound); 7th St E &amp; Wall St - Stop #57215 (eastbound); 7th St E &amp; Lafayette Rd - Stop #11845 (eastbound)</description>
-    </item>
-    <item>
-      <title>[Moderate] Route 113: Detour via Grand Ave S &amp; 40th St W</title>
-      <link>https://www.metrotransit.org/route/113</link>
-      <guid isPermaLink="false">Metro Transit-55932-2026-12-04T17:04:23.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 17:04:23 GMT</pubDate>
-      <category>Moderate</category>
-      <category>Route 113</category>
-      <description>Southbound Route 113 detoured off Grand Ave from 40th St to 48th St until later today due to police activity. Board at: Grand Ave S &amp; 40th St W - Stop #14864 (southbound); 48th St W &amp; Lyndale Ave S - Stop #2857 (westbound). | Action: Board at: Grand Ave S &amp; 40th St W - Stop #14864 (southbound); 48th St W &amp; Lyndale Ave S - Stop #2857 (westbound)</description>
     </item>
     <item>
       <title>[Moderate] Route 156, Route 578, Route 824, Route 827, Route 850, Route 882, Route 888: Stop Closed at 2nd Ave S &amp; 9th St</title>

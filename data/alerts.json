@@ -1,233 +1,182 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-04T18:54:18.525Z",
-    "totalAlerts": 112,
-    "criticalCount": 35,
-    "moderateCount": 43,
+    "generatedAt": "2026-12-05T01:39:58.899Z",
+    "totalAlerts": 105,
+    "criticalCount": 29,
+    "moderateCount": 42,
     "minorCount": 34,
-    "affectedRoutesCount": 80,
+    "affectedRoutesCount": 76,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
     {
-      "id": "55897",
+      "id": "55973",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "METRO C Line: Service Canceled",
-      "summary": "C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 10:19 AM and seventeen other trips canceled today",
+      "title": "METRO B Line: Westbound 6:04 PM Trip Canceled (Union Depot & Gate A1)",
+      "summary": "Westbound B Line trip departing Union Depot & Gate A1 at 6:04 PM canceled today due to medical emergency",
       "affectedRoutes": [
-        "METRO C Line"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "departing 7th St & Park St",
-        "45 AM\ndeparting 7th St & Park St",
-        "09 AM\ndeparting 7th St & Park St",
-        "49 PM\ndeparting 7th St & Park St",
-        "59 PM\ndeparting 7th St & Park St"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-04T17:36:00.000Z",
-        "end": "2026-12-05T00:02:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/cline",
-      "updatedAt": "2026-12-04T17:36:39.000Z",
-      "rawHeader": "C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 10:19 AM and seventeen other trips canceled today",
-      "rawDescription": "Updated at 11:36 AM to cancel additional trips.\r\n\nAffected northbound trips:\r\ndeparting 7th St & Park Station at 10:45 AM\r\ndeparting 7th St & Park Station at 11:09 AM\r\ndeparting 7th St & Park Station at 12:49 PM\r\ndeparting 7th St & Park Station at 12:59 PM\r\ndeparting 7th St & Park Station at 2:17 PM\r\ndeparting 7th St & Park Station at 2:27 PM\r\ndeparting 7th St & Park Station at 2:37 PM\r\ndeparting 7th St & Park Station at 4:06 PM\r\ndeparting 7th St & Park Station at 4:26 PM\r\n\nAffected southbound trips:\r\ndeparting Brooklyn Ctr Transit Ctr Gate I at 10:19 AM\r\ndeparting Brooklyn Ctr Transit Ctr Gate I at 11:38 AM\r\ndeparting Brooklyn Ctr Transit Ctr Gate I at 11:58 AM\r\ndeparting Brooklyn Ctr Transit Ctr Gate I at 1:28 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate I at 1:38 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate I at 1:48 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate I at 3:15 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate I at 3:24 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate I at 3:34 PM"
-    },
-    {
-      "id": "55940",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 2: Westbound 11:39 AM Trip Canceled (University & 15th Ave Station)",
-      "summary": "Westbound Route 2 trip departing University & 15th Ave Station at 11:39 AM canceled today due to mechanical issue",
-      "affectedRoutes": [
-        "Route 2"
+        "METRO B Line"
       ],
       "direction": "Westbound",
       "intersections": [],
       "closedStopIds": [
-        "16137",
-        "16142",
-        "15630",
-        "1096",
-        "13207",
-        "13211",
-        "13231",
-        "13239",
-        "13259",
-        "13267",
-        "13279",
-        "13309",
-        "13315",
-        "13318",
-        "13319",
-        "13324",
-        "13328",
-        "13335",
-        "51533",
-        "42452",
-        "42454",
-        "56698",
-        "56703",
-        "56704",
-        "56706",
-        "56137",
-        "50160",
-        "50670",
-        "41248",
-        "57469"
+        "16855",
+        "16871",
+        "16882",
+        "16904",
+        "16913",
+        "16933",
+        "16949",
+        "47529",
+        "3523",
+        "3525",
+        "3528",
+        "40954",
+        "57314",
+        "57334",
+        "57336",
+        "57337",
+        "57353",
+        "57357",
+        "57358",
+        "57362"
       ],
       "closedStopDetails": [
         {
-          "id": "16137"
+          "id": "16855"
         },
         {
-          "id": "16142"
+          "id": "16871"
         },
         {
-          "id": "15630"
+          "id": "16882"
         },
         {
-          "id": "1096"
+          "id": "16904"
         },
         {
-          "id": "13207"
+          "id": "16913"
         },
         {
-          "id": "13211"
+          "id": "16933"
         },
         {
-          "id": "13231"
+          "id": "16949"
         },
         {
-          "id": "13239"
+          "id": "47529"
         },
         {
-          "id": "13259"
+          "id": "3523"
         },
         {
-          "id": "13267"
+          "id": "3525"
         },
         {
-          "id": "13279"
+          "id": "3528"
         },
         {
-          "id": "13309"
+          "id": "40954"
         },
         {
-          "id": "13315"
+          "id": "57314"
         },
         {
-          "id": "13318"
+          "id": "57334"
         },
         {
-          "id": "13319"
+          "id": "57336"
         },
         {
-          "id": "13324"
+          "id": "57337"
         },
         {
-          "id": "13328"
+          "id": "57353"
         },
         {
-          "id": "13335"
+          "id": "57357"
         },
         {
-          "id": "51533"
+          "id": "57358"
         },
         {
-          "id": "42452"
-        },
-        {
-          "id": "42454"
-        },
-        {
-          "id": "56698"
-        },
-        {
-          "id": "56703"
-        },
-        {
-          "id": "56704"
-        },
-        {
-          "id": "56706"
-        },
-        {
-          "id": "56137"
-        },
-        {
-          "id": "50160"
-        },
-        {
-          "id": "50670"
-        },
-        {
-          "id": "41248"
-        },
-        {
-          "id": "57469"
+          "id": "57362"
         }
       ],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-04T18:27:00.000Z",
-        "end": "2026-12-04T19:28:00.000Z"
+        "start": "2026-12-05T00:52:00.000Z",
+        "end": "2026-12-05T02:11:00.000Z"
       },
-      "cause": "TECHNICAL_PROBLEM",
+      "cause": "MEDICAL_EMERGENCY",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/2",
-      "updatedAt": "2026-12-04T18:28:02.000Z",
-      "rawHeader": "Westbound Route 2 trip departing University & 15th Ave Station at 11:39 AM canceled today due to mechanical issue",
+      "url": "https://www.metrotransit.org/route/bline",
+      "updatedAt": "2026-12-05T00:52:40.000Z",
+      "rawHeader": "Westbound B Line trip departing Union Depot & Gate A1 at 6:04 PM canceled today due to medical emergency",
       "rawDescription": ""
     },
     {
-      "id": "55918",
+      "id": "55970",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 7: Service Canceled",
-      "summary": "Route 7 trip departing Plymouth Ave & Theo Wirth Pkwy at 10:19 AM and two other trips canceled today",
+      "title": "METRO Gold Line: Eastbound 6:11 PM Trip Canceled (Smith & 5th St Station)",
+      "summary": "Eastbound Gold Line trip departing Smith & 5th St Station at 6:11 PM canceled today due to mechanical issue",
       "affectedRoutes": [
-        "Route 7"
+        "METRO Gold Line"
       ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Route 7 trip departing Plymouth Ave & Theo Wirth Pkwy",
-        "departing 66th St E & Cedar Ave S",
-        "departing Plymouth Ave & Theo Wirth Pkwy",
-        "19 AM\ndeparting Plymouth Ave & Theo Wirth Pkwy"
-      ],
+      "direction": "Eastbound",
+      "intersections": [],
       "closedStopIds": [],
       "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-04T16:19:00.000Z",
-        "end": "2026-12-04T21:24:00.000Z"
+        "start": "2026-12-05T00:25:00.000Z",
+        "end": "2026-12-05T01:45:00.000Z"
       },
-      "cause": "UNKNOWN_CAUSE",
+      "cause": "TECHNICAL_PROBLEM",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/7",
-      "updatedAt": "2026-12-04T15:53:57.000Z",
-      "rawHeader": "Route 7 trip departing Plymouth Ave & Theo Wirth Pkwy at 10:19 AM and two other trips canceled today",
-      "rawDescription": "Affected northbound trips:\r\ndeparting 66th St E & Cedar Ave S at 11:57 AM\r\n\nAffected southbound trips:\r\ndeparting Plymouth Ave & Theo Wirth Pkwy at 10:19 AM\r\ndeparting Plymouth Ave & Theo Wirth Pkwy at 1:19 PM"
+      "url": "https://www.metrotransit.org/route/gold",
+      "updatedAt": "2026-12-05T00:25:33.000Z",
+      "rawHeader": "Eastbound Gold Line trip departing Smith & 5th St Station at 6:11 PM canceled today due to mechanical issue",
+      "rawDescription": ""
+    },
+    {
+      "id": "55971",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "METRO Gold Line: Eastbound 6:11 PM Trip Canceled (Smith & 5th St Station)",
+      "summary": "Eastbound Gold Line trip departing Smith & 5th St Station at 6:11 PM canceled today due to mechanical issue",
+      "affectedRoutes": [
+        "METRO Gold Line"
+      ],
+      "direction": "Eastbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-05T00:31:00.000Z",
+        "end": "2026-12-05T01:45:00.000Z"
+      },
+      "cause": "TECHNICAL_PROBLEM",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/gold",
+      "updatedAt": "2026-12-05T00:31:50.000Z",
+      "rawHeader": "Eastbound Gold Line trip departing Smith & 5th St Station at 6:11 PM canceled today due to mechanical issue",
+      "rawDescription": ""
     },
     {
       "id": "55934",
       "agency": "Metro Transit",
       "severity": "Critical",
       "title": "Route 10: Service Canceled",
-      "summary": "Route 10 trip departing 53rd Ave NE & Petco at 11:14 AM and twelve other trips canceled today",
+      "summary": "Route 10 trip departing 53rd Ave NE & Petco at 1:42 PM and eleven other trips canceled today",
       "affectedRoutes": [
         "Route 10"
       ],
@@ -238,237 +187,15 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-04T17:43:00.000Z",
-        "end": "2026-12-05T01:48:00.000Z"
+        "start": "2026-12-04T21:21:00.000Z",
+        "end": "2026-12-05T02:15:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/10",
-      "updatedAt": "2026-12-04T17:44:27.000Z",
-      "rawHeader": "Route 10 trip departing 53rd Ave NE & Petco at 11:14 AM and twelve other trips canceled today",
-      "rawDescription": "Updated at 11:44 AM to cancel additional trips.\r\n\nAffected northbound trips:\r\ndeparting Leamington Ramp & Lower - Gate #7 at 12:12 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 12:42 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 2:12 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 2:41 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 4:21 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 4:51 PM\r\n\nAffected southbound trips:\r\ndeparting 53rd Ave NE & Petco at 11:14 AM\r\ndeparting 53rd Ave NE & Petco at 11:44 AM\r\ndeparting 53rd Ave NE & Petco at 1:12 PM\r\ndeparting 53rd Ave NE & Petco at 1:42 PM\r\ndeparting 53rd Ave NE & Petco at 3:10 PM\r\ndeparting 53rd Ave NE & Petco at 3:41 PM\r\ndeparting Northtown Transit Ctr Gate A at 5:48 PM"
-    },
-    {
-      "id": "55936",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 11, Route 11A: Southbound 11:41 AM Trip Canceled (Columbia Heights Transit Center C)",
-      "summary": "Southbound Route 11A trip departing Columbia Heights Transit Center C at 11:41 AM canceled today due to mechanical issue",
-      "affectedRoutes": [
-        "Route 11",
-        "Route 11A"
-      ],
-      "direction": "Southbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-04T17:41:00.000Z",
-        "end": "2026-12-04T19:43:00.000Z"
-      },
-      "cause": "TECHNICAL_PROBLEM",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/11",
-      "updatedAt": "2026-12-04T17:35:27.000Z",
-      "rawHeader": "Southbound Route 11A trip departing Columbia Heights Transit Center C at 11:41 AM canceled today due to mechanical issue",
-      "rawDescription": ""
-    },
-    {
-      "id": "55919",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 14: Service Canceled",
-      "summary": "Route 14 trip departing 66th St E & Richfield Pkwy / 16th Ave at 11:07 AM and six other trips canceled today",
-      "affectedRoutes": [
-        "Route 14"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Route 14 trip departing 66th St E & Richfield Pkwy",
-        "departing 66th St E & Richfield Pkwy",
-        "07 AM\ndeparting 66th St E & Richfield Pkwy",
-        "49 PM\ndeparting 66th St E & Richfield Pkwy",
-        "02 PM\ndeparting 66th St E & Richfield Pkwy"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-04T17:42:00.000Z",
-        "end": "2026-12-05T01:17:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/14",
-      "updatedAt": "2026-12-04T17:42:52.000Z",
-      "rawHeader": "Route 14 trip departing 66th St E & Richfield Pkwy / 16th Ave at 11:07 AM and six other trips canceled today",
-      "rawDescription": "Updated at 11:42 AM to cancel additional trips.\r\n\nAffected northbound trips:\r\ndeparting 66th St E & Richfield Pkwy / 16th Ave at 11:07 AM\r\ndeparting 66th St E & Richfield Pkwy / 16th Ave at 1:49 PM\r\ndeparting 66th St E & Richfield Pkwy / 16th Ave at 3:02 PM\r\ndeparting 66th St E & Richfield Pkwy / 16th Ave at 5:03 PM\r\n\nAffected southbound trips:\r\ndeparting Robbinsdale Transit Center & Gate A at 12:27 PM\r\ndeparting Robbinsdale Transit Center & Gate A at 3:25 PM\r\ndeparting Robbinsdale Transit Center & Gate A at 4:41 PM"
-    },
-    {
-      "id": "55937",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 14: Service Canceled",
-      "summary": "Route 14 trip departing 66th St E & Richfield Pkwy / 16th Ave at 11:07 AM and four other trips canceled today",
-      "affectedRoutes": [
-        "Route 14"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Route 14 trip departing 66th St E & Richfield Pkwy",
-        "departing 66th St E & Richfield Pkwy",
-        "07 AM\ndeparting 66th St E & Richfield Pkwy",
-        "49 PM\ndeparting 66th St E & Richfield Pkwy"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-04T17:54:00.000Z",
-        "end": "2026-12-05T01:17:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/14",
-      "updatedAt": "2026-12-04T17:54:50.000Z",
-      "rawHeader": "Route 14 trip departing 66th St E & Richfield Pkwy / 16th Ave at 11:07 AM and four other trips canceled today",
-      "rawDescription": "Affected northbound trips:\r\ndeparting 66th St E & Richfield Pkwy / 16th Ave at 11:07 AM\r\ndeparting 66th St E & Richfield Pkwy / 16th Ave at 1:49 PM\r\ndeparting 66th St E & Richfield Pkwy / 16th Ave at 5:03 PM\r\n\nAffected southbound trips:\r\ndeparting Robbinsdale Transit Center & Gate A at 12:27 PM\r\ndeparting Robbinsdale Transit Center & Gate A at 3:25 PM"
-    },
-    {
-      "id": "55939",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 18: Northbound 11:56 AM Trip Canceled (Nicollet Ave S & 46th St E)",
-      "summary": "Northbound Route 18 trip departing Nicollet Ave S & 46th St E at 11:56 AM canceled today due to police activity",
-      "affectedRoutes": [
-        "Route 18"
-      ],
-      "direction": "Northbound",
-      "intersections": [],
-      "closedStopIds": [
-        "1890",
-        "1900",
-        "1905",
-        "1911",
-        "1914",
-        "1920",
-        "19317",
-        "1872",
-        "1874",
-        "1875",
-        "1876",
-        "1878",
-        "1880",
-        "1882",
-        "1883",
-        "1885",
-        "1886",
-        "1887",
-        "56800",
-        "17988",
-        "17992",
-        "17994",
-        "17996",
-        "17998",
-        "52937",
-        "52309"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "1890"
-        },
-        {
-          "id": "1900"
-        },
-        {
-          "id": "1905"
-        },
-        {
-          "id": "1911"
-        },
-        {
-          "id": "1914"
-        },
-        {
-          "id": "1920"
-        },
-        {
-          "id": "19317"
-        },
-        {
-          "id": "1872"
-        },
-        {
-          "id": "1874"
-        },
-        {
-          "id": "1875"
-        },
-        {
-          "id": "1876"
-        },
-        {
-          "id": "1878"
-        },
-        {
-          "id": "1880"
-        },
-        {
-          "id": "1882"
-        },
-        {
-          "id": "1883"
-        },
-        {
-          "id": "1885"
-        },
-        {
-          "id": "1886"
-        },
-        {
-          "id": "1887"
-        },
-        {
-          "id": "56800"
-        },
-        {
-          "id": "17988"
-        },
-        {
-          "id": "17992"
-        },
-        {
-          "id": "17994"
-        },
-        {
-          "id": "17996"
-        },
-        {
-          "id": "17998"
-        },
-        {
-          "id": "52937"
-        },
-        {
-          "id": "52309"
-        }
-      ],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-04T18:23:00.000Z",
-        "end": "2026-12-04T19:33:00.000Z"
-      },
-      "cause": "POLICE_ACTIVITY",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/18",
-      "updatedAt": "2026-12-04T18:24:44.000Z",
-      "rawHeader": "Northbound Route 18 trip departing Nicollet Ave S & 46th St E at 11:56 AM canceled today due to police activity",
-      "rawDescription": ""
+      "updatedAt": "2026-12-04T21:21:50.000Z",
+      "rawHeader": "Route 10 trip departing 53rd Ave NE & Petco at 1:42 PM and eleven other trips canceled today",
+      "rawDescription": "Affected northbound trips:\r\ndeparting Leamington Ramp & Lower - Gate #7 at 2:12 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 2:41 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 3:21 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 4:21 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 4:51 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 6:13 PM\r\n\nAffected southbound trips:\r\ndeparting 53rd Ave NE & Petco at 1:42 PM\r\ndeparting 53rd Ave NE & Petco at 3:10 PM\r\ndeparting 22nd Ave NE & Edison High - Gate A at 3:19 PM\r\ndeparting 53rd Ave NE & Petco at 3:41 PM\r\ndeparting Northtown Transit Ctr Gate A at 4:46 PM\r\ndeparting Northtown Transit Ctr Gate A at 5:48 PM"
     },
     {
       "id": "55910",
@@ -500,58 +227,6 @@
       "updatedAt": "2026-12-04T16:33:04.000Z",
       "rawHeader": "Route 30 trip departing Westgate Station - Gate B at 9:06 AM and eleven other trips canceled today",
       "rawDescription": "Updated at 10:32 AM to cancel additional trips.\r\n\nAffected eastbound trips:\r\ndeparting Knox Ave N & Golden Valley Rd at 9:56 AM\r\ndeparting Knox Ave N & Golden Valley Rd at 11:56 AM\r\ndeparting Knox Ave N & Golden Valley Rd at 1:56 PM\r\ndeparting Knox Ave N & Golden Valley Rd at 3:54 PM\r\ndeparting Knox Ave N & Golden Valley Rd at 5:56 PM\r\ndeparting Golden Valley Rd Turn & Xerxes Ave N at 7:55 PM\r\n\nAffected westbound trips:\r\ndeparting Westgate Station - Gate B at 9:06 AM\r\ndeparting Westgate Station - Gate B at 11:04 AM\r\ndeparting Westgate Station - Gate B at 1:04 PM\r\ndeparting Westgate Station - Gate B at 3:04 PM\r\ndeparting Westgate Station - Gate B at 5:04 PM\r\ndeparting Westgate Station - Gate B at 7:05 PM"
-    },
-    {
-      "id": "55915",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 32: Service Canceled",
-      "summary": "Route 32 trip departing Robbinsdale Transit Center & Gate C at 10:15 AM and eleven other trips canceled today",
-      "affectedRoutes": [
-        "Route 32"
-      ],
-      "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-04T17:16:00.000Z",
-        "end": "2026-12-05T01:03:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/32",
-      "updatedAt": "2026-12-04T17:17:04.000Z",
-      "rawHeader": "Route 32 trip departing Robbinsdale Transit Center & Gate C at 10:15 AM and eleven other trips canceled today",
-      "rawDescription": "Updated at 11:16 AM to cancel additional trips.\r\n\nAffected eastbound trips:\r\ndeparting Robbinsdale Transit Center & Gate C at 10:15 AM\r\ndeparting Robbinsdale Transit Center & Gate C at 11:15 AM\r\ndeparting Robbinsdale Transit Center & Gate C at 11:55 AM\r\ndeparting Robbinsdale Transit Center & Gate C at 12:55 PM\r\ndeparting Robbinsdale Transit Center & Gate C at 2:33 PM\r\ndeparting Robbinsdale Transit Center & Gate C at 4:31 PM\r\n\nAffected westbound trips:\r\ndeparting Rosedale Transit Center Gate D at 11:03 AM\r\ndeparting Rosedale Transit Center Gate D at 12:03 PM\r\ndeparting Rosedale Transit Center Gate D at 12:43 PM\r\ndeparting Rosedale Transit Center Gate D at 1:43 PM\r\ndeparting Rosedale Transit Center Gate D at 3:23 PM\r\ndeparting Rosedale Transit Center Gate D at 5:21 PM"
-    },
-    {
-      "id": "55923",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 71: Service Canceled",
-      "summary": "Route 71 trip departing Inver Hills College & Shelter at 12:38 PM and three other trips canceled today",
-      "affectedRoutes": [
-        "Route 71"
-      ],
-      "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-04T18:38:00.000Z",
-        "end": "2026-12-05T00:45:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/71",
-      "updatedAt": "2026-12-04T18:08:02.000Z",
-      "rawHeader": "Route 71 trip departing Inver Hills College & Shelter at 12:38 PM and three other trips canceled today",
-      "rawDescription": "Affected northbound trips:\r\ndeparting Inver Hills College & Shelter at 12:38 PM\r\ndeparting Inver Hills College & Shelter at 3:38 PM\r\n\nAffected southbound trips:\r\ndeparting Market Place Dr & The Marketplace Ctr at 2:12 PM\r\ndeparting Market Place Dr & The Marketplace Ctr at 5:13 PM"
     },
     {
       "id": "55906",
@@ -586,6 +261,60 @@
       "rawDescription": "Updated at 10:38 AM to cancel additional trips.\r\n\nAffected eastbound trips:\r\ndeparting Pascal St N & Central Ave W at 9:52 AM\r\ndeparting Pascal St N & Central Ave W at 11:52 AM\r\ndeparting Pascal St N & Central Ave W at 1:50 PM\r\ndeparting Pascal St N & Central Ave W at 3:49 PM\r\ndeparting Pascal St N & Central Ave W at 8:53 PM\r\n\nAffected westbound trips:\r\ndeparting Sun Ray Transit Center & Gate D at 10:50 AM\r\ndeparting Sun Ray Transit Center & Gate D at 12:50 PM\r\ndeparting Sun Ray Transit Center & Gate D at 2:47 PM\r\ndeparting Sun Ray Transit Center & Gate D at 9:51 PM"
     },
     {
+      "id": "55969",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 72: Service Canceled",
+      "summary": "Route 72 trips departing Pascal St N & Central Ave W at 5:20 PM and departing Sun Ray Transit Center & Gate D at 6:20 PM canceled today",
+      "affectedRoutes": [
+        "Route 72"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "Route 72 trips departing Pascal St N & Central Ave W"
+      ],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-05T00:03:00.000Z",
+        "end": "2026-12-05T02:05:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/72",
+      "updatedAt": "2026-12-05T00:04:01.000Z",
+      "rawHeader": "Route 72 trips departing Pascal St N & Central Ave W at 5:20 PM and departing Sun Ray Transit Center & Gate D at 6:20 PM canceled today",
+      "rawDescription": ""
+    },
+    {
+      "id": "55972",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 219: Northbound 6:13 PM Trip Canceled (Sun Ray Transit Center & Gate B)",
+      "summary": "Northbound Route 219 trip departing Sun Ray Transit Center & Gate B at 6:13 PM canceled today due to mechanical issue",
+      "affectedRoutes": [
+        "Route 219"
+      ],
+      "direction": "Northbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-05T00:38:00.000Z",
+        "end": "2026-12-05T02:03:00.000Z"
+      },
+      "cause": "TECHNICAL_PROBLEM",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/219",
+      "updatedAt": "2026-12-05T00:38:38.000Z",
+      "rawHeader": "Northbound Route 219 trip departing Sun Ray Transit Center & Gate B at 6:13 PM canceled today due to mechanical issue",
+      "rawDescription": ""
+    },
+    {
       "id": "55924",
       "agency": "Metro Transit",
       "severity": "Critical",
@@ -607,9 +336,35 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/223",
-      "updatedAt": "2026-12-04T16:37:34.000Z",
+      "updatedAt": "2026-12-04T23:41:01.000Z",
       "rawHeader": "Route 223 trip departing Maplewood Mall Transit Center & Gate A at 6:11 PM and two other trips canceled today",
       "rawDescription": "Affected eastbound trips:\r\ndeparting Rosedale Transit Center Gate F at 6:46 PM\r\n\nAffected westbound trips:\r\ndeparting Maplewood Mall Transit Center & Gate A at 6:11 PM\r\ndeparting Maplewood Mall Transit Center & Gate A at 7:41 PM"
+    },
+    {
+      "id": "55946",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 323: Service Canceled",
+      "summary": "Route 323 trip departing Sun Ray Transit Center & Gate C at 3:28 PM and eighteen other trips canceled today",
+      "affectedRoutes": [
+        "Route 323"
+      ],
+      "direction": "Both Directions",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-04T21:28:00.000Z",
+        "end": "2026-12-05T07:34:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/323",
+      "updatedAt": "2026-12-04T20:58:01.000Z",
+      "rawHeader": "Route 323 trip departing Sun Ray Transit Center & Gate C at 3:28 PM and eighteen other trips canceled today",
+      "rawDescription": "Affected eastbound trips:\r\ndeparting Sun Ray Transit Center & Gate C at 3:28 PM\r\ndeparting Sun Ray Transit Center & Gate C at 4:18 PM\r\ndeparting Sun Ray Transit Center & Gate C at 5:18 PM\r\ndeparting Sun Ray Transit Center & Gate C at 6:16 PM\r\ndeparting Sun Ray Transit Center & Gate C at 7:16 PM\r\ndeparting Sun Ray Transit Center & Gate C at 8:16 PM\r\ndeparting Sun Ray Transit Center & Gate C at 9:15 PM\r\ndeparting Sun Ray Transit Center & Gate C at 10:15 PM\r\ndeparting Sun Ray Transit Center & Gate C at 11:15 PM\r\ndeparting Sun Ray Transit Center & Gate C at 12:15 AM\r\n\nAffected westbound trips:\r\ndeparting Woodlane Dr Station Gate B at 3:48 PM\r\ndeparting Woodlane Dr Station Gate B at 4:49 PM\r\ndeparting Woodlane Dr Station Gate B at 5:51 PM\r\ndeparting Woodlane Dr Station Gate B at 6:44 PM\r\ndeparting Woodlane Dr Station Gate B at 7:44 PM\r\ndeparting Woodlane Dr Station Gate B at 8:44 PM\r\ndeparting Woodlane Dr Station Gate B at 9:45 PM\r\ndeparting Woodlane Dr Station Gate B at 10:51 PM\r\ndeparting Woodlane Dr Station Gate B at 11:51 PM"
     },
     {
       "id": "55857",
@@ -887,13 +642,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-04T22:31:00.000Z",
-        "end": "2026-12-05T00:25:00.000Z"
+        "start": "2026-12-07T22:31:00.000Z",
+        "end": "2026-12-08T00:25:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-04T06:00:02.000Z",
+      "updatedAt": "2026-12-05T00:40:01.000Z",
       "rawHeader": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -993,13 +748,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-04T22:15:00.000Z",
-        "end": "2026-12-05T00:08:00.000Z"
+        "start": "2026-12-07T22:15:00.000Z",
+        "end": "2026-12-08T00:08:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-04T06:00:02.000Z",
+      "updatedAt": "2026-12-05T00:23:01.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -1045,151 +800,71 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-04T22:33:00.000Z",
-        "end": "2026-12-05T00:57:00.000Z"
+        "start": "2026-12-07T22:33:00.000Z",
+        "end": "2026-12-08T00:57:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-04T06:00:02.000Z",
+      "updatedAt": "2026-12-05T01:12:01.000Z",
       "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
     {
-      "id": "55916",
+      "id": "55964",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 723: Service Canceled",
-      "summary": "Route 723 trip departing Brooklyn Ctr Transit Ctr Gate A at 2:00 PM and four other trips canceled today",
+      "title": "Route 540: Service Canceled",
+      "summary": "Route 540 trip departing Normandale Lake Blvd & 83rd St / 84th St at 5:00 PM and two other trips canceled today",
       "affectedRoutes": [
-        "Route 723"
+        "Route 540"
       ],
-      "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-04T20:00:00.000Z",
-        "end": "2026-12-05T00:55:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/723",
-      "updatedAt": "2026-12-04T15:42:48.000Z",
-      "rawHeader": "Route 723 trip departing Brooklyn Ctr Transit Ctr Gate A at 2:00 PM and four other trips canceled today",
-      "rawDescription": "Affected northbound trips:\r\ndeparting Brooklyn Ctr Transit Ctr Gate A at 2:00 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate A at 3:00 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate A at 5:30 PM\r\n\nAffected southbound trips:\r\ndeparting Starlite Transit Center & Gate C at 2:27 PM\r\ndeparting Starlite Transit Center & Gate C at 4:57 PM"
-    },
-    {
-      "id": "55901",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 724: Service Canceled",
-      "summary": "Route 724 trip departing Brooklyn Ctr Transit Ctr Gate C at 7:15 AM and sixteen other trips canceled today",
-      "affectedRoutes": [
-        "Route 724"
-      ],
-      "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-04T13:15:00.000Z",
-        "end": "2026-12-04T22:53:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/724",
-      "updatedAt": "2026-12-04T12:52:33.000Z",
-      "rawHeader": "Route 724 trip departing Brooklyn Ctr Transit Ctr Gate C at 7:15 AM and sixteen other trips canceled today",
-      "rawDescription": "Affected northbound trips:\r\ndeparting Brooklyn Ctr Transit Ctr Gate C at 7:15 AM\r\ndeparting Brooklyn Ctr Transit Ctr Gate C at 8:15 AM\r\ndeparting Brooklyn Ctr Transit Ctr Gate C at 9:15 AM\r\ndeparting Brooklyn Ctr Transit Ctr Gate C at 10:15 AM\r\ndeparting Brooklyn Ctr Transit Ctr Gate C at 11:15 AM\r\ndeparting Brooklyn Ctr Transit Ctr Gate C at 12:15 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate C at 1:15 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate C at 2:30 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate C at 3:30 PM\r\n\nAffected southbound trips:\r\ndeparting Starlite Transit Center & Gate A at 7:43 AM\r\ndeparting Starlite Transit Center & Gate A at 8:45 AM\r\ndeparting Starlite Transit Center & Gate A at 9:45 AM\r\ndeparting Starlite Transit Center & Gate A at 10:45 AM\r\ndeparting Starlite Transit Center & Gate A at 11:45 AM\r\ndeparting Starlite Transit Center & Gate A at 12:45 PM\r\ndeparting Starlite Transit Center & Gate A at 2:00 PM\r\ndeparting Starlite Transit Center & Gate A at 3:00 PM"
-    },
-    {
-      "id": "55917",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 724: Service Canceled",
-      "summary": "Route 724 trips departing Starlite Transit Center & Gate A at 3:45 PM and departing Brooklyn Ctr Transit Ctr Gate C at 4:15 PM canceled today",
-      "affectedRoutes": [
-        "Route 724"
-      ],
-      "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-04T21:45:00.000Z",
-        "end": "2026-12-04T23:38:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/724",
-      "updatedAt": "2026-12-04T15:43:17.000Z",
-      "rawHeader": "Route 724 trips departing Starlite Transit Center & Gate A at 3:45 PM and departing Brooklyn Ctr Transit Ctr Gate C at 4:15 PM canceled today",
-      "rawDescription": ""
-    },
-    {
-      "id": "55921",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 802: Service Canceled",
-      "summary": "Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today",
-      "affectedRoutes": [
-        "Route 802"
-      ],
-      "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-04T17:43:00.000Z",
-        "end": "2026-12-05T01:24:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/802",
-      "updatedAt": "2026-12-04T17:13:01.000Z",
-      "rawHeader": "Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today",
-      "rawDescription": "Affected northbound trips:\r\ndeparting Northtown Transit Ctr Gate E at 12:34 PM\r\ndeparting Northtown Transit Ctr Gate E at 2:34 PM\r\ndeparting Northtown Transit Ctr Gate E at 4:34 PM\r\n\nAffected southbound trips:\r\ndeparting Anoka Tech College & Main Entrance at 11:43 AM\r\ndeparting Anoka Tech College & Main Entrance at 1:42 PM\r\ndeparting Anoka Tech College & Main Entrance at 3:42 PM\r\ndeparting Anoka Tech College & Main Entrance at 5:45 PM"
-    },
-    {
-      "id": "55922",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 805: Service Canceled",
-      "summary": "Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today",
-      "affectedRoutes": [
-        "Route 805"
-      ],
-      "direction": "Both Directions",
+      "direction": "Eastbound",
       "intersections": [
-        "Route 805 trip departing 1st Ave S & Monroe St",
-        "departing 1st Ave S & Monroe St",
-        "38 AM\ndeparting 1st Ave S & Monroe St",
-        "38 PM\ndeparting 1st Ave S & Monroe St",
-        "36 PM\ndeparting 1st Ave S & Monroe St"
+        "departing Normandale Lake Blvd & 83rd St",
+        "00 PM\ndeparting Normandale Lake Blvd & 83rd St",
+        "32 PM\ndeparting Normandale Lake Blvd & 83rd St"
       ],
       "closedStopIds": [],
       "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-04T17:38:00.000Z",
-        "end": "2026-12-05T01:24:00.000Z"
+        "start": "2026-12-04T23:24:00.000Z",
+        "end": "2026-12-05T03:39:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/805",
-      "updatedAt": "2026-12-04T17:08:01.000Z",
-      "rawHeader": "Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today",
-      "rawDescription": "Affected northbound trips:\r\ndeparting Northtown Transit Ctr Gate D at 12:34 PM\r\ndeparting Northtown Transit Ctr Gate D at 2:34 PM\r\ndeparting Northtown Transit Ctr Gate D at 4:34 PM\r\n\nAffected southbound trips:\r\ndeparting 1st Ave S & Monroe St at 11:38 AM\r\ndeparting 1st Ave S & Monroe St at 1:38 PM\r\ndeparting 1st Ave S & Monroe St at 3:36 PM\r\ndeparting 1st Ave S & Monroe St at 5:38 PM"
+      "url": "https://www.metrotransit.org/route/540",
+      "updatedAt": "2026-12-04T23:24:50.000Z",
+      "rawHeader": "Route 540 trip departing Normandale Lake Blvd & 83rd St / 84th St at 5:00 PM and two other trips canceled today",
+      "rawDescription": "Affected eastbound trips:\r\ndeparting Normandale Lake Blvd & 83rd St / 84th St at 5:00 PM\r\ndeparting Normandale Lake Blvd & 83rd St / 84th St at 6:32 PM\r\ndeparting Normandale Lake Blvd & 83rd St / 84th St at 8:02 PM"
+    },
+    {
+      "id": "55965",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 542: Service Canceled",
+      "summary": "Westbound Route 542 trips departing MOA Transit Station Gate G at 6:07 PM and departing MOA Transit Station Gate G at 7:37 PM canceled today",
+      "affectedRoutes": [
+        "Route 542"
+      ],
+      "direction": "Westbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-05T00:07:00.000Z",
+        "end": "2026-12-05T03:01:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/542",
+      "updatedAt": "2026-12-04T23:37:01.000Z",
+      "rawHeader": "Westbound Route 542 trips departing MOA Transit Station Gate G at 6:07 PM and departing MOA Transit Station Gate G at 7:37 PM canceled today",
+      "rawDescription": ""
     },
     {
       "id": "52943",
@@ -1341,7 +1016,7 @@
       "cause": "OTHER_CAUSE",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/cline",
-      "updatedAt": "2026-12-04T06:00:02.000Z",
+      "updatedAt": "2026-12-04T23:30:01.000Z",
       "rawHeader": "METRO C Line detoured off Penn Ave from 42nd Ave N to 44th Ave N and off Osseo Rd from 44th Ave N to 46th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event",
       "rawDescription": "Updated detour routing, affected stops, and get on/off stops 12/3 2:45 pm.\r\n\nFor northbound C Line get on/off buses at:\r\nPenn & Dowling Station - Stop #9673 (northbound)\r\nTemporary stop on Penn Ave & 42nd Ave N (northbound)\r\nOsseo & 47th Ave Station - Stop #9658 (northbound)\r\n\nFor southbound C Line get on/off buses at:\r\nOsseo & 47th Ave Station - Stop #9577 (southbound)\r\nTemporary stop on 42rd Ave N & Penn Ave (westbound)\r\nPenn & Dowling Station - Stop #9674 (southbound)\r\n\nNorthbound buses will travel regular route on Penn Ave to 42nd Ave N, right on 42nd Ave, left on Morgan Ave, right on 43rd Ave N, left on Knox Ave, left on 44th Ave N, right on Knox Ave, left on 45th Ave N, right on Osseo Rd, and resume regular route.\r\n\nSouthbound buses will travel regular route on Osseo Rd to 46th Ave N, left on 46th Ave, right on Logan Ave, left on 45th Ave N, right on Knox Ave, left on 44th Ave N, right on Knox Ave, right on 43rd Ave N, left on Morgan Ave, right on 42nd Ave N, left on Penn Ave, and resume regular route.\r\n\nAffected stops:\r\nPenn & 43rd Ave Station - Stop #56527 (northbound)\r\nPenn & 43rd Ave Station - Stop #56528 (southbound)"
     },
@@ -1405,9 +1080,9 @@
       "cause": "OTHER_CAUSE",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/dline",
-      "updatedAt": "2026-12-04T06:00:02.000Z",
+      "updatedAt": "2026-12-05T00:42:02.000Z",
       "rawHeader": "METRO D Line detoured off 44th Ave N from Knox Ave to Osseo Rd and off Osseo Rd from 44th Ave N to 46th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event",
-      "rawDescription": "For northbound D Line get on/off buses at:\r\n44th Ave & Girard Station - Stop #8948 (westbound)\r\nOsseo Rd & Russell Ave N - Stop #9652 (northbound)\r\nOsseo & 47th Ave Station - Stop #9658 (northbound)\r\n\nFor southbound D Line get on/off buses at:\r\nOsseo & 47th Ave Station - Stop #9577 (southbound)\r\n44th Ave & Girard Station - Stop #56903 (eastbound)\r\n\nNorthbound buses will travel regular route on 44th Ave N to Knox Ave, right on Knox, left on 45th Ave N, right on Osseo Rd, and resume regular route.\r\n\nSouthbound buses will travel regular route on Osseo Rd to 46th Ave N, left on 46th Ave, right on Knox Ave, left on 44th Ave N, and resume regular route.\r\n\nAffected stops:\r\n44th Ave & Penn Station - Stop #9646 (westbound)\r\n44th Ave & Penn Station - Stop #9589 (eastbound)"
+      "rawDescription": "Updated 6:41 PM 12/4 to revise southbound detour.\r\n\nFor northbound D Line get on/off buses at:\r\n44th Ave & Girard Station - Stop #8948 (westbound)\r\nOsseo Rd & Russell Ave N - Stop #9652 (northbound)\r\nOsseo & 47th Ave Station - Stop #9658 (northbound)\r\n\nFor southbound D Line get on/off buses at:\r\nOsseo & 47th Ave Station - Stop #9577 (southbound)\r\n44th Ave & Girard Station - Stop #56903 (eastbound)\r\n\nNorthbound buses will travel regular route on 44th Ave N to Knox Ave, right on Knox, left on 45th Ave N, right on Osseo Rd, and resume regular route.\r\n\nSouthbound buses will travel regular route on Osseo Rd to 46th Ave N, left on 46th Ave, right on Logan Ave, left on Memorial Pkwy, right on Knox Ave, left on 44th Ave N, and resume regular route.\r\n\nAffected stops:\r\n44th Ave & Penn Station - Stop #9646 (westbound)\r\n44th Ave & Penn Station - Stop #9589 (eastbound)"
     },
     {
       "id": "55556",
@@ -1664,9 +1339,9 @@
       "cause": "OTHER_CAUSE",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/5",
-      "updatedAt": "2026-12-04T06:00:02.000Z",
+      "updatedAt": "2026-12-05T00:46:04.000Z",
       "rawHeader": "Route 5 detoured off 44th Ave N from Knox Ave to Osseo Rd and off Osseo Rd from 44th Ave N to 47th Ave N from 6:00 PM to 11:00 PM on Fri Dec 4 due to Holiday on 44th event",
-      "rawDescription": "Added map 12/1/26 at 3 pm. \r\n\nFor northbound Route 5 get on/off buses at:\r\n44th Ave N & James Ave N - Stop #9636 (westbound)\r\nOsseo Rd & Russell Ave N - Stop #9652 (northbound)\r\n\nFor southbound Route 5 get on/off buses at:\r\nOsseo & 47th Ave Station - Stop #9577 (southbound)\r\n44th Ave N & James Ave N - Stop #9599 (eastbound)\r\n\nNorthbound buses will travel regular route on 44th Ave N to Knox Ave, right on Knox, left on 45th Ave N, right on Osseo Rd, and resume regular route.\r\n\nSouthbound buses will travel regular route on Osseo Rd to 46th Ave N, left on 46th Ave, right on Knox Ave, left on 44th Ave N, and resume regular route.\r\n\nAffected stops:\r\n44th Ave N & Morgan Ave N - Stop #9642 (westbound)\r\n44th Ave & Penn Station - Stop #9646 (westbound)\r\nOsseo Rd & Sheridan Ave N - Stop #9582 (southbound)\r\nOsseo Rd & Victory Memorial Dr - Stop #9584 (southbound)\r\n44th Ave & Penn Station - Stop #9589 (eastbound)\r\n44th Ave N & Morgan Ave N - Stop #9593 (eastbound)"
+      "rawDescription": "Updated 6:45 PM 12/4 to revise southbound detour.\r\n\nFor northbound Route 5 get on/off buses at:\r\n44th Ave N & James Ave N - Stop #9636 (westbound)\r\nOsseo Rd & Russell Ave N - Stop #9652 (northbound)\r\n\nFor southbound Route 5 get on/off buses at:\r\nOsseo & 47th Ave Station - Stop #9577 (southbound)\r\n44th Ave N & James Ave N - Stop #9599 (eastbound)\r\n\nNorthbound buses will travel regular route on 44th Ave N to Knox Ave, right on Knox, left on 45th Ave N, right on Osseo Rd, and resume regular route.\r\n\nSouthbound buses will travel regular route on Osseo Rd to 46th Ave N, left on 46th Ave, right on Logan Ave, left on Memorial Pkwy, right on Knox Ave, left on 44th Ave N, and resume regular route.\r\n\nAffected stops:\r\n44th Ave N & Morgan Ave N - Stop #9642 (westbound)\r\n44th Ave & Penn Station - Stop #9646 (westbound)\r\nOsseo Rd & Sheridan Ave N - Stop #9582 (southbound)\r\nOsseo Rd & Victory Memorial Dr - Stop #9584 (southbound)\r\n44th Ave & Penn Station - Stop #9589 (eastbound)\r\n44th Ave N & Morgan Ave N - Stop #9593 (eastbound)"
     },
     {
       "id": "52942",
@@ -2036,6 +1711,65 @@
       "rawDescription": "For northbound Route 18 get on/off buses at:\r\nNicollet Ave S & 31st St E - Stop #1887 (northbound)\r\nNicollet Ave S & Lake St E - Stop #52937 (northbound)\r\nNicollet Ave S & 28th St E - Stop #1890 (northbound)\r\n\nFor southbound Route 18 get on/off buses at:\r\nNicollet Ave S & 28th St W - Stop #1208 (southbound)\r\nNicollet Ave S & Lake St W - Stop #52934 (southbound)\r\nNicollet Ave S & 32nd St W - Stop #1212 (southbound)\r\n\nNorthbound buses will travel on Nicollet Ave to 31st St, continue on Nicollet Ave to Cecil Newman and resume regular route.\r\n\nSouthbound buses will travel on Nicollet Ave to 29th St, continue on Nicollet Ave to 31st St and resume regular route.\r\n\nAffected stops:\r\n1st Ave S & 31st St / Lake St E - Stop #1888 (northbound)\r\n1st Ave S & Lake St - Stop #1889 (northbound)\r\nBlaisdell Ave S & Lake St - Stop #14850 (southbound)\r\n31st St W & Blaisdell / Nicollet - Stop #42211 (eastbound)"
     },
     {
+      "id": "55941",
+      "agency": "Metro Transit",
+      "severity": "Moderate",
+      "title": "Route 18: Detour via 18 buses departing 2nd Ave & American Blvd",
+      "summary": "Route 18 detoured off Nicollet Ave from 70th St to 77th St beginning Wed Sep 9 at 4:00 AM through Fri Dec 4 due to construction. Board at: 2nd Ave S Loop & American Blvd - Stop #51852 (18 buses departing 2nd Ave/American Blvd only); Nicollet Ave & 77th St - Stop #1436 (northbound); Portland & 77th St Station - Stop #620 (northbound).",
+      "affectedRoutes": [
+        "Route 18"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "18 buses departing 2nd Ave & American Blvd",
+        "Nicollet Ave & 77th St",
+        "Nicollet Ave S & 69th St E",
+        "Nicollet Ave S & 69th St W",
+        "Nicollet Ave S & 78th St W"
+      ],
+      "closedStopIds": [
+        "51852",
+        "1436",
+        "56922",
+        "1444",
+        "1352",
+        "1361"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "51852"
+        },
+        {
+          "id": "1436"
+        },
+        {
+          "id": "56922"
+        },
+        {
+          "id": "1444"
+        },
+        {
+          "id": "1352"
+        },
+        {
+          "id": "1361"
+        }
+      ],
+      "riderAlternative": "Board at: 2nd Ave S Loop & American Blvd - Stop #51852 (18 buses departing 2nd Ave/American Blvd only); Nicollet Ave & 77th St - Stop #1436 (northbound); Portland & 77th St Station - Stop #620 (northbound)",
+      "detourDetails": "buses will travel regular route on Nicollet Ave to 70th St, left on 70th St, right on Portland Ave, right on 77th St, left on Nicollet Ave and resume regular route.",
+      "activePeriod": {
+        "start": "2026-12-04T19:02:00.000Z",
+        "end": "2026-12-05T09:00:00.000Z",
+        "textDescription": "Beginning Wed Sep 9 at 4:00 AM through Fri Dec 4"
+      },
+      "cause": "CONSTRUCTION",
+      "effect": "OTHER_EFFECT",
+      "url": "https://www.metrotransit.org/route/18",
+      "updatedAt": "2026-12-04T19:02:55.000Z",
+      "rawHeader": "Route 18 detoured off Nicollet Ave from 70th St to 77th St beginning Wed Sep 9 at 4:00 AM through Fri Dec 4 due to construction",
+      "rawDescription": "Updated detour, affected stops, and get on/off stops 9/22 9:45 am.\r\n\nFor northbound Route 18 get on/off buses at:\r\n2nd Ave S Loop & American Blvd - Stop #51852 (18 buses departing 2nd Ave/American Blvd only)\r\nNicollet Ave & 77th St - Stop #1436 (northbound)\r\nPortland & 77th St Station - Stop #620 (northbound)\r\nPortland & 73rd St Station - Stop #56922 (northbound)\r\nNicollet Ave S & 69th St E - Stop #1444 (northbound)\r\n\nFor southbound Route 18 get on/off buses at:\r\nNicollet Ave S & 69th St W - Stop #1352 (southbound)\r\nPortland & 73rd St Station - Stop #444 (southbound)\r\nNicollet Ave S & 78th St W - Stop #1361 (southbound)\r\n2nd Ave S Loop & American Blvd - Stop #51852 (18D only)\r\n\nNorthbound buses that depart 104th St/Bloomington Frwy will travel regular route on Nicollet Ave to 77th St, right on 77th St, left on Portland Ave, left on 70th St, right on Nicollet Ave and resume regular route.\r\n\nNorthbound buses that depart 2nd Ave/American Blvd will travel regular route on 2nd Ave to American Blvd, right on American Blvd, right on Nicollet Ave, right on 77th St, left on Portland Ave, left on 70th St, right on Nicollet Ave, and resume regular route.\r\n\nSouthbound 18E buses will travel regular route on Nicollet Ave to 70th St, left on 70th St, right on Portland Ave, right on 77th St, left on Nicollet Ave and resume regular route.\r\n\nSouthbound 18D buses will travel regular route on Nicollet Ave to 70th St, left on 70th St, right on Portland Ave, right on 77th St, left on Nicollet Ave, left on American Blvd, left on 2nd Ave, left into turnaround and layover.\r\n\nAffected stops:\r\nAll northbound stops on Nicollet Ave from 76th St to 70th St\r\nAll southbound stops on Nicollet Ave from 70th St to 77th St"
+    },
+    {
       "id": "55933",
       "agency": "Metro Transit",
       "severity": "Moderate",
@@ -2165,45 +1899,6 @@
       "rawDescription": "Update on 11/24 at 12:40pm: eastbound get on/off stops\r\n\nFor eastbound Route 27 get on/off buses at:\r\nLake St W & Grand Ave S - Stop #16841 (eastbound)\r\nNicollet Ave S & Lake St E - Stop #52937 (northbound)\r\nNicollet Ave S & 28th St E - Stop #1890 (northbound)\r\n\nFor westbound Route 27 get on/off buses at:\r\nNicollet Ave S & 26th St W - Stop #1206 (southbound)\r\nNicollet Ave S & 28th St W - Stop #1208 (southbound)\r\nLake & Nicollet Station - Stop #57358 (westbound)\r\n\nEastbound buses will travel regular route on Lake St to Nicollet Ave, right on 28th St, and resume regular route.\r\n\nWestbound buses will travel regular route on 26th St to Nicollet Ave, left on Nicollet Ave, right on Lake St and resume regular route.\r\n\nAffected stops:\r\n1st Ave S & Lake St - Stop #1889 (northbound)\r\nBlaisdell Ave & 28th St W - Stop #80911 (southbound)\r\nBlaisdell Ave S & Lake St - Stop #14850 (southbound)\r\n26th St E & Nicollet Ave - Stop #80924 (westbound)"
     },
     {
-      "id": "42305",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 36, Route 538, Route 578: Stop Closed at York Ave S & Hazelton Rd",
-      "summary": "York Ave S & Hazelton Rd - Stop #2029 (northbound) is closed for Routes 36, 538 and 578 until further notice due to construction. Board at: York Ave S & 70th St W - Stop #50601 (northbound).",
-      "affectedRoutes": [
-        "Route 36",
-        "Route 538",
-        "Route 578"
-      ],
-      "direction": "Northbound",
-      "intersections": [
-        "York Ave S & Hazelton Rd",
-        "York Ave S & 70th St W"
-      ],
-      "closedStopIds": [
-        "2029",
-        "50601"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "2029"
-        },
-        {
-          "id": "50601"
-        }
-      ],
-      "riderAlternative": "Board at: York Ave S & 70th St W - Stop #50601 (northbound)",
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2025-12-08T14:06:00.000Z"
-      },
-      "cause": "CONSTRUCTION",
-      "effect": "NO_SERVICE",
-      "updatedAt": "2025-12-15T14:06:01.000Z",
-      "rawHeader": "York Ave S & Hazelton Rd - Stop #2029 (northbound) is closed for Routes 36, 538 and 578 until further notice due to construction",
-      "rawDescription": "Get on/off buses at:\r\nYork Ave S & 70th St W - Stop #50601 (northbound)"
-    },
-    {
       "id": "55555",
       "agency": "Metro Transit",
       "severity": "Moderate",
@@ -2327,140 +2022,6 @@
       "rawDescription": "Get on/off buses at:\r\n38th St W & Nicollet Ave S - Stop #17516 (eastbound)\r\n38th St E & 4th Ave S - Stop #12622 (eastbound)"
     },
     {
-      "id": "55905",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 46: Detour via 50th St W & Bryant Ave S",
-      "summary": "Route 46 detoured off Lyndale Ave from 50th St to 46th St and off 46th St from Lyndale Ave to Nicollet Ave until later today due to police activity. Board at: 50th St W & Bryant Ave S - Stop #40385 (eastbound); 46th St E & Nicollet Ave S - Stop #2872 (eastbound).",
-      "affectedRoutes": [
-        "Route 46"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "50th St W & Bryant Ave S",
-        "46th St E & Nicollet Ave S",
-        "46th St & I-35w - St",
-        "continue on 50th St to Lyndale Ave & resume regular route.\n\nAffected st",
-        "Lyndale Ave S & 50th St W"
-      ],
-      "closedStopIds": [
-        "1857",
-        "54058",
-        "57203",
-        "2865",
-        "2867",
-        "2869",
-        "2871",
-        "53064",
-        "2850",
-        "2852",
-        "2853",
-        "2855",
-        "2856",
-        "1776",
-        "40385",
-        "2872",
-        "53544",
-        "40386"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "1857",
-          "name": "Lyndale Ave S & 50th St W",
-          "direction": "northbound"
-        },
-        {
-          "id": "54058",
-          "name": "Lyndale Ave S & 48th St W",
-          "direction": "northbound"
-        },
-        {
-          "id": "57203",
-          "name": "Lyndale Ave S & 46th St W",
-          "direction": "northbound"
-        },
-        {
-          "id": "2865",
-          "name": "46th St W & Garfield Ave S",
-          "direction": "eastbound"
-        },
-        {
-          "id": "2867",
-          "name": "46th St W & Grand Ave S",
-          "direction": "eastbound"
-        },
-        {
-          "id": "2869",
-          "name": "46th St W & Pillsbury Ave S",
-          "direction": "eastbound"
-        },
-        {
-          "id": "2871",
-          "name": "46th St W & Blaisdell Ave S",
-          "direction": "eastbound"
-        },
-        {
-          "id": "53064",
-          "name": "46th St E & Nicollet Ave S",
-          "direction": "westbound"
-        },
-        {
-          "id": "2850",
-          "name": "46th St W & Pillsbury Ave S",
-          "direction": "westbound"
-        },
-        {
-          "id": "2852",
-          "name": "46th St W & Grand Ave S",
-          "direction": "westbound"
-        },
-        {
-          "id": "2853",
-          "name": "46th St W & Harriet Ave S",
-          "direction": "westbound"
-        },
-        {
-          "id": "2855",
-          "name": "Lyndale Ave S & 46th St W",
-          "direction": "southbound"
-        },
-        {
-          "id": "2856",
-          "name": "Lyndale Ave S & 48th St W",
-          "direction": "southbound"
-        },
-        {
-          "id": "1776",
-          "name": "Lyndale Ave S & 50th St W",
-          "direction": "southbound"
-        },
-        {
-          "id": "40385"
-        },
-        {
-          "id": "2872"
-        },
-        {
-          "id": "53544"
-        },
-        {
-          "id": "40386"
-        }
-      ],
-      "riderAlternative": "Board at: 50th St W & Bryant Ave S - Stop #40385 (eastbound); 46th St E & Nicollet Ave S - Stop #2872 (eastbound)",
-      "detourDetails": "Eastbound buses will travel regular route on 50th St to Lyndale Ave, continue on 50th St to Nicollet Ave, left on Nicollet Ave, right on 46th St and resume regular route.",
-      "activePeriod": {
-        "start": "2026-12-04T14:08:00.000Z",
-        "end": "2026-12-04T20:53:19.000Z"
-      },
-      "cause": "POLICE_ACTIVITY",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/46",
-      "updatedAt": "2026-12-04T14:08:33.000Z",
-      "rawHeader": "Route 46 detoured off Lyndale Ave from 50th St to 46th St and off 46th St from Lyndale Ave to Nicollet Ave until later today due to police activity",
-      "rawDescription": "For eastbound Route 46 get on/off buses at:\r\n50th St W & Bryant Ave S - Stop #40385 (eastbound)\r\n46th St E & Nicollet Ave S - Stop #2872 (eastbound)\r\n\nFor westbound Route 46 get on/off buses at:\r\n46th St & I-35W - Stop #53544 (westbound)\r\n50th St W & Bryant Ave S - Stop #40386 (westbound)\r\n\nEastbound buses will travel regular route on 50th St to Lyndale Ave, continue on 50th St to Nicollet Ave, left on Nicollet Ave, right on 46th St and resume regular route.\r\n\nWestbound buses will travel regular route on 46th St to Nicollet Ave, left on Nicollet Ave, right on 50th St, continue on 50th St to Lyndale Ave and resume regular route.\r\n\nAffected stops:\r\nLyndale Ave S & 50th St W - Stop #1857 (northbound)\r\nLyndale Ave S & 48th St W - Stop #54058 (northbound)\r\nLyndale Ave S & 46th St W - Stop #57203 (northbound)\r\n46th St W & Garfield Ave S - Stop #2865 (eastbound)\r\n46th St W & Grand Ave S - Stop #2867 (eastbound)\r\n46th St W & Pillsbury Ave S - Stop #2869 (eastbound)\r\n46th St W & Blaisdell Ave S - Stop #2871 (eastbound)\r\n46th St E & Nicollet Ave S - Stop #53064 (westbound)\r\n46th St W & Pillsbury Ave S - Stop #2850 (westbound)\r\n46th St W & Grand Ave S - Stop #2852 (westbound)\r\n46th St W & Harriet Ave S - Stop #2853 (westbound)\r\nLyndale Ave S & 46th St W - Stop #2855 (southbound)\r\nLyndale Ave S & 48th St W - Stop #2856 (southbound)\r\nLyndale Ave S & 50th St W - Stop #1776 (southbound)"
-    },
-    {
       "id": "55579",
       "agency": "Metro Transit",
       "severity": "Moderate",
@@ -2494,15 +2055,15 @@
         "80939",
         "80956",
         "80957",
-        "81106",
-        "81118",
         "53984",
         "53982",
-        "53981",
-        "53983",
-        "81105",
-        "80959",
+        "81118",
+        "81106",
         "80958",
+        "80959",
+        "81105",
+        "53983",
+        "53981",
         "80997",
         "81104",
         "80716"
@@ -2554,31 +2115,31 @@
           "id": "80957"
         },
         {
-          "id": "81106"
-        },
-        {
-          "id": "81118"
-        },
-        {
           "id": "53984"
         },
         {
           "id": "53982"
         },
         {
-          "id": "53981"
+          "id": "81118"
         },
         {
-          "id": "53983"
+          "id": "81106"
         },
         {
-          "id": "81105"
+          "id": "80958"
         },
         {
           "id": "80959"
         },
         {
-          "id": "80958"
+          "id": "81105"
+        },
+        {
+          "id": "53983"
+        },
+        {
+          "id": "53981"
         },
         {
           "id": "80997"
@@ -2748,20 +2309,20 @@
         "10247",
         "13794",
         "13798",
-        "81104",
-        "80959",
-        "80958",
-        "81105",
-        "53981",
         "53983",
-        "53984",
-        "53982",
+        "81104",
+        "80958",
+        "53981",
+        "80959",
+        "81105",
         "81106",
+        "81118",
+        "53982",
         "80957",
         "80817",
         "80939",
         "80956",
-        "81118"
+        "53984"
       ],
       "closedStopDetails": [
         {
@@ -2849,31 +2410,31 @@
           "id": "13798"
         },
         {
-          "id": "81104"
+          "id": "53983"
         },
         {
-          "id": "80959"
+          "id": "81104"
         },
         {
           "id": "80958"
         },
         {
-          "id": "81105"
-        },
-        {
           "id": "53981"
         },
         {
-          "id": "53983"
+          "id": "80959"
         },
         {
-          "id": "53984"
-        },
-        {
-          "id": "53982"
+          "id": "81105"
         },
         {
           "id": "81106"
+        },
+        {
+          "id": "81118"
+        },
+        {
+          "id": "53982"
         },
         {
           "id": "80957"
@@ -2888,7 +2449,7 @@
           "id": "80956"
         },
         {
-          "id": "81118"
+          "id": "53984"
         }
       ],
       "riderAlternative": "Board at: Arcade St & Magnolia Ave - Stop #13823 (southbound); Arcade St & Case Ave - Stop #13827 (southbound); Arcade St & York Ave - Stop #10288 (southbound)",
@@ -3050,6 +2611,50 @@
       "rawDescription": "Get on/off eastbound buses at:\r\n5th St & Jackson St - Stop #11838 (eastbound)\r\n7th St E & Wall St - Stop #57215 (eastbound)\r\n\nEastbound buses will travel regular route on 5th St to Sibley St, left on Sibley St, right on 7th St to Wacouta St and resume regular route.\r\n\nWestbound buses will travel regular route.\r\n\nAffected direction: Eastbound\r\n\nAffected stops:\r\nWacouta St & 5th St / 6th St - Stop #11842 (northbound)"
     },
     {
+      "id": "55959",
+      "agency": "Metro Transit",
+      "severity": "Moderate",
+      "title": "Route 64: Stop Closed at Larpenteur Ave & Birmingham St",
+      "summary": "Larpenteur Ave & Birmingham St - Stop #42002 (eastbound) is closed for Route 64 beginning Sat Dec 19 at 4:00 AM until further notice due to construction. Board at: Larpenteur Ave & Clarence St - Stop #42001 (eastbound); Larpenteur Ave & Barclay St - Stop #42004 (eastbound).",
+      "affectedRoutes": [
+        "Route 64"
+      ],
+      "direction": "Eastbound",
+      "intersections": [
+        "Larpenteur Ave & Birmingham St",
+        "Larpenteur Ave & Clarence St",
+        "Larpenteur Ave & Barclay St"
+      ],
+      "closedStopIds": [
+        "42002",
+        "42001",
+        "42004"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "42002"
+        },
+        {
+          "id": "42001"
+        },
+        {
+          "id": "42004"
+        }
+      ],
+      "riderAlternative": "Board at: Larpenteur Ave & Clarence St - Stop #42001 (eastbound); Larpenteur Ave & Barclay St - Stop #42004 (eastbound)",
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-19T10:00:00.000Z",
+        "textDescription": "Beginning Sat Dec 19 at 4:00 AM until further notice"
+      },
+      "cause": "CONSTRUCTION",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/64",
+      "updatedAt": "2026-12-04T21:57:13.000Z",
+      "rawHeader": "Larpenteur Ave & Birmingham St - Stop #42002 (eastbound) is closed for Route 64 beginning Sat Dec 19 at 4:00 AM until further notice due to construction",
+      "rawDescription": "Get on/off buses at:\r\nLarpenteur Ave & Clarence St - Stop #42001 (eastbound)\r\nLarpenteur Ave & Barclay St - Stop #42004 (eastbound)"
+    },
+    {
       "id": "49088",
       "agency": "Metro Transit",
       "severity": "Moderate",
@@ -3193,7 +2798,7 @@
       "cause": "CONSTRUCTION",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/74",
-      "updatedAt": "2026-09-28T08:00:01.000Z",
+      "updatedAt": "2026-12-04T19:08:20.000Z",
       "rawHeader": "Route 74 detoured off 46th St from Hiawatha Ave to 36th Ave S beginning Mon Sep 21 until further notice due to construction",
       "rawDescription": "No stops missed.\r\n\nEastbound buses will depart 46th St Station and turn right on 46th St, right on 34th Ave S, right on 42nd St, right on Hiawatha Ave, left on 46th St, and resume regular route.\r\n\nWestbound buses will travel regular route on 46th St to Hiawatha Ave, right on Hiawatha, left on 42nd St, left on 34th Ave S, left on 46th St, left on 36th Ave S into 46th St Station, and resume regular route."
     },
@@ -3246,17 +2851,17 @@
         "10247",
         "13794",
         "13798",
+        "53984",
         "80956",
         "80957",
         "81104",
+        "53982",
         "81106",
         "81118",
-        "53982",
-        "53984",
+        "80959",
         "53983",
         "53981",
         "80958",
-        "80959",
         "80817"
       ],
       "closedStopDetails": [
@@ -3354,6 +2959,9 @@
           "id": "13798"
         },
         {
+          "id": "53984"
+        },
+        {
           "id": "80956"
         },
         {
@@ -3363,16 +2971,16 @@
           "id": "81104"
         },
         {
+          "id": "53982"
+        },
+        {
           "id": "81106"
         },
         {
           "id": "81118"
         },
         {
-          "id": "53982"
-        },
-        {
-          "id": "53984"
+          "id": "80959"
         },
         {
           "id": "53983"
@@ -3382,9 +2990,6 @@
         },
         {
           "id": "80958"
-        },
-        {
-          "id": "80959"
         },
         {
           "id": "80817"
@@ -3401,84 +3006,6 @@
       "updatedAt": "2026-12-01T19:47:01.000Z",
       "rawHeader": "Route 74 returns to Arcade St",
       "rawDescription": "Effective Tuesday November 24, Route 74 buses will return to regular routing on Arcade St. Buses will follow the regular route as follows.\r\n\nEastbound 74 buses will travel regular route on 5th St to Wall St, left on Wall, right on 7th St, right on Minnehaha Ave to Forest St, and continue regular route.\r\n\nEastbound PM school trips from Johnson High School will travel the regular route on Arcade St to Sims Ave, continue on Arcade to Minnehaha Ave, left on Minnehaha Ave to Forest St, and continue regular route.\r\n\nWestbound 74 buses that depart Sun Ray Transit Center will travel regular route on Minnehaha Ave to Forest St, continue on Minnehaha to 7th St E, left on 7th St, left on Wall St, and continue regular route.\r\n\nWestbound AM school trips to Johnson High School will travel regular route Minnehaha Ave to Forest St, continue on Minnehaha Ave to Arcade St, right on Arcade St to Sims Ave, and continue regular route.\r\n\nFor eastbound Route 74 get on/off buses at:\r\n5th St E & Sibley St - Stop #11839 (eastbound)\r\n7th St E & Wall St - Stop #57215 (eastbound)\r\n7th St E & Lafayette Rd - Stop #11845 (eastbound)\r\n7th St E & Kittson St - Stop #11846 (eastbound)\r\n7th St E & Payne Ave - Stop #11847 (eastbound)\r\n7th St E & Maria Ave - Stop #11849 (eastbound)\r\n7th St E & Bates Ave - Stop #10239 (eastbound)\r\n7th St E & Eichenwald St - Stop #10241 (eastbound)\r\n7th St E & Hope St - Stop #10242 (eastbound)\r\n7th St E & Arcade St - Stop #10385 (eastbound)\r\nMinnehaha Ave & Forest St - Stop #49604 (eastbound)\r\nMinnehaha Ave & Earl St - Stop #49606 (eastbound)\r\n\nFor eastbound Route 74 school trips get on/off buses at:\r\nArcade St & Case Ave - Stop #13827 (southbound)\r\nArcade St & York Ave - Stop #10288 (southbound)\r\nArcade St & Neid Lane - Stop #10289 (southbound)\r\nMinnehaha Ave & Forest St - Stop #49604 (eastbound)\r\nMinnehaha Ave & Earl St - Stop #49606 (eastbound)\r\n\nFor westbound Route 74 get on/off buses at:\r\nMinnehaha Ave & Earl St - Stop #49658 (westbound)\r\nMinnehaha Ave & Forest St - Stop #49660 (westbound)\r\n7th St E & Arcade St - Stop #12915 (westbound)\r\n7th St E & Hope St - Stop #10294 (westbound)\r\n7th St E & Eichenwald St - Stop #10295 (westbound)\r\n7th St E & Bates Ave - Stop #10297 (westbound)\r\n7th St E & Maria Ave - Stop #11850 (westbound)\r\n7th St E & Payne Ave - Stop #11852 (westbound)\r\n7th St E & Kittson St - Stop #11853 (westbound)\r\n7th St E & Willius St - Stop #20011 (westbound)\r\n7th St E & Olive St - Stop #57415 (westbound)\r\nWall St & 7th St / 6th St - Stop #43282 (southbound)\r\n\nFor westbound Route 74 school trips get on/off buses at:\r\nMinnehaha Ave & Earl St - Stop #49658 (westbound)\r\nMinnehaha Ave & Forest St - Stop #49660 (westbound)\r\nArcade St & Neid Lane - Stop #10246 (northbound)\r\nArcade St & York Ave - Stop #10247 (northbound)\r\nArcade St & Case Ave - Stop #13794 (northbound)\r\nArcade St & Magnolia Ave - Stop #13798 (northbound)"
-    },
-    {
-      "id": "55932",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 113: Detour via Grand Ave S & 40th St W",
-      "summary": "Southbound Route 113 detoured off Grand Ave from 40th St to 48th St until later today due to police activity. Board at: Grand Ave S & 40th St W - Stop #14864 (southbound); 48th St W & Lyndale Ave S - Stop #2857 (westbound).",
-      "affectedRoutes": [
-        "Route 113"
-      ],
-      "direction": "Southbound",
-      "intersections": [
-        "Grand Ave S & 40th St W",
-        "48th St W & Lyndale Ave S",
-        "continue on 48th St to Grand Ave & resume regular route.\n\nAffected st",
-        "Grand Ave S & 42nd St W",
-        "Grand Ave S & 43rd St W"
-      ],
-      "closedStopIds": [
-        "14866",
-        "14867",
-        "14868",
-        "14870",
-        "53793",
-        "51781",
-        "14864",
-        "2857"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "14866",
-          "name": "Grand Ave S & 42nd St W",
-          "direction": "southbound"
-        },
-        {
-          "id": "14867",
-          "name": "Grand Ave S & 43rd St W",
-          "direction": "southbound"
-        },
-        {
-          "id": "14868",
-          "name": "Grand Ave S & 44th St W",
-          "direction": "southbound"
-        },
-        {
-          "id": "14870",
-          "name": "Grand Ave S & 46th St W",
-          "direction": "southbound"
-        },
-        {
-          "id": "53793",
-          "name": "Grand Ave S & 47th St W",
-          "direction": "southbound"
-        },
-        {
-          "id": "51781",
-          "name": "Grand Ave S & 48th St W",
-          "direction": "southbound"
-        },
-        {
-          "id": "14864"
-        },
-        {
-          "id": "2857"
-        }
-      ],
-      "riderAlternative": "Board at: Grand Ave S & 40th St W - Stop #14864 (southbound); 48th St W & Lyndale Ave S - Stop #2857 (westbound)",
-      "detourDetails": "Southbound buses will travel regular route on Grand Ave to 40th St, left on 40th St, right on Nicollet Ave, right on 48th St, continue on 48th St to Grand Ave and resume regular route.",
-      "activePeriod": {
-        "start": "2026-12-04T17:04:00.000Z",
-        "end": "2026-12-04T20:53:19.000Z"
-      },
-      "cause": "POLICE_ACTIVITY",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/113",
-      "updatedAt": "2026-12-04T17:04:23.000Z",
-      "rawHeader": "Southbound Route 113 detoured off Grand Ave from 40th St to 48th St until later today due to police activity",
-      "rawDescription": "Get on/off buses at:\r\nGrand Ave S & 40th St W - Stop #14864 (southbound)\r\n48th St W & Lyndale Ave S - Stop #2857 (westbound)\r\n\nSouthbound buses will travel regular route on Grand Ave to 40th St, left on 40th St, right on Nicollet Ave, right on 48th St, continue on 48th St to Grand Ave and resume regular route.\r\n\nAffected stops:\r\nGrand Ave S & 42nd St W - Stop #14866 (southbound)\r\nGrand Ave S & 43rd St W - Stop #14867 (southbound)\r\nGrand Ave S & 44th St W - Stop #14868 (southbound)\r\nGrand Ave S & 46th St W - Stop #14870 (southbound)\r\nGrand Ave S & 47th St W - Stop #53793 (southbound)\r\nGrand Ave S & 48th St W - Stop #51781 (southbound)"
     },
     {
       "id": "41775",
