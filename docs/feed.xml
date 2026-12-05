@@ -4,9 +4,36 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Sat, 05 Dec 2026 10:29:25 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 19:10:57 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
+    <item>
+      <title>[Critical] Route 2: Westbound 12:28 PM Trip Canceled (Franklin Ave E &amp; Franklin Station)</title>
+      <link>https://www.metrotransit.org/route/2</link>
+      <guid isPermaLink="false">Metro Transit-55985-2026-12-05T19:06:08.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 19:06:08 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 2</category>
+      <description>Westbound Route 2 trip departing Franklin Ave E &amp; Franklin Station at 12:28 PM canceled today due to mechanical issue</description>
+    </item>
+    <item>
+      <title>[Critical] Route 2, Route 2A: Eastbound 12:54 PM Trip Canceled (Franklin Ave W &amp; Hennepin Ave S)</title>
+      <link>https://www.metrotransit.org/route/2</link>
+      <guid isPermaLink="false">Metro Transit-55986-2026-12-05T19:06:46.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 19:06:46 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 2, Route 2A</category>
+      <description>Eastbound Route 2A trip departing Franklin Ave W &amp; Hennepin Ave S at 12:54 PM canceled today due to mechanical issue</description>
+    </item>
+    <item>
+      <title>[Critical] Route 74: Eastbound 11:39 AM Trip Canceled (46th St Station &amp; Gate C)</title>
+      <link>https://www.metrotransit.org/route/74</link>
+      <guid isPermaLink="false">Metro Transit-55982-2026-12-05T18:01:27.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 18:01:27 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 74</category>
+      <description>Eastbound Route 74 trip departing 46th St Station &amp; Gate C at 11:39 AM canceled today due to mechanical issue</description>
+    </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
       <link>https://www.metrotransit.org/route/440</link>
@@ -69,15 +96,6 @@
       <category>Critical</category>
       <category>Route 470</category>
       <description>Northbound Route 470 trip departing Rosemount Transit Station &amp; Park &amp; Ride at 7:25 AM canceled every Monday through Thursday through Thu Dec 31</description>
-    </item>
-    <item>
-      <title>[Critical] Route 470: Southbound 4:45 PM Trip Canceled (4th Ave S &amp; 3rd St S)</title>
-      <link>https://www.metrotransit.org/route/470</link>
-      <guid isPermaLink="false">Metro Transit-55865-2026-12-04T00:58:01.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 00:58:01 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 470</category>
-      <description>Southbound Route 470 trip departing 4th Ave S &amp; 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31</description>
     </item>
     <item>
       <title>[Critical] Route 470: Southbound 3:42 PM Trip Canceled (Gateway Ramp &amp; Platform)</title>
@@ -161,6 +179,33 @@
       <description>Southbound Route 490 trip departing Oak St SE &amp; 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1</description>
     </item>
     <item>
+      <title>[Critical] Route 540: Westbound 12:27 PM Trip Canceled (MOA Transit Station Gate G)</title>
+      <link>https://www.metrotransit.org/route/540</link>
+      <guid isPermaLink="false">Metro Transit-55984-2026-12-05T18:42:30.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 18:42:30 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 540</category>
+      <description>Westbound Route 540 trip departing MOA Transit Station Gate G at 12:27 PM canceled today due to mechanical issue</description>
+    </item>
+    <item>
+      <title>[Critical] Route 724: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/724</link>
+      <guid isPermaLink="false">Metro Transit-55981-2026-12-05T17:35:36.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 17:35:36 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 724</category>
+      <description>Route 724 trips departing Starlite Transit Center &amp; Gate A at 11:32 AM and departing Brooklyn Ctr Transit Ctr Gate C at 12:00 PM canceled today</description>
+    </item>
+    <item>
+      <title>[Critical] Route 724: Southbound 12:32 PM Trip Canceled (Starlite Transit Center &amp; Gate A)</title>
+      <link>https://www.metrotransit.org/route/724</link>
+      <guid isPermaLink="false">Metro Transit-55983-2026-12-05T18:28:04.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 18:28:04 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 724</category>
+      <description>Southbound Route 724 trip departing Starlite Transit Center &amp; Gate A at 12:32 PM canceled today</description>
+    </item>
+    <item>
       <title>[Moderate] METRO A Line: Detour via 46th St (Hiawatha Ave to 36th Ave S)</title>
       <link>https://www.metrotransit.org/route/aline</link>
       <guid isPermaLink="false">Metro Transit-52943-2026-09-28T08:00:01.000Z</guid>
@@ -190,8 +235,8 @@
     <item>
       <title>[Moderate] METRO E Line: Detour via 44th St &amp; Abbott St</title>
       <link>https://www.metrotransit.org/route/eline</link>
-      <guid isPermaLink="false">Metro Transit-55556-2026-12-05T06:00:02.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55556-2026-12-05T14:30:01.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 14:30:01 GMT</pubDate>
       <category>Moderate</category>
       <category>METRO E Line</category>
       <description>METRO E Line detoured off 44th St from Xerxes Ave to Sheridan Ave and off Sheridan Ave from 44th St to 42nd St from 9:00 AM to 3:00 PM on Sat Dec 5 due to Reindeer Days event. Board at: 44th St &amp; Abbott Station - Stop #6195 (eastbound); Sheridan Ave S &amp; 42nd St W - Stop #6203 (northbound); Sheridan &amp; 39th St Station - Stop #6206 (northbound). | Action: Board at: 44th St &amp; Abbott Station - Stop #6195 (eastbound); Sheridan Ave S &amp; 42nd St W - Stop #6203 (northbound); Sheridan &amp; 39th St Station - Stop #6206 (northbound)</description>
@@ -271,8 +316,8 @@
     <item>
       <title>[Moderate] Route 36: Detour via Xerxes Ave S &amp; 44th St W</title>
       <link>https://www.metrotransit.org/route/36</link>
-      <guid isPermaLink="false">Metro Transit-55555-2026-12-05T06:00:02.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55555-2026-12-05T14:30:01.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 14:30:01 GMT</pubDate>
       <category>Moderate</category>
       <category>Route 36</category>
       <description>Route 36 detoured off 44th St from Xerxes Ave to Sheridan Ave and off Sheridan Ave from 44th St to 42nd St from 9:00 AM to 3:00 PM on Sat Dec 5 due to Reindeer Days event. Board at: Xerxes Ave S &amp; 44th St W - Stop #6249 (northbound); Sheridan Ave S &amp; 42nd St W - Stop #6203 (northbound). | Action: Board at: Xerxes Ave S &amp; 44th St W - Stop #6249 (northbound); Sheridan Ave S &amp; 42nd St W - Stop #6203 (northbound)</description>
@@ -348,24 +393,6 @@
       <category>Moderate</category>
       <category>Route 64</category>
       <description>Route 64 detoured off 5th St from Sibley St to Wacouta St until further notice due to utility work. Board at: 5th St &amp; Jackson St - Stop #11838 (eastbound); 7th St E &amp; Wall St - Stop #57215 (eastbound). | Action: Board at: 5th St &amp; Jackson St - Stop #11838 (eastbound); 7th St E &amp; Wall St - Stop #57215 (eastbound)</description>
-    </item>
-    <item>
-      <title>[Moderate] Route 64: Stop Closed at Larpenteur Ave &amp; Birmingham St</title>
-      <link>https://www.metrotransit.org/route/64</link>
-      <guid isPermaLink="false">Metro Transit-55959-2026-12-04T21:57:13.000Z</guid>
-      <pubDate>Fri, 04 Dec 2026 21:57:13 GMT</pubDate>
-      <category>Moderate</category>
-      <category>Route 64</category>
-      <description>Larpenteur Ave &amp; Birmingham St - Stop #42002 (eastbound) is closed for Route 64 beginning Sat Dec 19 at 4:00 AM until further notice due to construction. Board at: Larpenteur Ave &amp; Clarence St - Stop #42001 (eastbound); Larpenteur Ave &amp; Barclay St - Stop #42004 (eastbound). | Action: Board at: Larpenteur Ave &amp; Clarence St - Stop #42001 (eastbound); Larpenteur Ave &amp; Barclay St - Stop #42004 (eastbound)</description>
-    </item>
-    <item>
-      <title>[Moderate] Route 68: Detour via Jackson St &amp; Sims Ave</title>
-      <link>https://www.metrotransit.org/route/68</link>
-      <guid isPermaLink="false">Metro Transit-49088-2026-11-23T18:23:24.000Z</guid>
-      <pubDate>Mon, 23 Nov 2026 18:23:24 GMT</pubDate>
-      <category>Moderate</category>
-      <category>Route 68</category>
-      <description>Route 68 detoured off Jackson St from Pennsylvania Ave to Cayuga St beginning Mon May 18 at 4:00 AM until further notice due to construction. Board at: Jackson St &amp; Mount Airy (Winter St) - Stop #18014 (northbound); Jackson St &amp; Sims Ave - Stop #18022 (northbound). | Action: Board at: Jackson St &amp; Mount Airy (Winter St) - Stop #18014 (northbound); Jackson St &amp; Sims Ave - Stop #18022 (northbound)</description>
     </item>
     <item>
       <title>[Moderate] Route 68, Route 75: Stop Closed at Robert St S &amp; Wentworth Ave</title>
@@ -654,6 +681,15 @@
       <category>Minor</category>
       <category>Route 64</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 64</description>
+    </item>
+    <item>
+      <title>[Minor] Route 64: Service Advisory</title>
+      <link>https://github.com/aminamos/transit-alert-mirror</link>
+      <guid isPermaLink="false">Metro Transit-55980-2026-12-05T15:42:01.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 15:42:01 GMT</pubDate>
+      <category>Minor</category>
+      <category>Route 64</category>
+      <description>Larpenteur Ave &amp; Birmingham St - Stop #42002 (eastbound) and Larpenteur Ave &amp; Birmingham St - Stop #5376 (westbound) are permanently eliminated for Route 64 beginning Sat Dec 19 at 4:00 AM. Board at: Larpenteur Ave &amp; Barclay St - Stop #5374 (westbound); Larpenteur Ave &amp; Clarence St - Stop #5377 (westbound). | Action: Board at: Larpenteur Ave &amp; Barclay St - Stop #5374 (westbound); Larpenteur Ave &amp; Clarence St - Stop #5377 (westbound)</description>
     </item>
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 65</title>

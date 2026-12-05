@@ -2,19 +2,77 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-87-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-36-orange)](#-moderate-detours--changes)
-[![Minor](https://img.shields.io/badge/Minor-34-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-69-brightgreen)](#-routes-index)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-91-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-22-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-34-orange)](#-moderate-detours--changes)
+[![Minor](https://img.shields.io/badge/Minor-35-lightgrey)](#-minor-advisories)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-70-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-05T10:29:25.334Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-05T19:10:57.950Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (2) • **METRO Blue Line** (2) • **METRO E Line** (2) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **Route 2** (1) • **Route 4** (1) • **Route 4B** (1) • **Route 7** (2) • **Route 9** (3) • **Route 11** (1) • **Route 14** (1) • **Route 18** (4) • **Route 22** (2) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 36** (1) • **Route 38** (2) • **Route 54** (4) • **Route 54M** (1) • **Route 61** (4) • **Route 62** (1) • **Route 63** (4) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (3) • **Route 71** (1) • **Route 72** (2) • **Route 74** (5) • **Route 75** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (2) • **METRO Blue Line** (2) • **METRO E Line** (2) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **Route 2** (3) • **Route 2A** (1) • **Route 4** (1) • **Route 4B** (1) • **Route 7** (2) • **Route 9** (3) • **Route 11** (1) • **Route 14** (1) • **Route 18** (4) • **Route 22** (2) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 36** (1) • **Route 38** (2) • **Route 54** (4) • **Route 54M** (1) • **Route 61** (4) • **Route 62** (1) • **Route 63** (4) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (2) • **Route 71** (1) • **Route 72** (2) • **Route 74** (6) • **Route 75** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (2) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (3) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
+
+### 🚨 Route 2: Westbound 12:28 PM Trip Canceled (Franklin Ave E & Franklin Station)
+
+- **Affected Routes**: `Route 2`
+- **Direction**: Westbound
+- **Severity**: `Critical`
+- **Closed Stops**: Stop #13309, Stop #13315, Stop #13318, Stop #13319, Stop #13324, Stop #13328, Stop #13335, Stop #15630 *(+6 more)*
+
+**Summary**: Westbound Route 2 trip departing Franklin Ave E & Franklin Station at 12:28 PM canceled today due to mechanical issue
+
+[Official Agency Advisory](https://www.metrotransit.org/route/2)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Westbound Route 2 trip departing Franklin Ave E & Franklin Station at 12:28 PM canceled today due to mechanical issue
+
+</details>
+
+---
+
+### 🚨 Route 2, Route 2A: Eastbound 12:54 PM Trip Canceled (Franklin Ave W & Hennepin Ave S)
+
+- **Affected Routes**: `Route 2` `Route 2A`
+- **Direction**: Eastbound
+- **Severity**: `Critical`
+
+**Summary**: Eastbound Route 2A trip departing Franklin Ave W & Hennepin Ave S at 12:54 PM canceled today due to mechanical issue
+
+[Official Agency Advisory](https://www.metrotransit.org/route/2)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Eastbound Route 2A trip departing Franklin Ave W & Hennepin Ave S at 12:54 PM canceled today due to mechanical issue
+
+</details>
+
+---
+
+### 🚨 Route 74: Eastbound 11:39 AM Trip Canceled (46th St Station & Gate C)
+
+- **Affected Routes**: `Route 74`
+- **Direction**: Eastbound
+- **Severity**: `Critical`
+
+**Summary**: Eastbound Route 74 trip departing 46th St Station & Gate C at 11:39 AM canceled today due to mechanical issue
+
+[Official Agency Advisory](https://www.metrotransit.org/route/74)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Eastbound Route 74 trip departing 46th St Station & Gate C at 11:39 AM canceled today due to mechanical issue
+
+</details>
+
+---
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
@@ -185,31 +243,6 @@ Please review the affected trips and check your route schedule for alternative t
 <summary>Raw Dispatcher Message</summary>
 
 **Header**: Northbound Route 470 trip departing Rosemount Transit Station & P&R at 7:25 AM canceled every Monday through Thursday through Thu Dec 31
-
-```text
-MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
-
-Please review the affected trips and check your route schedule for alternative travel options.
-```
-
-</details>
-
----
-
-### 🚨 Route 470: Southbound 4:45 PM Trip Canceled (4th Ave S & 3rd St S)
-
-- **Affected Routes**: `Route 470`
-- **Direction**: Southbound
-- **Severity**: `Critical`
-
-**Summary**: Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31
-
-[Official Agency Advisory](https://www.metrotransit.org/route/470)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31
 
 ```text
 MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
@@ -442,6 +475,63 @@ MVTA will be temporarily removing a limited number of morning and afternoon trip
 
 Please review the affected trips and check your route schedule for alternative travel options.
 ```
+
+</details>
+
+---
+
+### 🚨 Route 540: Westbound 12:27 PM Trip Canceled (MOA Transit Station Gate G)
+
+- **Affected Routes**: `Route 540`
+- **Direction**: Westbound
+- **Severity**: `Critical`
+
+**Summary**: Westbound Route 540 trip departing MOA Transit Station Gate G at 12:27 PM canceled today due to mechanical issue
+
+[Official Agency Advisory](https://www.metrotransit.org/route/540)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Westbound Route 540 trip departing MOA Transit Station Gate G at 12:27 PM canceled today due to mechanical issue
+
+</details>
+
+---
+
+### 🚨 Route 724: Service Canceled
+
+- **Affected Routes**: `Route 724`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 724 trips departing Starlite Transit Center & Gate A at 11:32 AM and departing Brooklyn Ctr Transit Ctr Gate C at 12:00 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/724)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 724 trips departing Starlite Transit Center & Gate A at 11:32 AM and departing Brooklyn Ctr Transit Ctr Gate C at 12:00 PM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 724: Southbound 12:32 PM Trip Canceled (Starlite Transit Center & Gate A)
+
+- **Affected Routes**: `Route 724`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+
+**Summary**: Southbound Route 724 trip departing Starlite Transit Center & Gate A at 12:32 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/724)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound Route 724 trip departing Starlite Transit Center & Gate A at 12:32 PM canceled today
 
 </details>
 
@@ -1245,87 +1335,6 @@ Affected direction: Eastbound
 
 Affected stops:
 Wacouta St & 5th St / 6th St - Stop #11842 (northbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 64: Stop Closed at Larpenteur Ave & Birmingham St
-
-- **Affected Routes**: `Route 64`
-- **Direction**: Eastbound
-- **Severity**: `Moderate`
-- **Schedule**: Beginning Sat Dec 19 at 4:00 AM until further notice
-- **Corridors & Intersections**: Larpenteur Ave & Birmingham St; Larpenteur Ave & Clarence St; Larpenteur Ave & Barclay St
-- **Closed Stops**: Stop #42002, Stop #42001, Stop #42004
-
-**Summary**: Larpenteur Ave & Birmingham St - Stop #42002 (eastbound) is closed for Route 64 beginning Sat Dec 19 at 4:00 AM until further notice due to construction. Board at: Larpenteur Ave & Clarence St - Stop #42001 (eastbound); Larpenteur Ave & Barclay St - Stop #42004 (eastbound).
-
-> 💡 **Rider Action**: Board at: Larpenteur Ave & Clarence St - Stop #42001 (eastbound); Larpenteur Ave & Barclay St - Stop #42004 (eastbound)
-
-[Official Agency Advisory](https://www.metrotransit.org/route/64)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Larpenteur Ave & Birmingham St - Stop #42002 (eastbound) is closed for Route 64 beginning Sat Dec 19 at 4:00 AM until further notice due to construction
-
-```text
-Get on/off buses at:
-Larpenteur Ave & Clarence St - Stop #42001 (eastbound)
-Larpenteur Ave & Barclay St - Stop #42004 (eastbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 68: Detour via Jackson St & Sims Ave
-
-- **Affected Routes**: `Route 68`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Schedule**: Beginning Mon May 18 at 4:00 AM until further notice
-- **Corridors & Intersections**: Jackson St & Sims Ave; Jackson St & Winter St; left on Jackson St & resume regular route.
-
-Affected st; Jackson St & Empire Dr; Jackson St & Sycamore St
-- **Closed Stops**: Jackson St & Empire Dr (Stop #18016), Jackson St & Sycamore St (Stop #18018), Jackson St & Cayuga St (Stop #18020), Jackson St & Cayuga St (Stop #40057), Sycamore St & Jackson St (Stop #40146), Stop #18014, Stop #18022, Stop #40138 *(+1 more)*
-
-**Summary**: Route 68 detoured off Jackson St from Pennsylvania Ave to Cayuga St beginning Mon May 18 at 4:00 AM until further notice due to construction. Board at: Jackson St & Mount Airy (Winter St) - Stop #18014 (northbound); Jackson St & Sims Ave - Stop #18022 (northbound).
-
-> 💡 **Rider Action**: Board at: Jackson St & Mount Airy (Winter St) - Stop #18014 (northbound); Jackson St & Sims Ave - Stop #18022 (northbound)
-
-> 🔄 **Detour Path**: Northbound buses will travel regular route on Jackson St to Pennsylvania Ave, right on Pennsylvania Ave, left on L' orient St, left on Cayuga St, right on Jackson St, and and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/68)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 68 detoured off Jackson St from Pennsylvania Ave to Cayuga St beginning Mon May 18 at 4:00 AM until further notice due to construction
-
-```text
-Update 11/23 at 12:20 pm: change to northbound detour routing.
-
-For northbound Route 68 get on/off buses at:
-Jackson St & Mount Airy (Winter St) - Stop #18014 (northbound)
-Jackson St & Sims Ave - Stop #18022 (northbound)
-
-For southbound Route 68 get on/off buses at:
-Jackson St & Sims Ave - Stop #40138 (southbound)
-Jackson St & Winter St (Mount Airy) - Stop #40156 (southbound)
-
-Northbound buses will travel regular route on Jackson St to Pennsylvania Ave, right on Pennsylvania Ave, left on L' orient St, left on Cayuga St, right on Jackson St, and and resume regular route.
-
-Southbound buses will travel regular route on Jackson St to Cayuga St, left on Cayuga St, right on L' orient St, right on Pennsylvania Ave, left on Jackson St and resume regular route.
-
-Affected stops:
-Jackson St & Empire Dr - Stop #18016 (northbound)
-Jackson St & Sycamore St - Stop #18018 (northbound)
-Jackson St & Cayuga St - Stop #18020 (northbound)
-Jackson St & Cayuga St - Stop #40057 (southbound)
-Sycamore St & Jackson St - Stop #40146 (westbound)
 ```
 
 </details>
@@ -2275,6 +2284,38 @@ Effective Saturday, Dec. 5 the following service changes begin for Route 64:
 Schedule will be adjusted due to completion of E. 7th St. construction.
 
 View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
+```
+
+</details>
+
+---
+
+### ℹ️ Route 64: Service Advisory
+
+- **Affected Routes**: `Route 64`
+- **Direction**: Both Directions
+- **Severity**: `Minor`
+- **Schedule**: Beginning Sat Dec 19 at 4:00 AM
+- **Corridors & Intersections**: Larpenteur Ave & Birmingham St; and Larpenteur Ave & Birmingham St; Larpenteur Ave & Barclay St; Larpenteur Ave & Clarence St
+- **Closed Stops**: Stop #42002, Stop #5376, Stop #5374, Stop #5377, Stop #42001, Stop #42004
+
+**Summary**: Larpenteur Ave & Birmingham St - Stop #42002 (eastbound) and Larpenteur Ave & Birmingham St - Stop #5376 (westbound) are permanently eliminated for Route 64 beginning Sat Dec 19 at 4:00 AM. Board at: Larpenteur Ave & Barclay St - Stop #5374 (westbound); Larpenteur Ave & Clarence St - Stop #5377 (westbound).
+
+> 💡 **Rider Action**: Board at: Larpenteur Ave & Barclay St - Stop #5374 (westbound); Larpenteur Ave & Clarence St - Stop #5377 (westbound)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Larpenteur Ave & Birmingham St - Stop #42002 (eastbound) and Larpenteur Ave & Birmingham St - Stop #5376 (westbound) are permanently eliminated for Route 64 beginning Sat Dec 19 at 4:00 AM
+
+```text
+For eastbound Route 64 get on/off buses at:
+Larpenteur Ave & Barclay St - Stop #5374 (westbound)
+Larpenteur Ave & Clarence St - Stop #5377 (westbound)
+
+For westbound Route 64 get on/off buses at:
+Larpenteur Ave & Clarence St - Stop #42001 (eastbound)
+Larpenteur Ave & Barclay St - Stop #42004 (eastbound)
 ```
 
 </details>

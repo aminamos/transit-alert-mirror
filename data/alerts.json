@@ -1,16 +1,153 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-05T10:29:25.334Z",
-    "totalAlerts": 87,
-    "criticalCount": 17,
-    "moderateCount": 36,
-    "minorCount": 34,
-    "affectedRoutesCount": 69,
+    "generatedAt": "2026-12-05T19:10:57.950Z",
+    "totalAlerts": 91,
+    "criticalCount": 22,
+    "moderateCount": 34,
+    "minorCount": 35,
+    "affectedRoutesCount": 70,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
+    {
+      "id": "55985",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 2: Westbound 12:28 PM Trip Canceled (Franklin Ave E & Franklin Station)",
+      "summary": "Westbound Route 2 trip departing Franklin Ave E & Franklin Station at 12:28 PM canceled today due to mechanical issue",
+      "affectedRoutes": [
+        "Route 2"
+      ],
+      "direction": "Westbound",
+      "intersections": [],
+      "closedStopIds": [
+        "13309",
+        "13315",
+        "13318",
+        "13319",
+        "13324",
+        "13328",
+        "13335",
+        "15630",
+        "51533",
+        "56698",
+        "56137",
+        "50160",
+        "1096",
+        "57469"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "13309"
+        },
+        {
+          "id": "13315"
+        },
+        {
+          "id": "13318"
+        },
+        {
+          "id": "13319"
+        },
+        {
+          "id": "13324"
+        },
+        {
+          "id": "13328"
+        },
+        {
+          "id": "13335"
+        },
+        {
+          "id": "15630"
+        },
+        {
+          "id": "51533"
+        },
+        {
+          "id": "56698"
+        },
+        {
+          "id": "56137"
+        },
+        {
+          "id": "50160"
+        },
+        {
+          "id": "1096"
+        },
+        {
+          "id": "57469"
+        }
+      ],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-05T19:05:00.000Z",
+        "end": "2026-12-05T19:41:00.000Z"
+      },
+      "cause": "TECHNICAL_PROBLEM",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/2",
+      "updatedAt": "2026-12-05T19:06:08.000Z",
+      "rawHeader": "Westbound Route 2 trip departing Franklin Ave E & Franklin Station at 12:28 PM canceled today due to mechanical issue",
+      "rawDescription": ""
+    },
+    {
+      "id": "55986",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 2, Route 2A: Eastbound 12:54 PM Trip Canceled (Franklin Ave W & Hennepin Ave S)",
+      "summary": "Eastbound Route 2A trip departing Franklin Ave W & Hennepin Ave S at 12:54 PM canceled today due to mechanical issue",
+      "affectedRoutes": [
+        "Route 2",
+        "Route 2A"
+      ],
+      "direction": "Eastbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-05T19:06:00.000Z",
+        "end": "2026-12-05T20:23:00.000Z"
+      },
+      "cause": "TECHNICAL_PROBLEM",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/2",
+      "updatedAt": "2026-12-05T19:06:46.000Z",
+      "rawHeader": "Eastbound Route 2A trip departing Franklin Ave W & Hennepin Ave S at 12:54 PM canceled today due to mechanical issue",
+      "rawDescription": ""
+    },
+    {
+      "id": "55982",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 74: Eastbound 11:39 AM Trip Canceled (46th St Station & Gate C)",
+      "summary": "Eastbound Route 74 trip departing 46th St Station & Gate C at 11:39 AM canceled today due to mechanical issue",
+      "affectedRoutes": [
+        "Route 74"
+      ],
+      "direction": "Eastbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-05T18:01:00.000Z",
+        "end": "2026-12-05T19:35:00.000Z"
+      },
+      "cause": "TECHNICAL_PROBLEM",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/74",
+      "updatedAt": "2026-12-05T18:01:27.000Z",
+      "rawHeader": "Eastbound Route 74 trip departing 46th St Station & Gate C at 11:39 AM canceled today due to mechanical issue",
+      "rawDescription": ""
+    },
     {
       "id": "55857",
       "agency": "Metro Transit",
@@ -191,32 +328,6 @@
       "url": "https://www.metrotransit.org/route/470",
       "updatedAt": "2026-12-03T19:11:10.000Z",
       "rawHeader": "Northbound Route 470 trip departing Rosemount Transit Station & P&R at 7:25 AM canceled every Monday through Thursday through Thu Dec 31",
-      "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
-    },
-    {
-      "id": "55865",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 470: Southbound 4:45 PM Trip Canceled (4th Ave S & 3rd St S)",
-      "summary": "Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31",
-      "affectedRoutes": [
-        "Route 470"
-      ],
-      "direction": "Southbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-07T22:45:00.000Z",
-        "end": "2026-12-08T00:43:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-04T00:58:01.000Z",
-      "rawHeader": "Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
     {
@@ -456,6 +567,84 @@
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
     {
+      "id": "55984",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 540: Westbound 12:27 PM Trip Canceled (MOA Transit Station Gate G)",
+      "summary": "Westbound Route 540 trip departing MOA Transit Station Gate G at 12:27 PM canceled today due to mechanical issue",
+      "affectedRoutes": [
+        "Route 540"
+      ],
+      "direction": "Westbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-05T18:42:00.000Z",
+        "end": "2026-12-05T19:58:00.000Z"
+      },
+      "cause": "TECHNICAL_PROBLEM",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/540",
+      "updatedAt": "2026-12-05T18:42:30.000Z",
+      "rawHeader": "Westbound Route 540 trip departing MOA Transit Station Gate G at 12:27 PM canceled today due to mechanical issue",
+      "rawDescription": ""
+    },
+    {
+      "id": "55981",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 724: Service Canceled",
+      "summary": "Route 724 trips departing Starlite Transit Center & Gate A at 11:32 AM and departing Brooklyn Ctr Transit Ctr Gate C at 12:00 PM canceled today",
+      "affectedRoutes": [
+        "Route 724"
+      ],
+      "direction": "Both Directions",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-05T17:35:00.000Z",
+        "end": "2026-12-05T19:19:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/724",
+      "updatedAt": "2026-12-05T17:35:36.000Z",
+      "rawHeader": "Route 724 trips departing Starlite Transit Center & Gate A at 11:32 AM and departing Brooklyn Ctr Transit Ctr Gate C at 12:00 PM canceled today",
+      "rawDescription": ""
+    },
+    {
+      "id": "55983",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 724: Southbound 12:32 PM Trip Canceled (Starlite Transit Center & Gate A)",
+      "summary": "Southbound Route 724 trip departing Starlite Transit Center & Gate A at 12:32 PM canceled today",
+      "affectedRoutes": [
+        "Route 724"
+      ],
+      "direction": "Southbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-05T18:32:00.000Z",
+        "end": "2026-12-05T19:50:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/724",
+      "updatedAt": "2026-12-05T18:28:04.000Z",
+      "rawHeader": "Southbound Route 724 trip departing Starlite Transit Center & Gate A at 12:32 PM canceled today",
+      "rawDescription": ""
+    },
+    {
       "id": "52943",
       "agency": "Metro Transit",
       "severity": "Moderate",
@@ -618,7 +807,7 @@
       "cause": "OTHER_CAUSE",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/eline",
-      "updatedAt": "2026-12-05T06:00:02.000Z",
+      "updatedAt": "2026-12-05T14:30:01.000Z",
       "rawHeader": "METRO E Line detoured off 44th St from Xerxes Ave to Sheridan Ave and off Sheridan Ave from 44th St to 42nd St from 9:00 AM to 3:00 PM on Sat Dec 5 due to Reindeer Days event",
       "rawDescription": "For northbound E Line get on/off buses at:\r\n44th St & Abbott Station - Stop #6195 (eastbound)\r\nSheridan Ave S & 42nd St W - Stop #6203 (northbound)\r\nSheridan & 39th St Station - Stop #6206 (northbound)\r\n\nFor southbound E Line get on/off buses at:\r\n39th St & Sheridan Station - Stop #1117 (westbound)\r\nSheridan Ave S & 42nd St W - Stop #6378 (southbound)\r\n44th St & Abbott Station - Stop #6386 (westbound)\r\n\nNorthbound buses will travel regular route on 44th St to Xerxes Ave, left on Xerxes, right on 42nd St, left on Sheridan Ave, and resume regular route.\r\n\nSouthbound buses will travel regular route on Sheridan Ave to 42nd St, right on 42nd St, left on Xerxes Ave, right on 44th St, and resume regular route.\r\n\nAffected stops:\r\nSheridan & 43rd St Station - Stop #6202 (northbound)\r\nSheridan & 43rd St Station - Stop #6379 (southbound)"
     },
@@ -1136,7 +1325,7 @@
       "cause": "OTHER_CAUSE",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/36",
-      "updatedAt": "2026-12-05T06:00:02.000Z",
+      "updatedAt": "2026-12-05T14:30:01.000Z",
       "rawHeader": "Route 36 detoured off 44th St from Xerxes Ave to Sheridan Ave and off Sheridan Ave from 44th St to 42nd St from 9:00 AM to 3:00 PM on Sat Dec 5 due to Reindeer Days event",
       "rawDescription": "For northbound Route 36 get on/off buses at:\r\nXerxes Ave S & 44th St W - Stop #6249 (northbound)\r\nSheridan Ave S & 42nd St W - Stop #6203 (northbound)\r\n\nFor southbound Route 36 get on/off buses at:\r\nSheridan Ave S & 42nd St W - Stop #6378 (southbound)\r\nXerxes Ave S & 46th St W - Stop #6208 (southbound)\r\n\nNorthbound buses will travel regular route on Xerxes Ave to 44th St, continue on Xerxes to 42nd St, right on 42nd St, left on Sheridan Ave, and resume regular route.\r\n\nSouthbound buses will travel regular route on Sheridan Ave to 42nd St, right on 42nd St, left on Xerxes Ave to 44th St, and resume regular route.\r\n\nAffected stops:\r\n44th St W & Upton Ave S - Stop #6201 (eastbound)\r\nSheridan & 43rd St Station - Stop #6202 (northbound)\r\nSheridan & 43rd St Station - Stop #6379 (southbound)\r\n44th St W & Upton Ave S - Stop #6380 (westbound)\r\n44th St W & Xerxes Ave S - Stop #6383 (westbound)"
     },
@@ -1213,22 +1402,22 @@
         "10291",
         "11850",
         "43282",
-        "53982",
-        "53984",
+        "80716",
         "80817",
         "80939",
         "80956",
         "80957",
-        "81106",
-        "81118",
-        "81105",
+        "80958",
         "80959",
         "80997",
         "81104",
-        "80958",
-        "80716",
+        "81105",
+        "81106",
+        "53983",
+        "53984",
         "53981",
-        "53983"
+        "53982",
+        "81118"
       ],
       "closedStopDetails": [
         {
@@ -1265,10 +1454,7 @@
           "id": "43282"
         },
         {
-          "id": "53982"
-        },
-        {
-          "id": "53984"
+          "id": "80716"
         },
         {
           "id": "80817"
@@ -1283,13 +1469,7 @@
           "id": "80957"
         },
         {
-          "id": "81106"
-        },
-        {
-          "id": "81118"
-        },
-        {
-          "id": "81105"
+          "id": "80958"
         },
         {
           "id": "80959"
@@ -1301,16 +1481,25 @@
           "id": "81104"
         },
         {
-          "id": "80958"
+          "id": "81105"
         },
         {
-          "id": "80716"
+          "id": "81106"
+        },
+        {
+          "id": "53983"
+        },
+        {
+          "id": "53984"
         },
         {
           "id": "53981"
         },
         {
-          "id": "53983"
+          "id": "53982"
+        },
+        {
+          "id": "81118"
         }
       ],
       "riderAlternative": "Board at: 5th St E & Sibley St - Stop #11839 (eastbound); 7th St E & Wall St - Stop #57215 (eastbound); 7th St E & Maria Ave - Stop #11849 (eastbound)",
@@ -1471,20 +1660,20 @@
         "10247",
         "13794",
         "13798",
-        "53983",
-        "53981",
-        "80958",
+        "80957",
         "80959",
-        "81104",
         "81105",
         "81118",
-        "81106",
-        "80957",
-        "80817",
-        "80939",
-        "80956",
+        "53982",
+        "53981",
         "53984",
-        "53982"
+        "53983",
+        "81106",
+        "81104",
+        "80958",
+        "80956",
+        "80817",
+        "80939"
       ],
       "closedStopDetails": [
         {
@@ -1572,19 +1761,10 @@
           "id": "13798"
         },
         {
-          "id": "53983"
-        },
-        {
-          "id": "53981"
-        },
-        {
-          "id": "80958"
+          "id": "80957"
         },
         {
           "id": "80959"
-        },
-        {
-          "id": "81104"
         },
         {
           "id": "81105"
@@ -1593,25 +1773,34 @@
           "id": "81118"
         },
         {
+          "id": "53982"
+        },
+        {
+          "id": "53981"
+        },
+        {
+          "id": "53984"
+        },
+        {
+          "id": "53983"
+        },
+        {
           "id": "81106"
         },
         {
-          "id": "80957"
+          "id": "81104"
+        },
+        {
+          "id": "80958"
+        },
+        {
+          "id": "80956"
         },
         {
           "id": "80817"
         },
         {
           "id": "80939"
-        },
-        {
-          "id": "80956"
-        },
-        {
-          "id": "53984"
-        },
-        {
-          "id": "53982"
         }
       ],
       "riderAlternative": "Board at: Arcade St & Magnolia Ave - Stop #13823 (southbound); Arcade St & Case Ave - Stop #13827 (southbound); Arcade St & York Ave - Stop #10288 (southbound)",
@@ -1773,130 +1962,6 @@
       "rawDescription": "Get on/off eastbound buses at:\r\n5th St & Jackson St - Stop #11838 (eastbound)\r\n7th St E & Wall St - Stop #57215 (eastbound)\r\n\nEastbound buses will travel regular route on 5th St to Sibley St, left on Sibley St, right on 7th St to Wacouta St and resume regular route.\r\n\nWestbound buses will travel regular route.\r\n\nAffected direction: Eastbound\r\n\nAffected stops:\r\nWacouta St & 5th St / 6th St - Stop #11842 (northbound)"
     },
     {
-      "id": "55959",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 64: Stop Closed at Larpenteur Ave & Birmingham St",
-      "summary": "Larpenteur Ave & Birmingham St - Stop #42002 (eastbound) is closed for Route 64 beginning Sat Dec 19 at 4:00 AM until further notice due to construction. Board at: Larpenteur Ave & Clarence St - Stop #42001 (eastbound); Larpenteur Ave & Barclay St - Stop #42004 (eastbound).",
-      "affectedRoutes": [
-        "Route 64"
-      ],
-      "direction": "Eastbound",
-      "intersections": [
-        "Larpenteur Ave & Birmingham St",
-        "Larpenteur Ave & Clarence St",
-        "Larpenteur Ave & Barclay St"
-      ],
-      "closedStopIds": [
-        "42002",
-        "42001",
-        "42004"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "42002"
-        },
-        {
-          "id": "42001"
-        },
-        {
-          "id": "42004"
-        }
-      ],
-      "riderAlternative": "Board at: Larpenteur Ave & Clarence St - Stop #42001 (eastbound); Larpenteur Ave & Barclay St - Stop #42004 (eastbound)",
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-19T10:00:00.000Z",
-        "textDescription": "Beginning Sat Dec 19 at 4:00 AM until further notice"
-      },
-      "cause": "CONSTRUCTION",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/64",
-      "updatedAt": "2026-12-04T21:57:13.000Z",
-      "rawHeader": "Larpenteur Ave & Birmingham St - Stop #42002 (eastbound) is closed for Route 64 beginning Sat Dec 19 at 4:00 AM until further notice due to construction",
-      "rawDescription": "Get on/off buses at:\r\nLarpenteur Ave & Clarence St - Stop #42001 (eastbound)\r\nLarpenteur Ave & Barclay St - Stop #42004 (eastbound)"
-    },
-    {
-      "id": "49088",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 68: Detour via Jackson St & Sims Ave",
-      "summary": "Route 68 detoured off Jackson St from Pennsylvania Ave to Cayuga St beginning Mon May 18 at 4:00 AM until further notice due to construction. Board at: Jackson St & Mount Airy (Winter St) - Stop #18014 (northbound); Jackson St & Sims Ave - Stop #18022 (northbound).",
-      "affectedRoutes": [
-        "Route 68"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Jackson St & Sims Ave",
-        "Jackson St & Winter St",
-        "left on Jackson St & resume regular route.\n\nAffected st",
-        "Jackson St & Empire Dr",
-        "Jackson St & Sycamore St"
-      ],
-      "closedStopIds": [
-        "18016",
-        "18018",
-        "18020",
-        "40057",
-        "40146",
-        "18014",
-        "18022",
-        "40138",
-        "40156"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "18016",
-          "name": "Jackson St & Empire Dr",
-          "direction": "northbound"
-        },
-        {
-          "id": "18018",
-          "name": "Jackson St & Sycamore St",
-          "direction": "northbound"
-        },
-        {
-          "id": "18020",
-          "name": "Jackson St & Cayuga St",
-          "direction": "northbound"
-        },
-        {
-          "id": "40057",
-          "name": "Jackson St & Cayuga St",
-          "direction": "southbound"
-        },
-        {
-          "id": "40146",
-          "name": "Sycamore St & Jackson St",
-          "direction": "westbound"
-        },
-        {
-          "id": "18014"
-        },
-        {
-          "id": "18022"
-        },
-        {
-          "id": "40138"
-        },
-        {
-          "id": "40156"
-        }
-      ],
-      "riderAlternative": "Board at: Jackson St & Mount Airy (Winter St) - Stop #18014 (northbound); Jackson St & Sims Ave - Stop #18022 (northbound)",
-      "detourDetails": "Northbound buses will travel regular route on Jackson St to Pennsylvania Ave, right on Pennsylvania Ave, left on L' orient St, left on Cayuga St, right on Jackson St, and and resume regular route.",
-      "activePeriod": {
-        "start": "2026-06-20T11:15:00.000Z",
-        "textDescription": "Beginning Mon May 18 at 4:00 AM until further notice"
-      },
-      "cause": "CONSTRUCTION",
-      "effect": "OTHER_EFFECT",
-      "url": "https://www.metrotransit.org/route/68",
-      "updatedAt": "2026-11-23T18:23:24.000Z",
-      "rawHeader": "Route 68 detoured off Jackson St from Pennsylvania Ave to Cayuga St beginning Mon May 18 at 4:00 AM until further notice due to construction",
-      "rawDescription": "Update 11/23 at 12:20 pm: change to northbound detour routing.\r\n\nFor northbound Route 68 get on/off buses at:\r\nJackson St & Mount Airy (Winter St) - Stop #18014 (northbound)\r\nJackson St & Sims Ave - Stop #18022 (northbound)\r\n\nFor southbound Route 68 get on/off buses at:\r\nJackson St & Sims Ave - Stop #40138 (southbound)\r\nJackson St & Winter St (Mount Airy) - Stop #40156 (southbound)\r\n\nNorthbound buses will travel regular route on Jackson St to Pennsylvania Ave, right on Pennsylvania Ave, left on L' orient St, left on Cayuga St, right on Jackson St, and and resume regular route.\r\n\nSouthbound buses will travel regular route on Jackson St to Cayuga St, left on Cayuga St, right on L' orient St, right on Pennsylvania Ave, left on Jackson St and resume regular route.\r\n\nAffected stops:\r\nJackson St & Empire Dr - Stop #18016 (northbound)\r\nJackson St & Sycamore St - Stop #18018 (northbound)\r\nJackson St & Cayuga St - Stop #18020 (northbound)\r\nJackson St & Cayuga St - Stop #40057 (southbound)\r\nSycamore St & Jackson St - Stop #40146 (westbound)"
-    },
-    {
       "id": "55465",
       "agency": "Metro Transit",
       "severity": "Moderate",
@@ -2013,17 +2078,17 @@
         "10247",
         "13794",
         "13798",
-        "53982",
-        "53984",
+        "80817",
         "80956",
         "80957",
-        "81106",
-        "81118",
-        "81104",
         "80958",
         "80959",
-        "80817",
+        "81104",
+        "81106",
+        "81118",
+        "53984",
         "53981",
+        "53982",
         "53983"
       ],
       "closedStopDetails": [
@@ -2121,10 +2186,7 @@
           "id": "13798"
         },
         {
-          "id": "53982"
-        },
-        {
-          "id": "53984"
+          "id": "80817"
         },
         {
           "id": "80956"
@@ -2133,25 +2195,28 @@
           "id": "80957"
         },
         {
-          "id": "81106"
-        },
-        {
-          "id": "81118"
-        },
-        {
-          "id": "81104"
-        },
-        {
           "id": "80958"
         },
         {
           "id": "80959"
         },
         {
-          "id": "80817"
+          "id": "81104"
+        },
+        {
+          "id": "81106"
+        },
+        {
+          "id": "81118"
+        },
+        {
+          "id": "53984"
         },
         {
           "id": "53981"
+        },
+        {
+          "id": "53982"
         },
         {
           "id": "53983"
@@ -3121,6 +3186,63 @@
       "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 64",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 64: \r\nSchedule will be adjusted due to completion of E. 7th St. construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
+    },
+    {
+      "id": "55980",
+      "agency": "Metro Transit",
+      "severity": "Minor",
+      "title": "Route 64: Service Advisory",
+      "summary": "Larpenteur Ave & Birmingham St - Stop #42002 (eastbound) and Larpenteur Ave & Birmingham St - Stop #5376 (westbound) are permanently eliminated for Route 64 beginning Sat Dec 19 at 4:00 AM. Board at: Larpenteur Ave & Barclay St - Stop #5374 (westbound); Larpenteur Ave & Clarence St - Stop #5377 (westbound).",
+      "affectedRoutes": [
+        "Route 64"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "Larpenteur Ave & Birmingham St",
+        "and Larpenteur Ave & Birmingham St",
+        "Larpenteur Ave & Barclay St",
+        "Larpenteur Ave & Clarence St"
+      ],
+      "closedStopIds": [
+        "42002",
+        "5376",
+        "5374",
+        "5377",
+        "42001",
+        "42004"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "42002"
+        },
+        {
+          "id": "5376"
+        },
+        {
+          "id": "5374"
+        },
+        {
+          "id": "5377"
+        },
+        {
+          "id": "42001"
+        },
+        {
+          "id": "42004"
+        }
+      ],
+      "riderAlternative": "Board at: Larpenteur Ave & Barclay St - Stop #5374 (westbound); Larpenteur Ave & Clarence St - Stop #5377 (westbound)",
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-19T10:00:00.000Z",
+        "end": "2027-01-02T15:30:00.000Z",
+        "textDescription": "Beginning Sat Dec 19 at 4:00 AM"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "STOP_MOVED",
+      "updatedAt": "2026-12-05T15:42:01.000Z",
+      "rawHeader": "Larpenteur Ave & Birmingham St - Stop #42002 (eastbound) and Larpenteur Ave & Birmingham St - Stop #5376 (westbound) are permanently eliminated for Route 64 beginning Sat Dec 19 at 4:00 AM",
+      "rawDescription": "For eastbound Route 64 get on/off buses at:\r\nLarpenteur Ave & Barclay St - Stop #5374 (westbound)\r\nLarpenteur Ave & Clarence St - Stop #5377 (westbound)\r\n\nFor westbound Route 64 get on/off buses at:\r\nLarpenteur Ave & Clarence St - Stop #42001 (eastbound)\r\nLarpenteur Ave & Barclay St - Stop #42004 (eastbound)"
     },
     {
       "id": "55495",
