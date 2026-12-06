@@ -4,9 +4,36 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Sun, 06 Dec 2026 10:11:26 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:09:22 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
+    <item>
+      <title>[Critical] METRO D Line: Southbound 10:53 AM Trip Canceled (Brooklyn Ctr Transit Ctr Gate F)</title>
+      <link>https://www.metrotransit.org/route/dline</link>
+      <guid isPermaLink="false">Metro Transit-56016-2026-12-06T19:05:01.000Z</guid>
+      <pubDate>Sun, 06 Dec 2026 19:05:01 GMT</pubDate>
+      <category>Critical</category>
+      <category>METRO D Line</category>
+      <description>Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 10:53 AM canceled today due to mechanical issue</description>
+    </item>
+    <item>
+      <title>[Critical] METRO Orange Line: Service Advisory</title>
+      <link>https://www.metrotransit.org/route/orange</link>
+      <guid isPermaLink="false">Metro Transit-56017-2026-12-06T18:19:20.000Z</guid>
+      <pubDate>Sun, 06 Dec 2026 18:19:20 GMT</pubDate>
+      <category>Critical</category>
+      <category>METRO Orange Line</category>
+      <description>Northbound Orange Line trip departing Burnsville Heart of the City Station at 12:05 PM will operate from I-35W &amp; 66th St at 12:22 PM today due to traffic</description>
+    </item>
+    <item>
+      <title>[Critical] Route 4, Route 4P: Southbound 12:00 PM Trip Canceled (Silver Lk &amp; Cub Foods Svc Rd / 39th Ave)</title>
+      <link>https://www.metrotransit.org/route/4</link>
+      <guid isPermaLink="false">Metro Transit-56018-2026-12-06T19:02:45.000Z</guid>
+      <pubDate>Sun, 06 Dec 2026 19:02:45 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 4, Route 4P</category>
+      <description>Southbound Route 4P trip departing Silver Lk &amp; Cub Foods Svc Rd / 39th Ave at 12:00 PM canceled from Hennepin &amp; 8th at 12:30 PM today due to collision</description>
+    </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
       <link>https://www.metrotransit.org/route/440</link>
@@ -172,8 +199,8 @@
     <item>
       <title>[Moderate] METRO Blue Line, METRO Green Line: Service Advisory</title>
       <link>https://github.com/aminamos/transit-alert-mirror</link>
-      <guid isPermaLink="false">Metro Transit-52272-2026-12-06T06:00:01.000Z</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-52272-2026-12-06T17:00:01.000Z</guid>
+      <pubDate>Sun, 06 Dec 2026 17:00:01 GMT</pubDate>
       <category>Moderate</category>
       <category>METRO Blue Line, METRO Green Line</category>
       <description>METRO Blue Line and Green Line service advisory: Transfer between trains at Government Plaza Station during the Vikings game on 12/6 from 11:30am - 7:30pm</description>
@@ -253,8 +280,8 @@
     <item>
       <title>[Moderate] Route 22: Detour via Lyndale Ave N &amp; 41st Ave N</title>
       <link>https://www.metrotransit.org/route/22</link>
-      <guid isPermaLink="false">Metro Transit-55933-2026-12-06T06:00:02.000Z</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55933-2026-12-06T10:30:01.000Z</guid>
+      <pubDate>Sun, 06 Dec 2026 10:30:01 GMT</pubDate>
       <category>Moderate</category>
       <category>Route 22</category>
       <description>Route 22 detoured off Lyndale Ave from 41st Ave N to 40th Ave N beginning Sun Dec 6 at 5:00 AM until further notice due to construction. Board at: Lyndale Ave N &amp; 41st Ave N - Stop #11632 (southbound); Lyndale Ave N &amp; Dowling Ave N - Stop #11635 (southbound). | Action: Board at: Lyndale Ave N &amp; 41st Ave N - Stop #11632 (southbound); Lyndale Ave N &amp; Dowling Ave N - Stop #11635 (southbound)</description>
