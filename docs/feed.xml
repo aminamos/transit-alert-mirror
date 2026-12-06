@@ -4,35 +4,17 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Sat, 05 Dec 2026 19:10:57 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:35:27 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] Route 2: Westbound 12:28 PM Trip Canceled (Franklin Ave E &amp; Franklin Station)</title>
-      <link>https://www.metrotransit.org/route/2</link>
-      <guid isPermaLink="false">Metro Transit-55985-2026-12-05T19:06:08.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 19:06:08 GMT</pubDate>
+      <title>[Critical] METRO B Line: Service Advisory</title>
+      <link>https://www.metrotransit.org/route/bline</link>
+      <guid isPermaLink="false">Metro Transit-56001-2026-12-05T23:53:10.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 23:53:10 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 2</category>
-      <description>Westbound Route 2 trip departing Franklin Ave E &amp; Franklin Station at 12:28 PM canceled today due to mechanical issue</description>
-    </item>
-    <item>
-      <title>[Critical] Route 2, Route 2A: Eastbound 12:54 PM Trip Canceled (Franklin Ave W &amp; Hennepin Ave S)</title>
-      <link>https://www.metrotransit.org/route/2</link>
-      <guid isPermaLink="false">Metro Transit-55986-2026-12-05T19:06:46.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 19:06:46 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 2, Route 2A</category>
-      <description>Eastbound Route 2A trip departing Franklin Ave W &amp; Hennepin Ave S at 12:54 PM canceled today due to mechanical issue</description>
-    </item>
-    <item>
-      <title>[Critical] Route 74: Eastbound 11:39 AM Trip Canceled (46th St Station &amp; Gate C)</title>
-      <link>https://www.metrotransit.org/route/74</link>
-      <guid isPermaLink="false">Metro Transit-55982-2026-12-05T18:01:27.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 18:01:27 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 74</category>
-      <description>Eastbound Route 74 trip departing 46th St Station &amp; Gate C at 11:39 AM canceled today due to mechanical issue</description>
+      <category>METRO B Line</category>
+      <description>Westbound B Line trip departing Union Depot at 5:36 PM will start from Marshall &amp; Cleveland. Previous stops missed due to traffic</description>
     </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
@@ -107,6 +89,15 @@
       <description>Southbound Route 470 trip departing Gateway Ramp &amp; Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31</description>
     </item>
     <item>
+      <title>[Critical] Route 470: Southbound 4:45 PM Trip Canceled (4th Ave S &amp; 3rd St S)</title>
+      <link>https://www.metrotransit.org/route/470</link>
+      <guid isPermaLink="false">Metro Transit-55988-2026-12-05T20:05:19.000Z</guid>
+      <pubDate>Sat, 05 Dec 2026 20:05:19 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 470</category>
+      <description>Southbound Route 470 trip departing 4th Ave S &amp; 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31</description>
+    </item>
+    <item>
       <title>[Critical] Route 475: Northbound 6:35 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
       <link>https://www.metrotransit.org/route/475</link>
       <guid isPermaLink="false">Metro Transit-55867-2026-12-03T19:12:31.000Z</guid>
@@ -179,33 +170,6 @@
       <description>Southbound Route 490 trip departing Oak St SE &amp; 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1</description>
     </item>
     <item>
-      <title>[Critical] Route 540: Westbound 12:27 PM Trip Canceled (MOA Transit Station Gate G)</title>
-      <link>https://www.metrotransit.org/route/540</link>
-      <guid isPermaLink="false">Metro Transit-55984-2026-12-05T18:42:30.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 18:42:30 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 540</category>
-      <description>Westbound Route 540 trip departing MOA Transit Station Gate G at 12:27 PM canceled today due to mechanical issue</description>
-    </item>
-    <item>
-      <title>[Critical] Route 724: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/724</link>
-      <guid isPermaLink="false">Metro Transit-55981-2026-12-05T17:35:36.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 17:35:36 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 724</category>
-      <description>Route 724 trips departing Starlite Transit Center &amp; Gate A at 11:32 AM and departing Brooklyn Ctr Transit Ctr Gate C at 12:00 PM canceled today</description>
-    </item>
-    <item>
-      <title>[Critical] Route 724: Southbound 12:32 PM Trip Canceled (Starlite Transit Center &amp; Gate A)</title>
-      <link>https://www.metrotransit.org/route/724</link>
-      <guid isPermaLink="false">Metro Transit-55983-2026-12-05T18:28:04.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 18:28:04 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 724</category>
-      <description>Southbound Route 724 trip departing Starlite Transit Center &amp; Gate A at 12:32 PM canceled today</description>
-    </item>
-    <item>
       <title>[Moderate] METRO A Line: Detour via 46th St (Hiawatha Ave to 36th Ave S)</title>
       <link>https://www.metrotransit.org/route/aline</link>
       <guid isPermaLink="false">Metro Transit-52943-2026-09-28T08:00:01.000Z</guid>
@@ -231,15 +195,6 @@
       <category>Moderate</category>
       <category>METRO Blue Line</category>
       <description>Both elevators at Franklin Ave Station unavailable until further notice due to mechanical issues</description>
-    </item>
-    <item>
-      <title>[Moderate] METRO E Line: Detour via 44th St &amp; Abbott St</title>
-      <link>https://www.metrotransit.org/route/eline</link>
-      <guid isPermaLink="false">Metro Transit-55556-2026-12-05T14:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 14:30:01 GMT</pubDate>
-      <category>Moderate</category>
-      <category>METRO E Line</category>
-      <description>METRO E Line detoured off 44th St from Xerxes Ave to Sheridan Ave and off Sheridan Ave from 44th St to 42nd St from 9:00 AM to 3:00 PM on Sat Dec 5 due to Reindeer Days event. Board at: 44th St &amp; Abbott Station - Stop #6195 (eastbound); Sheridan Ave S &amp; 42nd St W - Stop #6203 (northbound); Sheridan &amp; 39th St Station - Stop #6206 (northbound). | Action: Board at: 44th St &amp; Abbott Station - Stop #6195 (eastbound); Sheridan Ave S &amp; 42nd St W - Stop #6203 (northbound); Sheridan &amp; 39th St Station - Stop #6206 (northbound)</description>
     </item>
     <item>
       <title>[Moderate] Route 4, Route 4B: Detour via Route 4B detoured off 37th Ave &amp; 37th Pl from Hart Blvd</title>
@@ -312,15 +267,6 @@
       <category>Moderate</category>
       <category>Route 22</category>
       <description>Route 22 detoured off Lyndale Ave from 41st Ave N to 40th Ave N beginning Sun Dec 6 at 5:00 AM until further notice due to construction. Board at: Lyndale Ave N &amp; 41st Ave N - Stop #11632 (southbound); Lyndale Ave N &amp; Dowling Ave N - Stop #11635 (southbound). | Action: Board at: Lyndale Ave N &amp; 41st Ave N - Stop #11632 (southbound); Lyndale Ave N &amp; Dowling Ave N - Stop #11635 (southbound)</description>
-    </item>
-    <item>
-      <title>[Moderate] Route 36: Detour via Xerxes Ave S &amp; 44th St W</title>
-      <link>https://www.metrotransit.org/route/36</link>
-      <guid isPermaLink="false">Metro Transit-55555-2026-12-05T14:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 14:30:01 GMT</pubDate>
-      <category>Moderate</category>
-      <category>Route 36</category>
-      <description>Route 36 detoured off 44th St from Xerxes Ave to Sheridan Ave and off Sheridan Ave from 44th St to 42nd St from 9:00 AM to 3:00 PM on Sat Dec 5 due to Reindeer Days event. Board at: Xerxes Ave S &amp; 44th St W - Stop #6249 (northbound); Sheridan Ave S &amp; 42nd St W - Stop #6203 (northbound). | Action: Board at: Xerxes Ave S &amp; 44th St W - Stop #6249 (northbound); Sheridan Ave S &amp; 42nd St W - Stop #6203 (northbound)</description>
     </item>
     <item>
       <title>[Moderate] Route 38: Stop Closed at 38th St E &amp; 3rd Ave S</title>

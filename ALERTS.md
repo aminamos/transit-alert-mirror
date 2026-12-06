@@ -2,73 +2,35 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-91-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-22-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-34-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-85-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-18-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-32-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-35-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-70-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-69-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-05T19:10:57.950Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-06T01:35:27.266Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (2) • **METRO Blue Line** (2) • **METRO E Line** (2) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **Route 2** (3) • **Route 2A** (1) • **Route 4** (1) • **Route 4B** (1) • **Route 7** (2) • **Route 9** (3) • **Route 11** (1) • **Route 14** (1) • **Route 18** (4) • **Route 22** (2) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 36** (1) • **Route 38** (2) • **Route 54** (4) • **Route 54M** (1) • **Route 61** (4) • **Route 62** (1) • **Route 63** (4) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (2) • **Route 71** (1) • **Route 72** (2) • **Route 74** (6) • **Route 75** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (2) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (3) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (2) • **METRO B Line** (1) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **Route 2** (1) • **Route 4** (1) • **Route 4B** (1) • **Route 7** (2) • **Route 9** (3) • **Route 11** (1) • **Route 14** (1) • **Route 18** (4) • **Route 22** (2) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (4) • **Route 54M** (1) • **Route 61** (4) • **Route 62** (1) • **Route 63** (4) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (2) • **Route 71** (1) • **Route 72** (2) • **Route 74** (5) • **Route 75** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
 
-### 🚨 Route 2: Westbound 12:28 PM Trip Canceled (Franklin Ave E & Franklin Station)
+### 🚨 METRO B Line: Service Advisory
 
-- **Affected Routes**: `Route 2`
+- **Affected Routes**: `METRO B Line`
 - **Direction**: Westbound
 - **Severity**: `Critical`
-- **Closed Stops**: Stop #13309, Stop #13315, Stop #13318, Stop #13319, Stop #13324, Stop #13328, Stop #13335, Stop #15630 *(+6 more)*
+- **Closed Stops**: Stop #16997, Stop #17005, Stop #17013, Stop #17031, Stop #17371, Stop #11863, Stop #11888, Stop #57335 *(+6 more)*
 
-**Summary**: Westbound Route 2 trip departing Franklin Ave E & Franklin Station at 12:28 PM canceled today due to mechanical issue
+**Summary**: Westbound B Line trip departing Union Depot at 5:36 PM will start from Marshall & Cleveland. Previous stops missed due to traffic
 
-[Official Agency Advisory](https://www.metrotransit.org/route/2)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Westbound Route 2 trip departing Franklin Ave E & Franklin Station at 12:28 PM canceled today due to mechanical issue
-
-</details>
-
----
-
-### 🚨 Route 2, Route 2A: Eastbound 12:54 PM Trip Canceled (Franklin Ave W & Hennepin Ave S)
-
-- **Affected Routes**: `Route 2` `Route 2A`
-- **Direction**: Eastbound
-- **Severity**: `Critical`
-
-**Summary**: Eastbound Route 2A trip departing Franklin Ave W & Hennepin Ave S at 12:54 PM canceled today due to mechanical issue
-
-[Official Agency Advisory](https://www.metrotransit.org/route/2)
+[Official Agency Advisory](https://www.metrotransit.org/route/bline)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Eastbound Route 2A trip departing Franklin Ave W & Hennepin Ave S at 12:54 PM canceled today due to mechanical issue
-
-</details>
-
----
-
-### 🚨 Route 74: Eastbound 11:39 AM Trip Canceled (46th St Station & Gate C)
-
-- **Affected Routes**: `Route 74`
-- **Direction**: Eastbound
-- **Severity**: `Critical`
-
-**Summary**: Eastbound Route 74 trip departing 46th St Station & Gate C at 11:39 AM canceled today due to mechanical issue
-
-[Official Agency Advisory](https://www.metrotransit.org/route/74)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Eastbound Route 74 trip departing 46th St Station & Gate C at 11:39 AM canceled today due to mechanical issue
+**Header**: Westbound B Line trip departing Union Depot at 5:36 PM will start from Marshall & Cleveland. Previous stops missed due to traffic
 
 </details>
 
@@ -268,6 +230,31 @@ Please review the affected trips and check your route schedule for alternative t
 <summary>Raw Dispatcher Message</summary>
 
 **Header**: Southbound Route 470 trip departing Gateway Ramp & Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31
+
+```text
+MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
+
+Please review the affected trips and check your route schedule for alternative travel options.
+```
+
+</details>
+
+---
+
+### 🚨 Route 470: Southbound 4:45 PM Trip Canceled (4th Ave S & 3rd St S)
+
+- **Affected Routes**: `Route 470`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+
+**Summary**: Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31
+
+[Official Agency Advisory](https://www.metrotransit.org/route/470)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31
 
 ```text
 MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
@@ -480,63 +467,6 @@ Please review the affected trips and check your route schedule for alternative t
 
 ---
 
-### 🚨 Route 540: Westbound 12:27 PM Trip Canceled (MOA Transit Station Gate G)
-
-- **Affected Routes**: `Route 540`
-- **Direction**: Westbound
-- **Severity**: `Critical`
-
-**Summary**: Westbound Route 540 trip departing MOA Transit Station Gate G at 12:27 PM canceled today due to mechanical issue
-
-[Official Agency Advisory](https://www.metrotransit.org/route/540)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Westbound Route 540 trip departing MOA Transit Station Gate G at 12:27 PM canceled today due to mechanical issue
-
-</details>
-
----
-
-### 🚨 Route 724: Service Canceled
-
-- **Affected Routes**: `Route 724`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 724 trips departing Starlite Transit Center & Gate A at 11:32 AM and departing Brooklyn Ctr Transit Ctr Gate C at 12:00 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/724)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 724 trips departing Starlite Transit Center & Gate A at 11:32 AM and departing Brooklyn Ctr Transit Ctr Gate C at 12:00 PM canceled today
-
-</details>
-
----
-
-### 🚨 Route 724: Southbound 12:32 PM Trip Canceled (Starlite Transit Center & Gate A)
-
-- **Affected Routes**: `Route 724`
-- **Direction**: Southbound
-- **Severity**: `Critical`
-
-**Summary**: Southbound Route 724 trip departing Starlite Transit Center & Gate A at 12:32 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/724)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Southbound Route 724 trip departing Starlite Transit Center & Gate A at 12:32 PM canceled today
-
-</details>
-
----
-
 ## ⚠️ Moderate Detours & Changes
 
 ### ⚠️ METRO A Line: Detour via 46th St (Hiawatha Ave to 36th Ave S)
@@ -616,51 +546,6 @@ U.S. Bank Stadium Station (westbound)
 
 ```text
 Due to mechanical issues, both elevators at Franklin Ave Station are unavailable. The station is accessible by ramp on the north side of the station.
-```
-
-</details>
-
----
-
-### ⚠️ METRO E Line: Detour via 44th St & Abbott St
-
-- **Affected Routes**: `METRO E Line`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: 44th St & Abbott St; Sheridan Ave S & 42nd St W; 39th St & Sheridan St
-- **Closed Stops**: Sheridan & 43rd St Station (Stop #6202), Sheridan & 43rd St Station (Stop #6379), Stop #6195, Stop #6203, Stop #6206, Stop #1117, Stop #6378, Stop #6386
-
-**Summary**: METRO E Line detoured off 44th St from Xerxes Ave to Sheridan Ave and off Sheridan Ave from 44th St to 42nd St from 9:00 AM to 3:00 PM on Sat Dec 5 due to Reindeer Days event. Board at: 44th St & Abbott Station - Stop #6195 (eastbound); Sheridan Ave S & 42nd St W - Stop #6203 (northbound); Sheridan & 39th St Station - Stop #6206 (northbound).
-
-> 💡 **Rider Action**: Board at: 44th St & Abbott Station - Stop #6195 (eastbound); Sheridan Ave S & 42nd St W - Stop #6203 (northbound); Sheridan & 39th St Station - Stop #6206 (northbound)
-
-> 🔄 **Detour Path**: Northbound buses will travel regular route on 44th St to Xerxes Ave, left on Xerxes, right on 42nd St, left on Sheridan Ave, and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/eline)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: METRO E Line detoured off 44th St from Xerxes Ave to Sheridan Ave and off Sheridan Ave from 44th St to 42nd St from 9:00 AM to 3:00 PM on Sat Dec 5 due to Reindeer Days event
-
-```text
-For northbound E Line get on/off buses at:
-44th St & Abbott Station - Stop #6195 (eastbound)
-Sheridan Ave S & 42nd St W - Stop #6203 (northbound)
-Sheridan & 39th St Station - Stop #6206 (northbound)
-
-For southbound E Line get on/off buses at:
-39th St & Sheridan Station - Stop #1117 (westbound)
-Sheridan Ave S & 42nd St W - Stop #6378 (southbound)
-44th St & Abbott Station - Stop #6386 (westbound)
-
-Northbound buses will travel regular route on 44th St to Xerxes Ave, left on Xerxes, right on 42nd St, left on Sheridan Ave, and resume regular route.
-
-Southbound buses will travel regular route on Sheridan Ave to 42nd St, right on 42nd St, left on Xerxes Ave, right on 44th St, and resume regular route.
-
-Affected stops:
-Sheridan & 43rd St Station - Stop #6202 (northbound)
-Sheridan & 43rd St Station - Stop #6379 (southbound)
 ```
 
 </details>
@@ -961,52 +846,6 @@ Affected direction: Southbound
 
 Affected stops:
 Lyndale Ave N & 40th Ave N - Stop #11633 (southbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 36: Detour via Xerxes Ave S & 44th St W
-
-- **Affected Routes**: `Route 36`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: Xerxes Ave S & 44th St W; Sheridan Ave S & 42nd St W; Xerxes Ave S & 46th St W; 44th St W & Upton Ave S; 44th St W & Xerxes Ave S
-- **Closed Stops**: 44th St W & Upton Ave S (Stop #6201), Sheridan & 43rd St Station (Stop #6202), Sheridan & 43rd St Station (Stop #6379), 44th St W & Upton Ave S (Stop #6380), 44th St W & Xerxes Ave S (Stop #6383), Stop #6249, Stop #6203, Stop #6378 *(+1 more)*
-
-**Summary**: Route 36 detoured off 44th St from Xerxes Ave to Sheridan Ave and off Sheridan Ave from 44th St to 42nd St from 9:00 AM to 3:00 PM on Sat Dec 5 due to Reindeer Days event. Board at: Xerxes Ave S & 44th St W - Stop #6249 (northbound); Sheridan Ave S & 42nd St W - Stop #6203 (northbound).
-
-> 💡 **Rider Action**: Board at: Xerxes Ave S & 44th St W - Stop #6249 (northbound); Sheridan Ave S & 42nd St W - Stop #6203 (northbound)
-
-> 🔄 **Detour Path**: Northbound buses will travel regular route on Xerxes Ave to 44th St, continue on Xerxes to 42nd St, right on 42nd St, left on Sheridan Ave, and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/36)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 36 detoured off 44th St from Xerxes Ave to Sheridan Ave and off Sheridan Ave from 44th St to 42nd St from 9:00 AM to 3:00 PM on Sat Dec 5 due to Reindeer Days event
-
-```text
-For northbound Route 36 get on/off buses at:
-Xerxes Ave S & 44th St W - Stop #6249 (northbound)
-Sheridan Ave S & 42nd St W - Stop #6203 (northbound)
-
-For southbound Route 36 get on/off buses at:
-Sheridan Ave S & 42nd St W - Stop #6378 (southbound)
-Xerxes Ave S & 46th St W - Stop #6208 (southbound)
-
-Northbound buses will travel regular route on Xerxes Ave to 44th St, continue on Xerxes to 42nd St, right on 42nd St, left on Sheridan Ave, and resume regular route.
-
-Southbound buses will travel regular route on Sheridan Ave to 42nd St, right on 42nd St, left on Xerxes Ave to 44th St, and resume regular route.
-
-Affected stops:
-44th St W & Upton Ave S - Stop #6201 (eastbound)
-Sheridan & 43rd St Station - Stop #6202 (northbound)
-Sheridan & 43rd St Station - Stop #6379 (southbound)
-44th St W & Upton Ave S - Stop #6380 (westbound)
-44th St W & Xerxes Ave S - Stop #6383 (westbound)
 ```
 
 </details>
