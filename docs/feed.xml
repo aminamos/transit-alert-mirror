@@ -4,41 +4,14 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Mon, 07 Dec 2026 01:48:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:19:13 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] METRO C Line: Southbound 6:27 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate I)</title>
-      <link>https://www.metrotransit.org/route/cline</link>
-      <guid isPermaLink="false">Metro Transit-56032-2026-12-07T00:58:42.000Z</guid>
-      <pubDate>Mon, 07 Dec 2026 00:58:42 GMT</pubDate>
-      <category>Critical</category>
-      <category>METRO C Line</category>
-      <description>Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 6:27 PM canceled today due to traffic</description>
-    </item>
-    <item>
-      <title>[Critical] METRO C Line: Southbound 7:23 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate I)</title>
-      <link>https://www.metrotransit.org/route/cline</link>
-      <guid isPermaLink="false">Metro Transit-56033-2026-12-07T01:33:15.000Z</guid>
-      <pubDate>Mon, 07 Dec 2026 01:33:15 GMT</pubDate>
-      <category>Critical</category>
-      <category>METRO C Line</category>
-      <description>Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 7:23 PM canceled today due to police activity</description>
-    </item>
-    <item>
-      <title>[Critical] Route 22, Route 22C: Service Advisory</title>
-      <link>https://www.metrotransit.org/route/22</link>
-      <guid isPermaLink="false">Metro Transit-56034-2026-12-07T01:40:54.000Z</guid>
-      <pubDate>Mon, 07 Dec 2026 01:40:54 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 22, Route 22C</category>
-      <description>Northbound Route 22C trip departing VA Medical Center &amp; Visitors Entrance at 7:41 PM will operate from 28th &amp; 42nd at 7:55 PM today</description>
-    </item>
-    <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
       <link>https://www.metrotransit.org/route/440</link>
-      <guid isPermaLink="false">Metro Transit-55857-2026-12-06T06:00:01.000Z</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55857-2026-12-07T06:00:01.000Z</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 440</category>
       <description>Northbound Route 440 trip departing Cedar Ave &amp; Apple Valley Station Northbound Platform at 7:01 AM canceled on weekdays through Fri Jan 1</description>
@@ -46,8 +19,8 @@
     <item>
       <title>[Critical] Route 446: Northbound 6:26 AM Trip Canceled (Diffley Rd &amp; Braddock Tr)</title>
       <link>https://www.metrotransit.org/route/446</link>
-      <guid isPermaLink="false">Metro Transit-55858-2026-12-06T06:00:01.000Z</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55858-2026-12-07T06:00:01.000Z</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 446</category>
       <description>Northbound Route 446 trip departing Diffley Rd &amp; Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1</description>
@@ -55,8 +28,8 @@
     <item>
       <title>[Critical] Route 446: Southbound 7:40 AM Trip Canceled (46th St Station &amp; Gate J)</title>
       <link>https://www.metrotransit.org/route/446</link>
-      <guid isPermaLink="false">Metro Transit-55859-2026-12-06T06:00:01.000Z</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55859-2026-12-07T06:00:01.000Z</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 446</category>
       <description>Southbound Route 446 trip departing 46th St Station &amp; Gate J at 7:40 AM canceled on weekdays through Fri Jan 1</description>
@@ -64,8 +37,8 @@
     <item>
       <title>[Critical] Route 460: Northbound 7:08 AM Trip Canceled (Savage Park &amp; Ride &amp; Huntington Ave)</title>
       <link>https://www.metrotransit.org/route/460</link>
-      <guid isPermaLink="false">Metro Transit-55861-2026-12-06T06:00:01.000Z</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55861-2026-12-07T06:00:01.000Z</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 460</category>
       <description>Northbound Route 460 trip departing Savage Park &amp; Ride &amp; Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1</description>
@@ -73,8 +46,8 @@
     <item>
       <title>[Critical] Route 460: Service Canceled</title>
       <link>https://www.metrotransit.org/route/460</link>
-      <guid isPermaLink="false">Metro Transit-55862-2026-12-06T06:00:01.000Z</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55862-2026-12-07T06:00:01.000Z</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 460</category>
       <description>Northbound Route 460 trips departing Burnsville Transit Station Bay C at 7:00 AM and departing Burnsville Transit Station Bay C at 8:30 AM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -82,8 +55,8 @@
     <item>
       <title>[Critical] Route 460: Service Canceled</title>
       <link>https://www.metrotransit.org/route/460</link>
-      <guid isPermaLink="false">Metro Transit-55863-2026-12-06T06:00:02.000Z</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55863-2026-12-07T06:00:01.000Z</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 460</category>
       <description>Southbound Route 460 trip departing Gateway Ramp &amp; Platform at 3:36 PM, at 4:15 PM, and at 4:50 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -91,8 +64,8 @@
     <item>
       <title>[Critical] Route 470: Northbound 7:25 AM Trip Canceled (Rosemount Transit Station &amp; Park &amp; Ride)</title>
       <link>https://www.metrotransit.org/route/470</link>
-      <guid isPermaLink="false">Metro Transit-55864-2026-12-06T06:00:02.000Z</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55864-2026-12-07T06:00:01.000Z</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 470</category>
       <description>Northbound Route 470 trip departing Rosemount Transit Station &amp; Park &amp; Ride at 7:25 AM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -100,8 +73,8 @@
     <item>
       <title>[Critical] Route 470: Southbound 3:42 PM Trip Canceled (Gateway Ramp &amp; Platform)</title>
       <link>https://www.metrotransit.org/route/470</link>
-      <guid isPermaLink="false">Metro Transit-55866-2026-12-06T06:00:02.000Z</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55866-2026-12-07T06:00:01.000Z</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 470</category>
       <description>Southbound Route 470 trip departing Gateway Ramp &amp; Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -109,8 +82,8 @@
     <item>
       <title>[Critical] Route 470: Southbound 4:45 PM Trip Canceled (4th Ave S &amp; 3rd St S)</title>
       <link>https://www.metrotransit.org/route/470</link>
-      <guid isPermaLink="false">Metro Transit-55988-2026-12-06T06:00:02.000Z</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55988-2026-12-07T06:00:01.000Z</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 470</category>
       <description>Southbound Route 470 trip departing 4th Ave S &amp; 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -118,8 +91,8 @@
     <item>
       <title>[Critical] Route 475: Northbound 6:35 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
       <link>https://www.metrotransit.org/route/475</link>
-      <guid isPermaLink="false">Metro Transit-55867-2026-12-06T06:00:02.000Z</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55867-2026-12-07T06:00:01.000Z</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 475</category>
       <description>Northbound Route 475 trip departing Cedar Ave &amp; Apple Valley Station Northbound Platform at 6:35 AM canceled weekdays through Fri Jan 1</description>
@@ -127,8 +100,8 @@
     <item>
       <title>[Critical] Route 477: Southbound 4:31 PM Trip Canceled (Gateway Ramp &amp; Platform)</title>
       <link>https://www.metrotransit.org/route/477</link>
-      <guid isPermaLink="false">Metro Transit-55868-2026-12-06T06:00:02.000Z</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55868-2026-12-07T06:00:01.000Z</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 477</category>
       <description>Southbound Route 477 trip departing Gateway Ramp &amp; Platform at 4:31 PM canceled weekdays through Fri Jan 1</description>
@@ -136,8 +109,8 @@
     <item>
       <title>[Critical] Route 477: Service Canceled</title>
       <link>https://www.metrotransit.org/route/477</link>
-      <guid isPermaLink="false">Metro Transit-55869-2026-12-06T06:00:02.000Z</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55869-2026-12-07T06:00:01.000Z</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 477</category>
       <description>Southbound Route 477 trips departing Gateway Ramp &amp; Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31</description>
@@ -145,8 +118,8 @@
     <item>
       <title>[Critical] Route 480: Service Canceled</title>
       <link>https://www.metrotransit.org/route/480</link>
-      <guid isPermaLink="false">Metro Transit-55870-2026-12-06T06:00:02.000Z</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55870-2026-12-07T06:00:01.000Z</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 480</category>
       <description>Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave &amp; Apple Valley Station Northbound Platform at 7:19 AM canceled weekdays through Fri Jan 1</description>
@@ -154,8 +127,8 @@
     <item>
       <title>[Critical] Route 480: Southbound 3:45 PM Trip Canceled (Union Depot &amp; Gate A1)</title>
       <link>https://www.metrotransit.org/route/480</link>
-      <guid isPermaLink="false">Metro Transit-55871-2026-12-06T06:00:02.000Z</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55871-2026-12-07T06:00:01.000Z</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 480</category>
       <description>Southbound Route 480 trip departing Union Depot &amp; Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -163,8 +136,8 @@
     <item>
       <title>[Critical] Route 480: Southbound 4:15 PM Trip Canceled (Union Depot &amp; Gate A1)</title>
       <link>https://www.metrotransit.org/route/480</link>
-      <guid isPermaLink="false">Metro Transit-55873-2026-12-06T06:00:02.000Z</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55873-2026-12-07T06:00:01.000Z</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 480</category>
       <description>Southbound Route 480 trip departing Union Depot &amp; Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1</description>
@@ -172,8 +145,8 @@
     <item>
       <title>[Critical] Route 490: Service Canceled</title>
       <link>https://www.metrotransit.org/route/490</link>
-      <guid isPermaLink="false">Metro Transit-55874-2026-12-06T06:00:02.000Z</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55874-2026-12-07T06:00:01.000Z</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 490</category>
       <description>Southbound Route 490 trips departing Oak St SE &amp; 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -181,8 +154,8 @@
     <item>
       <title>[Critical] Route 490: Southbound 4:33 PM Trip Canceled (Oak St SE &amp; 4th St SE)</title>
       <link>https://www.metrotransit.org/route/490</link>
-      <guid isPermaLink="false">Metro Transit-55875-2026-12-06T06:00:02.000Z</guid>
-      <pubDate>Sun, 06 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55875-2026-12-07T06:00:01.000Z</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 490</category>
       <description>Southbound Route 490 trip departing Oak St SE &amp; 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1</description>
