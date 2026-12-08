@@ -2,220 +2,19 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-97-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-29-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-33-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-86-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-34-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-35-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-72-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-70-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-08T01:46:44.610Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-08T13:03:15.852Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (2) • **METRO Blue Line** (1) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 4** (1) • **Route 4B** (1) • **Route 7** (2) • **Route 9** (3) • **Route 10** (1) • **Route 11** (2) • **Route 14** (1) • **Route 17** (1) • **Route 18** (5) • **Route 22** (2) • **Route 25** (2) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (4) • **Route 54M** (1) • **Route 61** (4) • **Route 62** (1) • **Route 63** (4) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (2) • **Route 71** (1) • **Route 72** (6) • **Route 74** (5) • **Route 75** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (1) • **Route 156** (1) • **Route 219** (5) • **Route 223** (1) • **Route 225** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 323** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (3) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (2) • **METRO Blue Line** (1) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 4** (1) • **Route 4B** (1) • **Route 7** (2) • **Route 9** (3) • **Route 10** (1) • **Route 11** (2) • **Route 14** (1) • **Route 17** (1) • **Route 18** (6) • **Route 22** (2) • **Route 25** (2) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (4) • **Route 54M** (1) • **Route 61** (4) • **Route 62** (1) • **Route 63** (4) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (2) • **Route 71** (1) • **Route 72** (2) • **Route 74** (5) • **Route 75** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
-
-### 🚨 Route 72: Eastbound 6:21 PM Trip Canceled (Pascal St N & Central Ave W)
-
-- **Affected Routes**: `Route 72`
-- **Direction**: Eastbound
-- **Severity**: `Critical`
-
-**Summary**: Eastbound Route 72 trip departing Pascal St N & Central Ave W at 6:21 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/72)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Eastbound Route 72 trip departing Pascal St N & Central Ave W at 6:21 PM canceled today
-
-</details>
-
----
-
-### 🚨 Route 72: Westbound 7:23 PM Trip Canceled (Sun Ray Transit Center & Gate D)
-
-- **Affected Routes**: `Route 72`
-- **Direction**: Westbound
-- **Severity**: `Critical`
-
-**Summary**: Westbound Route 72 trip departing Sun Ray Transit Center & Gate D at 7:23 PM canceled
-
-[Official Agency Advisory](https://www.metrotransit.org/route/72)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Westbound Route 72 trip departing Sun Ray Transit Center & Gate D at 7:23 PM canceled
-
-</details>
-
----
-
-### 🚨 Route 72: Eastbound 8:23 PM Trip Canceled (Pascal St N & Central Ave W)
-
-- **Affected Routes**: `Route 72`
-- **Direction**: Eastbound
-- **Severity**: `Critical`
-
-**Summary**: Eastbound Route 72 trip departing Pascal St N & Central Ave W at 8:23 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/72)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Eastbound Route 72 trip departing Pascal St N & Central Ave W at 8:23 PM canceled today
-
-</details>
-
----
-
-### 🚨 Route 72: Westbound 9:23 PM Trip Canceled (Sun Ray Transit Center & Gate D)
-
-- **Affected Routes**: `Route 72`
-- **Direction**: Westbound
-- **Severity**: `Critical`
-
-**Summary**: Westbound Route 72 trip departing Sun Ray Transit Center & Gate D at 9:23 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/72)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Westbound Route 72 trip departing Sun Ray Transit Center & Gate D at 9:23 PM canceled today
-
-</details>
-
----
-
-### 🚨 Route 219: Southbound 7:12 PM Trip Canceled (Maplewood Mall Transit Center & Gate A)
-
-- **Affected Routes**: `Route 219`
-- **Direction**: Southbound
-- **Severity**: `Critical`
-
-**Summary**: Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 7:12 PM canceled
-
-[Official Agency Advisory](https://www.metrotransit.org/route/219)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 7:12 PM canceled
-
-</details>
-
----
-
-### 🚨 Route 219: Northbound 6:13 PM Trip Canceled (Sun Ray Transit Center & Gate B)
-
-- **Affected Routes**: `Route 219`
-- **Direction**: Northbound
-- **Severity**: `Critical`
-
-**Summary**: Northbound Route 219 trip departing Sun Ray Transit Center & Gate B at 6:13 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/219)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Northbound Route 219 trip departing Sun Ray Transit Center & Gate B at 6:13 PM canceled today
-
-</details>
-
----
-
-### 🚨 Route 219: Southbound 7:12 PM Trip Canceled (Maplewood Mall Transit Center & Gate A)
-
-- **Affected Routes**: `Route 219`
-- **Direction**: Southbound
-- **Severity**: `Critical`
-
-**Summary**: Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 7:12 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/219)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 7:12 PM canceled today
-
-</details>
-
----
-
-### 🚨 Route 219: Northbound 8:13 PM Trip Canceled (Sun Ray Transit Center & Gate B)
-
-- **Affected Routes**: `Route 219`
-- **Direction**: Northbound
-- **Severity**: `Critical`
-
-**Summary**: Northbound Route 219 trip departing Sun Ray Transit Center & Gate B at 8:13 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/219)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Northbound Route 219 trip departing Sun Ray Transit Center & Gate B at 8:13 PM canceled today
-
-</details>
-
----
-
-### 🚨 Route 219: Southbound 9:12 PM Trip Canceled (Maplewood Mall Transit Center & Gate A)
-
-- **Affected Routes**: `Route 219`
-- **Direction**: Southbound
-- **Severity**: `Critical`
-
-**Summary**: Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 9:12 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/219)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 9:12 PM canceled today
-
-</details>
-
----
-
-### 🚨 Route 323: Service Canceled
-
-- **Affected Routes**: `Route 323`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 323 trip departing Woodlane Dr Station Gate B at 4:49 PM and four other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/323)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 323 trip departing Woodlane Dr Station Gate B at 4:49 PM and four other trips canceled today
-
-```text
-Affected eastbound trips:
-departing Sun Ray Transit Center & Gate C at 5:18 PM
-departing Sun Ray Transit Center & Gate C at 6:16 PM
-
-Affected westbound trips:
-departing Woodlane Dr Station Gate B at 4:49 PM
-departing Woodlane Dr Station Gate B at 5:51 PM
-departing Woodlane Dr Station Gate B at 6:44 PM
-```
-
-</details>
-
----
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
@@ -648,45 +447,6 @@ Please review the affected trips and check your route schedule for alternative t
 
 ---
 
-### 🚨 Route 615: Eastbound 5:51 PM Trip Canceled (Ridgedale Mall & East Entrance)
-
-- **Affected Routes**: `Route 615`
-- **Direction**: Eastbound
-- **Severity**: `Critical`
-
-**Summary**: Eastbound Route 615 trip departing Ridgedale Mall & East Entrance at 5:51 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/615)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Eastbound Route 615 trip departing Ridgedale Mall & East Entrance at 5:51 PM canceled today
-
-</details>
-
----
-
-### 🚨 Route 615: 6:51 PM Trip Canceled (Excelsior Blvd & Quentin Ave)
-
-- **Affected Routes**: `Route 615`
-- **Direction**: All
-- **Severity**: `Critical`
-- **Corridors & Intersections**: Route 615 trip departing Excelsior Blvd & Quentin Ave
-
-**Summary**: Route 615 trip departing Excelsior Blvd & Quentin Ave at 6:51 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/615)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 615 trip departing Excelsior Blvd & Quentin Ave at 6:51 PM canceled today
-
-</details>
-
----
-
 ## ⚠️ Moderate Detours & Changes
 
 ### ⚠️ METRO A Line: Detour via 46th St (Hiawatha Ave to 36th Ave S)
@@ -1036,6 +796,32 @@ Get on/off buses at:
 Nicollet Ave S & 32nd St W - Stop #1212 (southbound)
 Temporary stop Nicollet Ave S & 34th St W (southbound)
 Nicollet Ave S & 35th St W - Stop #1216 (southbound)
+```
+
+</details>
+
+---
+
+### ⚠️ Route 18: Stop Closed at Nicollet Ave S & 31st St W
+
+- **Affected Routes**: `Route 18`
+- **Direction**: Southbound
+- **Severity**: `Moderate`
+- **Corridors & Intersections**: Nicollet Ave S & 31st St W; Nicollet Ave S & 32nd St W
+- **Closed Stops**: Stop #1211, Stop #1212
+
+**Summary**: Nicollet Ave S & 31st St W - Stop #1211 (southbound) is closed for Route 18 until further notice. Board at: Nicollet Ave S & 32nd St W - Stop #1212 (southbound).
+
+> 💡 **Rider Action**: Board at: Nicollet Ave S & 32nd St W - Stop #1212 (southbound)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Nicollet Ave S & 31st St W - Stop #1211 (southbound) is closed for Route 18 until further notice
+
+```text
+Get on/off buses at:
+Nicollet Ave S & 32nd St W - Stop #1212 (southbound)
 ```
 
 </details>
