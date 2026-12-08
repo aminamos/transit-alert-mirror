@@ -2,19 +2,220 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-83-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-31-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-97-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-29-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-33-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-35-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-67-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-72-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-07T11:19:13.792Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-08T01:46:44.610Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (2) • **METRO Blue Line** (1) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 4** (1) • **Route 4B** (1) • **Route 7** (2) • **Route 9** (3) • **Route 11** (1) • **Route 14** (1) • **Route 18** (4) • **Route 22** (2) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (4) • **Route 54M** (1) • **Route 61** (4) • **Route 62** (1) • **Route 63** (4) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (2) • **Route 71** (1) • **Route 72** (2) • **Route 74** (5) • **Route 75** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (2) • **METRO Blue Line** (1) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 4** (1) • **Route 4B** (1) • **Route 7** (2) • **Route 9** (3) • **Route 10** (1) • **Route 11** (2) • **Route 14** (1) • **Route 17** (1) • **Route 18** (5) • **Route 22** (2) • **Route 25** (2) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (4) • **Route 54M** (1) • **Route 61** (4) • **Route 62** (1) • **Route 63** (4) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (2) • **Route 71** (1) • **Route 72** (6) • **Route 74** (5) • **Route 75** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (1) • **Route 156** (1) • **Route 219** (5) • **Route 223** (1) • **Route 225** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 323** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (3) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
+
+### 🚨 Route 72: Eastbound 6:21 PM Trip Canceled (Pascal St N & Central Ave W)
+
+- **Affected Routes**: `Route 72`
+- **Direction**: Eastbound
+- **Severity**: `Critical`
+
+**Summary**: Eastbound Route 72 trip departing Pascal St N & Central Ave W at 6:21 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/72)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Eastbound Route 72 trip departing Pascal St N & Central Ave W at 6:21 PM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 72: Westbound 7:23 PM Trip Canceled (Sun Ray Transit Center & Gate D)
+
+- **Affected Routes**: `Route 72`
+- **Direction**: Westbound
+- **Severity**: `Critical`
+
+**Summary**: Westbound Route 72 trip departing Sun Ray Transit Center & Gate D at 7:23 PM canceled
+
+[Official Agency Advisory](https://www.metrotransit.org/route/72)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Westbound Route 72 trip departing Sun Ray Transit Center & Gate D at 7:23 PM canceled
+
+</details>
+
+---
+
+### 🚨 Route 72: Eastbound 8:23 PM Trip Canceled (Pascal St N & Central Ave W)
+
+- **Affected Routes**: `Route 72`
+- **Direction**: Eastbound
+- **Severity**: `Critical`
+
+**Summary**: Eastbound Route 72 trip departing Pascal St N & Central Ave W at 8:23 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/72)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Eastbound Route 72 trip departing Pascal St N & Central Ave W at 8:23 PM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 72: Westbound 9:23 PM Trip Canceled (Sun Ray Transit Center & Gate D)
+
+- **Affected Routes**: `Route 72`
+- **Direction**: Westbound
+- **Severity**: `Critical`
+
+**Summary**: Westbound Route 72 trip departing Sun Ray Transit Center & Gate D at 9:23 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/72)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Westbound Route 72 trip departing Sun Ray Transit Center & Gate D at 9:23 PM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 219: Southbound 7:12 PM Trip Canceled (Maplewood Mall Transit Center & Gate A)
+
+- **Affected Routes**: `Route 219`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+
+**Summary**: Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 7:12 PM canceled
+
+[Official Agency Advisory](https://www.metrotransit.org/route/219)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 7:12 PM canceled
+
+</details>
+
+---
+
+### 🚨 Route 219: Northbound 6:13 PM Trip Canceled (Sun Ray Transit Center & Gate B)
+
+- **Affected Routes**: `Route 219`
+- **Direction**: Northbound
+- **Severity**: `Critical`
+
+**Summary**: Northbound Route 219 trip departing Sun Ray Transit Center & Gate B at 6:13 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/219)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Northbound Route 219 trip departing Sun Ray Transit Center & Gate B at 6:13 PM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 219: Southbound 7:12 PM Trip Canceled (Maplewood Mall Transit Center & Gate A)
+
+- **Affected Routes**: `Route 219`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+
+**Summary**: Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 7:12 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/219)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 7:12 PM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 219: Northbound 8:13 PM Trip Canceled (Sun Ray Transit Center & Gate B)
+
+- **Affected Routes**: `Route 219`
+- **Direction**: Northbound
+- **Severity**: `Critical`
+
+**Summary**: Northbound Route 219 trip departing Sun Ray Transit Center & Gate B at 8:13 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/219)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Northbound Route 219 trip departing Sun Ray Transit Center & Gate B at 8:13 PM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 219: Southbound 9:12 PM Trip Canceled (Maplewood Mall Transit Center & Gate A)
+
+- **Affected Routes**: `Route 219`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+
+**Summary**: Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 9:12 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/219)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 9:12 PM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 323: Service Canceled
+
+- **Affected Routes**: `Route 323`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 323 trip departing Woodlane Dr Station Gate B at 4:49 PM and four other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/323)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 323 trip departing Woodlane Dr Station Gate B at 4:49 PM and four other trips canceled today
+
+```text
+Affected eastbound trips:
+departing Sun Ray Transit Center & Gate C at 5:18 PM
+departing Sun Ray Transit Center & Gate C at 6:16 PM
+
+Affected westbound trips:
+departing Woodlane Dr Station Gate B at 4:49 PM
+departing Woodlane Dr Station Gate B at 5:51 PM
+departing Woodlane Dr Station Gate B at 6:44 PM
+```
+
+</details>
+
+---
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
@@ -447,6 +648,45 @@ Please review the affected trips and check your route schedule for alternative t
 
 ---
 
+### 🚨 Route 615: Eastbound 5:51 PM Trip Canceled (Ridgedale Mall & East Entrance)
+
+- **Affected Routes**: `Route 615`
+- **Direction**: Eastbound
+- **Severity**: `Critical`
+
+**Summary**: Eastbound Route 615 trip departing Ridgedale Mall & East Entrance at 5:51 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/615)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Eastbound Route 615 trip departing Ridgedale Mall & East Entrance at 5:51 PM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 615: 6:51 PM Trip Canceled (Excelsior Blvd & Quentin Ave)
+
+- **Affected Routes**: `Route 615`
+- **Direction**: All
+- **Severity**: `Critical`
+- **Corridors & Intersections**: Route 615 trip departing Excelsior Blvd & Quentin Ave
+
+**Summary**: Route 615 trip departing Excelsior Blvd & Quentin Ave at 6:51 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/615)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 615 trip departing Excelsior Blvd & Quentin Ave at 6:51 PM canceled today
+
+</details>
+
+---
+
 ## ⚠️ Moderate Detours & Changes
 
 ### ⚠️ METRO A Line: Detour via 46th St (Hiawatha Ave to 36th Ave S)
@@ -647,6 +887,45 @@ Westbound buses will depart 46th St Station and turn right on 46th St, right on 
 
 ---
 
+### ⚠️ Route 10, Route 11, Route 17, Route 18, Route 25: Detour via Regular Corridor
+
+- **Affected Routes**: `Route 10` `Route 11` `Route 17` `Route 18` `Route 25`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Closed Stops**: Nicollet Mall & 11th St S (Stop #17990), Stop #17988, Stop #17992
+
+**Summary**: Routes 10, 11, 17, 18 and 25 detoured off Nicollet Mall from 11th St to 12th St from Tue Dec 8 to Wed Dec 9 from 8:00 AM to 3:00 PM each day due to construction. Board at: Nicollet Mall & Alice Rainville Pl - Stop #17988 (northbound); Nicollet Mall & 9th St S - Stop #17992 (northbound).
+
+> 💡 **Rider Action**: Board at: Nicollet Mall & Alice Rainville Pl - Stop #17988 (northbound); Nicollet Mall & 9th St S - Stop #17992 (northbound)
+
+> 🔄 **Detour Path**: eastbound buses will travel regular route on Nicollet Mall to 12th St, right on 12th St, left on Marquette Ave, left on 11th St, right on Nicollet Mall, and resume regular route.
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Routes 10, 11, 17, 18 and 25 detoured off Nicollet Mall from 11th St to 12th St from Tue Dec 8 to Wed Dec 9 from 8:00 AM to 3:00 PM each day due to construction
+
+```text
+Note: This detour will only be in effect when the road is blocked. If road is open, buses will follow regular route.
+
+Get on/off northbound/eastbound buses at:
+Nicollet Mall & Alice Rainville Pl - Stop #17988 (northbound)
+Nicollet Mall & 9th St S - Stop #17992 (northbound)
+
+No southbound/westbound stops missed.
+
+Northbound/eastbound buses will travel regular route on Nicollet Mall to 12th St, right on 12th St, left on Marquette Ave, left on 11th St, right on Nicollet Mall, and resume regular route.
+
+Southbound/westbound buses will travel regular route on Nicollet Mall to 11th St, right on 11th St, left on LaSalle Ave, left on 12th St, right on Nicollet Mall, and resume regular route.
+
+Affected stops:
+Nicollet Mall & 11th St S - Stop #17990 (northbound)
+```
+
+</details>
+
+---
+
 ### ⚠️ Route 18: Detour via Nicollet Ave S & 56th St E
 
 - **Affected Routes**: `Route 18`
@@ -798,6 +1077,61 @@ Affected direction: Southbound
 
 Affected stops:
 Lyndale Ave N & 40th Ave N - Stop #11633 (southbound)
+```
+
+</details>
+
+---
+
+### ⚠️ Route 25: Detour via Silver Lake Rd & Woodale Dr
+
+- **Affected Routes**: `Route 25`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Schedule**: Beginning Mon Dec 14 at 6:00 AM until further notice
+- **Corridors & Intersections**: Silver Lake Rd & Woodale Dr; Silver Lake Rd & Co Rd; Long Lake Rd & Co Rd; Co Rd H2 (Long Lake Rd to Silver Lake Rd)
+- **Closed Stops**: Co Rd H-2 & Silver Lake Rd (Stop #14045), Co Rd H-2 & Red Oak Dr (Stop #14046), Co Rd H-2 & Scotland Green Apts (W) (Stop #40135), Co Rd H-2 & Scotland Green Apts (E) (Stop #14050), Co Rd H-2 & Long Lake Rd (Stop #14053), Co Rd H-2 & Long Lake Rd (Stop #40107), Co Rd H-2 & Scotland Green Apts (E) (Stop #14052), Co Rd H-2 & Scotland Green Apts (W) (Stop #14051) *(+6 more)*
+
+**Summary**: Route 25 detoured off Co Rd H2 from Long Lake Rd to Silver Lake Rd beginning Mon Dec 14 at 6:00 AM until further notice due to construction. Board at: Silver Lake Rd & Woodale Dr - Stop #57236 (northbound); Temporary stop on Silver Lake Rd & Co Rd H2 (northbound); Temporary stop on Long Lake Rd & Co Rd H2 (southbound).
+
+> 💡 **Rider Action**: Board at: Silver Lake Rd & Woodale Dr - Stop #57236 (northbound); Temporary stop on Silver Lake Rd & Co Rd H2 (northbound); Temporary stop on Long Lake Rd & Co Rd H2 (southbound)
+
+> 🔄 **Detour Path**: Northbound buses will travel regular route on Silver Lake Rd to Co Rd H2, continue on Silver Lake Rd to Co Rd I, right on Co Rd I, right on Mounds View Blvd, right on Long Lake Rd, left on Co Rd H2, and resume regular route.
+
+[Official Agency Advisory](https://www.metrotransit.org/route/25)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 25 detoured off Co Rd H2 from Long Lake Rd to Silver Lake Rd beginning Mon Dec 14 at 6:00 AM until further notice due to construction
+
+```text
+For northbound Route 25 get on/off buses at:
+Silver Lake Rd & Woodale Dr - Stop #57236 (northbound)
+Temporary stop on Silver Lake Rd & Co Rd H2 (northbound)
+Temporary stop on Long Lake Rd & Co Rd H2 (southbound)
+County Rd H2 & Edgewood Dr - Stop #57221 (eastbound)
+
+For southbound Route 25 get on/off buses at:
+County Rd H2 & Edgewood Dr - Stop #57234 (westbound)
+Temporary stop on Co Rd H2 & Long Lake Rd (westbound)
+Silver Lake Rd & Woodale Dr - Stop #57237 (southbound)
+
+Northbound buses will travel regular route on Silver Lake Rd to Co Rd H2, continue on Silver Lake Rd to Co Rd I, right on Co Rd I, right on Mounds View Blvd, right on Long Lake Rd, left on Co Rd H2, and resume regular route.
+
+Southbound buses will travel regular route on Co Rd H2 to Long Lake Rd, right on Long Lake Rd, left on Mounds View Blvd, left on Co Rd I, left on Silver Lake Rd to Co Rd H2, and resume regular route.
+
+Affected stops:
+Co Rd H-2 & Silver Lake Rd - Stop #14045 (eastbound)
+Co Rd H-2 & Red Oak Dr - Stop #14046 (eastbound)
+Co Rd H-2 & Scotland Green Apts (W) - Stop #40135 (eastbound)
+Co Rd H-2 & Scotland Green Apts (E) - Stop #14050 (eastbound)
+Co Rd H-2 & Long Lake Rd - Stop #14053 (eastbound)
+Co Rd H-2 & Long Lake Rd - Stop #40107 (westbound)
+Co Rd H-2 & Scotland Green Apts (E) - Stop #14052 (westbound)
+Co Rd H-2 & Scotland Green Apts (W) - Stop #14051 (westbound)
+Co Rd H-2 & Parkview Dr - Stop #14047 (westbound)
+Co Rd H-2 & Silver Lake Rd - Stop #14044 (westbound)
 ```
 
 </details>

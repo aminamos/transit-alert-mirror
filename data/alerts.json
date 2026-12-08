@@ -1,16 +1,276 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-07T11:19:13.792Z",
-    "totalAlerts": 83,
-    "criticalCount": 17,
-    "moderateCount": 31,
+    "generatedAt": "2026-12-08T01:46:44.610Z",
+    "totalAlerts": 97,
+    "criticalCount": 29,
+    "moderateCount": 33,
     "minorCount": 35,
-    "affectedRoutesCount": 67,
+    "affectedRoutesCount": 72,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
+    {
+      "id": "56055",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 72: Eastbound 6:21 PM Trip Canceled (Pascal St N & Central Ave W)",
+      "summary": "Eastbound Route 72 trip departing Pascal St N & Central Ave W at 6:21 PM canceled today",
+      "affectedRoutes": [
+        "Route 72"
+      ],
+      "direction": "Eastbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-08T00:21:00.000Z",
+        "end": "2026-12-08T02:06:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/72",
+      "updatedAt": "2026-12-07T23:51:02.000Z",
+      "rawHeader": "Eastbound Route 72 trip departing Pascal St N & Central Ave W at 6:21 PM canceled today",
+      "rawDescription": ""
+    },
+    {
+      "id": "56056",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 72: Westbound 7:23 PM Trip Canceled (Sun Ray Transit Center & Gate D)",
+      "summary": "Westbound Route 72 trip departing Sun Ray Transit Center & Gate D at 7:23 PM canceled",
+      "affectedRoutes": [
+        "Route 72"
+      ],
+      "direction": "Westbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-08T01:23:00.000Z",
+        "end": "2026-12-08T03:05:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/72",
+      "updatedAt": "2026-12-08T00:53:01.000Z",
+      "rawHeader": "Westbound Route 72 trip departing Sun Ray Transit Center & Gate D at 7:23 PM canceled",
+      "rawDescription": ""
+    },
+    {
+      "id": "56057",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 72: Eastbound 8:23 PM Trip Canceled (Pascal St N & Central Ave W)",
+      "summary": "Eastbound Route 72 trip departing Pascal St N & Central Ave W at 8:23 PM canceled today",
+      "affectedRoutes": [
+        "Route 72"
+      ],
+      "direction": "Eastbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-08T02:23:00.000Z",
+        "end": "2026-12-08T04:05:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/72",
+      "updatedAt": "2026-12-07T18:50:36.000Z",
+      "rawHeader": "Eastbound Route 72 trip departing Pascal St N & Central Ave W at 8:23 PM canceled today",
+      "rawDescription": ""
+    },
+    {
+      "id": "56058",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 72: Westbound 9:23 PM Trip Canceled (Sun Ray Transit Center & Gate D)",
+      "summary": "Westbound Route 72 trip departing Sun Ray Transit Center & Gate D at 9:23 PM canceled today",
+      "affectedRoutes": [
+        "Route 72"
+      ],
+      "direction": "Westbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-08T03:23:00.000Z",
+        "end": "2026-12-08T05:05:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/72",
+      "updatedAt": "2026-12-07T18:51:22.000Z",
+      "rawHeader": "Westbound Route 72 trip departing Sun Ray Transit Center & Gate D at 9:23 PM canceled today",
+      "rawDescription": ""
+    },
+    {
+      "id": "56062",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 219: Southbound 7:12 PM Trip Canceled (Maplewood Mall Transit Center & Gate A)",
+      "summary": "Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 7:12 PM canceled",
+      "affectedRoutes": [
+        "Route 219"
+      ],
+      "direction": "Southbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-08T01:12:00.000Z",
+        "end": "2026-12-08T03:01:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/219",
+      "updatedAt": "2026-12-08T00:42:01.000Z",
+      "rawHeader": "Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 7:12 PM canceled",
+      "rawDescription": ""
+    },
+    {
+      "id": "56063",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 219: Northbound 6:13 PM Trip Canceled (Sun Ray Transit Center & Gate B)",
+      "summary": "Northbound Route 219 trip departing Sun Ray Transit Center & Gate B at 6:13 PM canceled today",
+      "affectedRoutes": [
+        "Route 219"
+      ],
+      "direction": "Northbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-08T00:13:00.000Z",
+        "end": "2026-12-08T02:03:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/219",
+      "updatedAt": "2026-12-07T23:43:01.000Z",
+      "rawHeader": "Northbound Route 219 trip departing Sun Ray Transit Center & Gate B at 6:13 PM canceled today",
+      "rawDescription": ""
+    },
+    {
+      "id": "56064",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 219: Southbound 7:12 PM Trip Canceled (Maplewood Mall Transit Center & Gate A)",
+      "summary": "Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 7:12 PM canceled today",
+      "affectedRoutes": [
+        "Route 219"
+      ],
+      "direction": "Southbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-08T01:12:00.000Z",
+        "end": "2026-12-08T03:01:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/219",
+      "updatedAt": "2026-12-08T00:42:01.000Z",
+      "rawHeader": "Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 7:12 PM canceled today",
+      "rawDescription": ""
+    },
+    {
+      "id": "56065",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 219: Northbound 8:13 PM Trip Canceled (Sun Ray Transit Center & Gate B)",
+      "summary": "Northbound Route 219 trip departing Sun Ray Transit Center & Gate B at 8:13 PM canceled today",
+      "affectedRoutes": [
+        "Route 219"
+      ],
+      "direction": "Northbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-08T02:13:00.000Z",
+        "end": "2026-12-08T04:03:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/219",
+      "updatedAt": "2026-12-08T01:43:01.000Z",
+      "rawHeader": "Northbound Route 219 trip departing Sun Ray Transit Center & Gate B at 8:13 PM canceled today",
+      "rawDescription": ""
+    },
+    {
+      "id": "56066",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 219: Southbound 9:12 PM Trip Canceled (Maplewood Mall Transit Center & Gate A)",
+      "summary": "Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 9:12 PM canceled today",
+      "affectedRoutes": [
+        "Route 219"
+      ],
+      "direction": "Southbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-08T03:12:00.000Z",
+        "end": "2026-12-08T05:01:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/219",
+      "updatedAt": "2026-12-07T19:19:39.000Z",
+      "rawHeader": "Southbound Route 219 trip departing Maplewood Mall Transit Center & Gate A at 9:12 PM canceled today",
+      "rawDescription": ""
+    },
+    {
+      "id": "56070",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 323: Service Canceled",
+      "summary": "Route 323 trip departing Woodlane Dr Station Gate B at 4:49 PM and four other trips canceled today",
+      "affectedRoutes": [
+        "Route 323"
+      ],
+      "direction": "Both Directions",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-07T22:49:00.000Z",
+        "end": "2026-12-08T02:04:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/323",
+      "updatedAt": "2026-12-07T22:44:29.000Z",
+      "rawHeader": "Route 323 trip departing Woodlane Dr Station Gate B at 4:49 PM and four other trips canceled today",
+      "rawDescription": "Affected eastbound trips:\r\ndeparting Sun Ray Transit Center & Gate C at 5:18 PM\r\ndeparting Sun Ray Transit Center & Gate C at 6:16 PM\r\n\nAffected westbound trips:\r\ndeparting Woodlane Dr Station Gate B at 4:49 PM\r\ndeparting Woodlane Dr Station Gate B at 5:51 PM\r\ndeparting Woodlane Dr Station Gate B at 6:44 PM"
+    },
     {
       "id": "55857",
       "agency": "Metro Transit",
@@ -27,13 +287,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-07T13:01:00.000Z",
-        "end": "2026-12-07T14:49:00.000Z"
+        "start": "2026-12-08T13:01:00.000Z",
+        "end": "2026-12-08T14:49:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/440",
-      "updatedAt": "2026-12-07T06:00:01.000Z",
+      "updatedAt": "2026-12-07T15:04:01.000Z",
       "rawHeader": "Northbound Route 440 trip departing Cedar Ave & Apple Valley Stn NB Platform at 7:01 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -53,13 +313,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-07T12:26:00.000Z",
-        "end": "2026-12-07T14:11:00.000Z"
+        "start": "2026-12-08T12:26:00.000Z",
+        "end": "2026-12-08T14:11:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-07T06:00:01.000Z",
+      "updatedAt": "2026-12-07T14:26:01.000Z",
       "rawHeader": "Northbound Route 446 trip departing Diffley Rd & Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -79,13 +339,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-07T13:40:00.000Z",
-        "end": "2026-12-07T15:08:00.000Z"
+        "start": "2026-12-08T13:40:00.000Z",
+        "end": "2026-12-08T15:08:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-07T06:00:01.000Z",
+      "updatedAt": "2026-12-07T15:23:01.000Z",
       "rawHeader": "Southbound Route 446 trip departing 46th St Station & Gate J at 7:40 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -105,13 +365,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-07T13:08:00.000Z",
-        "end": "2026-12-07T14:56:00.000Z"
+        "start": "2026-12-08T13:08:00.000Z",
+        "end": "2026-12-08T14:56:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-07T06:00:01.000Z",
+      "updatedAt": "2026-12-07T15:11:01.000Z",
       "rawHeader": "Northbound Route 460 trip departing Savage P&R & Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -131,13 +391,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-07T13:00:00.000Z",
-        "end": "2026-12-07T15:59:00.000Z"
+        "start": "2026-12-08T13:00:00.000Z",
+        "end": "2026-12-08T15:59:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-07T06:00:01.000Z",
+      "updatedAt": "2026-12-07T16:14:01.000Z",
       "rawHeader": "Northbound Route 460 trips departing Burnsville Transit Station Bay C at 7:00 AM and departing Burnsville Transit Station Bay C at 8:30 AM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -157,13 +417,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-07T21:36:00.000Z",
-        "end": "2026-12-08T00:23:00.000Z"
+        "start": "2026-12-08T21:36:00.000Z",
+        "end": "2026-12-09T00:23:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-07T06:00:01.000Z",
+      "updatedAt": "2026-12-08T00:38:01.000Z",
       "rawHeader": "Southbound Route 460 trip departing Gateway Ramp & Platform at 3:36 PM, at 4:15 PM, and at 4:50 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "Affected southbound trips:\r\ndeparting Gateway Ramp & Platform at 3:36 PM\r\ndeparting Gateway Ramp & Platform at 4:15 PM\r\ndeparting Gateway Ramp & Platform at 4:50 PM\r\n\nMVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -183,13 +443,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-07T13:25:00.000Z",
-        "end": "2026-12-07T15:25:00.000Z"
+        "start": "2026-12-08T13:25:00.000Z",
+        "end": "2026-12-08T15:25:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-07T06:00:01.000Z",
+      "updatedAt": "2026-12-07T15:40:01.000Z",
       "rawHeader": "Northbound Route 470 trip departing Rosemount Transit Station & P&R at 7:25 AM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -209,13 +469,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-07T21:42:00.000Z",
-        "end": "2026-12-07T23:41:00.000Z"
+        "start": "2026-12-08T21:42:00.000Z",
+        "end": "2026-12-08T23:41:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-07T06:00:01.000Z",
+      "updatedAt": "2026-12-07T23:56:01.000Z",
       "rawHeader": "Southbound Route 470 trip departing Gateway Ramp & Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -235,13 +495,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-07T22:45:00.000Z",
-        "end": "2026-12-08T00:43:00.000Z"
+        "start": "2026-12-08T22:45:00.000Z",
+        "end": "2026-12-09T00:43:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "OTHER_EFFECT",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-07T06:00:01.000Z",
+      "updatedAt": "2026-12-08T00:58:01.000Z",
       "rawHeader": "Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -261,13 +521,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-07T12:35:00.000Z",
-        "end": "2026-12-07T14:12:00.000Z"
+        "start": "2026-12-08T12:35:00.000Z",
+        "end": "2026-12-08T14:12:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/475",
-      "updatedAt": "2026-12-07T06:00:01.000Z",
+      "updatedAt": "2026-12-07T14:27:01.000Z",
       "rawHeader": "Northbound Route 475 trip departing Cedar Ave & Apple Valley Stn NB Platform at 6:35 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -287,13 +547,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-07T22:31:00.000Z",
-        "end": "2026-12-08T00:25:00.000Z"
+        "start": "2026-12-08T22:31:00.000Z",
+        "end": "2026-12-09T00:25:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-07T06:00:01.000Z",
+      "updatedAt": "2026-12-08T00:40:01.000Z",
       "rawHeader": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -313,13 +573,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-07T21:27:00.000Z",
-        "end": "2026-12-07T23:34:00.000Z"
+        "start": "2026-12-08T21:27:00.000Z",
+        "end": "2026-12-08T23:34:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-07T06:00:01.000Z",
+      "updatedAt": "2026-12-07T23:49:01.000Z",
       "rawHeader": "Southbound Route 477 trips departing Gateway Ramp & Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -341,13 +601,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-07T11:54:00.000Z",
-        "end": "2026-12-07T15:03:00.000Z"
+        "start": "2026-12-08T11:54:00.000Z",
+        "end": "2026-12-08T15:03:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-07T06:00:01.000Z",
+      "updatedAt": "2026-12-07T15:18:01.000Z",
       "rawHeader": "Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave & Apple Valley Stn NB Platform at 7:19 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -367,13 +627,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-07T21:45:00.000Z",
-        "end": "2026-12-07T23:34:00.000Z"
+        "start": "2026-12-08T21:45:00.000Z",
+        "end": "2026-12-08T23:34:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-07T06:00:01.000Z",
+      "updatedAt": "2026-12-07T23:49:01.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -393,13 +653,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-07T22:15:00.000Z",
-        "end": "2026-12-08T00:08:00.000Z"
+        "start": "2026-12-08T22:15:00.000Z",
+        "end": "2026-12-09T00:08:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-07T06:00:01.000Z",
+      "updatedAt": "2026-12-08T00:23:01.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -419,13 +679,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-07T21:13:00.000Z",
-        "end": "2026-12-08T01:42:00.000Z"
+        "start": "2026-12-08T21:13:00.000Z",
+        "end": "2026-12-09T01:42:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-07T06:00:01.000Z",
+      "updatedAt": "2026-12-07T20:43:01.000Z",
       "rawHeader": "Southbound Route 490 trips departing Oak St SE & 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -445,15 +705,66 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-07T22:33:00.000Z",
-        "end": "2026-12-08T00:57:00.000Z"
+        "start": "2026-12-08T22:33:00.000Z",
+        "end": "2026-12-09T00:57:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-07T06:00:01.000Z",
+      "updatedAt": "2026-12-08T01:12:02.000Z",
       "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
+    },
+    {
+      "id": "56048",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 615: Eastbound 5:51 PM Trip Canceled (Ridgedale Mall & East Entrance)",
+      "summary": "Eastbound Route 615 trip departing Ridgedale Mall & East Entrance at 5:51 PM canceled today",
+      "affectedRoutes": [
+        "Route 615"
+      ],
+      "direction": "Eastbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {},
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/615",
+      "updatedAt": "2026-12-08T01:43:01.000Z",
+      "rawHeader": "Eastbound Route 615 trip departing Ridgedale Mall & East Entrance at 5:51 PM canceled today",
+      "rawDescription": ""
+    },
+    {
+      "id": "56049",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 615: 6:51 PM Trip Canceled (Excelsior Blvd & Quentin Ave)",
+      "summary": "Route 615 trip departing Excelsior Blvd & Quentin Ave at 6:51 PM canceled today",
+      "affectedRoutes": [
+        "Route 615"
+      ],
+      "direction": "All",
+      "intersections": [
+        "Route 615 trip departing Excelsior Blvd & Quentin Ave"
+      ],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-08T00:51:00.000Z",
+        "end": "2026-12-08T02:42:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/615",
+      "updatedAt": "2026-12-08T00:21:01.000Z",
+      "rawHeader": "Route 615 trip departing Excelsior Blvd & Quentin Ave at 6:51 PM canceled today",
+      "rawDescription": ""
     },
     {
       "id": "52943",
@@ -722,6 +1033,51 @@
       "rawDescription": "No stops missed.\r\n\nEastbound buses will travel regular route on 46th St to Hiawatha Ave, right on Hiawatha, left on 42nd St, left on 34th Ave S, left on 46th St, left on 36th Ave S into 46th St Station, and resume regular route.\r\n\nWestbound buses will depart 46th St Station and turn right on 46th St, right on 34th Ave S, right on 42nd St, right on Hiawatha Ave, left on 46th St, and resume regular route."
     },
     {
+      "id": "56068",
+      "agency": "Metro Transit",
+      "severity": "Moderate",
+      "title": "Route 10, Route 11, Route 17, Route 18, Route 25: Detour via Regular Corridor",
+      "summary": "Routes 10, 11, 17, 18 and 25 detoured off Nicollet Mall from 11th St to 12th St from Tue Dec 8 to Wed Dec 9 from 8:00 AM to 3:00 PM each day due to construction. Board at: Nicollet Mall & Alice Rainville Pl - Stop #17988 (northbound); Nicollet Mall & 9th St S - Stop #17992 (northbound).",
+      "affectedRoutes": [
+        "Route 10",
+        "Route 11",
+        "Route 17",
+        "Route 18",
+        "Route 25"
+      ],
+      "direction": "Both Directions",
+      "intersections": [],
+      "closedStopIds": [
+        "17990",
+        "17988",
+        "17992"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "17990",
+          "name": "Nicollet Mall & 11th St S",
+          "direction": "northbound"
+        },
+        {
+          "id": "17988"
+        },
+        {
+          "id": "17992"
+        }
+      ],
+      "riderAlternative": "Board at: Nicollet Mall & Alice Rainville Pl - Stop #17988 (northbound); Nicollet Mall & 9th St S - Stop #17992 (northbound)",
+      "detourDetails": "eastbound buses will travel regular route on Nicollet Mall to 12th St, right on 12th St, left on Marquette Ave, left on 11th St, right on Nicollet Mall, and resume regular route.",
+      "activePeriod": {
+        "start": "2026-12-08T14:00:00.000Z",
+        "end": "2026-12-08T21:00:00.000Z"
+      },
+      "cause": "CONSTRUCTION",
+      "effect": "DETOUR",
+      "updatedAt": "2026-12-07T21:58:04.000Z",
+      "rawHeader": "Routes 10, 11, 17, 18 and 25 detoured off Nicollet Mall from 11th St to 12th St from Tue Dec 8 to Wed Dec 9 from 8:00 AM to 3:00 PM each day due to construction",
+      "rawDescription": "Note: This detour will only be in effect when the road is blocked. If road is open, buses will follow regular route.\r\n\nGet on/off northbound/eastbound buses at:\r\nNicollet Mall & Alice Rainville Pl - Stop #17988 (northbound)\r\nNicollet Mall & 9th St S - Stop #17992 (northbound)\r\n\nNo southbound/westbound stops missed.\r\n\nNorthbound/eastbound buses will travel regular route on Nicollet Mall to 12th St, right on 12th St, left on Marquette Ave, left on 11th St, right on Nicollet Mall, and resume regular route.\r\n\nSouthbound/westbound buses will travel regular route on Nicollet Mall to 11th St, right on 11th St, left on LaSalle Ave, left on 12th St, right on Nicollet Mall, and resume regular route.\r\n\nAffected stops:\r\nNicollet Mall & 11th St S - Stop #17990 (northbound)"
+    },
+    {
       "id": "48754",
       "agency": "Metro Transit",
       "severity": "Moderate",
@@ -957,6 +1313,115 @@
       "rawDescription": "Get on/off buses at:\r\nLyndale Ave N & 41st Ave N - Stop #11632 (southbound)\r\nLyndale Ave N & Dowling Ave N - Stop #11635 (southbound)\r\n\nNorthbound buses will travel regular route.\r\n\nSouthbound buses will travel regular route on Lyndale Ave to 41st Ave N, right on 41st Ave, left on Aldrich Ave, left on 40th Ave N, right on Lyndale Ave, and resume regular route.\r\n\nAffected direction: Southbound\r\n\nAffected stops:\r\nLyndale Ave N & 40th Ave N - Stop #11633 (southbound)"
     },
     {
+      "id": "56041",
+      "agency": "Metro Transit",
+      "severity": "Moderate",
+      "title": "Route 25: Detour via Silver Lake Rd & Woodale Dr",
+      "summary": "Route 25 detoured off Co Rd H2 from Long Lake Rd to Silver Lake Rd beginning Mon Dec 14 at 6:00 AM until further notice due to construction. Board at: Silver Lake Rd & Woodale Dr - Stop #57236 (northbound); Temporary stop on Silver Lake Rd & Co Rd H2 (northbound); Temporary stop on Long Lake Rd & Co Rd H2 (southbound).",
+      "affectedRoutes": [
+        "Route 25"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "Silver Lake Rd & Woodale Dr",
+        "Silver Lake Rd & Co Rd",
+        "Long Lake Rd & Co Rd",
+        "Co Rd H2 (Long Lake Rd to Silver Lake Rd)"
+      ],
+      "closedStopIds": [
+        "14045",
+        "14046",
+        "40135",
+        "14050",
+        "14053",
+        "40107",
+        "14052",
+        "14051",
+        "14047",
+        "14044",
+        "57236",
+        "57221",
+        "57234",
+        "57237"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "14045",
+          "name": "Co Rd H-2 & Silver Lake Rd",
+          "direction": "eastbound"
+        },
+        {
+          "id": "14046",
+          "name": "Co Rd H-2 & Red Oak Dr",
+          "direction": "eastbound"
+        },
+        {
+          "id": "40135",
+          "name": "Co Rd H-2 & Scotland Green Apts (W)",
+          "direction": "eastbound"
+        },
+        {
+          "id": "14050",
+          "name": "Co Rd H-2 & Scotland Green Apts (E)",
+          "direction": "eastbound"
+        },
+        {
+          "id": "14053",
+          "name": "Co Rd H-2 & Long Lake Rd",
+          "direction": "eastbound"
+        },
+        {
+          "id": "40107",
+          "name": "Co Rd H-2 & Long Lake Rd",
+          "direction": "westbound"
+        },
+        {
+          "id": "14052",
+          "name": "Co Rd H-2 & Scotland Green Apts (E)",
+          "direction": "westbound"
+        },
+        {
+          "id": "14051",
+          "name": "Co Rd H-2 & Scotland Green Apts (W)",
+          "direction": "westbound"
+        },
+        {
+          "id": "14047",
+          "name": "Co Rd H-2 & Parkview Dr",
+          "direction": "westbound"
+        },
+        {
+          "id": "14044",
+          "name": "Co Rd H-2 & Silver Lake Rd",
+          "direction": "westbound"
+        },
+        {
+          "id": "57236"
+        },
+        {
+          "id": "57221"
+        },
+        {
+          "id": "57234"
+        },
+        {
+          "id": "57237"
+        }
+      ],
+      "riderAlternative": "Board at: Silver Lake Rd & Woodale Dr - Stop #57236 (northbound); Temporary stop on Silver Lake Rd & Co Rd H2 (northbound); Temporary stop on Long Lake Rd & Co Rd H2 (southbound)",
+      "detourDetails": "Northbound buses will travel regular route on Silver Lake Rd to Co Rd H2, continue on Silver Lake Rd to Co Rd I, right on Co Rd I, right on Mounds View Blvd, right on Long Lake Rd, left on Co Rd H2, and resume regular route.",
+      "activePeriod": {
+        "start": "2026-12-14T12:00:00.000Z",
+        "textDescription": "Beginning Mon Dec 14 at 6:00 AM until further notice"
+      },
+      "cause": "CONSTRUCTION",
+      "effect": "DETOUR",
+      "url": "https://www.metrotransit.org/route/25",
+      "updatedAt": "2026-12-07T14:35:07.000Z",
+      "rawHeader": "Route 25 detoured off Co Rd H2 from Long Lake Rd to Silver Lake Rd beginning Mon Dec 14 at 6:00 AM until further notice due to construction",
+      "rawDescription": "For northbound Route 25 get on/off buses at:\r\nSilver Lake Rd & Woodale Dr - Stop #57236 (northbound)\r\nTemporary stop on Silver Lake Rd & Co Rd H2 (northbound)\r\nTemporary stop on Long Lake Rd & Co Rd H2 (southbound)\r\nCounty Rd H2 & Edgewood Dr - Stop #57221 (eastbound)\r\n\nFor southbound Route 25 get on/off buses at:\r\nCounty Rd H2 & Edgewood Dr - Stop #57234 (westbound)\r\nTemporary stop on Co Rd H2 & Long Lake Rd (westbound)\r\nSilver Lake Rd & Woodale Dr - Stop #57237 (southbound)\r\n\nNorthbound buses will travel regular route on Silver Lake Rd to Co Rd H2, continue on Silver Lake Rd to Co Rd I, right on Co Rd I, right on Mounds View Blvd, right on Long Lake Rd, left on Co Rd H2, and resume regular route.\r\n\nSouthbound buses will travel regular route on Co Rd H2 to Long Lake Rd, right on Long Lake Rd, left on Mounds View Blvd, left on Co Rd I, left on Silver Lake Rd to Co Rd H2, and resume regular route.\r\n\nAffected stops:\r\nCo Rd H-2 & Silver Lake Rd - Stop #14045 (eastbound)\r\nCo Rd H-2 & Red Oak Dr - Stop #14046 (eastbound)\r\nCo Rd H-2 & Scotland Green Apts (W) - Stop #40135 (eastbound)\r\nCo Rd H-2 & Scotland Green Apts (E) - Stop #14050 (eastbound)\r\nCo Rd H-2 & Long Lake Rd - Stop #14053 (eastbound)\r\nCo Rd H-2 & Long Lake Rd - Stop #40107 (westbound)\r\nCo Rd H-2 & Scotland Green Apts (E) - Stop #14052 (westbound)\r\nCo Rd H-2 & Scotland Green Apts (W) - Stop #14051 (westbound)\r\nCo Rd H-2 & Parkview Dr - Stop #14047 (westbound)\r\nCo Rd H-2 & Silver Lake Rd - Stop #14044 (westbound)"
+    },
+    {
       "id": "55268",
       "agency": "Metro Transit",
       "severity": "Moderate",
@@ -1029,21 +1494,21 @@
         "10291",
         "11850",
         "43282",
+        "81105",
+        "81106",
+        "80716",
+        "80817",
+        "53982",
+        "53983",
+        "53981",
+        "53984",
+        "80939",
+        "80956",
         "80957",
         "80958",
         "80959",
         "80997",
         "81104",
-        "81105",
-        "81106",
-        "80716",
-        "80817",
-        "53981",
-        "53982",
-        "53983",
-        "53984",
-        "80939",
-        "80956",
         "81118"
       ],
       "closedStopDetails": [
@@ -1081,6 +1546,36 @@
           "id": "43282"
         },
         {
+          "id": "81105"
+        },
+        {
+          "id": "81106"
+        },
+        {
+          "id": "80716"
+        },
+        {
+          "id": "80817"
+        },
+        {
+          "id": "53982"
+        },
+        {
+          "id": "53983"
+        },
+        {
+          "id": "53981"
+        },
+        {
+          "id": "53984"
+        },
+        {
+          "id": "80939"
+        },
+        {
+          "id": "80956"
+        },
+        {
           "id": "80957"
         },
         {
@@ -1094,36 +1589,6 @@
         },
         {
           "id": "81104"
-        },
-        {
-          "id": "81105"
-        },
-        {
-          "id": "81106"
-        },
-        {
-          "id": "80716"
-        },
-        {
-          "id": "80817"
-        },
-        {
-          "id": "53981"
-        },
-        {
-          "id": "53982"
-        },
-        {
-          "id": "53983"
-        },
-        {
-          "id": "53984"
-        },
-        {
-          "id": "80939"
-        },
-        {
-          "id": "80956"
         },
         {
           "id": "81118"
@@ -1191,7 +1656,7 @@
       },
       "cause": "MAINTENANCE",
       "effect": "DETOUR",
-      "updatedAt": "2026-12-01T14:16:58.000Z",
+      "updatedAt": "2026-12-07T14:52:01.000Z",
       "rawHeader": "Routes 54, 61 and 74 detoured off Wacouta St from 5th St to 6th St until further notice due to utility work",
       "rawDescription": "Update 11/30 at 9:10 AM: change to get on/off stops and affected stops.\r\n\nGet on/off eastbound Route 54 buses at:\r\n5th St & Robert Station - Stop #57418 (eastbound)\r\n7th St E & Wall St - Stop #57215 (eastbound)\r\n\nGet on/off eastbound Route 74 buses at:\r\n5th St & Jackson St - Stop #11838 (eastbound)\r\n7th St E & Wall St - Stop #57215 (eastbound)\r\n\nGet on/off westbound Route 61 buses at:\r\n5th St & Jackson St - Stop #11838 (eastbound)\r\n7th St E & Wall St - Stop #57215 (eastbound)\r\n\nEastbound Route 54 and 74 buses and westbound Route 61 buses will travel the regular route on 5th St to Sibley St, left on Sibley St, right on 7th St to Wacouta St, continue on 7th St and resume the regular route.\r\n\nWestbound Route 54 and 74 buses and eastbound Route 61 buses are not affected.\r\n\nAffected stops:\r\nWacouta St & 5th St / 6th St - Stop #11842 (northbound)\r\n5th St E & Sibley St - Stop #11839 (eastbound)"
     },
@@ -1237,7 +1702,7 @@
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "STOP_MOVED",
-      "updatedAt": "2026-11-30T15:44:18.000Z",
+      "updatedAt": "2026-12-07T15:44:01.000Z",
       "rawHeader": "5th St E & Sibley St - Stop #11839 (eastbound) is permanently closed for Routes 54, 61, 63, 72 and 74",
       "rawDescription": "Due to the reopening of the Kellogg Blvd bridge, the stop on 5th St & Sibley will become an express bus-only stop. Local buses will not stop here.\r\n\nFor Route 54, get on/off buses at:\r\n5th St & Robert Station - Stop #57418 (eastbound)\r\n\nFor Routes 61, 63, 72 and 74, get on/off buses at:\r\n5th St & Jackson St - Stop #11838 (eastbound)"
     },
@@ -1287,20 +1752,20 @@
         "10247",
         "13794",
         "13798",
+        "81104",
+        "80958",
         "80956",
         "53984",
+        "53981",
         "80939",
         "53982",
         "53983",
         "80817",
-        "53981",
         "81106",
         "80957",
         "80959",
         "81105",
-        "81118",
-        "81104",
-        "80958"
+        "81118"
       ],
       "closedStopDetails": [
         {
@@ -1388,10 +1853,19 @@
           "id": "13798"
         },
         {
+          "id": "81104"
+        },
+        {
+          "id": "80958"
+        },
+        {
           "id": "80956"
         },
         {
           "id": "53984"
+        },
+        {
+          "id": "53981"
         },
         {
           "id": "80939"
@@ -1404,9 +1878,6 @@
         },
         {
           "id": "80817"
-        },
-        {
-          "id": "53981"
         },
         {
           "id": "81106"
@@ -1422,12 +1893,6 @@
         },
         {
           "id": "81118"
-        },
-        {
-          "id": "81104"
-        },
-        {
-          "id": "80958"
         }
       ],
       "riderAlternative": "Board at: Arcade St & Magnolia Ave - Stop #13823 (southbound); Arcade St & Case Ave - Stop #13827 (southbound); Arcade St & York Ave - Stop #10288 (southbound)",
@@ -1705,18 +2170,18 @@
         "10247",
         "13794",
         "13798",
-        "80958",
-        "80959",
-        "81104",
         "81106",
         "81118",
-        "53981",
         "80817",
         "53983",
-        "53982",
         "53984",
+        "53981",
+        "53982",
         "80956",
-        "80957"
+        "80957",
+        "80958",
+        "80959",
+        "81104"
       ],
       "closedStopDetails": [
         {
@@ -1813,22 +2278,10 @@
           "id": "13798"
         },
         {
-          "id": "80958"
-        },
-        {
-          "id": "80959"
-        },
-        {
-          "id": "81104"
-        },
-        {
           "id": "81106"
         },
         {
           "id": "81118"
-        },
-        {
-          "id": "53981"
         },
         {
           "id": "80817"
@@ -1837,16 +2290,28 @@
           "id": "53983"
         },
         {
-          "id": "53982"
+          "id": "53984"
         },
         {
-          "id": "53984"
+          "id": "53981"
+        },
+        {
+          "id": "53982"
         },
         {
           "id": "80956"
         },
         {
           "id": "80957"
+        },
+        {
+          "id": "80958"
+        },
+        {
+          "id": "80959"
+        },
+        {
+          "id": "81104"
         }
       ],
       "riderAlternative": "Board at: 5th St E & Sibley St - Stop #11839 (eastbound); 7th St E & Wall St - Stop #57215 (eastbound); 7th St E & Lafayette Rd - Stop #11845 (eastbound)",
