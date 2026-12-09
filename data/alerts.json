@@ -1,94 +1,16 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-09T00:37:18.989Z",
-    "totalAlerts": 94,
-    "criticalCount": 24,
-    "moderateCount": 35,
-    "minorCount": 35,
-    "affectedRoutesCount": 76,
+    "generatedAt": "2026-12-09T12:35:06.964Z",
+    "totalAlerts": 85,
+    "criticalCount": 17,
+    "moderateCount": 32,
+    "minorCount": 36,
+    "affectedRoutesCount": 71,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
-    {
-      "id": "56102",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO B Line: Westbound 4:39 PM Trip Canceled (Union Depot & Gate A1)",
-      "summary": "Westbound B Line trip departing Union Depot & Gate A1 at 4:39 PM canceled",
-      "affectedRoutes": [
-        "METRO B Line"
-      ],
-      "direction": "Westbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-08T23:51:00.000Z",
-        "end": "2026-12-09T00:53:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/bline",
-      "updatedAt": "2026-12-08T23:53:11.000Z",
-      "rawHeader": "Westbound B Line trip departing Union Depot & Gate A1 at 4:39 PM canceled",
-      "rawDescription": ""
-    },
-    {
-      "id": "56093",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 71: Service Canceled",
-      "summary": "Route 71 trip departing Inver Hills College & Shelter at 12:38 PM and three other trips canceled today",
-      "affectedRoutes": [
-        "Route 71"
-      ],
-      "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-08T20:03:00.000Z",
-        "end": "2026-12-09T00:45:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/71",
-      "updatedAt": "2026-12-08T20:03:40.000Z",
-      "rawHeader": "Route 71 trip departing Inver Hills College & Shelter at 12:38 PM and three other trips canceled today",
-      "rawDescription": "Affected northbound trips:\r\ndeparting Inver Hills College & Shelter at 12:38 PM\r\ndeparting Inver Hills College & Shelter at 3:38 PM\r\n\nAffected southbound trips:\r\ndeparting Interstate 35E Co Rd E P&R & Walmart at 2:09 PM\r\ndeparting Interstate 35E Co Rd E P&R & Walmart at 5:09 PM"
-    },
-    {
-      "id": "56101",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 74: Eastbound 4:33 PM Trip Canceled (46th St Station & Gate C)",
-      "summary": "Eastbound Route 74 trip departing 46th St Station & Gate C at 4:33 PM canceled today due to maintenance work",
-      "affectedRoutes": [
-        "Route 74"
-      ],
-      "direction": "Eastbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-08T23:09:00.000Z",
-        "end": "2026-12-09T00:38:00.000Z"
-      },
-      "cause": "MAINTENANCE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/74",
-      "updatedAt": "2026-12-08T23:10:01.000Z",
-      "rawHeader": "Eastbound Route 74 trip departing 46th St Station & Gate C at 4:33 PM canceled today due to maintenance work",
-      "rawDescription": ""
-    },
     {
       "id": "55857",
       "agency": "Metro Transit",
@@ -111,7 +33,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/440",
-      "updatedAt": "2026-12-08T15:04:01.000Z",
+      "updatedAt": "2026-12-09T12:31:01.000Z",
       "rawHeader": "Northbound Route 440 trip departing Cedar Ave & Apple Valley Stn NB Platform at 7:01 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -137,7 +59,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-08T14:26:01.000Z",
+      "updatedAt": "2026-12-09T11:56:01.000Z",
       "rawHeader": "Northbound Route 446 trip departing Diffley Rd & Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -163,7 +85,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-08T15:23:01.000Z",
+      "updatedAt": "2026-12-09T06:00:01.000Z",
       "rawHeader": "Southbound Route 446 trip departing 46th St Station & Gate J at 7:40 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -189,7 +111,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-08T15:11:01.000Z",
+      "updatedAt": "2026-12-09T06:00:01.000Z",
       "rawHeader": "Northbound Route 460 trip departing Savage P&R & Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -215,7 +137,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-08T16:14:01.000Z",
+      "updatedAt": "2026-12-09T12:30:01.000Z",
       "rawHeader": "Northbound Route 460 trips departing Burnsville Transit Station Bay C at 7:00 AM and departing Burnsville Transit Station Bay C at 8:30 AM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -241,7 +163,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-08T21:06:01.000Z",
+      "updatedAt": "2026-12-09T06:00:01.000Z",
       "rawHeader": "Southbound Route 460 trip departing Gateway Ramp & Platform at 3:36 PM, at 4:15 PM, and at 4:50 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "Affected southbound trips:\r\ndeparting Gateway Ramp & Platform at 3:36 PM\r\ndeparting Gateway Ramp & Platform at 4:15 PM\r\ndeparting Gateway Ramp & Platform at 4:50 PM\r\n\nMVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -267,7 +189,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-08T15:40:01.000Z",
+      "updatedAt": "2026-12-09T06:00:01.000Z",
       "rawHeader": "Northbound Route 470 trip departing Rosemount Transit Station & P&R at 7:25 AM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -293,7 +215,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-08T23:56:01.000Z",
+      "updatedAt": "2026-12-09T06:00:01.000Z",
       "rawHeader": "Southbound Route 470 trip departing Gateway Ramp & Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -313,13 +235,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-08T22:45:00.000Z",
-        "end": "2026-12-09T00:43:00.000Z"
+        "start": "2026-12-09T22:45:00.000Z",
+        "end": "2026-12-10T00:43:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "OTHER_EFFECT",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-08T22:15:01.000Z",
+      "updatedAt": "2026-12-09T06:00:02.000Z",
       "rawHeader": "Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -345,7 +267,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/475",
-      "updatedAt": "2026-12-08T14:27:02.000Z",
+      "updatedAt": "2026-12-09T12:05:01.000Z",
       "rawHeader": "Northbound Route 475 trip departing Cedar Ave & Apple Valley Stn NB Platform at 6:35 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -371,7 +293,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-08T22:01:01.000Z",
+      "updatedAt": "2026-12-09T06:00:01.000Z",
       "rawHeader": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -397,7 +319,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-08T23:49:01.000Z",
+      "updatedAt": "2026-12-09T06:00:01.000Z",
       "rawHeader": "Southbound Route 477 trips departing Gateway Ramp & Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -425,7 +347,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-08T15:18:02.000Z",
+      "updatedAt": "2026-12-09T11:24:01.000Z",
       "rawHeader": "Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave & Apple Valley Stn NB Platform at 7:19 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -451,7 +373,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-08T23:49:01.000Z",
+      "updatedAt": "2026-12-09T06:00:01.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -477,7 +399,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-09T00:23:01.000Z",
+      "updatedAt": "2026-12-09T06:00:01.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -497,13 +419,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-08T21:13:00.000Z",
-        "end": "2026-12-09T01:42:00.000Z"
+        "start": "2026-12-09T21:13:00.000Z",
+        "end": "2026-12-10T01:42:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-08T20:43:01.000Z",
+      "updatedAt": "2026-12-09T06:00:01.000Z",
       "rawHeader": "Southbound Route 490 trips departing Oak St SE & 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -523,127 +445,15 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-08T22:33:00.000Z",
-        "end": "2026-12-09T00:57:00.000Z"
+        "start": "2026-12-09T22:33:00.000Z",
+        "end": "2026-12-10T00:57:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-08T22:03:01.000Z",
+      "updatedAt": "2026-12-09T06:00:01.000Z",
       "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
-    },
-    {
-      "id": "56095",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 540: Service Canceled",
-      "summary": "Route 540 trip departing MOA Transit Station Gate G at 2:26 PM and two other trips canceled today",
-      "affectedRoutes": [
-        "Route 540"
-      ],
-      "direction": "Westbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-08T20:55:00.000Z",
-        "end": "2026-12-09T00:58:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/540",
-      "updatedAt": "2026-12-08T20:55:21.000Z",
-      "rawHeader": "Route 540 trip departing MOA Transit Station Gate G at 2:26 PM and two other trips canceled today",
-      "rawDescription": "Affected westbound trips:\r\ndeparting MOA Transit Station Gate G at 2:26 PM\r\ndeparting MOA Transit Station Gate G at 3:55 PM\r\ndeparting MOA Transit Station Gate G at 5:25 PM"
-    },
-    {
-      "id": "56099",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 725: Service Canceled",
-      "summary": "Route 725 trips departing 5th St NW & 1st Ave NW at 8:26 PM and departing Northtown Transit Ctr Gate D at 9:15 PM canceled today",
-      "affectedRoutes": [
-        "Route 725"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Route 725 trips departing 5th St NW & 1st Ave N"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-09T02:26:00.000Z",
-        "end": "2026-12-09T04:55:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/725",
-      "updatedAt": "2026-12-08T22:45:23.000Z",
-      "rawHeader": "Route 725 trips departing 5th St NW & 1st Ave NW at 8:26 PM and departing Northtown Transit Ctr Gate D at 9:15 PM canceled today",
-      "rawDescription": ""
-    },
-    {
-      "id": "56086",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 802: Service Canceled",
-      "summary": "Route 802 trip departing Northtown Transit Ctr Gate E at 11:34 AM and six other trips canceled today",
-      "affectedRoutes": [
-        "Route 802"
-      ],
-      "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-08T17:34:00.000Z",
-        "end": "2026-12-09T01:14:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/802",
-      "updatedAt": "2026-12-08T17:04:01.000Z",
-      "rawHeader": "Route 802 trip departing Northtown Transit Ctr Gate E at 11:34 AM and six other trips canceled today",
-      "rawDescription": "Affected northbound trips:\r\ndeparting Northtown Transit Ctr Gate E at 11:34 AM\r\ndeparting Northtown Transit Ctr Gate E at 1:34 PM\r\ndeparting Northtown Transit Ctr Gate E at 3:34 PM\r\ndeparting Northtown Transit Ctr Gate E at 5:34 PM\r\n\nAffected southbound trips:\r\ndeparting Anoka Tech College & Main Entrance at 12:42 PM\r\ndeparting Anoka Tech College & Main Entrance at 2:42 PM\r\ndeparting Anoka Tech College & Main Entrance at 4:42 PM"
-    },
-    {
-      "id": "56085",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 805: Service Canceled",
-      "summary": "Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today",
-      "affectedRoutes": [
-        "Route 805"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Route 805 trip departing 1st Ave S & Monroe St",
-        "departing 1st Ave S & Monroe St",
-        "38 AM\ndeparting 1st Ave S & Monroe St",
-        "38 PM\ndeparting 1st Ave S & Monroe St",
-        "36 PM\ndeparting 1st Ave S & Monroe St"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-08T17:38:00.000Z",
-        "end": "2026-12-09T01:24:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/805",
-      "updatedAt": "2026-12-08T17:08:01.000Z",
-      "rawHeader": "Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today",
-      "rawDescription": "Affected northbound trips:\r\ndeparting Northtown Transit Ctr Gate D at 12:34 PM\r\ndeparting Northtown Transit Ctr Gate D at 2:34 PM\r\ndeparting Northtown Transit Ctr Gate D at 4:34 PM\r\n\nAffected southbound trips:\r\ndeparting 1st Ave S & Monroe St at 11:38 AM\r\ndeparting 1st Ave S & Monroe St at 1:38 PM\r\ndeparting 1st Ave S & Monroe St at 3:36 PM\r\ndeparting 1st Ave S & Monroe St at 5:38 PM"
     },
     {
       "id": "52943",
@@ -938,7 +748,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/4",
-      "updatedAt": "2026-12-08T18:57:51.000Z",
+      "updatedAt": "2026-12-09T06:00:02.000Z",
       "rawHeader": "Route 4P detoured off 50th St from Lyndale Ave to Penn Ave and off Penn Ave from 50th St to 54th St beginning Wed Dec 9 at 8:30 AM until further notice",
       "rawDescription": "For northbound Route 4 get on/off buses at:\r\nPenn Ave S & 54th St W - Stop #1091 (northbound)\r\nLyndale Ave S & 50th St W - Stop #1857 (northbound)\r\n\nFor southbound Route 4 get on/off buses at:\r\nLyndale Ave S & 50th St W - Stop #1776 (southbound)\r\nTemporary stop on Penn Ave S just past 54th St W (southbound)\r\nPenn Ave S & 56th St W - Stop #1025 (southbound)\r\n\nNorthbound 4 buses via Penn Ave will travel regular route on Penn Ave to 54th St, right on 54th St, left on Lyndale Ave, continue on Lyndale Ave to 50th St and resume regular route.\r\n\nSouthbound 4P buses will travel regular route on Lyndale Ave to 50th St, continue on Lyndale Ave to 54th St, right on 54th St, left on Penn Ave and resume regular route.\r\n\nAffected stops:\r\nPenn Ave S & 52nd St W - Stop #1093 (northbound)\r\n50th St W & Penn Ave S - Stop #1005 (eastbound)\r\n50th St W & Logan Ave S - Stop #1009 (eastbound)\r\n50th St W & Minnehaha Pkwy - Stop #1011 (eastbound)\r\n50th St W & Dupont Ave S - Stop #1016 (eastbound)\r\n50th St W & Bryant Ave S - Stop #40385 (eastbound)\r\n50th St W & Bryant Ave S - Stop #40386 (westbound)\r\n50th St W & Dupont Ave S - Stop #179 (westbound)\r\n50th St W & Minnehaha Pkwy - Stop #183 (westbound)\r\n50th St W & Logan Ave S - Stop #186 (westbound)\r\nPenn Ave S & 50th St W - Stop #1018 (southbound)\r\nPenn Ave S & 52nd St W - Stop #1020 (southbound)\r\nPenn Ave S & 54th St W - Stop #1023 (southbound)"
     },
@@ -1081,7 +891,7 @@
       },
       "cause": "CONSTRUCTION",
       "effect": "DETOUR",
-      "updatedAt": "2026-12-08T21:15:01.000Z",
+      "updatedAt": "2026-12-09T06:00:02.000Z",
       "rawHeader": "Routes 10, 11, 17, 18 and 25 detoured off Nicollet Mall from 11th St to 12th St from Tue Dec 8 to Wed Dec 9 from 8:00 AM to 3:00 PM each day due to construction",
       "rawDescription": "Note: This detour will only be in effect when the road is blocked. If road is open, buses will follow regular route.\r\n\nGet on/off northbound/eastbound buses at:\r\nNicollet Mall & Alice Rainville Pl - Stop #17988 (northbound)\r\nNicollet Mall & 9th St S - Stop #17992 (northbound)\r\n\nNo southbound/westbound stops missed.\r\n\nNorthbound/eastbound buses will travel regular route on Nicollet Mall to 12th St, right on 12th St, left on Marquette Ave, left on 11th St, right on Nicollet Mall, and resume regular route.\r\n\nSouthbound/westbound buses will travel regular route on Nicollet Mall to 11th St, right on 11th St, left on LaSalle Ave, left on 12th St, right on Nicollet Mall, and resume regular route.\r\n\nAffected stops:\r\nNicollet Mall & 11th St S - Stop #17990 (northbound)"
     },
@@ -1565,151 +1375,9 @@
       "cause": "CONSTRUCTION",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/46",
-      "updatedAt": "2026-12-08T18:50:26.000Z",
+      "updatedAt": "2026-12-09T09:01:01.000Z",
       "rawHeader": "Route 46 detoured off 50th St W from Penn Ave S to Lyndale Ave S on Wed Dec 9 starting at 8:30 AM due to construction",
       "rawDescription": "For eastbound Route 46 get on/off buses at:\r\n50th St W & Queen Ave S - Stop #1004 (eastbound)\r\nLyndale Ave S & 50th St W - Stop #1857 (northbound)\r\n\nFor westbound Route 46 get on/off buses at:\r\nLyndale Ave S & 50th St W - Stop #1776 (southbound)\r\n50th St W & Sheridan Ave S - Stop #193 (westbound)\r\n\nEastbound buses will travel the regular route on 50th St W to Penn Ave S, right on Penn Ave S, left on 54th St W, left on Lyndale Ave S to 50th St W, continue on Lyndale Ave S, and resume the regular route.\r\n\nWestbound buses will travel the regular route on Lyndale Ave S to 50th St W, continue on Lyndale Ave S, right on 54th St W, right on Penn Ave S, left on 50th St W, and resume the regular route.\r\n\nAffected stops:\r\n50th St W & Penn Ave S - Stop #1005 (eastbound)\r\n50th St W & Logan Ave S - Stop #1009 (eastbound)\r\n50th St W & Minnehaha Pkwy - Stop #1011 (eastbound)\r\n50th St W & Dupont Ave S - Stop #1016 (eastbound)\r\n50th St W & Bryant Ave S - Stop #40385 (eastbound)\r\n50th St W & Bryant Ave S - Stop #40386 (westbound)\r\n50th St W & Dupont Ave S - Stop #179 (westbound)\r\n50th St W & Minnehaha Pkwy - Stop #183 (westbound)\r\n50th St W & Logan Ave S - Stop #186 (westbound)\r\n50th St W & Penn Ave S - Stop #190 (westbound)"
-    },
-    {
-      "id": "55579",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 54M Returns to Arcade St",
-      "summary": "Route 54M returns to Arcade St. Board at: 5th St E & Sibley St - Stop #11839 (eastbound); 7th St E & Wall St - Stop #57215 (eastbound); 7th St E & Maria Ave - Stop #11849 (eastbound).",
-      "affectedRoutes": [
-        "Route 54",
-        "Route 54M"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "5th St E & Sibley St",
-        "7th St E & Wall St",
-        "7th St E & Maria Ave",
-        "Arcade St & Minnehaha Ave",
-        "Arcade St & York Ave"
-      ],
-      "closedStopIds": [
-        "11839",
-        "57215",
-        "11849",
-        "51089",
-        "10247",
-        "42053",
-        "56680",
-        "10288",
-        "10291",
-        "11850",
-        "43282",
-        "81118",
-        "81105",
-        "81106",
-        "80939",
-        "80956",
-        "80957",
-        "80958",
-        "80959",
-        "80997",
-        "81104",
-        "80716",
-        "80817",
-        "53983",
-        "53984",
-        "53981",
-        "53982"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "11839"
-        },
-        {
-          "id": "57215"
-        },
-        {
-          "id": "11849"
-        },
-        {
-          "id": "51089"
-        },
-        {
-          "id": "10247"
-        },
-        {
-          "id": "42053"
-        },
-        {
-          "id": "56680"
-        },
-        {
-          "id": "10288"
-        },
-        {
-          "id": "10291"
-        },
-        {
-          "id": "11850"
-        },
-        {
-          "id": "43282"
-        },
-        {
-          "id": "81118"
-        },
-        {
-          "id": "81105"
-        },
-        {
-          "id": "81106"
-        },
-        {
-          "id": "80939"
-        },
-        {
-          "id": "80956"
-        },
-        {
-          "id": "80957"
-        },
-        {
-          "id": "80958"
-        },
-        {
-          "id": "80959"
-        },
-        {
-          "id": "80997"
-        },
-        {
-          "id": "81104"
-        },
-        {
-          "id": "80716"
-        },
-        {
-          "id": "80817"
-        },
-        {
-          "id": "53983"
-        },
-        {
-          "id": "53984"
-        },
-        {
-          "id": "53981"
-        },
-        {
-          "id": "53982"
-        }
-      ],
-      "riderAlternative": "Board at: 5th St E & Sibley St - Stop #11839 (eastbound); 7th St E & Wall St - Stop #57215 (eastbound); 7th St E & Maria Ave - Stop #11849 (eastbound)",
-      "detourDetails": "buses will travel regular route on 5th St to Wall St, left on Wall, right on 7th St, left on Arcade St to Sims Ave, and continue regular route.",
-      "activePeriod": {
-        "start": "2026-11-24T18:51:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/54",
-      "updatedAt": "2026-12-04T15:57:38.000Z",
-      "rawHeader": "Route 54M returns to Arcade St",
-      "rawDescription": "Effective Tuesday November 24, Route 54M buses will return to regular routing on Arcade St. Buses will follow the regular route as follows.\r\n\nEastbound 54M buses will travel regular route on 5th St to Wall St, left on Wall, right on 7th St, left on Arcade St to Sims Ave, and continue regular route.\r\n\nWestbound 54 buses that depart Maplewood Mall will travel regular route on Arcade St to Sims Ave, continue on Arcade to 7th St E, right on 7th St, left on Wall St, and continue regular route.\r\n\nFor eastbound Route 54 get on/off buses at:\r\n5th St E & Sibley St - Stop #11839 (eastbound)\r\n7th St E & Wall St - Stop #57215 (eastbound)\r\n7th St E & Maria Ave - Stop #11849 (eastbound)\r\nArcade St & Minnehaha Ave - Stop #51089 (northbound)\r\nArcade St & York Ave - Stop #10247 (northbound)\r\nArcade St & Maryland Ave - Stop #42053 (northbound)\r\n\nFor westbound Route 54 get on/off buses at:\r\nArcade St & Rose Ave E - Stop #56680 (southbound)\r\nArcade St & York Ave - Stop #10288 (southbound)\r\nArcade St & Minnehaha Ave - Stop #10291 (southbound)\r\n7th St E & Maria Ave - Stop #11850 (westbound)\r\nWall St & 7th St / 6th St - Stop #43282 (southbound)"
     },
     {
       "id": "55737",
@@ -1810,207 +1478,6 @@
       "updatedAt": "2026-12-07T15:44:01.000Z",
       "rawHeader": "5th St E & Sibley St - Stop #11839 (eastbound) is permanently closed for Routes 54, 61, 63, 72 and 74",
       "rawDescription": "Due to the reopening of the Kellogg Blvd bridge, the stop on 5th St & Sibley will become an express bus-only stop. Local buses will not stop here.\r\n\nFor Route 54, get on/off buses at:\r\n5th St & Robert Station - Stop #57418 (eastbound)\r\n\nFor Routes 61, 63, 72 and 74, get on/off buses at:\r\n5th St & Jackson St - Stop #11838 (eastbound)"
-    },
-    {
-      "id": "55580",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 61 Returns to Arcade St",
-      "summary": "Route 61 returns to Arcade St. Board at: Arcade St & Magnolia Ave - Stop #13823 (southbound); Arcade St & Case Ave - Stop #13827 (southbound); Arcade St & York Ave - Stop #10288 (southbound).",
-      "affectedRoutes": [
-        "Route 61"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Arcade St & Magnolia Ave",
-        "Arcade St & Case Ave",
-        "Arcade St & York Ave",
-        "Arcade St & Neid Lane - St",
-        "Arcade St & Minnehaha Ave"
-      ],
-      "closedStopIds": [
-        "13823",
-        "13827",
-        "10288",
-        "10289",
-        "10291",
-        "10294",
-        "10295",
-        "10297",
-        "11850",
-        "11852",
-        "11853",
-        "20011",
-        "57415",
-        "43282",
-        "11839",
-        "57215",
-        "11845",
-        "11846",
-        "11847",
-        "11849",
-        "10239",
-        "10241",
-        "10242",
-        "51089",
-        "10246",
-        "10247",
-        "13794",
-        "13798",
-        "53982",
-        "53983",
-        "53981",
-        "53984",
-        "80817",
-        "81104",
-        "80939",
-        "80957",
-        "80959",
-        "81105",
-        "80958",
-        "80956",
-        "81106",
-        "81118"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "13823"
-        },
-        {
-          "id": "13827"
-        },
-        {
-          "id": "10288"
-        },
-        {
-          "id": "10289"
-        },
-        {
-          "id": "10291"
-        },
-        {
-          "id": "10294"
-        },
-        {
-          "id": "10295"
-        },
-        {
-          "id": "10297"
-        },
-        {
-          "id": "11850"
-        },
-        {
-          "id": "11852"
-        },
-        {
-          "id": "11853"
-        },
-        {
-          "id": "20011"
-        },
-        {
-          "id": "57415"
-        },
-        {
-          "id": "43282"
-        },
-        {
-          "id": "11839"
-        },
-        {
-          "id": "57215"
-        },
-        {
-          "id": "11845"
-        },
-        {
-          "id": "11846"
-        },
-        {
-          "id": "11847"
-        },
-        {
-          "id": "11849"
-        },
-        {
-          "id": "10239"
-        },
-        {
-          "id": "10241"
-        },
-        {
-          "id": "10242"
-        },
-        {
-          "id": "51089"
-        },
-        {
-          "id": "10246"
-        },
-        {
-          "id": "10247"
-        },
-        {
-          "id": "13794"
-        },
-        {
-          "id": "13798"
-        },
-        {
-          "id": "53982"
-        },
-        {
-          "id": "53983"
-        },
-        {
-          "id": "53981"
-        },
-        {
-          "id": "53984"
-        },
-        {
-          "id": "80817"
-        },
-        {
-          "id": "81104"
-        },
-        {
-          "id": "80939"
-        },
-        {
-          "id": "80957"
-        },
-        {
-          "id": "80959"
-        },
-        {
-          "id": "81105"
-        },
-        {
-          "id": "80958"
-        },
-        {
-          "id": "80956"
-        },
-        {
-          "id": "81106"
-        },
-        {
-          "id": "81118"
-        }
-      ],
-      "riderAlternative": "Board at: Arcade St & Magnolia Ave - Stop #13823 (southbound); Arcade St & Case Ave - Stop #13827 (southbound); Arcade St & York Ave - Stop #10288 (southbound)",
-      "detourDetails": "buses will travel regular route on Arcade St to Sims Ave, continue on Arcade to 7th St E, right on 7th St, left on Wall St, and continue regular route.",
-      "activePeriod": {
-        "start": "2026-11-24T19:20:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/61",
-      "updatedAt": "2026-12-01T19:20:01.000Z",
-      "rawHeader": "Route 61 returns to Arcade St",
-      "rawDescription": "Effective Tuesday November 24, Route 61 buses will return to regular routing on Arcade St. Buses will follow the regular route as follows.\r\n\nEastbound 61 buses will travel regular route on Arcade St to Sims Ave, continue on Arcade to 7th St E, right on 7th St, left on Wall St, and continue regular route.\r\n\nWestbound 61 buses will travel regular route on 5th St to Wall St, left on Wall, right on 7th St, left on Arcade St to Sims Ave, and continue regular route.\r\n\nFor eastbound Route 61 get on/off buses at:\r\nArcade St & Magnolia Ave - Stop #13823 (southbound)\r\nArcade St & Case Ave - Stop #13827 (southbound)\r\nArcade St & York Ave - Stop #10288 (southbound)\r\nArcade St & Neid Lane - Stop #10289 (southbound)\r\nArcade St & Minnehaha Ave - Stop #10291 (southbound)\r\n7th St E & Hope St - Stop #10294 (westbound)\r\n7th St E & Eichenwald St - Stop #10295 (westbound)\r\n7th St E & Bates Ave - Stop #10297 (westbound)\r\n7th St E & Maria Ave - Stop #11850 (westbound)\r\n7th St E & Payne Ave - Stop #11852 (westbound)\r\n7th St E & Kittson St - Stop #11853 (westbound)\r\n7th St E & Willius St - Stop #20011 (westbound)\r\n7th St E & Olive St - Stop #57415 (westbound)\r\nWall St & 7th St / 6th St - Stop #43282 (southbound)\r\n\nFor westbound Route 61 get on/off buses at:\r\n5th St E & Sibley St - Stop #11839 (eastbound)\r\n7th St E & Wall St - Stop #57215 (eastbound)\r\n7th St E & Lafayette Rd - Stop #11845 (eastbound)\r\n7th St E & Kittson St - Stop #11846 (eastbound)\r\n7th St E & Payne Ave - Stop #11847 (eastbound)\r\n7th St E & Maria Ave - Stop #11849 (eastbound)\r\n7th St E & Bates Ave - Stop #10239 (eastbound)\r\n7th St E & Eichenwald St - Stop #10241 (eastbound)\r\n7th St E & Hope St - Stop #10242 (eastbound)\r\nArcade St & Minnehaha Ave - Stop #51089 (northbound)\r\nArcade St & Neid Lane - Stop #10246 (northbound)\r\nArcade St & York Ave - Stop #10247 (northbound)\r\nArcade St & Case Ave - Stop #13794 (northbound)\r\nArcade St & Magnolia Ave - Stop #13798 (northbound)"
     },
     {
       "id": "49835",
@@ -2225,211 +1692,6 @@
       "updatedAt": "2026-12-04T19:08:20.000Z",
       "rawHeader": "Route 74 detoured off 46th St from Hiawatha Ave to 36th Ave S beginning Mon Sep 21 until further notice due to construction",
       "rawDescription": "No stops missed.\r\n\nEastbound buses will depart 46th St Station and turn right on 46th St, right on 34th Ave S, right on 42nd St, right on Hiawatha Ave, left on 46th St, and resume regular route.\r\n\nWestbound buses will travel regular route on 46th St to Hiawatha Ave, right on Hiawatha, left on 42nd St, left on 34th Ave S, left on 46th St, left on 36th Ave S into 46th St Station, and resume regular route."
-    },
-    {
-      "id": "55582",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 74 Returns to Arcade St",
-      "summary": "Route 74 returns to Arcade St. Board at: 5th St E & Sibley St - Stop #11839 (eastbound); 7th St E & Wall St - Stop #57215 (eastbound); 7th St E & Lafayette Rd - Stop #11845 (eastbound).",
-      "affectedRoutes": [
-        "Route 74"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "5th St E & Sibley St",
-        "7th St E & Wall St",
-        "7th St E & Lafayette Rd",
-        "7th St E & Kittson St",
-        "7th St E & Payne Ave"
-      ],
-      "closedStopIds": [
-        "11839",
-        "57215",
-        "11845",
-        "11846",
-        "11847",
-        "11849",
-        "10239",
-        "10241",
-        "10242",
-        "10385",
-        "49604",
-        "49606",
-        "13827",
-        "10288",
-        "10289",
-        "49658",
-        "49660",
-        "12915",
-        "10294",
-        "10295",
-        "10297",
-        "11850",
-        "11852",
-        "11853",
-        "20011",
-        "57415",
-        "43282",
-        "10246",
-        "10247",
-        "13794",
-        "13798",
-        "81106",
-        "81118",
-        "80956",
-        "80957",
-        "80958",
-        "80959",
-        "81104",
-        "80817",
-        "53983",
-        "53984",
-        "53981",
-        "53982"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "11839"
-        },
-        {
-          "id": "57215"
-        },
-        {
-          "id": "11845"
-        },
-        {
-          "id": "11846"
-        },
-        {
-          "id": "11847"
-        },
-        {
-          "id": "11849"
-        },
-        {
-          "id": "10239"
-        },
-        {
-          "id": "10241"
-        },
-        {
-          "id": "10242"
-        },
-        {
-          "id": "10385"
-        },
-        {
-          "id": "49604"
-        },
-        {
-          "id": "49606"
-        },
-        {
-          "id": "13827"
-        },
-        {
-          "id": "10288"
-        },
-        {
-          "id": "10289"
-        },
-        {
-          "id": "49658"
-        },
-        {
-          "id": "49660"
-        },
-        {
-          "id": "12915"
-        },
-        {
-          "id": "10294"
-        },
-        {
-          "id": "10295"
-        },
-        {
-          "id": "10297"
-        },
-        {
-          "id": "11850"
-        },
-        {
-          "id": "11852"
-        },
-        {
-          "id": "11853"
-        },
-        {
-          "id": "20011"
-        },
-        {
-          "id": "57415"
-        },
-        {
-          "id": "43282"
-        },
-        {
-          "id": "10246"
-        },
-        {
-          "id": "10247"
-        },
-        {
-          "id": "13794"
-        },
-        {
-          "id": "13798"
-        },
-        {
-          "id": "81106"
-        },
-        {
-          "id": "81118"
-        },
-        {
-          "id": "80956"
-        },
-        {
-          "id": "80957"
-        },
-        {
-          "id": "80958"
-        },
-        {
-          "id": "80959"
-        },
-        {
-          "id": "81104"
-        },
-        {
-          "id": "80817"
-        },
-        {
-          "id": "53983"
-        },
-        {
-          "id": "53984"
-        },
-        {
-          "id": "53981"
-        },
-        {
-          "id": "53982"
-        }
-      ],
-      "riderAlternative": "Board at: 5th St E & Sibley St - Stop #11839 (eastbound); 7th St E & Wall St - Stop #57215 (eastbound); 7th St E & Lafayette Rd - Stop #11845 (eastbound)",
-      "detourDetails": "buses will travel regular route on 5th St to Wall St, left on Wall, right on 7th St, right on Minnehaha Ave to Forest St, and continue regular route.",
-      "activePeriod": {
-        "start": "2026-11-24T19:47:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/74",
-      "updatedAt": "2026-12-01T19:47:01.000Z",
-      "rawHeader": "Route 74 returns to Arcade St",
-      "rawDescription": "Effective Tuesday November 24, Route 74 buses will return to regular routing on Arcade St. Buses will follow the regular route as follows.\r\n\nEastbound 74 buses will travel regular route on 5th St to Wall St, left on Wall, right on 7th St, right on Minnehaha Ave to Forest St, and continue regular route.\r\n\nEastbound PM school trips from Johnson High School will travel the regular route on Arcade St to Sims Ave, continue on Arcade to Minnehaha Ave, left on Minnehaha Ave to Forest St, and continue regular route.\r\n\nWestbound 74 buses that depart Sun Ray Transit Center will travel regular route on Minnehaha Ave to Forest St, continue on Minnehaha to 7th St E, left on 7th St, left on Wall St, and continue regular route.\r\n\nWestbound AM school trips to Johnson High School will travel regular route Minnehaha Ave to Forest St, continue on Minnehaha Ave to Arcade St, right on Arcade St to Sims Ave, and continue regular route.\r\n\nFor eastbound Route 74 get on/off buses at:\r\n5th St E & Sibley St - Stop #11839 (eastbound)\r\n7th St E & Wall St - Stop #57215 (eastbound)\r\n7th St E & Lafayette Rd - Stop #11845 (eastbound)\r\n7th St E & Kittson St - Stop #11846 (eastbound)\r\n7th St E & Payne Ave - Stop #11847 (eastbound)\r\n7th St E & Maria Ave - Stop #11849 (eastbound)\r\n7th St E & Bates Ave - Stop #10239 (eastbound)\r\n7th St E & Eichenwald St - Stop #10241 (eastbound)\r\n7th St E & Hope St - Stop #10242 (eastbound)\r\n7th St E & Arcade St - Stop #10385 (eastbound)\r\nMinnehaha Ave & Forest St - Stop #49604 (eastbound)\r\nMinnehaha Ave & Earl St - Stop #49606 (eastbound)\r\n\nFor eastbound Route 74 school trips get on/off buses at:\r\nArcade St & Case Ave - Stop #13827 (southbound)\r\nArcade St & York Ave - Stop #10288 (southbound)\r\nArcade St & Neid Lane - Stop #10289 (southbound)\r\nMinnehaha Ave & Forest St - Stop #49604 (eastbound)\r\nMinnehaha Ave & Earl St - Stop #49606 (eastbound)\r\n\nFor westbound Route 74 get on/off buses at:\r\nMinnehaha Ave & Earl St - Stop #49658 (westbound)\r\nMinnehaha Ave & Forest St - Stop #49660 (westbound)\r\n7th St E & Arcade St - Stop #12915 (westbound)\r\n7th St E & Hope St - Stop #10294 (westbound)\r\n7th St E & Eichenwald St - Stop #10295 (westbound)\r\n7th St E & Bates Ave - Stop #10297 (westbound)\r\n7th St E & Maria Ave - Stop #11850 (westbound)\r\n7th St E & Payne Ave - Stop #11852 (westbound)\r\n7th St E & Kittson St - Stop #11853 (westbound)\r\n7th St E & Willius St - Stop #20011 (westbound)\r\n7th St E & Olive St - Stop #57415 (westbound)\r\nWall St & 7th St / 6th St - Stop #43282 (southbound)\r\n\nFor westbound Route 74 school trips get on/off buses at:\r\nMinnehaha Ave & Earl St - Stop #49658 (westbound)\r\nMinnehaha Ave & Forest St - Stop #49660 (westbound)\r\nArcade St & Neid Lane - Stop #10246 (northbound)\r\nArcade St & York Ave - Stop #10247 (northbound)\r\nArcade St & Case Ave - Stop #13794 (northbound)\r\nArcade St & Magnolia Ave - Stop #13798 (northbound)"
     },
     {
       "id": "41775",
@@ -3857,6 +3119,32 @@
       "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 801",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 801: \r\nSchedule will be adjusted for better connections at Rosedale Transit Center.\r\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
+    },
+    {
+      "id": "56104",
+      "agency": "Metro Transit",
+      "severity": "Minor",
+      "title": "Route 888: Service Advisory",
+      "summary": "Southbound Route 888 trip departing Veterans Dr & Ramsey Park & Ride at 4:52 AM experiencing minor delays today",
+      "affectedRoutes": [
+        "Route 888"
+      ],
+      "direction": "Southbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-09T11:58:00.000Z",
+        "end": "2026-12-09T12:43:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "OTHER_EFFECT",
+      "url": "https://www.metrotransit.org/route/888",
+      "updatedAt": "2026-12-09T11:58:33.000Z",
+      "rawHeader": "Southbound Route 888 trip departing Veterans Dr & Ramsey P&R at 4:52 AM experiencing minor delays today",
+      "rawDescription": ""
     }
   ]
 }

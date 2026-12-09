@@ -2,86 +2,19 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-94-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-24-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-35-orange)](#-moderate-detours--changes)
-[![Minor](https://img.shields.io/badge/Minor-35-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-76-brightgreen)](#-routes-index)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-85-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-32-orange)](#-moderate-detours--changes)
+[![Minor](https://img.shields.io/badge/Minor-36-lightgrey)](#-minor-advisories)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-71-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-09T00:37:18.989Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-09T12:35:06.964Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (2) • **METRO B Line** (1) • **METRO Blue Line** (1) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 4** (2) • **Route 4B** (1) • **Route 4P** (1) • **Route 7** (2) • **Route 9** (3) • **Route 10** (1) • **Route 11** (2) • **Route 14** (1) • **Route 17** (1) • **Route 18** (6) • **Route 22** (1) • **Route 25** (2) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 46** (1) • **Route 54** (4) • **Route 54M** (1) • **Route 61** (4) • **Route 62** (1) • **Route 63** (4) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (2) • **Route 71** (2) • **Route 72** (2) • **Route 74** (6) • **Route 75** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 725** (1) • **Route 801** (1) • **Route 802** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (2) • **METRO Blue Line** (1) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 4** (2) • **Route 4B** (1) • **Route 4P** (1) • **Route 7** (2) • **Route 9** (3) • **Route 10** (1) • **Route 11** (2) • **Route 14** (1) • **Route 17** (1) • **Route 18** (6) • **Route 22** (1) • **Route 25** (2) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 46** (1) • **Route 54** (3) • **Route 61** (3) • **Route 62** (1) • **Route 63** (4) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (2) • **Route 71** (1) • **Route 72** (2) • **Route 74** (4) • **Route 75** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (2)
 
 ## 🚨 Critical Disruptions
-
-### 🚨 METRO B Line: Westbound 4:39 PM Trip Canceled (Union Depot & Gate A1)
-
-- **Affected Routes**: `METRO B Line`
-- **Direction**: Westbound
-- **Severity**: `Critical`
-
-**Summary**: Westbound B Line trip departing Union Depot & Gate A1 at 4:39 PM canceled
-
-[Official Agency Advisory](https://www.metrotransit.org/route/bline)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Westbound B Line trip departing Union Depot & Gate A1 at 4:39 PM canceled
-
-</details>
-
----
-
-### 🚨 Route 71: Service Canceled
-
-- **Affected Routes**: `Route 71`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 71 trip departing Inver Hills College & Shelter at 12:38 PM and three other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/71)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 71 trip departing Inver Hills College & Shelter at 12:38 PM and three other trips canceled today
-
-```text
-Affected northbound trips:
-departing Inver Hills College & Shelter at 12:38 PM
-departing Inver Hills College & Shelter at 3:38 PM
-
-Affected southbound trips:
-departing Interstate 35E Co Rd E P&R & Walmart at 2:09 PM
-departing Interstate 35E Co Rd E P&R & Walmart at 5:09 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 74: Eastbound 4:33 PM Trip Canceled (46th St Station & Gate C)
-
-- **Affected Routes**: `Route 74`
-- **Direction**: Eastbound
-- **Severity**: `Critical`
-
-**Summary**: Eastbound Route 74 trip departing 46th St Station & Gate C at 4:33 PM canceled today due to maintenance work
-
-[Official Agency Advisory](https://www.metrotransit.org/route/74)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Eastbound Route 74 trip departing 46th St Station & Gate C at 4:33 PM canceled today due to maintenance work
-
-</details>
-
----
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
@@ -508,120 +441,6 @@ Please review the affected trips and check your route schedule for alternative t
 MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
 
 Please review the affected trips and check your route schedule for alternative travel options.
-```
-
-</details>
-
----
-
-### 🚨 Route 540: Service Canceled
-
-- **Affected Routes**: `Route 540`
-- **Direction**: Westbound
-- **Severity**: `Critical`
-
-**Summary**: Route 540 trip departing MOA Transit Station Gate G at 2:26 PM and two other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/540)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 540 trip departing MOA Transit Station Gate G at 2:26 PM and two other trips canceled today
-
-```text
-Affected westbound trips:
-departing MOA Transit Station Gate G at 2:26 PM
-departing MOA Transit Station Gate G at 3:55 PM
-departing MOA Transit Station Gate G at 5:25 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 725: Service Canceled
-
-- **Affected Routes**: `Route 725`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-- **Corridors & Intersections**: Route 725 trips departing 5th St NW & 1st Ave N
-
-**Summary**: Route 725 trips departing 5th St NW & 1st Ave NW at 8:26 PM and departing Northtown Transit Ctr Gate D at 9:15 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/725)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 725 trips departing 5th St NW & 1st Ave NW at 8:26 PM and departing Northtown Transit Ctr Gate D at 9:15 PM canceled today
-
-</details>
-
----
-
-### 🚨 Route 802: Service Canceled
-
-- **Affected Routes**: `Route 802`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 802 trip departing Northtown Transit Ctr Gate E at 11:34 AM and six other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/802)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 802 trip departing Northtown Transit Ctr Gate E at 11:34 AM and six other trips canceled today
-
-```text
-Affected northbound trips:
-departing Northtown Transit Ctr Gate E at 11:34 AM
-departing Northtown Transit Ctr Gate E at 1:34 PM
-departing Northtown Transit Ctr Gate E at 3:34 PM
-departing Northtown Transit Ctr Gate E at 5:34 PM
-
-Affected southbound trips:
-departing Anoka Tech College & Main Entrance at 12:42 PM
-departing Anoka Tech College & Main Entrance at 2:42 PM
-departing Anoka Tech College & Main Entrance at 4:42 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 805: Service Canceled
-
-- **Affected Routes**: `Route 805`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-- **Corridors & Intersections**: Route 805 trip departing 1st Ave S & Monroe St; departing 1st Ave S & Monroe St; 38 AM
-departing 1st Ave S & Monroe St; 38 PM
-departing 1st Ave S & Monroe St; 36 PM
-departing 1st Ave S & Monroe St
-
-**Summary**: Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/805)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today
-
-```text
-Affected northbound trips:
-departing Northtown Transit Ctr Gate D at 12:34 PM
-departing Northtown Transit Ctr Gate D at 2:34 PM
-departing Northtown Transit Ctr Gate D at 4:34 PM
-
-Affected southbound trips:
-departing 1st Ave S & Monroe St at 11:38 AM
-departing 1st Ave S & Monroe St at 1:38 PM
-departing 1st Ave S & Monroe St at 3:36 PM
-departing 1st Ave S & Monroe St at 5:38 PM
 ```
 
 </details>
@@ -1202,54 +1021,6 @@ Affected stops:
 
 ---
 
-### ⚠️ Route 54M Returns to Arcade St
-
-- **Affected Routes**: `Route 54` `Route 54M`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: 5th St E & Sibley St; 7th St E & Wall St; 7th St E & Maria Ave; Arcade St & Minnehaha Ave; Arcade St & York Ave
-- **Closed Stops**: Stop #11839, Stop #57215, Stop #11849, Stop #51089, Stop #10247, Stop #42053, Stop #56680, Stop #10288 *(+19 more)*
-
-**Summary**: Route 54M returns to Arcade St. Board at: 5th St E & Sibley St - Stop #11839 (eastbound); 7th St E & Wall St - Stop #57215 (eastbound); 7th St E & Maria Ave - Stop #11849 (eastbound).
-
-> 💡 **Rider Action**: Board at: 5th St E & Sibley St - Stop #11839 (eastbound); 7th St E & Wall St - Stop #57215 (eastbound); 7th St E & Maria Ave - Stop #11849 (eastbound)
-
-> 🔄 **Detour Path**: buses will travel regular route on 5th St to Wall St, left on Wall, right on 7th St, left on Arcade St to Sims Ave, and continue regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/54)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 54M returns to Arcade St
-
-```text
-Effective Tuesday November 24, Route 54M buses will return to regular routing on Arcade St. Buses will follow the regular route as follows.
-
-Eastbound 54M buses will travel regular route on 5th St to Wall St, left on Wall, right on 7th St, left on Arcade St to Sims Ave, and continue regular route.
-
-Westbound 54 buses that depart Maplewood Mall will travel regular route on Arcade St to Sims Ave, continue on Arcade to 7th St E, right on 7th St, left on Wall St, and continue regular route.
-
-For eastbound Route 54 get on/off buses at:
-5th St E & Sibley St - Stop #11839 (eastbound)
-7th St E & Wall St - Stop #57215 (eastbound)
-7th St E & Maria Ave - Stop #11849 (eastbound)
-Arcade St & Minnehaha Ave - Stop #51089 (northbound)
-Arcade St & York Ave - Stop #10247 (northbound)
-Arcade St & Maryland Ave - Stop #42053 (northbound)
-
-For westbound Route 54 get on/off buses at:
-Arcade St & Rose Ave E - Stop #56680 (southbound)
-Arcade St & York Ave - Stop #10288 (southbound)
-Arcade St & Minnehaha Ave - Stop #10291 (southbound)
-7th St E & Maria Ave - Stop #11850 (westbound)
-Wall St & 7th St / 6th St - Stop #43282 (southbound)
-```
-
-</details>
-
----
-
 ### ⚠️ Route 54, Route 61, Route 74: Detour via 5th St & Robert St
 
 - **Affected Routes**: `Route 54` `Route 61` `Route 74`
@@ -1322,71 +1093,6 @@ For Route 54, get on/off buses at:
 
 For Routes 61, 63, 72 and 74, get on/off buses at:
 5th St & Jackson St - Stop #11838 (eastbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 61 Returns to Arcade St
-
-- **Affected Routes**: `Route 61`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: Arcade St & Magnolia Ave; Arcade St & Case Ave; Arcade St & York Ave; Arcade St & Neid Lane - St; Arcade St & Minnehaha Ave
-- **Closed Stops**: Stop #13823, Stop #13827, Stop #10288, Stop #10289, Stop #10291, Stop #10294, Stop #10295, Stop #10297 *(+34 more)*
-
-**Summary**: Route 61 returns to Arcade St. Board at: Arcade St & Magnolia Ave - Stop #13823 (southbound); Arcade St & Case Ave - Stop #13827 (southbound); Arcade St & York Ave - Stop #10288 (southbound).
-
-> 💡 **Rider Action**: Board at: Arcade St & Magnolia Ave - Stop #13823 (southbound); Arcade St & Case Ave - Stop #13827 (southbound); Arcade St & York Ave - Stop #10288 (southbound)
-
-> 🔄 **Detour Path**: buses will travel regular route on Arcade St to Sims Ave, continue on Arcade to 7th St E, right on 7th St, left on Wall St, and continue regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/61)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 61 returns to Arcade St
-
-```text
-Effective Tuesday November 24, Route 61 buses will return to regular routing on Arcade St. Buses will follow the regular route as follows.
-
-Eastbound 61 buses will travel regular route on Arcade St to Sims Ave, continue on Arcade to 7th St E, right on 7th St, left on Wall St, and continue regular route.
-
-Westbound 61 buses will travel regular route on 5th St to Wall St, left on Wall, right on 7th St, left on Arcade St to Sims Ave, and continue regular route.
-
-For eastbound Route 61 get on/off buses at:
-Arcade St & Magnolia Ave - Stop #13823 (southbound)
-Arcade St & Case Ave - Stop #13827 (southbound)
-Arcade St & York Ave - Stop #10288 (southbound)
-Arcade St & Neid Lane - Stop #10289 (southbound)
-Arcade St & Minnehaha Ave - Stop #10291 (southbound)
-7th St E & Hope St - Stop #10294 (westbound)
-7th St E & Eichenwald St - Stop #10295 (westbound)
-7th St E & Bates Ave - Stop #10297 (westbound)
-7th St E & Maria Ave - Stop #11850 (westbound)
-7th St E & Payne Ave - Stop #11852 (westbound)
-7th St E & Kittson St - Stop #11853 (westbound)
-7th St E & Willius St - Stop #20011 (westbound)
-7th St E & Olive St - Stop #57415 (westbound)
-Wall St & 7th St / 6th St - Stop #43282 (southbound)
-
-For westbound Route 61 get on/off buses at:
-5th St E & Sibley St - Stop #11839 (eastbound)
-7th St E & Wall St - Stop #57215 (eastbound)
-7th St E & Lafayette Rd - Stop #11845 (eastbound)
-7th St E & Kittson St - Stop #11846 (eastbound)
-7th St E & Payne Ave - Stop #11847 (eastbound)
-7th St E & Maria Ave - Stop #11849 (eastbound)
-7th St E & Bates Ave - Stop #10239 (eastbound)
-7th St E & Eichenwald St - Stop #10241 (eastbound)
-7th St E & Hope St - Stop #10242 (eastbound)
-Arcade St & Minnehaha Ave - Stop #51089 (northbound)
-Arcade St & Neid Lane - Stop #10246 (northbound)
-Arcade St & York Ave - Stop #10247 (northbound)
-Arcade St & Case Ave - Stop #13794 (northbound)
-Arcade St & Magnolia Ave - Stop #13798 (northbound)
 ```
 
 </details>
@@ -1556,86 +1262,6 @@ No stops missed.
 Eastbound buses will depart 46th St Station and turn right on 46th St, right on 34th Ave S, right on 42nd St, right on Hiawatha Ave, left on 46th St, and resume regular route.
 
 Westbound buses will travel regular route on 46th St to Hiawatha Ave, right on Hiawatha, left on 42nd St, left on 34th Ave S, left on 46th St, left on 36th Ave S into 46th St Station, and resume regular route.
-```
-
-</details>
-
----
-
-### ⚠️ Route 74 Returns to Arcade St
-
-- **Affected Routes**: `Route 74`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: 5th St E & Sibley St; 7th St E & Wall St; 7th St E & Lafayette Rd; 7th St E & Kittson St; 7th St E & Payne Ave
-- **Closed Stops**: Stop #11839, Stop #57215, Stop #11845, Stop #11846, Stop #11847, Stop #11849, Stop #10239, Stop #10241 *(+35 more)*
-
-**Summary**: Route 74 returns to Arcade St. Board at: 5th St E & Sibley St - Stop #11839 (eastbound); 7th St E & Wall St - Stop #57215 (eastbound); 7th St E & Lafayette Rd - Stop #11845 (eastbound).
-
-> 💡 **Rider Action**: Board at: 5th St E & Sibley St - Stop #11839 (eastbound); 7th St E & Wall St - Stop #57215 (eastbound); 7th St E & Lafayette Rd - Stop #11845 (eastbound)
-
-> 🔄 **Detour Path**: buses will travel regular route on 5th St to Wall St, left on Wall, right on 7th St, right on Minnehaha Ave to Forest St, and continue regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/74)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 74 returns to Arcade St
-
-```text
-Effective Tuesday November 24, Route 74 buses will return to regular routing on Arcade St. Buses will follow the regular route as follows.
-
-Eastbound 74 buses will travel regular route on 5th St to Wall St, left on Wall, right on 7th St, right on Minnehaha Ave to Forest St, and continue regular route.
-
-Eastbound PM school trips from Johnson High School will travel the regular route on Arcade St to Sims Ave, continue on Arcade to Minnehaha Ave, left on Minnehaha Ave to Forest St, and continue regular route.
-
-Westbound 74 buses that depart Sun Ray Transit Center will travel regular route on Minnehaha Ave to Forest St, continue on Minnehaha to 7th St E, left on 7th St, left on Wall St, and continue regular route.
-
-Westbound AM school trips to Johnson High School will travel regular route Minnehaha Ave to Forest St, continue on Minnehaha Ave to Arcade St, right on Arcade St to Sims Ave, and continue regular route.
-
-For eastbound Route 74 get on/off buses at:
-5th St E & Sibley St - Stop #11839 (eastbound)
-7th St E & Wall St - Stop #57215 (eastbound)
-7th St E & Lafayette Rd - Stop #11845 (eastbound)
-7th St E & Kittson St - Stop #11846 (eastbound)
-7th St E & Payne Ave - Stop #11847 (eastbound)
-7th St E & Maria Ave - Stop #11849 (eastbound)
-7th St E & Bates Ave - Stop #10239 (eastbound)
-7th St E & Eichenwald St - Stop #10241 (eastbound)
-7th St E & Hope St - Stop #10242 (eastbound)
-7th St E & Arcade St - Stop #10385 (eastbound)
-Minnehaha Ave & Forest St - Stop #49604 (eastbound)
-Minnehaha Ave & Earl St - Stop #49606 (eastbound)
-
-For eastbound Route 74 school trips get on/off buses at:
-Arcade St & Case Ave - Stop #13827 (southbound)
-Arcade St & York Ave - Stop #10288 (southbound)
-Arcade St & Neid Lane - Stop #10289 (southbound)
-Minnehaha Ave & Forest St - Stop #49604 (eastbound)
-Minnehaha Ave & Earl St - Stop #49606 (eastbound)
-
-For westbound Route 74 get on/off buses at:
-Minnehaha Ave & Earl St - Stop #49658 (westbound)
-Minnehaha Ave & Forest St - Stop #49660 (westbound)
-7th St E & Arcade St - Stop #12915 (westbound)
-7th St E & Hope St - Stop #10294 (westbound)
-7th St E & Eichenwald St - Stop #10295 (westbound)
-7th St E & Bates Ave - Stop #10297 (westbound)
-7th St E & Maria Ave - Stop #11850 (westbound)
-7th St E & Payne Ave - Stop #11852 (westbound)
-7th St E & Kittson St - Stop #11853 (westbound)
-7th St E & Willius St - Stop #20011 (westbound)
-7th St E & Olive St - Stop #57415 (westbound)
-Wall St & 7th St / 6th St - Stop #43282 (southbound)
-
-For westbound Route 74 school trips get on/off buses at:
-Minnehaha Ave & Earl St - Stop #49658 (westbound)
-Minnehaha Ave & Forest St - Stop #49660 (westbound)
-Arcade St & Neid Lane - Stop #10246 (northbound)
-Arcade St & York Ave - Stop #10247 (northbound)
-Arcade St & Case Ave - Stop #13794 (northbound)
-Arcade St & Magnolia Ave - Stop #13798 (northbound)
 ```
 
 </details>
@@ -2893,6 +2519,25 @@ Effective Saturday, Dec. 5 the following service changes begin for Route 801:
 Schedule will be adjusted for better connections at Rosedale Transit Center.
 View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
 ```
+
+</details>
+
+---
+
+### ℹ️ Route 888: Service Advisory
+
+- **Affected Routes**: `Route 888`
+- **Direction**: Southbound
+- **Severity**: `Minor`
+
+**Summary**: Southbound Route 888 trip departing Veterans Dr & Ramsey Park & Ride at 4:52 AM experiencing minor delays today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/888)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound Route 888 trip departing Veterans Dr & Ramsey P&R at 4:52 AM experiencing minor delays today
 
 </details>
 
