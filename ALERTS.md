@@ -3,18 +3,143 @@
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
 [![Alerts](https://img.shields.io/badge/Total%20Alerts-85-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-32-orange)](#-moderate-detours--changes)
-[![Minor](https://img.shields.io/badge/Minor-36-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-71-brightgreen)](#-routes-index)
+[![Critical](https://img.shields.io/badge/Critical-21-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-29-orange)](#-moderate-detours--changes)
+[![Minor](https://img.shields.io/badge/Minor-35-lightgrey)](#-minor-advisories)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-69-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-09T12:35:06.964Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-10T04:01:53.197Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (2) • **METRO Blue Line** (1) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 4** (2) • **Route 4B** (1) • **Route 4P** (1) • **Route 7** (2) • **Route 9** (3) • **Route 10** (1) • **Route 11** (2) • **Route 14** (1) • **Route 17** (1) • **Route 18** (6) • **Route 22** (1) • **Route 25** (2) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 46** (1) • **Route 54** (3) • **Route 61** (3) • **Route 62** (1) • **Route 63** (4) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (2) • **Route 71** (1) • **Route 72** (2) • **Route 74** (4) • **Route 75** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (2)
+**METRO A Line** (2) • **METRO Blue Line** (1) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 4** (1) • **Route 4B** (1) • **Route 7** (2) • **Route 9** (3) • **Route 11** (1) • **Route 14** (1) • **Route 18** (5) • **Route 22** (1) • **Route 25** (1) • **Route 27** (2) • **Route 30** (2) • **Route 32** (1) • **Route 38** (2) • **Route 54** (3) • **Route 61** (3) • **Route 62** (1) • **Route 63** (4) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (2) • **Route 71** (1) • **Route 72** (3) • **Route 74** (4) • **Route 75** (1) • **Route 80** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (1) • **Route 156** (1) • **Route 219** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
+
+### 🚨 Route 30: Service Canceled
+
+- **Affected Routes**: `Route 30`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: departing Knox Ave N & Golden Valley Rd
+
+**Summary**: Route 30 trip departing Westgate Station - Gate B at 6:10 PM and three other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/30)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 30 trip departing Westgate Station - Gate B at 6:10 PM and three other trips canceled today
+
+```text
+Affected eastbound trips:
+departing Knox Ave N & Golden Valley Rd at 6:56 PM
+departing Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM
+
+Affected westbound trips:
+departing Westgate Station - Gate B at 6:10 PM
+departing Westgate Station - Gate B at 7:41 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 72: Service Canceled
+
+- **Affected Routes**: `Route 72`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: Route 72 trip departing Pascal St N & Central Ave W; departing Pascal St N & Central Ave W; 53 PM
+departing Pascal St N & Central Ave W
+
+**Summary**: Route 72 trip departing Pascal St N & Central Ave W at 7:53 PM and two other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/72)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 72 trip departing Pascal St N & Central Ave W at 7:53 PM and two other trips canceled today
+
+```text
+Affected eastbound trips:
+departing Pascal St N & Central Ave W at 7:53 PM
+departing Pascal St N & Central Ave W at 9:53 PM
+
+Affected westbound trips:
+departing Sun Ray Transit Center & Gate D at 8:53 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 80: Service Canceled
+
+- **Affected Routes**: `Route 80`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 80 trip departing Sun Ray Transit Center & Gate E at 3:42 PM and eleven other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/80)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 80 trip departing Sun Ray Transit Center & Gate E at 3:42 PM and eleven other trips canceled today
+
+```text
+Affected northbound trips:
+departing Sun Ray Transit Center & Gate E at 3:42 PM
+departing Sun Ray Transit Center & Gate E at 4:42 PM
+departing Sun Ray Transit Center & Gate E at 5:42 PM
+departing Sun Ray Transit Center & Gate E at 6:42 PM
+departing Sun Ray Transit Center & Gate E at 7:42 PM
+departing Sun Ray Transit Center & Gate E at 8:42 PM
+
+Affected southbound trips:
+departing Maplewood Mall Transit Center & Gate F at 4:12 PM
+departing Maplewood Mall Transit Center & Gate F at 5:12 PM
+departing Maplewood Mall Transit Center & Gate F at 6:12 PM
+departing Maplewood Mall Transit Center & Gate F at 7:12 PM
+departing Maplewood Mall Transit Center & Gate F at 8:12 PM
+departing Maplewood Mall Transit Center & Gate F at 9:12 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 219: Service Canceled
+
+- **Affected Routes**: `Route 219`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 219 trip departing Maplewood Mall Transit Center & Gate A at 7:12 PM and two other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/219)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 219 trip departing Maplewood Mall Transit Center & Gate A at 7:12 PM and two other trips canceled today
+
+```text
+Affected northbound trips:
+departing Sun Ray Transit Center & Gate B at 8:13 PM
+
+Affected southbound trips:
+departing Maplewood Mall Transit Center & Gate A at 7:12 PM
+departing Maplewood Mall Transit Center & Gate A at 9:12 PM
+```
+
+</details>
+
+---
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
@@ -556,64 +681,6 @@ Stinson Blvd & 37th Place NE - Stop #15998 (southbound)
 
 ---
 
-### ⚠️ Route 4, Route 4P: Detour via Penn Ave S & 54th St W
-
-- **Affected Routes**: `Route 4` `Route 4P`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Schedule**: Beginning Wed Dec 9 at 8:30 AM until further notice
-- **Corridors & Intersections**: Penn Ave S & 54th St W; Lyndale Ave S & 50th St W; Penn Ave S & 56th St W; left on Penn Ave & resume regular route.
-
-Affected st; Penn Ave S & 52nd St W
-- **Closed Stops**: Penn Ave S & 52nd St W (Stop #1093), 50th St W & Penn Ave S (Stop #1005), 50th St W & Logan Ave S (Stop #1009), 50th St W & Minnehaha Pkwy (Stop #1011), 50th St W & Dupont Ave S (Stop #1016), 50th St W & Bryant Ave S (Stop #40385), 50th St W & Bryant Ave S (Stop #40386), 50th St W & Dupont Ave S (Stop #179) *(+9 more)*
-
-**Summary**: Route 4P detoured off 50th St from Lyndale Ave to Penn Ave and off Penn Ave from 50th St to 54th St beginning Wed Dec 9 at 8:30 AM until further notice. Board at: Penn Ave S & 54th St W - Stop #1091 (northbound); Lyndale Ave S & 50th St W - Stop #1857 (northbound).
-
-> 💡 **Rider Action**: Board at: Penn Ave S & 54th St W - Stop #1091 (northbound); Lyndale Ave S & 50th St W - Stop #1857 (northbound)
-
-> 🔄 **Detour Path**: buses will travel regular route on Lyndale Ave to 50th St, continue on Lyndale Ave to 54th St, right on 54th St, left on Penn Ave and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/4)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 4P detoured off 50th St from Lyndale Ave to Penn Ave and off Penn Ave from 50th St to 54th St beginning Wed Dec 9 at 8:30 AM until further notice
-
-```text
-For northbound Route 4 get on/off buses at:
-Penn Ave S & 54th St W - Stop #1091 (northbound)
-Lyndale Ave S & 50th St W - Stop #1857 (northbound)
-
-For southbound Route 4 get on/off buses at:
-Lyndale Ave S & 50th St W - Stop #1776 (southbound)
-Temporary stop on Penn Ave S just past 54th St W (southbound)
-Penn Ave S & 56th St W - Stop #1025 (southbound)
-
-Northbound 4 buses via Penn Ave will travel regular route on Penn Ave to 54th St, right on 54th St, left on Lyndale Ave, continue on Lyndale Ave to 50th St and resume regular route.
-
-Southbound 4P buses will travel regular route on Lyndale Ave to 50th St, continue on Lyndale Ave to 54th St, right on 54th St, left on Penn Ave and resume regular route.
-
-Affected stops:
-Penn Ave S & 52nd St W - Stop #1093 (northbound)
-50th St W & Penn Ave S - Stop #1005 (eastbound)
-50th St W & Logan Ave S - Stop #1009 (eastbound)
-50th St W & Minnehaha Pkwy - Stop #1011 (eastbound)
-50th St W & Dupont Ave S - Stop #1016 (eastbound)
-50th St W & Bryant Ave S - Stop #40385 (eastbound)
-50th St W & Bryant Ave S - Stop #40386 (westbound)
-50th St W & Dupont Ave S - Stop #179 (westbound)
-50th St W & Minnehaha Pkwy - Stop #183 (westbound)
-50th St W & Logan Ave S - Stop #186 (westbound)
-Penn Ave S & 50th St W - Stop #1018 (southbound)
-Penn Ave S & 52nd St W - Stop #1020 (southbound)
-Penn Ave S & 54th St W - Stop #1023 (southbound)
-```
-
-</details>
-
----
-
 ### ⚠️ Route 7: Detour via 46th St (Hiawatha Ave to 36th Ave S)
 
 - **Affected Routes**: `Route 7`
@@ -699,45 +766,6 @@ No stops missed.
 Eastbound buses will travel regular route on 46th St to Hiawatha Ave, right on Hiawatha, left on 42nd St, left on 34th Ave S, left on 46th St, left on 36th Ave S into 46th St Station, and resume regular route.
 
 Westbound buses will depart 46th St Station and turn right on 46th St, right on 34th Ave S, right on 42nd St, right on Hiawatha Ave, left on 46th St, and resume regular route.
-```
-
-</details>
-
----
-
-### ⚠️ Route 10, Route 11, Route 17, Route 18, Route 25: Detour via Regular Corridor
-
-- **Affected Routes**: `Route 10` `Route 11` `Route 17` `Route 18` `Route 25`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Closed Stops**: Nicollet Mall & 11th St S (Stop #17990), Stop #17988, Stop #17992
-
-**Summary**: Routes 10, 11, 17, 18 and 25 detoured off Nicollet Mall from 11th St to 12th St from Tue Dec 8 to Wed Dec 9 from 8:00 AM to 3:00 PM each day due to construction. Board at: Nicollet Mall & Alice Rainville Pl - Stop #17988 (northbound); Nicollet Mall & 9th St S - Stop #17992 (northbound).
-
-> 💡 **Rider Action**: Board at: Nicollet Mall & Alice Rainville Pl - Stop #17988 (northbound); Nicollet Mall & 9th St S - Stop #17992 (northbound)
-
-> 🔄 **Detour Path**: eastbound buses will travel regular route on Nicollet Mall to 12th St, right on 12th St, left on Marquette Ave, left on 11th St, right on Nicollet Mall, and resume regular route.
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Routes 10, 11, 17, 18 and 25 detoured off Nicollet Mall from 11th St to 12th St from Tue Dec 8 to Wed Dec 9 from 8:00 AM to 3:00 PM each day due to construction
-
-```text
-Note: This detour will only be in effect when the road is blocked. If road is open, buses will follow regular route.
-
-Get on/off northbound/eastbound buses at:
-Nicollet Mall & Alice Rainville Pl - Stop #17988 (northbound)
-Nicollet Mall & 9th St S - Stop #17992 (northbound)
-
-No southbound/westbound stops missed.
-
-Northbound/eastbound buses will travel regular route on Nicollet Mall to 12th St, right on 12th St, left on Marquette Ave, left on 11th St, right on Nicollet Mall, and resume regular route.
-
-Southbound/westbound buses will travel regular route on Nicollet Mall to 11th St, right on 11th St, left on LaSalle Ave, left on 12th St, right on Nicollet Mall, and resume regular route.
-
-Affected stops:
-Nicollet Mall & 11th St S - Stop #17990 (northbound)
 ```
 
 </details>
@@ -963,58 +991,6 @@ Co Rd H-2 & Silver Lake Rd - Stop #14044 (westbound)
 Get on/off buses at:
 38th St W & Nicollet Ave S - Stop #17516 (eastbound)
 38th St E & 4th Ave S - Stop #12622 (eastbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 46: Detour via 50th St W & Queen Ave S
-
-- **Affected Routes**: `Route 46`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Schedule**: Beginning at 8:30 AM
-- **Corridors & Intersections**: 50th St W & Queen Ave S; Lyndale Ave S & 50th St W; 50th St W & Sheridan Ave S; 50th St W & Penn Ave S; 50th St W & Logan Ave S
-- **Closed Stops**: 50th St W & Penn Ave S (Stop #1005), 50th St W & Logan Ave S (Stop #1009), 50th St W & Minnehaha Pkwy (Stop #1011), 50th St W & Dupont Ave S (Stop #1016), 50th St W & Bryant Ave S (Stop #40385), 50th St W & Bryant Ave S (Stop #40386), 50th St W & Dupont Ave S (Stop #179), 50th St W & Minnehaha Pkwy (Stop #183) *(+5 more)*
-
-**Summary**: Route 46 detoured off 50th St W from Penn Ave S to Lyndale Ave S on Wed Dec 9 starting at 8:30 AM due to construction. Board at: 50th St W & Queen Ave S - Stop #1004 (eastbound); Lyndale Ave S & 50th St W - Stop #1857 (northbound).
-
-> 💡 **Rider Action**: Board at: 50th St W & Queen Ave S - Stop #1004 (eastbound); Lyndale Ave S & 50th St W - Stop #1857 (northbound)
-
-> 🔄 **Detour Path**: Eastbound buses will travel the regular route on 50th St W to Penn Ave S, right on Penn Ave S, left on 54th St W, left on Lyndale Ave S to 50th St W, continue on Lyndale Ave S, and resume the regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/46)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 46 detoured off 50th St W from Penn Ave S to Lyndale Ave S on Wed Dec 9 starting at 8:30 AM due to construction
-
-```text
-For eastbound Route 46 get on/off buses at:
-50th St W & Queen Ave S - Stop #1004 (eastbound)
-Lyndale Ave S & 50th St W - Stop #1857 (northbound)
-
-For westbound Route 46 get on/off buses at:
-Lyndale Ave S & 50th St W - Stop #1776 (southbound)
-50th St W & Sheridan Ave S - Stop #193 (westbound)
-
-Eastbound buses will travel the regular route on 50th St W to Penn Ave S, right on Penn Ave S, left on 54th St W, left on Lyndale Ave S to 50th St W, continue on Lyndale Ave S, and resume the regular route.
-
-Westbound buses will travel the regular route on Lyndale Ave S to 50th St W, continue on Lyndale Ave S, right on 54th St W, right on Penn Ave S, left on 50th St W, and resume the regular route.
-
-Affected stops:
-50th St W & Penn Ave S - Stop #1005 (eastbound)
-50th St W & Logan Ave S - Stop #1009 (eastbound)
-50th St W & Minnehaha Pkwy - Stop #1011 (eastbound)
-50th St W & Dupont Ave S - Stop #1016 (eastbound)
-50th St W & Bryant Ave S - Stop #40385 (eastbound)
-50th St W & Bryant Ave S - Stop #40386 (westbound)
-50th St W & Dupont Ave S - Stop #179 (westbound)
-50th St W & Minnehaha Pkwy - Stop #183 (westbound)
-50th St W & Logan Ave S - Stop #186 (westbound)
-50th St W & Penn Ave S - Stop #190 (westbound)
 ```
 
 </details>
@@ -2519,25 +2495,6 @@ Effective Saturday, Dec. 5 the following service changes begin for Route 801:
 Schedule will be adjusted for better connections at Rosedale Transit Center.
 View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
 ```
-
-</details>
-
----
-
-### ℹ️ Route 888: Service Advisory
-
-- **Affected Routes**: `Route 888`
-- **Direction**: Southbound
-- **Severity**: `Minor`
-
-**Summary**: Southbound Route 888 trip departing Veterans Dr & Ramsey Park & Ride at 4:52 AM experiencing minor delays today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/888)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Southbound Route 888 trip departing Veterans Dr & Ramsey P&R at 4:52 AM experiencing minor delays today
 
 </details>
 
