@@ -2,111 +2,105 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-85-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-21-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-29-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-90-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-25-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-30-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-35-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-69-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-74-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-10T04:01:53.197Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-10T20:44:02.116Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (2) • **METRO Blue Line** (1) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 4** (1) • **Route 4B** (1) • **Route 7** (2) • **Route 9** (3) • **Route 11** (1) • **Route 14** (1) • **Route 18** (5) • **Route 22** (1) • **Route 25** (1) • **Route 27** (2) • **Route 30** (2) • **Route 32** (1) • **Route 38** (2) • **Route 54** (3) • **Route 61** (3) • **Route 62** (1) • **Route 63** (4) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (2) • **Route 71** (1) • **Route 72** (3) • **Route 74** (4) • **Route 75** (1) • **Route 80** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (1) • **Route 156** (1) • **Route 219** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (2) • **METRO Blue Line** (1) • **METRO D Line** (1) • **METRO E Line** (1) • **METRO Gold Line** (1) • **METRO Orange Line** (1) • **Route 2** (1) • **Route 4** (1) • **Route 4B** (1) • **Route 7** (2) • **Route 9** (3) • **Route 11** (2) • **Route 14** (1) • **Route 18** (6) • **Route 18D** (1) • **Route 22** (1) • **Route 25** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (3) • **Route 61** (3) • **Route 62** (1) • **Route 63** (4) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (2) • **Route 71** (1) • **Route 72** (2) • **Route 74** (4) • **Route 75** (1) • **Route 83** (2) • **Route 87** (1) • **Route 94** (1) • **Route 114** (1) • **Route 156** (1) • **Route 219** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 725** (1) • **Route 801** (1) • **Route 802** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
 
-### 🚨 Route 30: Service Canceled
+### 🚨 METRO D Line: Northbound 1:53 PM Trip Canceled (MOA Transit Station Gate A)
 
-- **Affected Routes**: `Route 30`
-- **Direction**: Both Directions
+- **Affected Routes**: `METRO D Line`
+- **Direction**: Northbound
 - **Severity**: `Critical`
-- **Corridors & Intersections**: departing Knox Ave N & Golden Valley Rd
 
-**Summary**: Route 30 trip departing Westgate Station - Gate B at 6:10 PM and three other trips canceled today
+**Summary**: Northbound D Line trip departing MOA Transit Station Gate A at 1:53 PM canceled today due to medical emergency
 
-[Official Agency Advisory](https://www.metrotransit.org/route/30)
+[Official Agency Advisory](https://www.metrotransit.org/route/dline)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 30 trip departing Westgate Station - Gate B at 6:10 PM and three other trips canceled today
-
-```text
-Affected eastbound trips:
-departing Knox Ave N & Golden Valley Rd at 6:56 PM
-departing Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM
-
-Affected westbound trips:
-departing Westgate Station - Gate B at 6:10 PM
-departing Westgate Station - Gate B at 7:41 PM
-```
+**Header**: Northbound D Line trip departing MOA Transit Station Gate A at 1:53 PM canceled today due to medical emergency
 
 </details>
 
 ---
 
-### 🚨 Route 72: Service Canceled
+### 🚨 METRO Orange Line: Northbound 2:17 PM Trip Canceled (Knox Ave & American Blvd Station)
 
-- **Affected Routes**: `Route 72`
-- **Direction**: Both Directions
+- **Affected Routes**: `METRO Orange Line`
+- **Direction**: Northbound
 - **Severity**: `Critical`
-- **Corridors & Intersections**: Route 72 trip departing Pascal St N & Central Ave W; departing Pascal St N & Central Ave W; 53 PM
-departing Pascal St N & Central Ave W
+- **Closed Stops**: Stop #19260, Stop #53311, Stop #53313, Stop #53314, Stop #48084, Stop #17780, Stop #56800, Stop #56828 *(+2 more)*
 
-**Summary**: Route 72 trip departing Pascal St N & Central Ave W at 7:53 PM and two other trips canceled today
+**Summary**: Northbound Orange Line trip departing Knox Ave & American Blvd Station at 2:17 PM canceled today due to police activity
 
-[Official Agency Advisory](https://www.metrotransit.org/route/72)
+[Official Agency Advisory](https://www.metrotransit.org/route/orange)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 72 trip departing Pascal St N & Central Ave W at 7:53 PM and two other trips canceled today
-
-```text
-Affected eastbound trips:
-departing Pascal St N & Central Ave W at 7:53 PM
-departing Pascal St N & Central Ave W at 9:53 PM
-
-Affected westbound trips:
-departing Sun Ray Transit Center & Gate D at 8:53 PM
-```
+**Header**: Northbound Orange Line trip departing Knox Ave & American Blvd Station at 2:17 PM canceled today due to police activity
 
 </details>
 
 ---
 
-### 🚨 Route 80: Service Canceled
+### 🚨 Route 18, Route 18D: Southbound 12:57 PM Trip Canceled (4th Ave S & 3rd St S)
 
-- **Affected Routes**: `Route 80`
-- **Direction**: Both Directions
+- **Affected Routes**: `Route 18` `Route 18D`
+- **Direction**: Southbound
 - **Severity**: `Critical`
 
-**Summary**: Route 80 trip departing Sun Ray Transit Center & Gate E at 3:42 PM and eleven other trips canceled today
+**Summary**: Southbound Route 18D trip departing 4th Ave S & 3rd St S at 12:57 PM canceled today due to mechanical issue
 
-[Official Agency Advisory](https://www.metrotransit.org/route/80)
+[Official Agency Advisory](https://www.metrotransit.org/route/18)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 80 trip departing Sun Ray Transit Center & Gate E at 3:42 PM and eleven other trips canceled today
+**Header**: Southbound Route 18D trip departing 4th Ave S & 3rd St S at 12:57 PM canceled today due to mechanical issue
+
+</details>
+
+---
+
+### 🚨 Route 83: Service Canceled
+
+- **Affected Routes**: `Route 83`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 83 trip departing Montreal Cir & Summit Brewing at 12:03 PM and seven other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/83)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 83 trip departing Montreal Cir & Summit Brewing at 12:03 PM and seven other trips canceled today
 
 ```text
 Affected northbound trips:
-departing Sun Ray Transit Center & Gate E at 3:42 PM
-departing Sun Ray Transit Center & Gate E at 4:42 PM
-departing Sun Ray Transit Center & Gate E at 5:42 PM
-departing Sun Ray Transit Center & Gate E at 6:42 PM
-departing Sun Ray Transit Center & Gate E at 7:42 PM
-departing Sun Ray Transit Center & Gate E at 8:42 PM
+departing Montreal Cir & Summit Brewing at 12:03 PM
+departing Montreal Cir & Summit Brewing at 1:32 PM
+departing Montreal Cir & Summit Brewing at 3:01 PM
+departing Montreal Cir & Summit Brewing at 5:03 PM
 
 Affected southbound trips:
-departing Maplewood Mall Transit Center & Gate F at 4:12 PM
-departing Maplewood Mall Transit Center & Gate F at 5:12 PM
-departing Maplewood Mall Transit Center & Gate F at 6:12 PM
-departing Maplewood Mall Transit Center & Gate F at 7:12 PM
-departing Maplewood Mall Transit Center & Gate F at 8:12 PM
-departing Maplewood Mall Transit Center & Gate F at 9:12 PM
+departing Rosedale Transit Center Gate B at 12:46 PM
+departing Rosedale Transit Center Gate B at 2:16 PM
+departing Rosedale Transit Center Gate B at 4:17 PM
+departing Rosedale Transit Center Gate B at 6:16 PM
 ```
 
 </details>
@@ -119,20 +113,23 @@ departing Maplewood Mall Transit Center & Gate F at 9:12 PM
 - **Direction**: Both Directions
 - **Severity**: `Critical`
 
-**Summary**: Route 219 trip departing Maplewood Mall Transit Center & Gate A at 7:12 PM and two other trips canceled today
+**Summary**: Route 219 trip departing Sun Ray Transit Center & Gate B at 4:13 PM and five other trips canceled today
 
 [Official Agency Advisory](https://www.metrotransit.org/route/219)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 219 trip departing Maplewood Mall Transit Center & Gate A at 7:12 PM and two other trips canceled today
+**Header**: Route 219 trip departing Sun Ray Transit Center & Gate B at 4:13 PM and five other trips canceled today
 
 ```text
 Affected northbound trips:
+departing Sun Ray Transit Center & Gate B at 4:13 PM
+departing Sun Ray Transit Center & Gate B at 6:13 PM
 departing Sun Ray Transit Center & Gate B at 8:13 PM
 
 Affected southbound trips:
+departing Maplewood Mall Transit Center & Gate A at 5:12 PM
 departing Maplewood Mall Transit Center & Gate A at 7:12 PM
 departing Maplewood Mall Transit Center & Gate A at 9:12 PM
 ```
@@ -572,6 +569,104 @@ Please review the affected trips and check your route schedule for alternative t
 
 ---
 
+### 🚨 Route 725: Service Canceled
+
+- **Affected Routes**: `Route 725`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: departing 5th St NW & 1st Ave N; 22 PM
+departing 5th St NW & 1st Ave N
+
+**Summary**: Route 725 trip departing Northtown Transit Ctr Gate D at 6:15 PM and three other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/725)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 725 trip departing Northtown Transit Ctr Gate D at 6:15 PM and three other trips canceled today
+
+```text
+Affected eastbound trips:
+departing 5th St NW & 1st Ave NW at 7:22 PM
+departing 5th St NW & 1st Ave NW at 9:26 PM
+
+Affected westbound trips:
+departing Northtown Transit Ctr Gate D at 6:15 PM
+departing Northtown Transit Ctr Gate D at 8:15 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 802: Service Canceled
+
+- **Affected Routes**: `Route 802`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 802 trip departing Northtown Transit Ctr Gate E at 11:34 AM and six other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/802)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 802 trip departing Northtown Transit Ctr Gate E at 11:34 AM and six other trips canceled today
+
+```text
+Affected northbound trips:
+departing Northtown Transit Ctr Gate E at 11:34 AM
+departing Northtown Transit Ctr Gate E at 1:34 PM
+departing Northtown Transit Ctr Gate E at 3:34 PM
+departing Northtown Transit Ctr Gate E at 5:34 PM
+
+Affected southbound trips:
+departing Anoka Tech College & Main Entrance at 12:42 PM
+departing Anoka Tech College & Main Entrance at 2:42 PM
+departing Anoka Tech College & Main Entrance at 4:42 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 805: Service Canceled
+
+- **Affected Routes**: `Route 805`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: departing 1st Ave S & Monroe St; 38 PM
+departing 1st Ave S & Monroe St; 36 PM
+departing 1st Ave S & Monroe St
+
+**Summary**: Route 805 trip departing Northtown Transit Ctr Gate D at 11:34 AM and six other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/805)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 805 trip departing Northtown Transit Ctr Gate D at 11:34 AM and six other trips canceled today
+
+```text
+Affected northbound trips:
+departing Northtown Transit Ctr Gate D at 11:34 AM
+departing Northtown Transit Ctr Gate D at 1:34 PM
+departing Northtown Transit Ctr Gate D at 3:34 PM
+departing Northtown Transit Ctr Gate D at 5:34 PM
+
+Affected southbound trips:
+departing 1st Ave S & Monroe St at 12:38 PM
+departing 1st Ave S & Monroe St at 2:36 PM
+departing 1st Ave S & Monroe St at 4:36 PM
+```
+
+</details>
+
+---
+
 ## ⚠️ Moderate Detours & Changes
 
 ### ⚠️ METRO A Line: Detour via 46th St (Hiawatha Ave to 36th Ave S)
@@ -766,6 +861,50 @@ No stops missed.
 Eastbound buses will travel regular route on 46th St to Hiawatha Ave, right on Hiawatha, left on 42nd St, left on 34th Ave S, left on 46th St, left on 36th Ave S into 46th St Station, and resume regular route.
 
 Westbound buses will depart 46th St Station and turn right on 46th St, right on 34th Ave S, right on 42nd St, right on Hiawatha Ave, left on 46th St, and resume regular route.
+```
+
+</details>
+
+---
+
+### ⚠️ Route 11: Detour via 2nd St NE & Broadway St
+
+- **Affected Routes**: `Route 11`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Corridors & Intersections**: 2nd St NE & Broadway St; 2nd St NE & 17th Ave N; 2nd St NE & 12th Ave N; 2nd St NE & 13th Ave N; 2nd St NE & 15th Ave N
+- **Closed Stops**: 2nd St NE & 13th Ave NE (Stop #14668), 2nd St NE & 15th Ave NE (Stop #14664), 2nd St NE & 15th Ave NE (Stop #14665), Stop #14672, Stop #14660, Stop #14661, Stop #14669
+
+**Summary**: Route 11 detoured off 2nd St NE from 13th Ave NE to 16th Ave NE from 12:30 PM to 2:00 PM on Fri Jan 1 due to Our Lady of the Cloud Parade. Board at: 2nd St NE & Broadway St - Stop #14672 (northbound); 2nd St NE & 17th Ave NE - Stop #14660 (northbound).
+
+> 💡 **Rider Action**: Board at: 2nd St NE & Broadway St - Stop #14672 (northbound); 2nd St NE & 17th Ave NE - Stop #14660 (northbound)
+
+> 🔄 **Detour Path**: Northbound buses will travel the regular route on 2nd St NE to 13th Ave NE, left on 13th Ave NE, right on Main St NE, right on 16th Ave NE, left on 2nd St NE, and resume the regular route.
+
+[Official Agency Advisory](https://www.metrotransit.org/route/11)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 11 detoured off 2nd St NE from 13th Ave NE to 16th Ave NE from 12:30 PM to 2:00 PM on Fri Jan 1 due to Our Lady of the Cloud Parade
+
+```text
+For northbound Route 11 get on/off buses at:
+2nd St NE & Broadway St - Stop #14672 (northbound)
+2nd St NE & 17th Ave NE - Stop #14660 (northbound)
+
+For southbound Route 11 get on/off buses at:
+2nd St NE & 17th Ave NE - Stop #14661 (southbound)
+2nd St NE & 12th Ave NE - Stop #14669 (southbound)
+
+Northbound buses will travel the regular route on 2nd St NE to 13th Ave NE, left on 13th Ave NE, right on Main St NE, right on 16th Ave NE, left on 2nd St NE, and resume the regular route.
+
+Southbound buses will travel the regular route on 2nd St NE to 16th Ave NE, right on 16th Ave NE, left on Main St NE, left on 13th Ave NE, right on 2nd St NE, and resume the regular route.
+
+Affected stops:
+2nd St NE & 13th Ave NE - Stop #14668 (northbound)
+2nd St NE & 15th Ave NE - Stop #14664 (northbound)
+2nd St NE & 15th Ave NE - Stop #14665 (southbound)
 ```
 
 </details>
