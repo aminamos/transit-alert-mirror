@@ -1,106 +1,68 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-12T04:04:07.471Z",
-    "totalAlerts": 88,
-    "criticalCount": 20,
+    "generatedAt": "2026-12-12T20:33:55.890Z",
+    "totalAlerts": 87,
+    "criticalCount": 19,
     "moderateCount": 33,
     "minorCount": 35,
-    "affectedRoutesCount": 67,
+    "affectedRoutesCount": 69,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
     {
-      "id": "56185",
+      "id": "56208",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 3, Route 3A: Westbound 12:59 PM Trip Canceled (Union Depot & Gate A1)",
+      "summary": "Westbound Route 3A trip departing Union Depot & Gate A1 at 12:59 PM canceled today due to mechanical issue",
+      "affectedRoutes": [
+        "Route 3",
+        "Route 3A"
+      ],
+      "direction": "Westbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-12T20:01:00.000Z",
+        "end": "2026-12-12T21:01:00.000Z"
+      },
+      "cause": "TECHNICAL_PROBLEM",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/3",
+      "updatedAt": "2026-12-12T20:02:14.000Z",
+      "rawHeader": "Westbound Route 3A trip departing Union Depot & Gate A1 at 12:59 PM canceled today due to mechanical issue",
+      "rawDescription": ""
+    },
+    {
+      "id": "56209",
       "agency": "Metro Transit",
       "severity": "Critical",
       "title": "Route 30: Service Canceled",
-      "summary": "Route 30 trip departing Westgate Station - Gate B at 2:39 PM and ten other trips canceled today",
+      "summary": "Route 30 trip departing Westgate Station - Gate B at 1:41 PM and nine other trips canceled today",
       "affectedRoutes": [
         "Route 30"
       ],
       "direction": "Both Directions",
-      "intersections": [
-        "departing Knox Ave N & Golden Valley Rd",
-        "25 PM\ndeparting Knox Ave N & Golden Valley Rd",
-        "54 PM\ndeparting Knox Ave N & Golden Valley Rd"
-      ],
+      "intersections": [],
       "closedStopIds": [],
       "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-11T20:39:00.000Z",
-        "end": "2026-12-12T05:47:00.000Z"
+        "start": "2026-12-12T20:13:00.000Z",
+        "end": "2026-12-13T03:59:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/30",
-      "updatedAt": "2026-12-11T20:09:01.000Z",
-      "rawHeader": "Route 30 trip departing Westgate Station - Gate B at 2:39 PM and ten other trips canceled today",
-      "rawDescription": "Affected eastbound trips:\r\ndeparting Knox Ave N & Golden Valley Rd at 3:25 PM\r\ndeparting Knox Ave N & Golden Valley Rd at 4:54 PM\r\ndeparting Knox Ave N & Golden Valley Rd at 6:26 PM\r\ndeparting Golden Valley Rd Turn & Xerxes Ave N at 7:55 PM\r\ndeparting Golden Valley Rd Turn & Xerxes Ave N at 9:25 PM\r\n\nAffected westbound trips:\r\ndeparting Westgate Station - Gate B at 2:39 PM\r\ndeparting Westgate Station - Gate B at 4:09 PM\r\ndeparting Westgate Station - Gate B at 5:39 PM\r\ndeparting Westgate Station - Gate B at 7:10 PM\r\ndeparting Westgate Station - Gate B at 8:41 PM\r\ndeparting Westgate Station - Gate B at 10:11 PM"
-    },
-    {
-      "id": "56176",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 71: Service Canceled",
-      "summary": "Route 71 trip departing Inver Hills College & Shelter at 1:38 PM and eleven other trips canceled today",
-      "affectedRoutes": [
-        "Route 71"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "departing McMenemy St & Roselawn Ave",
-        "08 PM\ndeparting McMenemy St & Roselawn Ave",
-        "09 PM\ndeparting McMenemy St & Roselawn Ave",
-        "11 PM\ndeparting McMenemy St & Roselawn Ave"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-11T19:38:00.000Z",
-        "end": "2026-12-12T04:53:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/71",
-      "updatedAt": "2026-12-11T19:08:01.000Z",
-      "rawHeader": "Route 71 trip departing Inver Hills College & Shelter at 1:38 PM and eleven other trips canceled today",
-      "rawDescription": "Updated at 1:06 PM to cancel additional trips.\r\n\nAffected northbound trips:\r\ndeparting Inver Hills College & Shelter at 1:38 PM\r\ndeparting Concord Exchange & Armour Ave at 3:16 PM\r\ndeparting Inver Hills College & Shelter at 4:38 PM\r\ndeparting Concord Exchange & Armour Ave at 5:16 PM\r\ndeparting Concord Exchange & Armour Ave at 7:16 PM\r\ndeparting Concord Exchange & Armour Ave at 9:16 PM\r\n\nAffected southbound trips:\r\ndeparting McMenemy St & Roselawn Ave at 2:11 PM\r\ndeparting Interstate 35E Co Rd E P&R & Walmart at 3:08 PM\r\ndeparting McMenemy St & Roselawn Ave at 4:09 PM\r\ndeparting McMenemy St & Roselawn Ave at 6:11 PM\r\ndeparting Interstate 35E Co Rd E P&R & Walmart at 6:11 PM\r\ndeparting McMenemy St & Roselawn Ave at 8:12 PM"
-    },
-    {
-      "id": "56184",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 72: Service Canceled",
-      "summary": "Route 72 trip departing Sun Ray Transit Center & Gate D at 4:50 PM and five other trips canceled today",
-      "affectedRoutes": [
-        "Route 72"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "departing Pascal St N & Central Ave W",
-        "50 PM\ndeparting Pascal St N & Central Ave W",
-        "53 PM\ndeparting Pascal St N & Central Ave W"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-11T22:50:00.000Z",
-        "end": "2026-12-12T05:35:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/72",
-      "updatedAt": "2026-12-11T22:20:01.000Z",
-      "rawHeader": "Route 72 trip departing Sun Ray Transit Center & Gate D at 4:50 PM and five other trips canceled today",
-      "rawDescription": "Affected eastbound trips:\r\ndeparting Pascal St N & Central Ave W at 5:50 PM\r\ndeparting Pascal St N & Central Ave W at 7:53 PM\r\ndeparting Pascal St N & Central Ave W at 9:53 PM\r\n\nAffected westbound trips:\r\ndeparting Sun Ray Transit Center & Gate D at 4:50 PM\r\ndeparting Sun Ray Transit Center & Gate D at 6:53 PM\r\ndeparting Sun Ray Transit Center & Gate D at 8:53 PM"
+      "updatedAt": "2026-12-12T20:14:03.000Z",
+      "rawHeader": "Route 30 trip departing Westgate Station - Gate B at 1:41 PM and nine other trips canceled today",
+      "rawDescription": "Updated at 2:13 PM to cancel additional trips.\r\n\nAffected eastbound trips:\r\ndeparting Golden Valley Rd Turn & Xerxes Ave N at 2:24 PM\r\ndeparting Golden Valley Rd Turn & Xerxes Ave N at 3:53 PM\r\ndeparting Golden Valley Rd Turn & Xerxes Ave N at 5:23 PM\r\ndeparting Golden Valley Rd Turn & Xerxes Ave N at 6:55 PM\r\ndeparting Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM\r\n\nAffected westbound trips:\r\ndeparting Westgate Station - Gate B at 1:41 PM\r\ndeparting Westgate Station - Gate B at 3:11 PM\r\ndeparting Westgate Station - Gate B at 4:41 PM\r\ndeparting Westgate Station - Gate B at 6:11 PM\r\ndeparting Westgate Station - Gate B at 7:41 PM"
     },
     {
       "id": "55857",
@@ -1657,7 +1619,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/114",
-      "updatedAt": "2026-12-11T16:02:16.000Z",
+      "updatedAt": "2026-12-12T09:01:02.000Z",
       "rawHeader": "Routes 114 and 36 detoured off Hennepin Ave from Lake St to 33rd St beginning Mon Dec 14 at 12:00 AM until further notice",
       "rawDescription": "Get on/off buses at:\r\nHennepin Ave S & Lagoon Ave - Stop #1105 (southbound)\r\nHennepin & 33rd St Station - Stop #42219 (southbound)\r\n\nNorthbound buses are not affected.\r\n\nSouthbound buses will travel the regular route on Hennepin Ave to Lake St, left on lake St, right on Emerson Ave, right on 31st St, left on Hennepin Ave, and resume the regular route.\r\n\nAffected stops:\r\nHennepin Ave S & 31st St W - Stop #1106 (southbound)"
     },
@@ -3001,7 +2963,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "STOP_MOVED",
       "url": "https://www.metrotransit.org/route/114",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-12T09:00:02.000Z",
       "rawHeader": "36th St W & Hennepin Ave - Stop #41337 (eastbound) is permanently moving for Route 114 beginning Sat Dec 5",
       "rawDescription": "Get on/off buses at:\r\nHennepin & 36th St Station - Stop #1111 (southbound)"
     },
