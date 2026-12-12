@@ -2,19 +2,135 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-84-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-32-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-88-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-20-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-33-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-35-lightgrey)](#-minor-advisories)
 [![Routes](https://img.shields.io/badge/Affected%20Routes-67-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-11T10:51:13.624Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-12T04:04:07.471Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (2) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 4** (1) • **Route 4B** (1) • **Route 7** (2) • **Route 9** (3) • **Route 11** (2) • **Route 14** (1) • **Route 18** (5) • **Route 22** (1) • **Route 25** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (3) • **Route 61** (3) • **Route 62** (1) • **Route 63** (4) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (2) • **Route 71** (1) • **Route 72** (2) • **Route 74** (4) • **Route 75** (1) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (2) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 4** (1) • **Route 4B** (1) • **Route 7** (2) • **Route 9** (3) • **Route 11** (2) • **Route 14** (1) • **Route 18** (5) • **Route 22** (1) • **Route 25** (1) • **Route 27** (2) • **Route 30** (2) • **Route 32** (1) • **Route 36** (1) • **Route 38** (2) • **Route 54** (3) • **Route 61** (3) • **Route 62** (1) • **Route 63** (4) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (1) • **Route 71** (2) • **Route 72** (3) • **Route 74** (5) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (2) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
+
+### 🚨 Route 30: Service Canceled
+
+- **Affected Routes**: `Route 30`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: departing Knox Ave N & Golden Valley Rd; 25 PM
+departing Knox Ave N & Golden Valley Rd; 54 PM
+departing Knox Ave N & Golden Valley Rd
+
+**Summary**: Route 30 trip departing Westgate Station - Gate B at 2:39 PM and ten other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/30)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 30 trip departing Westgate Station - Gate B at 2:39 PM and ten other trips canceled today
+
+```text
+Affected eastbound trips:
+departing Knox Ave N & Golden Valley Rd at 3:25 PM
+departing Knox Ave N & Golden Valley Rd at 4:54 PM
+departing Knox Ave N & Golden Valley Rd at 6:26 PM
+departing Golden Valley Rd Turn & Xerxes Ave N at 7:55 PM
+departing Golden Valley Rd Turn & Xerxes Ave N at 9:25 PM
+
+Affected westbound trips:
+departing Westgate Station - Gate B at 2:39 PM
+departing Westgate Station - Gate B at 4:09 PM
+departing Westgate Station - Gate B at 5:39 PM
+departing Westgate Station - Gate B at 7:10 PM
+departing Westgate Station - Gate B at 8:41 PM
+departing Westgate Station - Gate B at 10:11 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 71: Service Canceled
+
+- **Affected Routes**: `Route 71`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: departing McMenemy St & Roselawn Ave; 08 PM
+departing McMenemy St & Roselawn Ave; 09 PM
+departing McMenemy St & Roselawn Ave; 11 PM
+departing McMenemy St & Roselawn Ave
+
+**Summary**: Route 71 trip departing Inver Hills College & Shelter at 1:38 PM and eleven other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/71)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 71 trip departing Inver Hills College & Shelter at 1:38 PM and eleven other trips canceled today
+
+```text
+Updated at 1:06 PM to cancel additional trips.
+
+Affected northbound trips:
+departing Inver Hills College & Shelter at 1:38 PM
+departing Concord Exchange & Armour Ave at 3:16 PM
+departing Inver Hills College & Shelter at 4:38 PM
+departing Concord Exchange & Armour Ave at 5:16 PM
+departing Concord Exchange & Armour Ave at 7:16 PM
+departing Concord Exchange & Armour Ave at 9:16 PM
+
+Affected southbound trips:
+departing McMenemy St & Roselawn Ave at 2:11 PM
+departing Interstate 35E Co Rd E P&R & Walmart at 3:08 PM
+departing McMenemy St & Roselawn Ave at 4:09 PM
+departing McMenemy St & Roselawn Ave at 6:11 PM
+departing Interstate 35E Co Rd E P&R & Walmart at 6:11 PM
+departing McMenemy St & Roselawn Ave at 8:12 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 72: Service Canceled
+
+- **Affected Routes**: `Route 72`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: departing Pascal St N & Central Ave W; 50 PM
+departing Pascal St N & Central Ave W; 53 PM
+departing Pascal St N & Central Ave W
+
+**Summary**: Route 72 trip departing Sun Ray Transit Center & Gate D at 4:50 PM and five other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/72)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 72 trip departing Sun Ray Transit Center & Gate D at 4:50 PM and five other trips canceled today
+
+```text
+Affected eastbound trips:
+departing Pascal St N & Central Ave W at 5:50 PM
+departing Pascal St N & Central Ave W at 7:53 PM
+departing Pascal St N & Central Ave W at 9:53 PM
+
+Affected westbound trips:
+departing Sun Ray Transit Center & Gate D at 4:50 PM
+departing Sun Ray Transit Center & Gate D at 6:53 PM
+departing Sun Ray Transit Center & Gate D at 8:53 PM
+```
+
+</details>
+
+---
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
@@ -1132,35 +1248,6 @@ Wacouta St & 5th St / 6th St - Stop #11842 (northbound)
 
 ---
 
-### ⚠️ Route 68, Route 75: Stop Closed at Robert St S & Wentworth Ave
-
-- **Affected Routes**: `Route 68` `Route 75`
-- **Direction**: Northbound
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: Robert St S & Wentworth Ave; Robert St S & Lothenbach Ave; Robert St S & Thompson Ave E
-- **Closed Stops**: Stop #9859, Stop #426
-
-**Summary**: Robert St S & Wentworth Ave - Stop #426 (northbound) is closed for Routes 68 and 75 until further notice due to construction. Board at: Robert St S & Lothenbach Ave - Stop #425 (northbound); Robert St S & Thompson Ave E - Stop #9859 (northbound).
-
-> 💡 **Rider Action**: Board at: Robert St S & Lothenbach Ave - Stop #425 (northbound); Robert St S & Thompson Ave E - Stop #9859 (northbound)
-
-[Official Agency Advisory](https://www.metrotransit.org/route/68)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Robert St S & Wentworth Ave - Stop #426 (northbound) is closed for Routes 68 and 75 until further notice due to construction
-
-```text
-Get on/off buses at:
-Robert St S & Lothenbach Ave - Stop #425 (northbound)
-Robert St S & Thompson Ave E - Stop #9859 (northbound)
-```
-
-</details>
-
----
-
 ### ⚠️ Route 74: Detour via 46th St (Hiawatha Ave to 36th Ave S)
 
 - **Affected Routes**: `Route 74`
@@ -1186,6 +1273,84 @@ No stops missed.
 Eastbound buses will depart 46th St Station and turn right on 46th St, right on 34th Ave S, right on 42nd St, right on Hiawatha Ave, left on 46th St, and resume regular route.
 
 Westbound buses will travel regular route on 46th St to Hiawatha Ave, right on Hiawatha, left on 42nd St, left on 34th Ave S, left on 46th St, left on 36th Ave S into 46th St Station, and resume regular route.
+```
+
+</details>
+
+---
+
+### ⚠️ Route 74: Detour via Minnehaha Ave & Forest St
+
+- **Affected Routes**: `Route 74`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Schedule**: Beginning Mon Dec 14 at 5:00 AM until further notice
+- **Corridors & Intersections**: Minnehaha Ave & Forest St; Minnehaha Ave & Duluth St; Minnehaha Ave & Earl St; Minnehaha Ave (Forest St to Earl St)
+- **Closed Stops**: Minnehaha Ave & Earl St (Stop #49606), Stop #49604, Stop #49608
+
+**Summary**: Route 74 detoured off Minnehaha Ave from Forest St to Earl St beginning Mon Dec 14 at 5:00 AM until further notice. Board at: Minnehaha Ave & Forest St - Stop #49604 (eastbound); Minnehaha Ave & Duluth St - Stop #49608 (eastbound).
+
+> 💡 **Rider Action**: Board at: Minnehaha Ave & Forest St - Stop #49604 (eastbound); Minnehaha Ave & Duluth St - Stop #49608 (eastbound)
+
+> 🔄 **Detour Path**: Eastbound buses will travel the regular route on Minnehaha Ave to Forest St, right on Forest St, left on 6th St E, left on Earl St, right on Minnehaha Ave, and resume the regular route.
+
+[Official Agency Advisory](https://www.metrotransit.org/route/74)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 74 detoured off Minnehaha Ave from Forest St to Earl St beginning Mon Dec 14 at 5:00 AM until further notice
+
+```text
+Get on/off buses at:
+Minnehaha Ave & Forest St - Stop #49604 (eastbound)
+Minnehaha Ave & Duluth St - Stop #49608 (eastbound)
+
+Eastbound buses will travel the regular route on Minnehaha Ave to Forest St, right on Forest St, left on 6th St E, left on Earl St, right on Minnehaha Ave, and resume the regular route.
+
+Westbound buses are not affected.
+
+Affected stops:
+Minnehaha Ave & Earl St - Stop #49606 (eastbound)
+```
+
+</details>
+
+---
+
+### ⚠️ Route 114, Route 36: Detour via Hennepin Ave S & Lagoon Ave
+
+- **Affected Routes**: `Route 114` `Route 36`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Schedule**: Beginning Mon Dec 14 at 12:00 AM until further notice
+- **Corridors & Intersections**: Hennepin Ave S & Lagoon Ave; Hennepin Ave S & 31st St W; Hennepin Ave (Lake St to 33rd St)
+- **Closed Stops**: Hennepin Ave S & 31st St W (Stop #1106), Stop #1105, Stop #42219
+
+**Summary**: Routes 114 and 36 detoured off Hennepin Ave from Lake St to 33rd St beginning Mon Dec 14 at 12:00 AM until further notice. Board at: Hennepin Ave S & Lagoon Ave - Stop #1105 (southbound); Hennepin & 33rd St Station - Stop #42219 (southbound).
+
+> 💡 **Rider Action**: Board at: Hennepin Ave S & Lagoon Ave - Stop #1105 (southbound); Hennepin & 33rd St Station - Stop #42219 (southbound)
+
+> 🔄 **Detour Path**: Southbound buses will travel the regular route on Hennepin Ave to Lake St, left on lake St, right on Emerson Ave, right on 31st St, left on Hennepin Ave, and resume the regular route.
+
+[Official Agency Advisory](https://www.metrotransit.org/route/114)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Routes 114 and 36 detoured off Hennepin Ave from Lake St to 33rd St beginning Mon Dec 14 at 12:00 AM until further notice
+
+```text
+Get on/off buses at:
+Hennepin Ave S & Lagoon Ave - Stop #1105 (southbound)
+Hennepin & 33rd St Station - Stop #42219 (southbound)
+
+Northbound buses are not affected.
+
+Southbound buses will travel the regular route on Hennepin Ave to Lake St, left on lake St, right on Emerson Ave, right on 31st St, left on Hennepin Ave, and resume the regular route.
+
+Affected stops:
+Hennepin Ave S & 31st St W - Stop #1106 (southbound)
 ```
 
 </details>
