@@ -8,7 +8,7 @@
 [![Minor](https://img.shields.io/badge/Minor-35-lightgrey)](#-minor-advisories)
 [![Routes](https://img.shields.io/badge/Affected%20Routes-67-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-13T09:02:07.887Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-14T01:42:25.239Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
