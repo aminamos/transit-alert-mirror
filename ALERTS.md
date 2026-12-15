@@ -2,106 +2,19 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-94-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-23-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-36-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-86-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-34-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-35-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-73-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-65-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-14T17:11:40.923Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-15T13:49:55.682Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (2) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 3** (2) • **Route 3A** (1) • **Route 3B** (1) • **Route 4** (1) • **Route 4B** (1) • **Route 7** (2) • **Route 9** (3) • **Route 11** (2) • **Route 14** (1) • **Route 18** (5) • **Route 22** (1) • **Route 25** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 36** (1) • **Route 38** (2) • **Route 54** (3) • **Route 61** (3) • **Route 62** (1) • **Route 63** (4) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (1) • **Route 71** (2) • **Route 72** (2) • **Route 74** (5) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (2) • **Route 156** (1) • **Route 219** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (3) • **Route 542** (2) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 802** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (2) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 7** (2) • **Route 9** (3) • **Route 11** (2) • **Route 14** (1) • **Route 18** (5) • **Route 22** (1) • **Route 25** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 36** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (3) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (1) • **Route 71** (1) • **Route 72** (1) • **Route 74** (4) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (2) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (3) • **Route 542** (2) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
-
-### 🚨 Route 3, Route 3A: Service Advisory
-
-- **Affected Routes**: `Route 3` `Route 3A`
-- **Direction**: Westbound
-- **Severity**: `Critical`
-- **Closed Stops**: Stop #10488, Stop #10489, Stop #10490, Stop #10491, Stop #10494, Stop #10496, Stop #10498, Stop #10501 *(+53 more)*
-
-**Summary**: Westbound Route 3A trip departing Union Depot & Gate A1 at 11:13 AM will start from Como and Eustis. No previous stops
-
-[Official Agency Advisory](https://www.metrotransit.org/route/3)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Westbound Route 3A trip departing Union Depot & Gate A1 at 11:13 AM will start from Como and Eustis. No previous stops
-
-</details>
-
----
-
-### 🚨 Route 3, Route 3B: Eastbound 9:47 AM Trip Canceled (Washington Ave & 10th Ave N)
-
-- **Affected Routes**: `Route 3` `Route 3B`
-- **Direction**: Eastbound
-- **Severity**: `Critical`
-
-**Summary**: Eastbound Route 3B trip departing Washington Ave & 10th Ave N at 9:47 AM canceled
-
-[Official Agency Advisory](https://www.metrotransit.org/route/3)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Eastbound Route 3B trip departing Washington Ave & 10th Ave N at 9:47 AM canceled
-
-</details>
-
----
-
-### 🚨 Route 71: Service Canceled
-
-- **Affected Routes**: `Route 71`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 71 trip departing Inver Hills College & Shelter at 12:38 PM and three other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/71)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 71 trip departing Inver Hills College & Shelter at 12:38 PM and three other trips canceled today
-
-```text
-Affected northbound trips:
-departing Inver Hills College & Shelter at 12:38 PM
-departing Inver Hills College & Shelter at 3:38 PM
-
-Affected southbound trips:
-departing Interstate 35E Co Rd E P&R & Walmart at 2:09 PM
-departing Interstate 35E Co Rd E P&R & Walmart at 5:09 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 219: Service Canceled
-
-- **Affected Routes**: `Route 219`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 219 trips departing Sun Ray Transit Center & Gate B at 8:13 PM and departing Maplewood Mall Transit Center & Gate A at 9:12 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/219)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 219 trips departing Sun Ray Transit Center & Gate B at 8:13 PM and departing Maplewood Mall Transit Center & Gate A at 9:12 PM canceled today
-
-</details>
-
----
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
@@ -534,74 +447,6 @@ Please review the affected trips and check your route schedule for alternative t
 
 ---
 
-### 🚨 Route 802: Service Canceled
-
-- **Affected Routes**: `Route 802`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/802)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today
-
-```text
-Affected northbound trips:
-departing Northtown Transit Ctr Gate E at 12:34 PM
-departing Northtown Transit Ctr Gate E at 2:34 PM
-departing Northtown Transit Ctr Gate E at 4:34 PM
-
-Affected southbound trips:
-departing Anoka Tech College & Main Entrance at 11:43 AM
-departing Anoka Tech College & Main Entrance at 1:42 PM
-departing Anoka Tech College & Main Entrance at 3:42 PM
-departing Anoka Tech College & Main Entrance at 5:45 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 805: Service Canceled
-
-- **Affected Routes**: `Route 805`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-- **Corridors & Intersections**: Route 805 trip departing 1st Ave S & Monroe St; departing 1st Ave S & Monroe St; 38 AM
-departing 1st Ave S & Monroe St; 38 PM
-departing 1st Ave S & Monroe St; 36 PM
-departing 1st Ave S & Monroe St
-
-**Summary**: Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/805)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today
-
-```text
-Affected northbound trips:
-departing Northtown Transit Ctr Gate D at 12:34 PM
-departing Northtown Transit Ctr Gate D at 2:34 PM
-departing Northtown Transit Ctr Gate D at 4:34 PM
-
-Affected southbound trips:
-departing 1st Ave S & Monroe St at 11:38 AM
-departing 1st Ave S & Monroe St at 1:38 PM
-departing 1st Ave S & Monroe St at 3:36 PM
-departing 1st Ave S & Monroe St at 5:38 PM
-```
-
-</details>
-
----
-
 ## ⚠️ Moderate Detours & Changes
 
 ### ⚠️ METRO A Line: Detour via 46th St (Hiawatha Ave to 36th Ave S)
@@ -682,58 +527,6 @@ Beginning Monday, Dec. 21, the Fort Snelling North Park & Ride lot will be close
 Alternate Parking
 - Fort Snelling Park & Ride South Lot
 - 30th Avenue Park & Ride
-```
-
-</details>
-
----
-
-### ⚠️ Route 4, Route 4B: Detour via Route 4B detoured off 37th Ave & 37th Pl from Hart Blvd
-
-- **Affected Routes**: `Route 4` `Route 4B`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: Route 4B detoured off 37th Ave & 37th Pl from Hart Blvd; Stinson Blvd & off St; 37th Ave NE & Hayes St; left on Arthur St & continue onto Hart Blvd; 37th Ave NE & Cleveland Ave
-- **Closed Stops**: 37th Ave NE & Cleveland Ave (Hart Blvd) (Stop #16000), 37th Place NE & 37th Ave / McKinley St (Stop #49097), 37th Place NE & Stinson Blvd (Stop #47083), Stinson Blvd & 39th Ave NE (Stop #11691), Stinson Blvd & 39th Ave NE (Stop #11684), Stinson Blvd & 37th Place NE (Stop #15998), 37th Place NE & McKinley St NE (Stop #15991), 37th Place NE & 37th Ave NE (Stop #15992) *(+5 more)*
-
-**Summary**: Route 4B detoured off 37th Ave/37th Pl from Hart Blvd to Stinson Blvd and off Stinson Blvd from 37th Ave to 39th Ave from 6:30 PM to 10:30 PM on Mon Dec 14 due to Holiday Train event. Board at: 37th Ave NE & Hayes St - Stop #16001 (eastbound); 39th Ave NE & Apache Lane (W) - Stop #15712 (eastbound).
-
-> 💡 **Rider Action**: Board at: 37th Ave NE & Hayes St - Stop #16001 (eastbound); 39th Ave NE & Apache Lane (W) - Stop #15712 (eastbound)
-
-> 🔄 **Detour Path**: Northbound buses will travel regular route on 37th Ave NE to Hart Blvd/Cleveland St, left on Hart and continue onto Arthur St, right on 40th Ave NE, right on Stinson Blvd, left on 39th Ave NE, and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/4)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 4B detoured off 37th Ave/37th Pl from Hart Blvd to Stinson Blvd and off Stinson Blvd from 37th Ave to 39th Ave from 6:30 PM to 10:30 PM on Mon Dec 14 due to Holiday Train event
-
-```text
-Added map 12/1/26 at 3 pm.
-
-For northbound Route 4 get on/off buses at:
-37th Ave NE & Hayes St - Stop #16001 (eastbound)
-39th Ave NE & Apache Lane (W) - Stop #15712 (eastbound)
-
-For southbound Route 4 get on/off buses at:
-39th Ave NE & Apache Lane (W) - Stop #15711 (westbound)
-37th Ave NE & Hayes St - Stop #16002 (westbound)
-
-Northbound buses will travel regular route on 37th Ave NE to Hart Blvd/Cleveland St, left on Hart and continue onto Arthur St, right on 40th Ave NE, right on Stinson Blvd, left on 39th Ave NE, and resume regular route.
-
-Southbound buses will travel regular route on 39th Ave NE to Stinson Blvd, right on Stinson, left on 40th Ave NE, left on Arthur St and continue onto Hart Blvd, right on 37th Ave NE, and resume regular route.
-
-Affected stops:
-37th Ave NE & Cleveland Ave (Hart Blvd) - Stop #16000 (eastbound)
-37th Place NE & 37th Ave / McKinley St - Stop #49097 (eastbound)
-37th Place NE & Stinson Blvd - Stop #47083 (eastbound)
-Stinson Blvd & 39th Ave NE - Stop #11691 (northbound)
-Stinson Blvd & 39th Ave NE - Stop #11684 (southbound)
-Stinson Blvd & 37th Place NE - Stop #15998 (southbound)
-37th Place NE & McKinley St NE - Stop #15991 (westbound)
-37th Place NE & 37th Ave NE - Stop #15992 (westbound)
-37th Ave NE & Hart Blvd (Cleveland Ave) - Stop #15999 (westbound)
 ```
 
 </details>
@@ -1141,37 +934,6 @@ Westbound Route 54 and 74 buses and eastbound Route 61 buses are not affected.
 Affected stops:
 Wacouta St & 5th St / 6th St - Stop #11842 (northbound)
 5th St E & Sibley St - Stop #11839 (eastbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 54, Route 61, Route 63, Route 72, Route 74: Stop Closed at 5th St E & Sibley St
-
-- **Affected Routes**: `Route 54` `Route 61` `Route 63` `Route 72` `Route 74`
-- **Direction**: Eastbound
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: 5th St E & Sibley St; 5th St & Robert St; 5th St & Jackson St
-- **Closed Stops**: Stop #11839, Stop #57418, Stop #11838
-
-**Summary**: 5th St E & Sibley St - Stop #11839 (eastbound) is permanently closed for Routes 54, 61, 63, 72 and 74. Board at: 5th St & Robert Station - Stop #57418 (eastbound).
-
-> 💡 **Rider Action**: Board at: 5th St & Robert Station - Stop #57418 (eastbound)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: 5th St E & Sibley St - Stop #11839 (eastbound) is permanently closed for Routes 54, 61, 63, 72 and 74
-
-```text
-Due to the reopening of the Kellogg Blvd bridge, the stop on 5th St & Sibley will become an express bus-only stop. Local buses will not stop here.
-
-For Route 54, get on/off buses at:
-5th St & Robert Station - Stop #57418 (eastbound)
-
-For Routes 61, 63, 72 and 74, get on/off buses at:
-5th St & Jackson St - Stop #11838 (eastbound)
 ```
 
 </details>
