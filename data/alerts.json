@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-15T13:49:55.682Z",
+    "generatedAt": "2026-12-16T06:56:53.986Z",
     "totalAlerts": 86,
     "criticalCount": 17,
-    "moderateCount": 34,
-    "minorCount": 35,
+    "moderateCount": 33,
+    "minorCount": 36,
     "affectedRoutesCount": 65,
     "agencies": [
       "Metro Transit"
@@ -27,13 +27,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-15T13:01:00.000Z",
-        "end": "2026-12-15T14:49:00.000Z"
+        "start": "2026-12-16T13:01:00.000Z",
+        "end": "2026-12-16T14:49:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/440",
-      "updatedAt": "2026-12-15T12:31:01.000Z",
+      "updatedAt": "2026-12-16T06:00:02.000Z",
       "rawHeader": "Northbound Route 440 trip departing Cedar Ave & Apple Valley Stn NB Platform at 7:01 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -53,13 +53,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-15T12:26:00.000Z",
-        "end": "2026-12-15T14:11:00.000Z"
+        "start": "2026-12-16T12:26:00.000Z",
+        "end": "2026-12-16T14:11:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-15T11:56:01.000Z",
+      "updatedAt": "2026-12-16T06:00:02.000Z",
       "rawHeader": "Northbound Route 446 trip departing Diffley Rd & Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -79,13 +79,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-15T13:40:00.000Z",
-        "end": "2026-12-15T15:08:00.000Z"
+        "start": "2026-12-16T13:40:00.000Z",
+        "end": "2026-12-16T15:08:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-15T13:10:01.000Z",
+      "updatedAt": "2026-12-16T06:00:02.000Z",
       "rawHeader": "Southbound Route 446 trip departing 46th St Station & Gate J at 7:40 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -105,13 +105,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-15T13:08:00.000Z",
-        "end": "2026-12-15T14:56:00.000Z"
+        "start": "2026-12-16T13:08:00.000Z",
+        "end": "2026-12-16T14:56:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-15T12:38:01.000Z",
+      "updatedAt": "2026-12-16T06:00:02.000Z",
       "rawHeader": "Northbound Route 460 trip departing Savage P&R & Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -131,13 +131,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-15T13:00:00.000Z",
-        "end": "2026-12-15T15:59:00.000Z"
+        "start": "2026-12-16T13:00:00.000Z",
+        "end": "2026-12-16T15:59:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-15T12:30:01.000Z",
+      "updatedAt": "2026-12-16T06:00:02.000Z",
       "rawHeader": "Northbound Route 460 trips departing Burnsville Transit Station Bay C at 7:00 AM and departing Burnsville Transit Station Bay C at 8:30 AM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -157,13 +157,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-15T21:36:00.000Z",
-        "end": "2026-12-16T00:23:00.000Z"
+        "start": "2026-12-16T21:36:00.000Z",
+        "end": "2026-12-17T00:23:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-15T06:00:01.000Z",
+      "updatedAt": "2026-12-16T06:00:02.000Z",
       "rawHeader": "Southbound Route 460 trip departing Gateway Ramp & Platform at 3:36 PM, at 4:15 PM, and at 4:50 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "Affected southbound trips:\r\ndeparting Gateway Ramp & Platform at 3:36 PM\r\ndeparting Gateway Ramp & Platform at 4:15 PM\r\ndeparting Gateway Ramp & Platform at 4:50 PM\r\n\nMVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -183,13 +183,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-15T13:25:00.000Z",
-        "end": "2026-12-15T15:25:00.000Z"
+        "start": "2026-12-16T13:25:00.000Z",
+        "end": "2026-12-16T15:25:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-15T12:55:01.000Z",
+      "updatedAt": "2026-12-16T06:00:02.000Z",
       "rawHeader": "Northbound Route 470 trip departing Rosemount Transit Station & P&R at 7:25 AM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -209,13 +209,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-15T21:42:00.000Z",
-        "end": "2026-12-15T23:41:00.000Z"
+        "start": "2026-12-16T21:42:00.000Z",
+        "end": "2026-12-16T23:41:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-15T06:00:01.000Z",
+      "updatedAt": "2026-12-16T06:00:02.000Z",
       "rawHeader": "Southbound Route 470 trip departing Gateway Ramp & Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -235,13 +235,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-15T22:45:00.000Z",
-        "end": "2026-12-16T00:43:00.000Z"
+        "start": "2026-12-16T22:45:00.000Z",
+        "end": "2026-12-17T00:43:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "OTHER_EFFECT",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-15T06:00:02.000Z",
+      "updatedAt": "2026-12-16T06:00:02.000Z",
       "rawHeader": "Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -261,13 +261,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-15T12:35:00.000Z",
-        "end": "2026-12-15T14:12:00.000Z"
+        "start": "2026-12-16T12:35:00.000Z",
+        "end": "2026-12-16T14:12:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/475",
-      "updatedAt": "2026-12-15T12:05:00.000Z",
+      "updatedAt": "2026-12-16T06:00:02.000Z",
       "rawHeader": "Northbound Route 475 trip departing Cedar Ave & Apple Valley Stn NB Platform at 6:35 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -287,13 +287,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-15T22:31:00.000Z",
-        "end": "2026-12-16T00:25:00.000Z"
+        "start": "2026-12-16T22:31:00.000Z",
+        "end": "2026-12-17T00:25:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-15T06:00:01.000Z",
+      "updatedAt": "2026-12-16T06:00:02.000Z",
       "rawHeader": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -313,13 +313,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-15T21:27:00.000Z",
-        "end": "2026-12-15T23:34:00.000Z"
+        "start": "2026-12-16T21:27:00.000Z",
+        "end": "2026-12-16T23:34:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-15T06:00:01.000Z",
+      "updatedAt": "2026-12-16T06:00:02.000Z",
       "rawHeader": "Southbound Route 477 trips departing Gateway Ramp & Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -341,13 +341,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-15T11:54:00.000Z",
-        "end": "2026-12-15T15:03:00.000Z"
+        "start": "2026-12-16T11:54:00.000Z",
+        "end": "2026-12-16T15:03:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-15T11:24:01.000Z",
+      "updatedAt": "2026-12-16T06:00:02.000Z",
       "rawHeader": "Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave & Apple Valley Stn NB Platform at 7:19 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -367,13 +367,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-15T21:45:00.000Z",
-        "end": "2026-12-15T23:34:00.000Z"
+        "start": "2026-12-16T21:45:00.000Z",
+        "end": "2026-12-16T23:34:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-15T06:00:01.000Z",
+      "updatedAt": "2026-12-16T06:00:02.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -393,13 +393,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-15T22:15:00.000Z",
-        "end": "2026-12-16T00:08:00.000Z"
+        "start": "2026-12-16T22:15:00.000Z",
+        "end": "2026-12-17T00:08:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-15T06:00:01.000Z",
+      "updatedAt": "2026-12-16T06:00:02.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -419,13 +419,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-15T21:13:00.000Z",
-        "end": "2026-12-16T01:42:00.000Z"
+        "start": "2026-12-16T21:13:00.000Z",
+        "end": "2026-12-17T01:42:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-15T06:00:01.000Z",
+      "updatedAt": "2026-12-16T06:00:02.000Z",
       "rawHeader": "Southbound Route 490 trips departing Oak St SE & 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -445,13 +445,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-15T22:33:00.000Z",
-        "end": "2026-12-16T00:57:00.000Z"
+        "start": "2026-12-16T22:33:00.000Z",
+        "end": "2026-12-17T00:57:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-15T06:00:02.000Z",
+      "updatedAt": "2026-12-16T06:00:02.000Z",
       "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -716,7 +716,7 @@
       "cause": "OTHER_CAUSE",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/11",
-      "updatedAt": "2026-12-10T15:16:22.000Z",
+      "updatedAt": "2026-12-15T21:55:37.000Z",
       "rawHeader": "Route 11 detoured off 2nd St NE from 13th Ave NE to 16th Ave NE from 12:30 PM to 2:00 PM on Fri Jan 1 due to Our Lady of the Cloud Parade",
       "rawDescription": "For northbound Route 11 get on/off buses at:\r\n2nd St NE & Broadway St - Stop #14672 (northbound)\r\n2nd St NE & 17th Ave NE - Stop #14660 (northbound)\r\n\nFor southbound Route 11 get on/off buses at:\r\n2nd St NE & 17th Ave NE - Stop #14661 (southbound)\r\n2nd St NE & 12th Ave NE - Stop #14669 (southbound)\r\n\nNorthbound buses will travel the regular route on 2nd St NE to 13th Ave NE, left on 13th Ave NE, right on Main St NE, right on 16th Ave NE, left on 2nd St NE, and resume the regular route.\r\n\nSouthbound buses will travel the regular route on 2nd St NE to 16th Ave NE, right on 16th Ave NE, left on Main St NE, left on 13th Ave NE, right on 2nd St NE, and resume the regular route.\r\n\nAffected stops:\r\n2nd St NE & 13th Ave NE - Stop #14668 (northbound)\r\n2nd St NE & 15th Ave NE - Stop #14664 (northbound)\r\n2nd St NE & 15th Ave NE - Stop #14665 (southbound)"
     },
@@ -909,41 +909,49 @@
       "rawDescription": "Get on/off buses at:\r\nNicollet Ave S & 32nd St W - Stop #1212 (southbound)\r\nTemporary stop Nicollet Ave S & 34th St W (southbound)\r\nNicollet Ave S & 35th St W - Stop #1216 (southbound)"
     },
     {
-      "id": "56078",
+      "id": "56324",
       "agency": "Metro Transit",
       "severity": "Moderate",
-      "title": "Route 18: Stop Closed at Nicollet Ave S & 31st St W",
-      "summary": "Nicollet Ave S & 31st St W - Stop #1211 (southbound) is closed for Route 18 until further notice. Board at: Nicollet Ave S & 32nd St W - Stop #1212 (southbound).",
+      "title": "Route 18: Stop Closed at Nicollet Ave S & Lake St W",
+      "summary": "Nicollet Ave S & Lake St W - Stop #52934 (southbound) is closed for Route 18 beginning Mon Dec 21 until further notice due to construction. Board at: Nicollet Ave S & 28th St W - Stop #1208 (southbound); Nicollet Ave between Lake St and 31st St (southbound); Nicollet Ave S & 32nd St W - Stop #1212 (southbound).",
       "affectedRoutes": [
         "Route 18"
       ],
       "direction": "Southbound",
       "intersections": [
-        "Nicollet Ave S & 31st St W",
+        "Nicollet Ave S & Lake St W",
+        "Nicollet Ave S & 28th St W",
+        "Nicollet Ave between Lake St & 31st St",
         "Nicollet Ave S & 32nd St W"
       ],
       "closedStopIds": [
-        "1211",
+        "52934",
+        "1208",
         "1212"
       ],
       "closedStopDetails": [
         {
-          "id": "1211"
+          "id": "52934"
+        },
+        {
+          "id": "1208"
         },
         {
           "id": "1212"
         }
       ],
-      "riderAlternative": "Board at: Nicollet Ave S & 32nd St W - Stop #1212 (southbound)",
+      "riderAlternative": "Board at: Nicollet Ave S & 28th St W - Stop #1208 (southbound); Nicollet Ave between Lake St and 31st St (southbound); Nicollet Ave S & 32nd St W - Stop #1212 (southbound)",
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-08T05:37:00.000Z"
+        "start": "2026-12-21T09:00:00.000Z",
+        "textDescription": "Beginning Mon Dec 21 until further notice"
       },
-      "cause": "UNKNOWN_CAUSE",
+      "cause": "CONSTRUCTION",
       "effect": "NO_SERVICE",
-      "updatedAt": "2026-12-15T05:37:01.000Z",
-      "rawHeader": "Nicollet Ave S & 31st St W - Stop #1211 (southbound) is closed for Route 18 until further notice",
-      "rawDescription": "Get on/off buses at:\r\nNicollet Ave S & 32nd St W - Stop #1212 (southbound)"
+      "url": "https://www.metrotransit.org/route/18",
+      "updatedAt": "2026-12-15T22:27:27.000Z",
+      "rawHeader": "Nicollet Ave S & Lake St W - Stop #52934 (southbound) is closed for Route 18 beginning Mon Dec 21 until further notice due to construction",
+      "rawDescription": "Get on/off buses at:\r\nNicollet Ave S & 28th St W - Stop #1208 (southbound)\r\nNicollet Ave between Lake St and 31st St (southbound)\r\nNicollet Ave S & 32nd St W - Stop #1212 (southbound)"
     },
     {
       "id": "56041",
@@ -1053,6 +1061,57 @@
       "updatedAt": "2026-12-14T11:30:01.000Z",
       "rawHeader": "Route 25 detoured off Co Rd H2 from Long Lake Rd to Silver Lake Rd beginning Mon Dec 14 at 6:00 AM until further notice due to construction",
       "rawDescription": "For northbound Route 25 get on/off buses at:\r\nSilver Lake Rd & Woodale Dr - Stop #57236 (northbound)\r\nTemporary stop on Silver Lake Rd & Co Rd H2 (northbound)\r\nTemporary stop on Long Lake Rd & Co Rd H2 (southbound)\r\nCounty Rd H2 & Edgewood Dr - Stop #57221 (eastbound)\r\n\nFor southbound Route 25 get on/off buses at:\r\nCounty Rd H2 & Edgewood Dr - Stop #57234 (westbound)\r\nTemporary stop on Co Rd H2 & Long Lake Rd (westbound)\r\nSilver Lake Rd & Woodale Dr - Stop #57237 (southbound)\r\n\nNorthbound buses will travel regular route on Silver Lake Rd to Co Rd H2, continue on Silver Lake Rd to Co Rd I, right on Co Rd I, right on Mounds View Blvd, right on Long Lake Rd, left on Co Rd H2, and resume regular route.\r\n\nSouthbound buses will travel regular route on Co Rd H2 to Long Lake Rd, right on Long Lake Rd, left on Mounds View Blvd, left on Co Rd I, left on Silver Lake Rd to Co Rd H2, and resume regular route.\r\n\nAffected stops:\r\nCo Rd H-2 & Silver Lake Rd - Stop #14045 (eastbound)\r\nCo Rd H-2 & Red Oak Dr - Stop #14046 (eastbound)\r\nCo Rd H-2 & Scotland Green Apts (W) - Stop #40135 (eastbound)\r\nCo Rd H-2 & Scotland Green Apts (E) - Stop #14050 (eastbound)\r\nCo Rd H-2 & Long Lake Rd - Stop #14053 (eastbound)\r\nCo Rd H-2 & Long Lake Rd - Stop #40107 (westbound)\r\nCo Rd H-2 & Scotland Green Apts (E) - Stop #14052 (westbound)\r\nCo Rd H-2 & Scotland Green Apts (W) - Stop #14051 (westbound)\r\nCo Rd H-2 & Parkview Dr - Stop #14047 (westbound)\r\nCo Rd H-2 & Silver Lake Rd - Stop #14044 (westbound)"
+    },
+    {
+      "id": "56315",
+      "agency": "Metro Transit",
+      "severity": "Moderate",
+      "title": "Route 36: Detour via Hennepin Ave S & Lagoon Ave",
+      "summary": "Route 36 detoured off Hennepin Ave from Lake St to 31st St until further notice due to construction. Board at: Uptown Transit Station - Gate C - Stop #50160; Hennepin & 33rd St Station - Stop #42219 (southbound).",
+      "affectedRoutes": [
+        "Route 36"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "Hennepin Ave S & Lagoon Ave",
+        "Hennepin Ave S & 31st St W",
+        "Hennepin Ave (Lake St to 31st St)"
+      ],
+      "closedStopIds": [
+        "1105",
+        "1106",
+        "50160",
+        "42219"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "1105",
+          "name": "Hennepin Ave S & Lagoon Ave",
+          "direction": "southbound"
+        },
+        {
+          "id": "1106",
+          "name": "Hennepin Ave S & 31st St W",
+          "direction": "southbound"
+        },
+        {
+          "id": "50160"
+        },
+        {
+          "id": "42219"
+        }
+      ],
+      "riderAlternative": "Board at: Uptown Transit Station - Gate C - Stop #50160; Hennepin & 33rd St Station - Stop #42219 (southbound)",
+      "detourDetails": "Northbound buses will travel regular route.",
+      "activePeriod": {
+        "start": "2026-12-15T14:25:00.000Z"
+      },
+      "cause": "CONSTRUCTION",
+      "effect": "DETOUR",
+      "url": "https://www.metrotransit.org/route/36",
+      "updatedAt": "2026-12-15T21:52:59.000Z",
+      "rawHeader": "Route 36 detoured off Hennepin Ave from Lake St to 31st St until further notice due to construction",
+      "rawDescription": "Get on/off buses at:\r\nUptown Transit Station - Gate C - Stop #50160\r\nHennepin & 33rd St Station - Stop #42219 (southbound)\r\n\nNorthbound buses will travel regular route.\r\n\nSouthbound buses will travel regular route on Hennepin Ave to Lake St, left on Lake St, right on Emerson Ave, right on 31st St, left on Hennepin Ave, and resume regular route.\r\n\nAffected direction: Southbound\r\n\nAffected stops:\r\nHennepin Ave S & Lagoon Ave - Stop #1105 (southbound)\r\nHennepin Ave S & 31st St W - Stop #1106 (southbound)"
     },
     {
       "id": "55268",
@@ -1327,98 +1386,55 @@
       "rawDescription": "No stops missed.\r\n\nEastbound buses will depart 46th St Station and turn right on 46th St, right on 34th Ave S, right on 42nd St, right on Hiawatha Ave, left on 46th St, and resume regular route.\r\n\nWestbound buses will travel regular route on 46th St to Hiawatha Ave, right on Hiawatha, left on 42nd St, left on 34th Ave S, left on 46th St, left on 36th Ave S into 46th St Station, and resume regular route."
     },
     {
-      "id": "56186",
+      "id": "56316",
       "agency": "Metro Transit",
       "severity": "Moderate",
-      "title": "Route 74: Detour via Minnehaha Ave & Forest St",
-      "summary": "Route 74 detoured off Minnehaha Ave from Forest St to Earl St beginning Mon Dec 14 at 5:00 AM until further notice. Board at: Minnehaha Ave & Forest St - Stop #49604 (eastbound); Minnehaha Ave & Duluth St - Stop #49608 (eastbound).",
+      "title": "Route 114: Detour via Hennepin Ave S & Lagoon Ave",
+      "summary": "Route 114 detoured off Hennepin Ave from Lake St to 31st St until further notice due to construction. Board at: Uptown Transit Station - Gate A - Stop #50196 (southbound); Hennepin & 33rd St Station - Stop #42219 (southbound).",
       "affectedRoutes": [
-        "Route 74"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Minnehaha Ave & Forest St",
-        "Minnehaha Ave & Duluth St",
-        "Minnehaha Ave & Earl St",
-        "Minnehaha Ave (Forest St to Earl St)"
-      ],
-      "closedStopIds": [
-        "49606",
-        "49604",
-        "49608"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "49606",
-          "name": "Minnehaha Ave & Earl St",
-          "direction": "eastbound"
-        },
-        {
-          "id": "49604"
-        },
-        {
-          "id": "49608"
-        }
-      ],
-      "riderAlternative": "Board at: Minnehaha Ave & Forest St - Stop #49604 (eastbound); Minnehaha Ave & Duluth St - Stop #49608 (eastbound)",
-      "detourDetails": "Eastbound buses will travel the regular route on Minnehaha Ave to Forest St, right on Forest St, left on 6th St E, left on Earl St, right on Minnehaha Ave, and resume the regular route.",
-      "activePeriod": {
-        "start": "2026-12-14T11:00:00.000Z",
-        "textDescription": "Beginning Mon Dec 14 at 5:00 AM until further notice"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/74",
-      "updatedAt": "2026-12-14T10:30:04.000Z",
-      "rawHeader": "Route 74 detoured off Minnehaha Ave from Forest St to Earl St beginning Mon Dec 14 at 5:00 AM until further notice",
-      "rawDescription": "Get on/off buses at:\r\nMinnehaha Ave & Forest St - Stop #49604 (eastbound)\r\nMinnehaha Ave & Duluth St - Stop #49608 (eastbound)\r\n\nEastbound buses will travel the regular route on Minnehaha Ave to Forest St, right on Forest St, left on 6th St E, left on Earl St, right on Minnehaha Ave, and resume the regular route.\r\n\nWestbound buses are not affected.\r\n\nAffected stops:\r\nMinnehaha Ave & Earl St - Stop #49606 (eastbound)"
-    },
-    {
-      "id": "56177",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 114, Route 36: Detour via Hennepin Ave S & Lagoon Ave",
-      "summary": "Routes 114 and 36 detoured off Hennepin Ave from Lake St to 33rd St beginning Mon Dec 14 at 12:00 AM until further notice. Board at: Hennepin Ave S & Lagoon Ave - Stop #1105 (southbound); Hennepin & 33rd St Station - Stop #42219 (southbound).",
-      "affectedRoutes": [
-        "Route 114",
-        "Route 36"
+        "Route 114"
       ],
       "direction": "Both Directions",
       "intersections": [
         "Hennepin Ave S & Lagoon Ave",
         "Hennepin Ave S & 31st St W",
-        "Hennepin Ave (Lake St to 33rd St)"
+        "Hennepin Ave (Lake St to 31st St)"
       ],
       "closedStopIds": [
-        "1106",
         "1105",
+        "1106",
+        "50196",
         "42219"
       ],
       "closedStopDetails": [
+        {
+          "id": "1105",
+          "name": "Hennepin Ave S & Lagoon Ave",
+          "direction": "southbound"
+        },
         {
           "id": "1106",
           "name": "Hennepin Ave S & 31st St W",
           "direction": "southbound"
         },
         {
-          "id": "1105"
+          "id": "50196"
         },
         {
           "id": "42219"
         }
       ],
-      "riderAlternative": "Board at: Hennepin Ave S & Lagoon Ave - Stop #1105 (southbound); Hennepin & 33rd St Station - Stop #42219 (southbound)",
-      "detourDetails": "Southbound buses will travel the regular route on Hennepin Ave to Lake St, left on lake St, right on Emerson Ave, right on 31st St, left on Hennepin Ave, and resume the regular route.",
+      "riderAlternative": "Board at: Uptown Transit Station - Gate A - Stop #50196 (southbound); Hennepin & 33rd St Station - Stop #42219 (southbound)",
+      "detourDetails": "Northbound buses will travel regular route.",
       "activePeriod": {
-        "start": "2026-12-14T06:00:00.000Z",
-        "textDescription": "Beginning Mon Dec 14 at 12:00 AM until further notice"
+        "start": "2026-12-15T14:27:00.000Z"
       },
-      "cause": "UNKNOWN_CAUSE",
+      "cause": "CONSTRUCTION",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/114",
-      "updatedAt": "2026-12-14T05:30:01.000Z",
-      "rawHeader": "Routes 114 and 36 detoured off Hennepin Ave from Lake St to 33rd St beginning Mon Dec 14 at 12:00 AM until further notice",
-      "rawDescription": "Get on/off buses at:\r\nHennepin Ave S & Lagoon Ave - Stop #1105 (southbound)\r\nHennepin & 33rd St Station - Stop #42219 (southbound)\r\n\nNorthbound buses are not affected.\r\n\nSouthbound buses will travel the regular route on Hennepin Ave to Lake St, left on lake St, right on Emerson Ave, right on 31st St, left on Hennepin Ave, and resume the regular route.\r\n\nAffected stops:\r\nHennepin Ave S & 31st St W - Stop #1106 (southbound)"
+      "updatedAt": "2026-12-15T21:55:04.000Z",
+      "rawHeader": "Route 114 detoured off Hennepin Ave from Lake St to 31st St until further notice due to construction",
+      "rawDescription": "Get on/off buses at:\r\nUptown Transit Station - Gate A - Stop #50196 (southbound)\r\nHennepin & 33rd St Station - Stop #42219 (southbound)\r\n\nNorthbound buses will travel regular route.\r\n\nSouthbound buses will travel regular route on Hennepin Ave to Lake St, left on Lake St, right on Emerson Ave, right on 31st St, left on Hennepin Ave, and resume regular route.\r\n\nAffected direction: Southbound\r\n\nAffected stops:\r\nHennepin Ave S & Lagoon Ave - Stop #1105 (southbound)\r\nHennepin Ave S & 31st St W - Stop #1106 (southbound)"
     },
     {
       "id": "41775",
@@ -1777,7 +1793,7 @@
       "cause": "CONSTRUCTION",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/540",
-      "updatedAt": "2026-12-14T17:03:25.000Z",
+      "updatedAt": "2026-12-16T06:00:02.000Z",
       "rawHeader": "Route 540 detoured off 77th St from Nicollet Ave to Lyndale Ave beginning Thu Dec 17 at 7:00 AM until further notice due to construction",
       "rawDescription": "Get on/off westbound buses at:\r\n77th St E & Nicollet Ave S - Stop #48627 (westbound)\r\nLyndale Ave S & 77th St W - Stop #51869 (southbound)\r\n77th St W & Best Buy Driveway - Stop #51639 (westbound)\r\n\nNo eastbound stops missed.\r\n\nEastbound buses will travel regular route.\r\n\nWestbound buses will travel regular route on 77th St to Nicollet Ave, right on Nicollet Ave, left on 76th St, left on Lyndale Ave, right on 77th St and resume regular route.\r\n\nAffected direction: Westbound\r\n\nAffected stops:\r\n77th St W & Pillsbury Ave S - Stop #48628 (westbound)\r\n77th St W & Lyndale Ave S - Stop #51642 (westbound)"
     },
@@ -1847,7 +1863,7 @@
       "cause": "CONSTRUCTION",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/540",
-      "updatedAt": "2026-12-15T06:00:02.000Z",
+      "updatedAt": "2026-12-16T06:00:02.000Z",
       "rawHeader": "Route 540 detoured off 77th St from Lyndale Ave to Nicollet Ave beginning Wed Dec 16 at 8:00 AM until further notice due to construction",
       "rawDescription": "Get on/off eastbound buses at:\r\n77th St W & Best Buy Driveway - Stop #51640 (eastbound)\r\nLyndale Ave S & 77th St W - Stop #51868 (northbound)\r\nTemporary stop on 77th St E just past Nicollet Ave S (eastbound)\r\n77th St E & 2nd Ave S - Stop #48618 (eastbound)\r\n\nNo westbound stops missed.\r\n\nEastbound buses will travel regular route on 77th St to Lyndale Ave, left on Lyndale Ave, right on 76th St, right on Nicollet Ave, left on 77th St and resume regular route.\r\n\nAffected direction: Eastbound\r\n\nAffected stops:\r\n77th St W & Lyndale Ave S - Stop #51643 (eastbound)\r\n77th St W & Tom Wood Way - Stop #48615 (eastbound)\r\n77th St W & Pillsbury Ave S - Stop #48616 (eastbound)\r\n77th St W & Nicollet Ave S - Stop #48617 (eastbound)"
     },
@@ -1902,59 +1918,6 @@
       "updatedAt": "2026-07-13T13:15:01.000Z",
       "rawHeader": "American Blvd & Lyndale Ave S - Stop #52216 (westbound) is closed for Routes 542 and 686 until further notice",
       "rawDescription": "Get on/off Route 542 buses at:\r\nAmerican Blvd W & Home Depot - Stop #57108 (westbound)\r\nAmerican Blvd W & Lyndale Av/Bryant Av S - Stop #56604 (westbound)\r\n\nGet on/off Route 686 buses at:\r\nAmerican Blvd & 3rd Ave S - Stop #53697 (westbound)\r\n77th St W & Best Buy Driveway - Stop #51639 (westbound)"
-    },
-    {
-      "id": "56293",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 542: Detour via American Blvd W & Bryant Ave S",
-      "summary": "Route 542 detoured off American Blvd from Lyndale Ave to Nicollet Ave until further notice due to construction. Board at: American Blvd W & Bryant Ave S - Stop #56605 (eastbound); American Blvd & Nicollet Ave S - Stop #51842 (eastbound).",
-      "affectedRoutes": [
-        "Route 542"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "American Blvd W & Bryant Ave S",
-        "American Blvd & Nicollet Ave S",
-        "American Blvd & Lyndale Ave S",
-        "American Blvd & Grand Ave",
-        "American Blvd (Lyndale Ave to Nicollet Ave)"
-      ],
-      "closedStopIds": [
-        "52214",
-        "52215",
-        "56605",
-        "51842"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "52214",
-          "name": "American Blvd & Lyndale Ave S",
-          "direction": "eastbound"
-        },
-        {
-          "id": "52215",
-          "name": "American Blvd & Grand Ave",
-          "direction": "eastbound"
-        },
-        {
-          "id": "56605"
-        },
-        {
-          "id": "51842"
-        }
-      ],
-      "riderAlternative": "Board at: American Blvd W & Bryant Ave S - Stop #56605 (eastbound); American Blvd & Nicollet Ave S - Stop #51842 (eastbound)",
-      "detourDetails": "Eastbound buses will travel regular route on American Blvd to Lyndale Ave, right on Lyndale, left on 82nd St, left on Nicollet Ave, right on American Blvd, and resume regular route.",
-      "activePeriod": {
-        "start": "2026-12-14T14:26:00.000Z"
-      },
-      "cause": "CONSTRUCTION",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/542",
-      "updatedAt": "2026-12-14T14:26:09.000Z",
-      "rawHeader": "Route 542 detoured off American Blvd from Lyndale Ave to Nicollet Ave until further notice due to construction",
-      "rawDescription": "Get on/off buses at:\r\nAmerican Blvd W & Bryant Ave S - Stop #56605 (eastbound)\r\nAmerican Blvd & Nicollet Ave S - Stop #51842 (eastbound)\r\n\nEastbound buses will travel regular route on American Blvd to Lyndale Ave, right on Lyndale, left on 82nd St, left on Nicollet Ave, right on American Blvd, and resume regular route.\r\n\nWestbound buses will travel regular route.\r\n\nAffected direction: Eastbound\r\n\nAffected stops:\r\nAmerican Blvd & Lyndale Ave S - Stop #52214 (eastbound)\r\nAmerican Blvd & Grand Ave - Stop #52215 (eastbound)"
     },
     {
       "id": "49838",
@@ -2299,6 +2262,39 @@
       "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 18",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 18: \r\nBuses will travel on Nicollet Ave. between 31st St. and 29th St./Cecil Newman Ln.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
+    },
+    {
+      "id": "56328",
+      "agency": "Metro Transit",
+      "severity": "Minor",
+      "title": "Nicollet Ave S & 31st St W - Stop #1211 (southbound) Is Permanently Moving for Route 18",
+      "summary": "Nicollet Ave S & 31st St W - Stop #1211 (southbound) is permanently moving for Route 18",
+      "affectedRoutes": [
+        "Route 18"
+      ],
+      "direction": "Southbound",
+      "intersections": [
+        "Nicollet Ave S & 31st St W"
+      ],
+      "closedStopIds": [
+        "1211"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "1211"
+        }
+      ],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-15T22:26:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "STOP_MOVED",
+      "url": "https://www.metrotransit.org/route/18",
+      "updatedAt": "2026-12-15T22:26:56.000Z",
+      "rawHeader": "Nicollet Ave S & 31st St W - Stop #1211 (southbound) is permanently moving for Route 18",
+      "rawDescription": "This bus stop is being permanently relocated to a mid-block location on Nicollet Ave between Lake St and 31st St."
     },
     {
       "id": "55483",
