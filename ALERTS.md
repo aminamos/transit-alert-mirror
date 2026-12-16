@@ -2,19 +2,233 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-89-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-21-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-31-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-100-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-34-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-29-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-37-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-67-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-73-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-16T17:53:11.048Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-16T23:56:21.990Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (2) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 7** (2) • **Route 9** (3) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 25** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (3) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (1) • **Route 71** (2) • **Route 72** (1) • **Route 74** (3) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (1) • **Route 156** (1) • **Route 219** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (3) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 802** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (3) • **METRO B Line** (2) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **METRO Orange Line** (1) • **Route 2** (1) • **Route 3** (1) • **Route 3B** (1) • **Route 7** (2) • **Route 9** (2) • **Route 11** (3) • **Route 14** (1) • **Route 18** (7) • **Route 18C** (1) • **Route 22** (1) • **Route 25** (1) • **Route 27** (3) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (3) • **Route 64** (3) • **Route 65** (3) • **Route 67** (2) • **Route 68** (2) • **Route 68D** (1) • **Route 71** (2) • **Route 72** (1) • **Route 74** (3) • **Route 83** (1) • **Route 87** (1) • **Route 94** (2) • **Route 114** (1) • **Route 156** (1) • **Route 219** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (3) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 802** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
+
+### 🚨 METRO A Line: Northbound 5:17 PM Trip Canceled (46th St Station Gate A)
+
+- **Affected Routes**: `METRO A Line`
+- **Direction**: Northbound
+- **Severity**: `Critical`
+
+**Summary**: Northbound A Line trip departing 46th St Station Gate A at 5:17 PM canceled today due to weather
+
+[Official Agency Advisory](https://www.metrotransit.org/route/aline)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Northbound A Line trip departing 46th St Station Gate A at 5:17 PM canceled today due to weather
+
+</details>
+
+---
+
+### 🚨 METRO A Line: Northbound 6:24 PM Trip Canceled (46th St Station Gate A)
+
+- **Affected Routes**: `METRO A Line`
+- **Direction**: Northbound
+- **Severity**: `Critical`
+
+**Summary**: Northbound A Line trip departing 46th St Station Gate A at 6:24 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/aline)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Northbound A Line trip departing 46th St Station Gate A at 6:24 PM canceled today
+
+</details>
+
+---
+
+### 🚨 METRO B Line: Westbound 3:50 PM Trip Canceled (Union Depot & Gate A1)
+
+- **Affected Routes**: `METRO B Line`
+- **Direction**: Westbound
+- **Severity**: `Critical`
+- **Closed Stops**: Stop #47529, Stop #40954, Stop #3523, Stop #3525, Stop #3528, Stop #16855, Stop #16871, Stop #16882 *(+5 more)*
+
+**Summary**: Westbound B Line trip departing Union Depot & Gate A1 at 3:50 PM canceled today due to weather
+
+[Official Agency Advisory](https://www.metrotransit.org/route/bline)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Westbound B Line trip departing Union Depot & Gate A1 at 3:50 PM canceled today due to weather
+
+</details>
+
+---
+
+### 🚨 METRO B Line: Eastbound 4:43 PM Trip Canceled (Marshall & Cleveland Station)
+
+- **Affected Routes**: `METRO B Line`
+- **Direction**: Eastbound
+- **Severity**: `Critical`
+- **Closed Stops**: Stop #11885, Stop #56099, Stop #57416, Stop #57418, Stop #57420, Stop #57455, Stop #57328, Stop #57329 *(+7 more)*
+
+**Summary**: Eastbound B Line trip departing Marshall & Cleveland Station at 4:43 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/bline)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Eastbound B Line trip departing Marshall & Cleveland Station at 4:43 PM canceled today
+
+</details>
+
+---
+
+### 🚨 METRO Orange Line: Southbound 5:22 PM Trip Canceled (Marquette Ave & 3rd St - Stop Group C)
+
+- **Affected Routes**: `METRO Orange Line`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+
+**Summary**: Southbound Orange Line trip departing Marquette Ave & 3rd St - Stop Group C at 5:22 PM canceled
+
+[Official Agency Advisory](https://www.metrotransit.org/route/orange)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound Orange Line trip departing Marquette Ave & 3rd St - Stop Group C at 5:22 PM canceled
+
+</details>
+
+---
+
+### 🚨 Route 3, Route 3B: Westbound 4:36 PM Trip Canceled (Union Depot & Gate A1)
+
+- **Affected Routes**: `Route 3` `Route 3B`
+- **Direction**: Westbound
+- **Severity**: `Critical`
+
+**Summary**: Westbound Route 3B trip departing Union Depot & Gate A1 at 4:36 PM canceled today due to mechanical issue
+
+[Official Agency Advisory](https://www.metrotransit.org/route/3)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Westbound Route 3B trip departing Union Depot & Gate A1 at 4:36 PM canceled today due to mechanical issue
+
+</details>
+
+---
+
+### 🚨 Route 7: Service Advisory
+
+- **Affected Routes**: `Route 7`
+- **Direction**: Northbound
+- **Severity**: `Critical`
+- **Closed Stops**: Stop #4431, Stop #19433, Stop #19435, Stop #19437, Stop #15446, Stop #15447, Stop #15270, Stop #15272 *(+6 more)*
+
+**Summary**: Northbound Route 7 trip departing 66th St E & Cedar Ave S at 5:58 PM will start from 46th St Station & Gate F at 6:10 PM today. Previous stops will be missed
+
+[Official Agency Advisory](https://www.metrotransit.org/route/7)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Northbound Route 7 trip departing 66th St E & Cedar Ave S at 5:58 PM will start from 46th St Station & Gate F at 6:10 PM today. Previous stops will be missed
+
+</details>
+
+---
+
+### 🚨 Route 18, Route 18C: Southbound 5:32 PM Trip Canceled (Nicollet Ave S & Lake St W)
+
+- **Affected Routes**: `Route 18` `Route 18C`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+- **Closed Stops**: Stop #1211, Stop #1212, Stop #1214, Stop #1216, Stop #1217, Stop #1219, Stop #1221, Stop #1223 *(+70 more)*
+
+**Summary**: Southbound Route 18C trip departing Nicollet Ave S & Lake St W at 5:32 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/18)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound Route 18C trip departing Nicollet Ave S & Lake St W at 5:32 PM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 65: Southbound 4:26 PM Trip Canceled (Rosedale Transit Center Gate C)
+
+- **Affected Routes**: `Route 65`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+
+**Summary**: Southbound Route 65 trip departing Rosedale Transit Center Gate C at 4:26 PM canceled today due to disabled bus
+
+[Official Agency Advisory](https://www.metrotransit.org/route/65)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound Route 65 trip departing Rosedale Transit Center Gate C at 4:26 PM canceled today due to disabled bus
+
+</details>
+
+---
+
+### 🚨 Route 65: Northbound 4:57 PM Trip Canceled (Dale St & Grand Ave)
+
+- **Affected Routes**: `Route 65`
+- **Direction**: Northbound
+- **Severity**: `Critical`
+
+**Summary**: Northbound Route 65 trip departing Dale St & Grand Ave at 4:57 PM canceled today due to disabled bus
+
+[Official Agency Advisory](https://www.metrotransit.org/route/65)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Northbound Route 65 trip departing Dale St & Grand Ave at 4:57 PM canceled today due to disabled bus
+
+</details>
+
+---
+
+### 🚨 Route 68, Route 68D: Service Advisory
+
+- **Affected Routes**: `Route 68` `Route 68D`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+- **Closed Stops**: Stop #57511, Stop #56960, Stop #56096, Stop #46692, Stop #46693, Stop #46694, Stop #46695, Stop #46696
+
+**Summary**: Southbound Route 68D trip departing Hwy 36 & Rice St Park & Ride & Shelter at 5:20 PM will operate from Larpenteur & Rice at 5:23 PM today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/68)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound Route 68D trip departing Hwy 36 & Rice St P&R & Shelter at 5:20 PM will operate from Larpenteur & Rice at 5:23 PM today
+
+</details>
+
+---
 
 ### 🚨 Route 71: Service Canceled
 
@@ -40,6 +254,45 @@ Affected southbound trips:
 departing Interstate 35E Co Rd E P&R & Walmart at 2:09 PM
 departing Interstate 35E Co Rd E P&R & Walmart at 5:09 PM
 ```
+
+</details>
+
+---
+
+### 🚨 Route 74: Service Advisory
+
+- **Affected Routes**: `Route 74`
+- **Direction**: Westbound
+- **Severity**: `Critical`
+- **Closed Stops**: Stop #53948, Stop #56051, Stop #56052, Stop #57072, Stop #57626, Stop #49635, Stop #49637, Stop #49651 *(+16 more)*
+
+**Summary**: Westbound Route 74 trip departing Sun Ray Transit Center & Gate D at 4:30 PM will operate from 7th & Arcade at 4:48 PM today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/74)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Westbound Route 74 trip departing Sun Ray Transit Center & Gate D at 4:30 PM will operate from 7th & Arcade at 4:48 PM today
+
+</details>
+
+---
+
+### 🚨 Route 94: Westbound 4:39 PM Trip Canceled (Union Depot & Gate A1)
+
+- **Affected Routes**: `Route 94`
+- **Direction**: Westbound
+- **Severity**: `Critical`
+
+**Summary**: Westbound Route 94 trip departing Union Depot & Gate A1 at 4:39 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/94)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Westbound Route 94 trip departing Union Depot & Gate A1 at 4:39 PM canceled today
 
 </details>
 
@@ -565,37 +818,6 @@ departing 1st Ave S & Monroe St at 5:38 PM
 
 ## ⚠️ Moderate Detours & Changes
 
-### ⚠️ METRO A Line: Detour via 46th St (Hiawatha Ave to 36th Ave S)
-
-- **Affected Routes**: `METRO A Line`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Schedule**: Beginning Mon Sep 21 until further notice
-- **Corridors & Intersections**: 46th St (Hiawatha Ave to 36th Ave S)
-
-**Summary**: METRO A Line detoured off 46th St from Hiawatha Ave to 36th Ave S beginning Mon Sep 21 until further notice due to construction
-
-> 🔄 **Detour Path**: Southbound buses will travel regular route on 46th St to Hiawatha Ave, right on Hiawatha, left on 42nd St, left on 34th Ave S, left on 46th St, left on 36th Ave S into 46th St Station, and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/aline)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: METRO A Line detoured off 46th St from Hiawatha Ave to 36th Ave S beginning Mon Sep 21 until further notice due to construction
-
-```text
-No stops missed.
-
-Northbound buses will depart 46th St Station and turn right on 46th St, right on 34th Ave S, right on 42nd St, right on Hiawatha Ave, left on 46th St, and resume regular route.
-
-Southbound buses will travel regular route on 46th St to Hiawatha Ave, right on Hiawatha, left on 42nd St, left on 34th Ave S, left on 46th St, left on 36th Ave S into 46th St Station, and resume regular route.
-```
-
-</details>
-
----
-
 ### ⚠️ METRO Blue Line: Service Advisory
 
 - **Affected Routes**: `METRO Blue Line`
@@ -649,37 +871,6 @@ Alternate Parking
 
 ---
 
-### ⚠️ Route 7: Detour via 46th St (Hiawatha Ave to 36th Ave S)
-
-- **Affected Routes**: `Route 7`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Schedule**: Beginning Mon Sep 21 until further notice
-- **Corridors & Intersections**: 46th St (Hiawatha Ave to 36th Ave S)
-
-**Summary**: Route 7 detoured off 46th St from Hiawatha Ave to 36th Ave S beginning Mon Sep 21 until further notice due to construction
-
-> 🔄 **Detour Path**: Southbound buses will travel regular route on 46th St to Hiawatha Ave, right on Hiawatha, left on 42nd St, left on 34th Ave S, left on 46th St, left on 36th Ave S into 46th St Station, and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/7)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 7 detoured off 46th St from Hiawatha Ave to 36th Ave S beginning Mon Sep 21 until further notice due to construction
-
-```text
-No stops missed.
-
-Northbound buses will depart 46th St Station and turn right on 46th St, right on 34th Ave S, right on 42nd St, right on Hiawatha Ave, left on 46th St, and resume regular route.
-
-Southbound buses will travel regular route on 46th St to Hiawatha Ave, right on Hiawatha, left on 42nd St, left on 34th Ave S, left on 46th St, left on 36th Ave S into 46th St Station, and resume regular route.
-```
-
-</details>
-
----
-
 ### ⚠️ Route 9: Stop Closed at Cedar Lake Rd & Ridge Dr
 
 - **Affected Routes**: `Route 9`
@@ -703,37 +894,6 @@ Southbound buses will travel regular route on 46th St to Hiawatha Ave, right on 
 Get on/off buses at:
 Cedar Lake Rd & Ridge Dr - Stop #3008 (eastbound)
 Park Place Blvd & 16th St - Stop #3012 (northbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 9: Detour via 46th St (Hiawatha Ave to 36th Ave S)
-
-- **Affected Routes**: `Route 9`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Schedule**: Beginning Mon Sep 21 until further notice
-- **Corridors & Intersections**: 46th St (Hiawatha Ave to 36th Ave S)
-
-**Summary**: Route 9 detoured off 46th St from Hiawatha Ave to 36th Ave S beginning Mon Sep 21 until further notice due to construction
-
-> 🔄 **Detour Path**: Eastbound buses will travel regular route on 46th St to Hiawatha Ave, right on Hiawatha, left on 42nd St, left on 34th Ave S, left on 46th St, left on 36th Ave S into 46th St Station, and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/9)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 9 detoured off 46th St from Hiawatha Ave to 36th Ave S beginning Mon Sep 21 until further notice due to construction
-
-```text
-No stops missed.
-
-Eastbound buses will travel regular route on 46th St to Hiawatha Ave, right on Hiawatha, left on 42nd St, left on 34th Ave S, left on 46th St, left on 36th Ave S into 46th St Station, and resume regular route.
-
-Westbound buses will depart 46th St Station and turn right on 46th St, right on 34th Ave S, right on 42nd St, right on Hiawatha Ave, left on 46th St, and resume regular route.
 ```
 
 </details>
@@ -995,6 +1155,52 @@ Co Rd H-2 & Silver Lake Rd - Stop #14044 (westbound)
 
 ---
 
+### ⚠️ Route 27: Detour via 28th St E & Bloomington Ave S
+
+- **Affected Routes**: `Route 27`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Corridors & Intersections**: 28th St E & Bloomington Ave S; Lake St E & 21st Ave S; 32nd St E & 20th Ave S; 26th St E & Bloomington Ave S; 28th St E & Cedar Ave S
+- **Closed Stops**: 28th St E & Cedar Ave S (Stop #43021), Cedar Ave S & Lake St E (Stop #15317), Cedar Ave S & 28th St E (Stop #15319), 26th St E & 18th Ave S (Stop #14340), Stop #43016, Stop #51579, Stop #16894, Stop #57505 *(+1 more)*
+
+**Summary**: Route 27 detoured off Cedar Ave between Lake & 26th and off 26th and 28th between Cedar and Bloomington until later today due to non-transit collision. Board at: 28th St E & Bloomington Ave S - Stop #43016 (eastbound); Lake & Cedar Station - Stop #51579 (eastbound).
+
+> 💡 **Rider Action**: Board at: 28th St E & Bloomington Ave S - Stop #43016 (eastbound); Lake & Cedar Station - Stop #51579 (eastbound)
+
+> 🔄 **Detour Path**: Eastbound buses will travel on 28th to Bloomington, right on Bloomington, left on Lake, continue on Lake to Cedar and resume regular route
+
+[Official Agency Advisory](https://www.metrotransit.org/route/27)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 27 detoured off Cedar Ave between Lake & 26th and off 26th and 28th between Cedar and Bloomington until later today due to non-transit collision
+
+```text
+For eastbound Route 27 get on/off buses at:
+28th St E & Bloomington Ave S - Stop #43016 (eastbound)
+Lake & Cedar Station - Stop #51579 (eastbound)
+
+For westbound Route 27 get on/off buses at:
+Lake St E & 21st Ave S - Stop #16894 (westbound)
+32nd St E & 20th Ave S - Stop #57505 (westbound)
+26th St E & Bloomington Ave S - Stop #43004 (westbound)
+
+Eastbound buses will travel on 28th to Bloomington, right on Bloomington, left on Lake, continue on Lake to Cedar and resume regular route
+
+Westbound buses will travel on Lake to Cedar, continue to Bloomington, right on Bloomington, left on 26th and resume regular route
+
+Affected stops:
+28th St E & Cedar Ave S - Stop #43021 (eastbound)
+Cedar Ave S & Lake St E - Stop #15317 (northbound)
+Cedar Ave S & 28th St E - Stop #15319 (northbound)
+26th St E & 18th Ave S - Stop #14340 (westbound)
+```
+
+</details>
+
+---
+
 ### ⚠️ Route 38: Stop Closed at 38th St E & 3rd Ave S
 
 - **Affected Routes**: `Route 38`
@@ -1184,31 +1390,48 @@ Wacouta St & 5th St / 6th St - Stop #11842 (northbound)
 
 ---
 
-### ⚠️ Route 74: Detour via 46th St (Hiawatha Ave to 36th Ave S)
+### ⚠️ Route 67: Detour via Minnehaha Ave & Avon St
 
-- **Affected Routes**: `Route 74`
+- **Affected Routes**: `Route 67`
 - **Direction**: Both Directions
 - **Severity**: `Moderate`
-- **Schedule**: Beginning Mon Sep 21 until further notice
-- **Corridors & Intersections**: 46th St (Hiawatha Ave to 36th Ave S)
+- **Schedule**: Beginning Thu Dec 17 at 6:00 AM until further notice
+- **Corridors & Intersections**: Minnehaha Ave & Avon St; Minnehaha Ave & Dale St; right on Minnehaha Ave & resume regular route.
 
-**Summary**: Route 74 detoured off 46th St from Hiawatha Ave to 36th Ave S beginning Mon Sep 21 until further notice due to construction
+Affected st; Minnehaha Ave & Grotto St; Minnehaha Ave & St Albans St
+- **Closed Stops**: Minnehaha Ave & Grotto St (Stop #15063), Minnehaha Ave & St Albans St (Stop #15064), Minnehaha Ave & St Albans St (Stop #15091), Minnehaha Ave & Grotto St (Stop #15092), Stop #15062, Stop #15065, Stop #15090, Stop #15093
 
-> 🔄 **Detour Path**: Westbound buses will travel regular route on 46th St to Hiawatha Ave, right on Hiawatha, left on 42nd St, left on 34th Ave S, left on 46th St, left on 36th Ave S into 46th St Station, and resume regular route.
+**Summary**: Route 67 detoured off Minnehaha Ave from Grotto St to Pierce Butler Route beginning Thu Dec 17 at 6:00 AM until further notice due to construction. Board at: Minnehaha Ave & Avon St - Stop #15062 (eastbound); Minnehaha Ave & Dale St - Stop #15065 (eastbound).
 
-[Official Agency Advisory](https://www.metrotransit.org/route/74)
+> 💡 **Rider Action**: Board at: Minnehaha Ave & Avon St - Stop #15062 (eastbound); Minnehaha Ave & Dale St - Stop #15065 (eastbound)
+
+> 🔄 **Detour Path**: Eastbound buses will travel regular route on Minnehaha Ave to Grotto St, left on Grotto St, right on Pierce Butler Route, left on Minnehaha Ave and resume regular route.
+
+[Official Agency Advisory](https://www.metrotransit.org/route/67)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 74 detoured off 46th St from Hiawatha Ave to 36th Ave S beginning Mon Sep 21 until further notice due to construction
+**Header**: Route 67 detoured off Minnehaha Ave from Grotto St to Pierce Butler Route beginning Thu Dec 17 at 6:00 AM until further notice due to construction
 
 ```text
-No stops missed.
+For eastbound Route 67 get on/off buses at:
+Minnehaha Ave & Avon St - Stop #15062 (eastbound)
+Minnehaha Ave & Dale St - Stop #15065 (eastbound)
 
-Eastbound buses will depart 46th St Station and turn right on 46th St, right on 34th Ave S, right on 42nd St, right on Hiawatha Ave, left on 46th St, and resume regular route.
+For westbound Route 67 get on/off buses at:
+Minnehaha Ave & Dale St - Stop #15090 (westbound)
+Minnehaha Ave & Avon St - Stop #15093 (westbound)
 
-Westbound buses will travel regular route on 46th St to Hiawatha Ave, right on Hiawatha, left on 42nd St, left on 34th Ave S, left on 46th St, left on 36th Ave S into 46th St Station, and resume regular route.
+Eastbound buses will travel regular route on Minnehaha Ave to Grotto St, left on Grotto St, right on Pierce Butler Route, left on Minnehaha Ave and resume regular route.
+
+Westbound buses will travel regular route on Minnehaha Ave to Pierce Butler Route, right on Pierce Butler Route, left on Grotto St, right on Minnehaha Ave and resume regular route.
+
+Affected stops:
+Minnehaha Ave & Grotto St - Stop #15063 (eastbound)
+Minnehaha Ave & St Albans St - Stop #15064 (eastbound)
+Minnehaha Ave & St Albans St - Stop #15091 (westbound)
+Minnehaha Ave & Grotto St - Stop #15092 (westbound)
 ```
 
 </details>
