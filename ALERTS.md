@@ -2,19 +2,67 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-86-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-33-orange)](#-moderate-detours--changes)
-[![Minor](https://img.shields.io/badge/Minor-36-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-65-brightgreen)](#-routes-index)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-89-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-21-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-31-orange)](#-moderate-detours--changes)
+[![Minor](https://img.shields.io/badge/Minor-37-lightgrey)](#-minor-advisories)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-67-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-16T06:56:53.986Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-16T17:53:11.048Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (2) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 7** (2) • **Route 9** (3) • **Route 11** (2) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 25** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 36** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (3) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (1) • **Route 71** (1) • **Route 72** (1) • **Route 74** (3) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (2) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (3) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (2) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 7** (2) • **Route 9** (3) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 25** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (3) • **Route 64** (3) • **Route 65** (1) • **Route 67** (1) • **Route 68** (1) • **Route 71** (2) • **Route 72** (1) • **Route 74** (3) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (1) • **Route 156** (1) • **Route 219** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (3) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 802** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
+
+### 🚨 Route 71: Service Canceled
+
+- **Affected Routes**: `Route 71`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 71 trip departing Inver Hills College & Shelter at 12:38 PM and three other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/71)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 71 trip departing Inver Hills College & Shelter at 12:38 PM and three other trips canceled today
+
+```text
+Affected northbound trips:
+departing Inver Hills College & Shelter at 12:38 PM
+departing Inver Hills College & Shelter at 3:38 PM
+
+Affected southbound trips:
+departing Interstate 35E Co Rd E P&R & Walmart at 2:09 PM
+departing Interstate 35E Co Rd E P&R & Walmart at 5:09 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 219: Service Canceled
+
+- **Affected Routes**: `Route 219`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 219 trips departing Sun Ray Transit Center & Gate B at 8:13 PM and departing Maplewood Mall Transit Center & Gate A at 9:12 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/219)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 219 trips departing Sun Ray Transit Center & Gate B at 8:13 PM and departing Maplewood Mall Transit Center & Gate A at 9:12 PM canceled today
+
+</details>
+
+---
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
@@ -447,6 +495,74 @@ Please review the affected trips and check your route schedule for alternative t
 
 ---
 
+### 🚨 Route 802: Service Canceled
+
+- **Affected Routes**: `Route 802`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 802 trip departing Northtown Transit Ctr Gate E at 11:34 AM and six other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/802)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 802 trip departing Northtown Transit Ctr Gate E at 11:34 AM and six other trips canceled today
+
+```text
+Affected northbound trips:
+departing Northtown Transit Ctr Gate E at 11:34 AM
+departing Northtown Transit Ctr Gate E at 1:34 PM
+departing Northtown Transit Ctr Gate E at 3:34 PM
+departing Northtown Transit Ctr Gate E at 5:34 PM
+
+Affected southbound trips:
+departing Anoka Tech College & Main Entrance at 12:42 PM
+departing Anoka Tech College & Main Entrance at 2:42 PM
+departing Anoka Tech College & Main Entrance at 4:42 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 805: Service Canceled
+
+- **Affected Routes**: `Route 805`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: Route 805 trip departing 1st Ave S & Monroe St; departing 1st Ave S & Monroe St; 38 AM
+departing 1st Ave S & Monroe St; 38 PM
+departing 1st Ave S & Monroe St; 36 PM
+departing 1st Ave S & Monroe St
+
+**Summary**: Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/805)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today
+
+```text
+Affected northbound trips:
+departing Northtown Transit Ctr Gate D at 12:34 PM
+departing Northtown Transit Ctr Gate D at 2:34 PM
+departing Northtown Transit Ctr Gate D at 4:34 PM
+
+Affected southbound trips:
+departing 1st Ave S & Monroe St at 11:38 AM
+departing 1st Ave S & Monroe St at 1:38 PM
+departing 1st Ave S & Monroe St at 3:36 PM
+departing 1st Ave S & Monroe St at 5:38 PM
+```
+
+</details>
+
+---
+
 ## ⚠️ Moderate Detours & Changes
 
 ### ⚠️ METRO A Line: Detour via 46th St (Hiawatha Ave to 36th Ave S)
@@ -668,6 +784,46 @@ Affected stops:
 
 ---
 
+### ⚠️ Route 11: Detour via 2nd St NE & 13th Ave N
+
+- **Affected Routes**: `Route 11`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Corridors & Intersections**: 2nd St NE & 13th Ave N; 2nd St NE & 17th Ave N; 2nd St NE & 15th Ave N
+- **Closed Stops**: 2nd St NE & 15th Ave NE (Stop #14664), Stop #14668, Stop #14660
+
+**Summary**: Route 11 detoured off 2nd St NE from 13th Ave NE to 15th Ave NE from 11:00 AM to 1:00 PM on Fri Dec 25 due to St Cyril's Christmas Parade. Board at: 2nd St NE & 13th Ave NE - Stop #14668 (northbound); 2nd St NE & 17th Ave NE - Stop #14660 (northbound).
+
+> 💡 **Rider Action**: Board at: 2nd St NE & 13th Ave NE - Stop #14668 (northbound); 2nd St NE & 17th Ave NE - Stop #14660 (northbound)
+
+> 🔄 **Detour Path**: Northbound buses will travel the regular route on 2nd St NE to 13th Ave NE, left on 13th Ave NE, right on Main St NE, right on 15th Ave NE, left on 2nd St NE, and resume the regular route.
+
+[Official Agency Advisory](https://www.metrotransit.org/route/11)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 11 detoured off 2nd St NE from 13th Ave NE to 15th Ave NE from 11:00 AM to 1:00 PM on Fri Dec 25 due to St Cyril's Christmas Parade
+
+```text
+Get on/off northbound buses at:
+2nd St NE & 13th Ave NE - Stop #14668 (northbound)
+2nd St NE & 17th Ave NE - Stop #14660 (northbound)
+
+No southbound stops are missed.
+
+Northbound buses will travel the regular route on 2nd St NE to 13th Ave NE, left on 13th Ave NE, right on Main St NE, right on 15th Ave NE, left on 2nd St NE, and resume the regular route.
+
+Southbound buses will travel the regular route on 2nd St NE to 15th Ave NE, right on 15th Ave NE, left on Main St NE, left on 13th Ave NE, right on 2nd St NE, and resume the regular route.
+
+Affected stops:
+2nd St NE & 15th Ave NE - Stop #14664 (northbound)
+```
+
+</details>
+
+---
+
 ### ⚠️ Route 18: Detour via Nicollet Ave S & 56th St E
 
 - **Affected Routes**: `Route 18`
@@ -784,37 +940,6 @@ Nicollet Ave S & 35th St W - Stop #1216 (southbound)
 
 ---
 
-### ⚠️ Route 18: Stop Closed at Nicollet Ave S & Lake St W
-
-- **Affected Routes**: `Route 18`
-- **Direction**: Southbound
-- **Severity**: `Moderate`
-- **Schedule**: Beginning Mon Dec 21 until further notice
-- **Corridors & Intersections**: Nicollet Ave S & Lake St W; Nicollet Ave S & 28th St W; Nicollet Ave between Lake St & 31st St; Nicollet Ave S & 32nd St W
-- **Closed Stops**: Stop #52934, Stop #1208, Stop #1212
-
-**Summary**: Nicollet Ave S & Lake St W - Stop #52934 (southbound) is closed for Route 18 beginning Mon Dec 21 until further notice due to construction. Board at: Nicollet Ave S & 28th St W - Stop #1208 (southbound); Nicollet Ave between Lake St and 31st St (southbound); Nicollet Ave S & 32nd St W - Stop #1212 (southbound).
-
-> 💡 **Rider Action**: Board at: Nicollet Ave S & 28th St W - Stop #1208 (southbound); Nicollet Ave between Lake St and 31st St (southbound); Nicollet Ave S & 32nd St W - Stop #1212 (southbound)
-
-[Official Agency Advisory](https://www.metrotransit.org/route/18)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Nicollet Ave S & Lake St W - Stop #52934 (southbound) is closed for Route 18 beginning Mon Dec 21 until further notice due to construction
-
-```text
-Get on/off buses at:
-Nicollet Ave S & 28th St W - Stop #1208 (southbound)
-Nicollet Ave between Lake St and 31st St (southbound)
-Nicollet Ave S & 32nd St W - Stop #1212 (southbound)
-```
-
-</details>
-
----
-
 ### ⚠️ Route 25: Detour via Silver Lake Rd & Woodale Dr
 
 - **Affected Routes**: `Route 25`
@@ -864,47 +989,6 @@ Co Rd H-2 & Scotland Green Apts (E) - Stop #14052 (westbound)
 Co Rd H-2 & Scotland Green Apts (W) - Stop #14051 (westbound)
 Co Rd H-2 & Parkview Dr - Stop #14047 (westbound)
 Co Rd H-2 & Silver Lake Rd - Stop #14044 (westbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 36: Detour via Hennepin Ave S & Lagoon Ave
-
-- **Affected Routes**: `Route 36`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: Hennepin Ave S & Lagoon Ave; Hennepin Ave S & 31st St W; Hennepin Ave (Lake St to 31st St)
-- **Closed Stops**: Hennepin Ave S & Lagoon Ave (Stop #1105), Hennepin Ave S & 31st St W (Stop #1106), Stop #50160, Stop #42219
-
-**Summary**: Route 36 detoured off Hennepin Ave from Lake St to 31st St until further notice due to construction. Board at: Uptown Transit Station - Gate C - Stop #50160; Hennepin & 33rd St Station - Stop #42219 (southbound).
-
-> 💡 **Rider Action**: Board at: Uptown Transit Station - Gate C - Stop #50160; Hennepin & 33rd St Station - Stop #42219 (southbound)
-
-> 🔄 **Detour Path**: Northbound buses will travel regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/36)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 36 detoured off Hennepin Ave from Lake St to 31st St until further notice due to construction
-
-```text
-Get on/off buses at:
-Uptown Transit Station - Gate C - Stop #50160
-Hennepin & 33rd St Station - Stop #42219 (southbound)
-
-Northbound buses will travel regular route.
-
-Southbound buses will travel regular route on Hennepin Ave to Lake St, left on Lake St, right on Emerson Ave, right on 31st St, left on Hennepin Ave, and resume regular route.
-
-Affected direction: Southbound
-
-Affected stops:
-Hennepin Ave S & Lagoon Ave - Stop #1105 (southbound)
-Hennepin Ave S & 31st St W - Stop #1106 (southbound)
 ```
 
 </details>
@@ -1015,43 +1099,45 @@ Grand Ave & Chatsworth St - Stop #3078 (westbound)
 
 ---
 
-### ⚠️ Route 63: Detour via 6th St & Washington St
+### ⚠️ Route 63: Detour via Grand Ave & Chatsworth St
 
 - **Affected Routes**: `Route 63`
 - **Direction**: Both Directions
 - **Severity**: `Moderate`
-- **Schedule**: Beginning Tue Dec 15 at 7:00 AM until further notice
-- **Corridors & Intersections**: 6th St & Washington St; 7th St W & 5th St; Smith Ave & Sherman St; Smith Ave N & Chestnut St; Smith Ave (Kellogg Blvd to 6th St)
-- **Closed Stops**: Smith & Kellogg Station (Stop #52760), Smith Ave N & Chestnut St (Stop #52847), Stop #3264, Stop #47485, Stop #3270
+- **Schedule**: Beginning Fri Dec 18 at 2:00 AM until further notice
+- **Corridors & Intersections**: Grand Ave & Chatsworth St; Grand Ave & Dale St; Grand Ave & Grotto St; Grand Ave & Victoria St; Grand Ave (Milton St to Grotto St)
+- **Closed Stops**: Grand Ave & Victoria St (Stop #3126), Grand Ave & Grotto St (Stop #3128), Grand Ave & Victoria St (Stop #3183), Stop #3124, Stop #3130, Stop #3181, Stop #3078
 
-**Summary**: Route 63 detoured off Smith Ave from Kellogg Blvd to 6th St beginning Tue Dec 15 at 7:00 AM until further notice due to construction. Board at: 6th St & Washington St / 7th St - Stop #3264 (westbound); 7th St W & 5th St / Kellogg Blvd - Stop #47485 (westbound); Smith Ave & Sherman St - Stop #3270 (westbound).
+**Summary**: Route 63 detoured off Grand Ave from Milton St to Grotto St beginning Fri Dec 18 at 2:00 AM until further notice due to construction. Board at: Grand Ave & Chatsworth St - Stop #3124 (eastbound); Grand Ave & Dale St - Stop #3130 (eastbound).
 
-> 💡 **Rider Action**: Board at: 6th St & Washington St / 7th St - Stop #3264 (westbound); 7th St W & 5th St / Kellogg Blvd - Stop #47485 (westbound); Smith Ave & Sherman St - Stop #3270 (westbound)
+> 💡 **Rider Action**: Board at: Grand Ave & Chatsworth St - Stop #3124 (eastbound); Grand Ave & Dale St - Stop #3130 (eastbound)
 
-> 🔄 **Detour Path**: Westbound buses will travel the regular route on 6th St to 7th St, left on 7th St, right on Walnut St, left on Smith Ave, and resume the regular route.
+> 🔄 **Detour Path**: Eastbound buses will travel regular route on Grand Ave to Milton St, left on Milton, right on Summit Ave, right on Grotto St, left on Grand Ave, and resume regular route.
 
 [Official Agency Advisory](https://www.metrotransit.org/route/63)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 63 detoured off Smith Ave from Kellogg Blvd to 6th St beginning Tue Dec 15 at 7:00 AM until further notice due to construction
+**Header**: Route 63 detoured off Grand Ave from Milton St to Grotto St beginning Fri Dec 18 at 2:00 AM until further notice due to construction
 
 ```text
-Updated start date 12/14 8:30 am.
+For eastbound Route 63 get on/off buses at:
+Grand Ave & Chatsworth St - Stop #3124 (eastbound)
+Grand Ave & Dale St - Stop #3130 (eastbound)
 
-Get on/off buses at:
-6th St & Washington St / 7th St - Stop #3264 (westbound)
-7th St W & 5th St / Kellogg Blvd - Stop #47485 (westbound)
-Smith Ave & Sherman St - Stop #3270 (westbound)
+For westbound Route 63 get on/off buses at:
+Grand Ave & Grotto St - Stop #3181 (westbound)
+Grand Ave & Chatsworth St - Stop #3078 (westbound)
 
-Eastbound buses are not affected.
+Eastbound buses will travel regular route on Grand Ave to Milton St, left on Milton, right on Summit Ave, right on Grotto St, left on Grand Ave, and resume regular route.
 
-Westbound buses will travel the regular route on 6th St to 7th St, left on 7th St, right on Walnut St, left on Smith Ave, and resume the regular route.
+Westbound buses will travel regular route on Grand Ave to Avon St, right on Avon, left on Summit Ave, left on Milton St, right on Grand Ave, and resume regular route.
 
 Affected stops:
-Smith & Kellogg Station - Stop #52760 (westbound)
-Smith Ave N & Chestnut St - Stop #52847 (westbound)
+Grand Ave & Victoria St - Stop #3126 (eastbound)
+Grand Ave & Grotto St - Stop #3128 (eastbound)
+Grand Ave & Victoria St - Stop #3183 (westbound)
 ```
 
 </details>
@@ -1123,47 +1209,6 @@ No stops missed.
 Eastbound buses will depart 46th St Station and turn right on 46th St, right on 34th Ave S, right on 42nd St, right on Hiawatha Ave, left on 46th St, and resume regular route.
 
 Westbound buses will travel regular route on 46th St to Hiawatha Ave, right on Hiawatha, left on 42nd St, left on 34th Ave S, left on 46th St, left on 36th Ave S into 46th St Station, and resume regular route.
-```
-
-</details>
-
----
-
-### ⚠️ Route 114: Detour via Hennepin Ave S & Lagoon Ave
-
-- **Affected Routes**: `Route 114`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: Hennepin Ave S & Lagoon Ave; Hennepin Ave S & 31st St W; Hennepin Ave (Lake St to 31st St)
-- **Closed Stops**: Hennepin Ave S & Lagoon Ave (Stop #1105), Hennepin Ave S & 31st St W (Stop #1106), Stop #50196, Stop #42219
-
-**Summary**: Route 114 detoured off Hennepin Ave from Lake St to 31st St until further notice due to construction. Board at: Uptown Transit Station - Gate A - Stop #50196 (southbound); Hennepin & 33rd St Station - Stop #42219 (southbound).
-
-> 💡 **Rider Action**: Board at: Uptown Transit Station - Gate A - Stop #50196 (southbound); Hennepin & 33rd St Station - Stop #42219 (southbound)
-
-> 🔄 **Detour Path**: Northbound buses will travel regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/114)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 114 detoured off Hennepin Ave from Lake St to 31st St until further notice due to construction
-
-```text
-Get on/off buses at:
-Uptown Transit Station - Gate A - Stop #50196 (southbound)
-Hennepin & 33rd St Station - Stop #42219 (southbound)
-
-Northbound buses will travel regular route.
-
-Southbound buses will travel regular route on Hennepin Ave to Lake St, left on Lake St, right on Emerson Ave, right on 31st St, left on Hennepin Ave, and resume regular route.
-
-Affected direction: Southbound
-
-Affected stops:
-Hennepin Ave S & Lagoon Ave - Stop #1105 (southbound)
-Hennepin Ave S & 31st St W - Stop #1106 (southbound)
 ```
 
 </details>
@@ -1833,6 +1878,32 @@ View a preview of the updated schedule by selecting "Schedule effective Dec. 5" 
 
 ```text
 This bus stop is being permanently relocated to a mid-block location on Nicollet Ave between Lake St and 31st St.
+```
+
+</details>
+
+---
+
+### ℹ️ Route 18: Service Advisory
+
+- **Affected Routes**: `Route 18`
+- **Direction**: Southbound
+- **Severity**: `Minor`
+- **Schedule**: Beginning Mon Dec 21
+- **Corridors & Intersections**: Nicollet Ave S & Lake St W
+- **Closed Stops**: Stop #52934
+
+**Summary**: Nicollet Ave S & Lake St W - Stop #52934 (southbound) is permanently eliminated for Route 18 beginning Mon Dec 21 due to stop consolidation
+
+[Official Agency Advisory](https://www.metrotransit.org/route/18)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Nicollet Ave S & Lake St W - Stop #52934 (southbound) is permanently eliminated for Route 18 beginning Mon Dec 21 due to stop consolidation
+
+```text
+This bus stop is being permanently eliminated, please get on/off buses at the new stop on Nicollet Ave between Lake St and 31st St.
 ```
 
 </details>
