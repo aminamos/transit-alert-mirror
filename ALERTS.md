@@ -2,35 +2,57 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-82-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-18-red)](#-critical-disruptions)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-84-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-21-red)](#-critical-disruptions)
 [![Moderate](https://img.shields.io/badge/Moderate-27-orange)](#-moderate-detours--changes)
-[![Minor](https://img.shields.io/badge/Minor-37-lightgrey)](#-minor-advisories)
+[![Minor](https://img.shields.io/badge/Minor-36-lightgrey)](#-minor-advisories)
 [![Routes](https://img.shields.io/badge/Affected%20Routes-64-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-17T05:38:06.092Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-17T12:48:46.975Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (1) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (3) • **Route 14** (1) • **Route 17** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (3) • **Route 64** (3) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (1) • **Route 72** (1) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 114** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (3) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (1) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 3** (1) • **Route 7** (1) • **Route 9** (3) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (3) • **Route 64** (3) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (1) • **Route 72** (1) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (3) • **Route 542** (2) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 777** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
 
-### 🚨 Route 17: Service Advisory
+### 🚨 Route 3: Service Advisory
 
-- **Affected Routes**: `Route 17`
+- **Affected Routes**: `Route 3`
 - **Direction**: Westbound
 - **Severity**: `Critical`
-- **Closed Stops**: Stop #12665, Stop #12813, Stop #12282, Stop #57310, Stop #57446, Stop #19294, Stop #19308, Stop #17192 *(+12 more)*
+- **Corridors & Intersections**: 03 AM will operate from Como Ave & Snelling Ave
+- **Closed Stops**: Stop #11891, Stop #11893, Stop #10488, Stop #10489, Stop #10490, Stop #10491, Stop #10494, Stop #10496 *(+43 more)*
 
-**Summary**: Westbound Route 17 trip departing Central Ave NE & 26th Ave NE at 11:10 PM will operate from Nicollet Mall & 3rd St at 11:27 PM today
+**Summary**: Westbound Route 3 trip departing Union Depot & Gate A1 at 5:03 AM will operate from Como Ave & Snelling Ave at 05:27 AM today
 
-[Official Agency Advisory](https://www.metrotransit.org/route/17)
+[Official Agency Advisory](https://www.metrotransit.org/route/3)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Westbound Route 17 trip departing Central Ave NE & 26th Ave NE at 11:10 PM will operate from Nicollet Mall & 3rd St at 11:27 PM today
+**Header**: Westbound Route 3 trip departing Union Depot & Gate A1 at 5:03 AM will operate from Como Ave & Snelling Ave at 05:27 AM today
+
+</details>
+
+---
+
+### 🚨 Route 9: Service Advisory
+
+- **Affected Routes**: `Route 9`
+- **Direction**: Westbound
+- **Severity**: `Critical`
+- **Corridors & Intersections**: 08 AM will operate from 42nd Ave S & 38th St E
+- **Closed Stops**: Stop #17574, Stop #17575, Stop #16297, Stop #16298, Stop #16299, Stop #4478, Stop #48896, Stop #51551 *(+3 more)*
+
+**Summary**: Westbound Route 9 trip departing 46th St Station & Gate H at 6:08 AM will operate from 42nd Ave S & 38th St E at 06:16 AM today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/9)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Westbound Route 9 trip departing 46th St Station & Gate H at 6:08 AM will operate from 42nd Ave S & 38th St E at 06:16 AM today
 
 </details>
 
@@ -462,6 +484,45 @@ MVTA will be temporarily removing a limited number of morning and afternoon trip
 
 Please review the affected trips and check your route schedule for alternative travel options.
 ```
+
+</details>
+
+---
+
+### 🚨 Route 542: Service Canceled
+
+- **Affected Routes**: `Route 542`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 542 trips departing American Blvd & Social Security Admin at 6:01 AM and departing MOA Transit Station Gate G at 6:39 AM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/542)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 542 trips departing American Blvd & Social Security Admin at 6:01 AM and departing MOA Transit Station Gate G at 6:39 AM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 777: Service Advisory
+
+- **Affected Routes**: `Route 777`
+- **Direction**: Eastbound
+- **Severity**: `Critical`
+- **Closed Stops**: Stop #10905, Stop #44741, Stop #44742, Stop #44743, Stop #44744, Stop #44745, Stop #44759, Stop #44760 *(+27 more)*
+
+**Summary**: Eastbound Route 777 trip departing Reserve Transit Station & Cheshire Lane at 6:04 AM will operate from Station 73 Park & Ride & #10905 Hwy 55 at 6:30 AM today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/777)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Eastbound Route 777 trip departing Reserve Transit Station & Cheshire Lane at 6:04 AM will operate from Station 73 P&R & #10905 Hwy 55 at 6:30 AM today
 
 </details>
 
@@ -2252,35 +2313,6 @@ Concordia Ave & Asbury St (eastbound)
 
 Get on/off westbound buses at:
 St Anthony Ave & Fry St (westbound)
-```
-
-</details>
-
----
-
-### ℹ️ Route 114: Service Advisory
-
-- **Affected Routes**: `Route 114`
-- **Direction**: Southbound
-- **Severity**: `Minor`
-- **Schedule**: Beginning Sat Dec 5
-- **Corridors & Intersections**: 36th St W & Hennepin Ave
-- **Closed Stops**: Stop #41337, Stop #1111
-
-**Summary**: 36th St W & Hennepin Ave - Stop #41337 (eastbound) is permanently moving for Route 114 beginning Sat Dec 5. Board at: Hennepin & 36th St Station - Stop #1111 (southbound).
-
-> 💡 **Rider Action**: Board at: Hennepin & 36th St Station - Stop #1111 (southbound)
-
-[Official Agency Advisory](https://www.metrotransit.org/route/114)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: 36th St W & Hennepin Ave - Stop #41337 (eastbound) is permanently moving for Route 114 beginning Sat Dec 5
-
-```text
-Get on/off buses at:
-Hennepin & 36th St Station - Stop #1111 (southbound)
 ```
 
 </details>

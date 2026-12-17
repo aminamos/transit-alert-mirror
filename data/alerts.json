@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-17T05:38:06.092Z",
-    "totalAlerts": 82,
-    "criticalCount": 18,
+    "generatedAt": "2026-12-17T12:48:46.975Z",
+    "totalAlerts": 84,
+    "criticalCount": 21,
     "moderateCount": 27,
-    "minorCount": 37,
+    "minorCount": 36,
     "affectedRoutesCount": 64,
     "agencies": [
       "Metro Transit"
@@ -12,111 +12,311 @@
   },
   "alerts": [
     {
-      "id": "56397",
+      "id": "56398",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 17: Service Advisory",
-      "summary": "Westbound Route 17 trip departing Central Ave NE & 26th Ave NE at 11:10 PM will operate from Nicollet Mall & 3rd St at 11:27 PM today",
+      "title": "Route 3: Service Advisory",
+      "summary": "Westbound Route 3 trip departing Union Depot & Gate A1 at 5:03 AM will operate from Como Ave & Snelling Ave at 05:27 AM today",
       "affectedRoutes": [
-        "Route 17"
+        "Route 3"
       ],
       "direction": "Westbound",
-      "intersections": [],
+      "intersections": [
+        "03 AM will operate from Como Ave & Snelling Ave"
+      ],
       "closedStopIds": [
-        "12665",
-        "12813",
-        "12282",
-        "57310",
-        "57446",
-        "19294",
-        "19308",
-        "17192",
-        "17195",
-        "17227",
-        "53966",
-        "56800",
-        "52344",
-        "46801",
-        "15515",
-        "15518",
-        "15520",
-        "15522",
-        "15531",
-        "15533"
+        "11891",
+        "11893",
+        "10488",
+        "10489",
+        "10490",
+        "10491",
+        "10494",
+        "10496",
+        "10498",
+        "10501",
+        "20008",
+        "2611",
+        "50540",
+        "47074",
+        "49895",
+        "50126",
+        "50129",
+        "41241",
+        "18561",
+        "18563",
+        "18565",
+        "18566",
+        "18625",
+        "18626",
+        "1235",
+        "53041",
+        "826",
+        "828",
+        "831",
+        "832",
+        "836",
+        "838",
+        "840",
+        "843",
+        "847",
+        "849",
+        "852",
+        "860",
+        "861",
+        "864",
+        "5579",
+        "5583",
+        "5587",
+        "5589",
+        "5593",
+        "5594",
+        "56100",
+        "56164",
+        "52329",
+        "51108",
+        "51109"
       ],
       "closedStopDetails": [
         {
-          "id": "12665"
+          "id": "11891"
         },
         {
-          "id": "12813"
+          "id": "11893"
         },
         {
-          "id": "12282"
+          "id": "10488"
         },
         {
-          "id": "57310"
+          "id": "10489"
         },
         {
-          "id": "57446"
+          "id": "10490"
         },
         {
-          "id": "19294"
+          "id": "10491"
         },
         {
-          "id": "19308"
+          "id": "10494"
         },
         {
-          "id": "17192"
+          "id": "10496"
         },
         {
-          "id": "17195"
+          "id": "10498"
         },
         {
-          "id": "17227"
+          "id": "10501"
         },
         {
-          "id": "53966"
+          "id": "20008"
         },
         {
-          "id": "56800"
+          "id": "2611"
         },
         {
-          "id": "52344"
+          "id": "50540"
         },
         {
-          "id": "46801"
+          "id": "47074"
         },
         {
-          "id": "15515"
+          "id": "49895"
         },
         {
-          "id": "15518"
+          "id": "50126"
         },
         {
-          "id": "15520"
+          "id": "50129"
         },
         {
-          "id": "15522"
+          "id": "41241"
         },
         {
-          "id": "15531"
+          "id": "18561"
         },
         {
-          "id": "15533"
+          "id": "18563"
+        },
+        {
+          "id": "18565"
+        },
+        {
+          "id": "18566"
+        },
+        {
+          "id": "18625"
+        },
+        {
+          "id": "18626"
+        },
+        {
+          "id": "1235"
+        },
+        {
+          "id": "53041"
+        },
+        {
+          "id": "826"
+        },
+        {
+          "id": "828"
+        },
+        {
+          "id": "831"
+        },
+        {
+          "id": "832"
+        },
+        {
+          "id": "836"
+        },
+        {
+          "id": "838"
+        },
+        {
+          "id": "840"
+        },
+        {
+          "id": "843"
+        },
+        {
+          "id": "847"
+        },
+        {
+          "id": "849"
+        },
+        {
+          "id": "852"
+        },
+        {
+          "id": "860"
+        },
+        {
+          "id": "861"
+        },
+        {
+          "id": "864"
+        },
+        {
+          "id": "5579"
+        },
+        {
+          "id": "5583"
+        },
+        {
+          "id": "5587"
+        },
+        {
+          "id": "5589"
+        },
+        {
+          "id": "5593"
+        },
+        {
+          "id": "5594"
+        },
+        {
+          "id": "56100"
+        },
+        {
+          "id": "56164"
+        },
+        {
+          "id": "52329"
+        },
+        {
+          "id": "51108"
+        },
+        {
+          "id": "51109"
         }
       ],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-17T05:16:00.000Z",
-        "end": "2026-12-17T07:13:00.000Z"
+        "start": "2026-12-17T11:12:00.000Z",
+        "end": "2026-12-17T12:57:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/17",
-      "updatedAt": "2026-12-17T05:18:41.000Z",
-      "rawHeader": "Westbound Route 17 trip departing Central Ave NE & 26th Ave NE at 11:10 PM will operate from Nicollet Mall & 3rd St at 11:27 PM today",
+      "url": "https://www.metrotransit.org/route/3",
+      "updatedAt": "2026-12-17T11:14:45.000Z",
+      "rawHeader": "Westbound Route 3 trip departing Union Depot & Gate A1 at 5:03 AM will operate from Como Ave & Snelling Ave at 05:27 AM today",
+      "rawDescription": ""
+    },
+    {
+      "id": "56400",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 9: Service Advisory",
+      "summary": "Westbound Route 9 trip departing 46th St Station & Gate H at 6:08 AM will operate from 42nd Ave S & 38th St E at 06:16 AM today",
+      "affectedRoutes": [
+        "Route 9"
+      ],
+      "direction": "Westbound",
+      "intersections": [
+        "08 AM will operate from 42nd Ave S & 38th St E"
+      ],
+      "closedStopIds": [
+        "17574",
+        "17575",
+        "16297",
+        "16298",
+        "16299",
+        "4478",
+        "48896",
+        "51551",
+        "51555",
+        "51556",
+        "51632"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "17574"
+        },
+        {
+          "id": "17575"
+        },
+        {
+          "id": "16297"
+        },
+        {
+          "id": "16298"
+        },
+        {
+          "id": "16299"
+        },
+        {
+          "id": "4478"
+        },
+        {
+          "id": "48896"
+        },
+        {
+          "id": "51551"
+        },
+        {
+          "id": "51555"
+        },
+        {
+          "id": "51556"
+        },
+        {
+          "id": "51632"
+        }
+      ],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-17T12:08:00.000Z",
+        "end": "2026-12-17T14:11:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/9",
+      "updatedAt": "2026-12-17T12:07:57.000Z",
+      "rawHeader": "Westbound Route 9 trip departing 46th St Station & Gate H at 6:08 AM will operate from 42nd Ave S & 38th St E at 06:16 AM today",
       "rawDescription": ""
     },
     {
@@ -141,7 +341,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/440",
-      "updatedAt": "2026-12-16T15:04:01.000Z",
+      "updatedAt": "2026-12-17T12:31:01.000Z",
       "rawHeader": "Northbound Route 440 trip departing Cedar Ave & Apple Valley Stn NB Platform at 7:01 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -167,7 +367,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-16T14:26:01.000Z",
+      "updatedAt": "2026-12-17T11:56:02.000Z",
       "rawHeader": "Northbound Route 446 trip departing Diffley Rd & Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -193,7 +393,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-16T15:23:01.000Z",
+      "updatedAt": "2026-12-17T06:00:02.000Z",
       "rawHeader": "Southbound Route 446 trip departing 46th St Station & Gate J at 7:40 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -219,7 +419,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-16T15:11:02.000Z",
+      "updatedAt": "2026-12-17T12:38:01.000Z",
       "rawHeader": "Northbound Route 460 trip departing Savage P&R & Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -245,7 +445,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-16T16:14:01.000Z",
+      "updatedAt": "2026-12-17T12:30:02.000Z",
       "rawHeader": "Northbound Route 460 trips departing Burnsville Transit Station Bay C at 7:00 AM and departing Burnsville Transit Station Bay C at 8:30 AM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -271,7 +471,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-17T00:38:00.000Z",
+      "updatedAt": "2026-12-17T06:00:02.000Z",
       "rawHeader": "Southbound Route 460 trip departing Gateway Ramp & Platform at 3:36 PM, at 4:15 PM, and at 4:50 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "Affected southbound trips:\r\ndeparting Gateway Ramp & Platform at 3:36 PM\r\ndeparting Gateway Ramp & Platform at 4:15 PM\r\ndeparting Gateway Ramp & Platform at 4:50 PM\r\n\nMVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -297,7 +497,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-16T15:40:02.000Z",
+      "updatedAt": "2026-12-17T06:00:02.000Z",
       "rawHeader": "Northbound Route 470 trip departing Rosemount Transit Station & P&R at 7:25 AM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -323,7 +523,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-16T23:56:01.000Z",
+      "updatedAt": "2026-12-17T06:00:02.000Z",
       "rawHeader": "Southbound Route 470 trip departing Gateway Ramp & Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -349,7 +549,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "OTHER_EFFECT",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-17T00:58:01.000Z",
+      "updatedAt": "2026-12-17T06:00:02.000Z",
       "rawHeader": "Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -375,7 +575,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/475",
-      "updatedAt": "2026-12-16T14:27:01.000Z",
+      "updatedAt": "2026-12-17T12:05:00.000Z",
       "rawHeader": "Northbound Route 475 trip departing Cedar Ave & Apple Valley Stn NB Platform at 6:35 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -401,7 +601,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-17T00:40:01.000Z",
+      "updatedAt": "2026-12-17T06:00:02.000Z",
       "rawHeader": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -427,7 +627,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-16T23:49:01.000Z",
+      "updatedAt": "2026-12-17T06:00:02.000Z",
       "rawHeader": "Southbound Route 477 trips departing Gateway Ramp & Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -455,7 +655,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-16T15:18:02.000Z",
+      "updatedAt": "2026-12-17T11:24:01.000Z",
       "rawHeader": "Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave & Apple Valley Stn NB Platform at 7:19 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -481,7 +681,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-16T23:49:01.000Z",
+      "updatedAt": "2026-12-17T06:00:02.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -507,7 +707,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-17T00:23:00.000Z",
+      "updatedAt": "2026-12-17T06:00:02.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -533,7 +733,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-17T01:57:01.000Z",
+      "updatedAt": "2026-12-17T06:00:02.000Z",
       "rawHeader": "Southbound Route 490 trips departing Oak St SE & 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -559,9 +759,203 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-17T01:12:01.000Z",
+      "updatedAt": "2026-12-17T06:00:02.000Z",
       "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
+    },
+    {
+      "id": "56401",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 542: Service Canceled",
+      "summary": "Route 542 trips departing American Blvd & Social Security Admin at 6:01 AM and departing MOA Transit Station Gate G at 6:39 AM canceled today",
+      "affectedRoutes": [
+        "Route 542"
+      ],
+      "direction": "Both Directions",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-17T12:08:00.000Z",
+        "end": "2026-12-17T14:01:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/542",
+      "updatedAt": "2026-12-17T12:08:59.000Z",
+      "rawHeader": "Route 542 trips departing American Blvd & Social Security Admin at 6:01 AM and departing MOA Transit Station Gate G at 6:39 AM canceled today",
+      "rawDescription": ""
+    },
+    {
+      "id": "56399",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 777: Service Advisory",
+      "summary": "Eastbound Route 777 trip departing Reserve Transit Station & Cheshire Lane at 6:04 AM will operate from Station 73 Park & Ride & #10905 Hwy 55 at 6:30 AM today",
+      "affectedRoutes": [
+        "Route 777"
+      ],
+      "direction": "Eastbound",
+      "intersections": [],
+      "closedStopIds": [
+        "10905",
+        "44741",
+        "44742",
+        "44743",
+        "44744",
+        "44745",
+        "44759",
+        "44760",
+        "44761",
+        "44762",
+        "44763",
+        "50405",
+        "50406",
+        "50407",
+        "50408",
+        "50409",
+        "50410",
+        "50411",
+        "50412",
+        "50413",
+        "50414",
+        "50415",
+        "50416",
+        "47630",
+        "47652",
+        "47691",
+        "47692",
+        "48152",
+        "48153",
+        "48420",
+        "51104",
+        "52051",
+        "52052",
+        "53367",
+        "53368"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "10905"
+        },
+        {
+          "id": "44741"
+        },
+        {
+          "id": "44742"
+        },
+        {
+          "id": "44743"
+        },
+        {
+          "id": "44744"
+        },
+        {
+          "id": "44745"
+        },
+        {
+          "id": "44759"
+        },
+        {
+          "id": "44760"
+        },
+        {
+          "id": "44761"
+        },
+        {
+          "id": "44762"
+        },
+        {
+          "id": "44763"
+        },
+        {
+          "id": "50405"
+        },
+        {
+          "id": "50406"
+        },
+        {
+          "id": "50407"
+        },
+        {
+          "id": "50408"
+        },
+        {
+          "id": "50409"
+        },
+        {
+          "id": "50410"
+        },
+        {
+          "id": "50411"
+        },
+        {
+          "id": "50412"
+        },
+        {
+          "id": "50413"
+        },
+        {
+          "id": "50414"
+        },
+        {
+          "id": "50415"
+        },
+        {
+          "id": "50416"
+        },
+        {
+          "id": "47630"
+        },
+        {
+          "id": "47652"
+        },
+        {
+          "id": "47691"
+        },
+        {
+          "id": "47692"
+        },
+        {
+          "id": "48152"
+        },
+        {
+          "id": "48153"
+        },
+        {
+          "id": "48420"
+        },
+        {
+          "id": "51104"
+        },
+        {
+          "id": "52051"
+        },
+        {
+          "id": "52052"
+        },
+        {
+          "id": "53367"
+        },
+        {
+          "id": "53368"
+        }
+      ],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-17T12:04:00.000Z",
+        "end": "2026-12-17T13:56:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/777",
+      "updatedAt": "2026-12-17T11:52:31.000Z",
+      "rawHeader": "Eastbound Route 777 trip departing Reserve Transit Station & Cheshire Lane at 6:04 AM will operate from Station 73 P&R & #10905 Hwy 55 at 6:30 AM today",
+      "rawDescription": ""
     },
     {
       "id": "54762",
@@ -1182,7 +1576,7 @@
       "cause": "CONSTRUCTION",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/63",
-      "updatedAt": "2026-12-16T16:52:20.000Z",
+      "updatedAt": "2026-12-17T09:01:02.000Z",
       "rawHeader": "Route 63 detoured off Grand Ave from Milton St to Grotto St beginning Fri Dec 18 at 2:00 AM until further notice due to construction",
       "rawDescription": "For eastbound Route 63 get on/off buses at:\r\nGrand Ave & Chatsworth St - Stop #3124 (eastbound)\r\nGrand Ave & Dale St - Stop #3130 (eastbound)\r\n\nFor westbound Route 63 get on/off buses at:\r\nGrand Ave & Grotto St - Stop #3181 (westbound)\r\nGrand Ave & Chatsworth St - Stop #3078 (westbound)\r\n\nEastbound buses will travel regular route on Grand Ave to Milton St, left on Milton, right on Summit Ave, right on Grotto St, left on Grand Ave, and resume regular route.\r\n\nWestbound buses will travel regular route on Grand Ave to Avon St, right on Avon, left on Summit Ave, left on Milton St, right on Grand Ave, and resume regular route.\r\n\nAffected stops:\r\nGrand Ave & Victoria St - Stop #3126 (eastbound)\r\nGrand Ave & Grotto St - Stop #3128 (eastbound)\r\nGrand Ave & Victoria St - Stop #3183 (westbound)"
     },
@@ -1302,7 +1696,7 @@
       "cause": "CONSTRUCTION",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/67",
-      "updatedAt": "2026-12-16T20:17:41.000Z",
+      "updatedAt": "2026-12-17T11:30:02.000Z",
       "rawHeader": "Route 67 detoured off Minnehaha Ave from Grotto St to Pierce Butler Route beginning Thu Dec 17 at 6:00 AM until further notice due to construction",
       "rawDescription": "For eastbound Route 67 get on/off buses at:\r\nMinnehaha Ave & Avon St - Stop #15062 (eastbound)\r\nMinnehaha Ave & Dale St - Stop #15065 (eastbound)\r\n\nFor westbound Route 67 get on/off buses at:\r\nMinnehaha Ave & Dale St - Stop #15090 (westbound)\r\nMinnehaha Ave & Avon St - Stop #15093 (westbound)\r\n\nEastbound buses will travel regular route on Minnehaha Ave to Grotto St, left on Grotto St, right on Pierce Butler Route, left on Minnehaha Ave and resume regular route.\r\n\nWestbound buses will travel regular route on Minnehaha Ave to Pierce Butler Route, right on Pierce Butler Route, left on Grotto St, right on Minnehaha Ave and resume regular route.\r\n\nAffected stops:\r\nMinnehaha Ave & Grotto St - Stop #15063 (eastbound)\r\nMinnehaha Ave & St Albans St - Stop #15064 (eastbound)\r\nMinnehaha Ave & St Albans St - Stop #15091 (westbound)\r\nMinnehaha Ave & Grotto St - Stop #15092 (westbound)"
     },
@@ -1663,7 +2057,7 @@
       "cause": "CONSTRUCTION",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/540",
-      "updatedAt": "2026-12-16T06:00:02.000Z",
+      "updatedAt": "2026-12-17T12:30:02.000Z",
       "rawHeader": "Route 540 detoured off 77th St from Nicollet Ave to Lyndale Ave beginning Thu Dec 17 at 7:00 AM until further notice due to construction",
       "rawDescription": "Get on/off westbound buses at:\r\n77th St E & Nicollet Ave S - Stop #48627 (westbound)\r\nLyndale Ave S & 77th St W - Stop #51869 (southbound)\r\n77th St W & Best Buy Driveway - Stop #51639 (westbound)\r\n\nNo eastbound stops missed.\r\n\nEastbound buses will travel regular route.\r\n\nWestbound buses will travel regular route on 77th St to Nicollet Ave, right on Nicollet Ave, left on 76th St, left on Lyndale Ave, right on 77th St and resume regular route.\r\n\nAffected direction: Westbound\r\n\nAffected stops:\r\n77th St W & Pillsbury Ave S - Stop #48628 (westbound)\r\n77th St W & Lyndale Ave S - Stop #51642 (westbound)"
     },
@@ -2806,44 +3200,6 @@
       "updatedAt": "2026-11-30T15:09:06.000Z",
       "rawHeader": "Concordia Ave & Snelling Ave - Stop #18665 (eastbound) and St Anthony Ave & Snelling Ave N - Stop #57088 (westbound) are temporarily moving for Route 94 beginning Fri Jul 31 at 4:00 AM until further notice due to Gold Line Extension construction",
       "rawDescription": "Get on/off eastbound buses at:\r\nConcordia Ave & Asbury St (eastbound)\r\n\nGet on/off westbound buses at:\r\nSt Anthony Ave & Fry St (westbound)"
-    },
-    {
-      "id": "55824",
-      "agency": "Metro Transit",
-      "severity": "Minor",
-      "title": "Route 114: Service Advisory",
-      "summary": "36th St W & Hennepin Ave - Stop #41337 (eastbound) is permanently moving for Route 114 beginning Sat Dec 5. Board at: Hennepin & 36th St Station - Stop #1111 (southbound).",
-      "affectedRoutes": [
-        "Route 114"
-      ],
-      "direction": "Southbound",
-      "intersections": [
-        "36th St W & Hennepin Ave"
-      ],
-      "closedStopIds": [
-        "41337",
-        "1111"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "41337"
-        },
-        {
-          "id": "1111"
-        }
-      ],
-      "riderAlternative": "Board at: Hennepin & 36th St Station - Stop #1111 (southbound)",
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-05T09:00:00.000Z",
-        "textDescription": "Beginning Sat Dec 5"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "STOP_MOVED",
-      "url": "https://www.metrotransit.org/route/114",
-      "updatedAt": "2026-12-12T09:00:02.000Z",
-      "rawHeader": "36th St W & Hennepin Ave - Stop #41337 (eastbound) is permanently moving for Route 114 beginning Sat Dec 5",
-      "rawDescription": "Get on/off buses at:\r\nHennepin & 36th St Station - Stop #1111 (southbound)"
     },
     {
       "id": "55503",
