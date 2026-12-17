@@ -2,57 +2,44 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-84-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-21-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-27-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-82-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-18-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-28-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-36-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-64-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-63-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-17T12:48:46.975Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-17T18:18:02.069Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (1) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 3** (1) • **Route 7** (1) • **Route 9** (3) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (3) • **Route 64** (3) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (1) • **Route 72** (1) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (3) • **Route 542** (2) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 777** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (1) • **METRO B Line** (1) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (3) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (2) • **Route 72** (2) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (3) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
 
-### 🚨 Route 3: Service Advisory
+### 🚨 Route 71: Service Canceled
 
-- **Affected Routes**: `Route 3`
-- **Direction**: Westbound
+- **Affected Routes**: `Route 71`
+- **Direction**: Both Directions
 - **Severity**: `Critical`
-- **Corridors & Intersections**: 03 AM will operate from Como Ave & Snelling Ave
-- **Closed Stops**: Stop #11891, Stop #11893, Stop #10488, Stop #10489, Stop #10490, Stop #10491, Stop #10494, Stop #10496 *(+43 more)*
 
-**Summary**: Westbound Route 3 trip departing Union Depot & Gate A1 at 5:03 AM will operate from Como Ave & Snelling Ave at 05:27 AM today
+**Summary**: Route 71 trip departing Inver Hills College & Shelter at 1:38 PM and three other trips canceled today
 
-[Official Agency Advisory](https://www.metrotransit.org/route/3)
+[Official Agency Advisory](https://www.metrotransit.org/route/71)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Westbound Route 3 trip departing Union Depot & Gate A1 at 5:03 AM will operate from Como Ave & Snelling Ave at 05:27 AM today
+**Header**: Route 71 trip departing Inver Hills College & Shelter at 1:38 PM and three other trips canceled today
 
-</details>
+```text
+Affected northbound trips:
+departing Inver Hills College & Shelter at 1:38 PM
+departing Inver Hills College & Shelter at 4:38 PM
 
----
-
-### 🚨 Route 9: Service Advisory
-
-- **Affected Routes**: `Route 9`
-- **Direction**: Westbound
-- **Severity**: `Critical`
-- **Corridors & Intersections**: 08 AM will operate from 42nd Ave S & 38th St E
-- **Closed Stops**: Stop #17574, Stop #17575, Stop #16297, Stop #16298, Stop #16299, Stop #4478, Stop #48896, Stop #51551 *(+3 more)*
-
-**Summary**: Westbound Route 9 trip departing 46th St Station & Gate H at 6:08 AM will operate from 42nd Ave S & 38th St E at 06:16 AM today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/9)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Westbound Route 9 trip departing 46th St Station & Gate H at 6:08 AM will operate from 42nd Ave S & 38th St E at 06:16 AM today
+Affected southbound trips:
+departing Interstate 35E Co Rd E P&R & Walmart at 3:08 PM
+departing Interstate 35E Co Rd E P&R & Walmart at 6:11 PM
+```
 
 </details>
 
@@ -489,46 +476,52 @@ Please review the affected trips and check your route schedule for alternative t
 
 ---
 
-### 🚨 Route 542: Service Canceled
-
-- **Affected Routes**: `Route 542`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 542 trips departing American Blvd & Social Security Admin at 6:01 AM and departing MOA Transit Station Gate G at 6:39 AM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/542)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 542 trips departing American Blvd & Social Security Admin at 6:01 AM and departing MOA Transit Station Gate G at 6:39 AM canceled today
-
-</details>
-
----
-
-### 🚨 Route 777: Service Advisory
-
-- **Affected Routes**: `Route 777`
-- **Direction**: Eastbound
-- **Severity**: `Critical`
-- **Closed Stops**: Stop #10905, Stop #44741, Stop #44742, Stop #44743, Stop #44744, Stop #44745, Stop #44759, Stop #44760 *(+27 more)*
-
-**Summary**: Eastbound Route 777 trip departing Reserve Transit Station & Cheshire Lane at 6:04 AM will operate from Station 73 Park & Ride & #10905 Hwy 55 at 6:30 AM today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/777)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Eastbound Route 777 trip departing Reserve Transit Station & Cheshire Lane at 6:04 AM will operate from Station 73 P&R & #10905 Hwy 55 at 6:30 AM today
-
-</details>
-
----
-
 ## ⚠️ Moderate Detours & Changes
+
+### ⚠️ METRO B Line: Detour via Selby Ave & Mackubin St
+
+- **Affected Routes**: `METRO B Line`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Schedule**: Beginning Tue Dec 22 at 8:00 AM until further notice
+- **Corridors & Intersections**: Selby Ave & Mackubin St; Selby Ave & Farrington St; right on Selby Ave & resume regular route.
+
+Affected st; Selby Ave (Arundel St to Western Ave)
+- **Closed Stops**: Selby & Arundel Station (Stop #17029), Stop #17022, Stop #17026, Stop #17034, Stop #11885
+
+**Summary**: METRO B Line detoured off Selby Ave from Arundel St to Western Ave beginning Tue Dec 22 at 8:00 AM until further notice due to construction. Board at: Selby & Dale Station - Stop #17022 (eastbound); Selby Ave & Mackubin St - Stop #17026 (eastbound); Selby Ave & Farrington St - Stop #17034 (eastbound).
+
+> 💡 **Rider Action**: Board at: Selby & Dale Station - Stop #17022 (eastbound); Selby Ave & Mackubin St - Stop #17026 (eastbound); Selby Ave & Farrington St - Stop #17034 (eastbound)
+
+> 🔄 **Detour Path**: Eastbound buses will travel regular route on Selby Ave to Arundel St, left on Arundel St, right on Marshall Ave, left on Selby Ave and resume regular route.
+
+[Official Agency Advisory](https://www.metrotransit.org/route/bline)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: METRO B Line detoured off Selby Ave from Arundel St to Western Ave beginning Tue Dec 22 at 8:00 AM until further notice due to construction
+
+```text
+Get on/off eastbound buses at:
+Selby & Dale Station - Stop #17022 (eastbound)
+Selby Ave & Mackubin St - Stop #17026 (eastbound)
+Selby Ave & Farrington St - Stop #17034 (eastbound)
+John Ireland & Marshall Station - Stop #11885 (northbound)
+
+No westbound stops missed.
+
+Eastbound buses will travel regular route on Selby Ave to Arundel St, left on Arundel St, right on Marshall Ave, left on Selby Ave and resume regular route.
+
+Westbound buses will travel regular route on Selby Ave to Western Ave, right on Western Ave, left on Marshall Ave, left on Arundel St, right on Selby Ave and resume regular route.
+
+Affected stops:
+Selby & Arundel Station - Stop #17029 (eastbound)
+```
+
+</details>
+
+---
 
 ### ⚠️ METRO Blue Line: Service Advisory
 
@@ -916,51 +909,6 @@ Grand Ave & Chatsworth St - Stop #3078 (westbound)
 
 ---
 
-### ⚠️ Route 63: Detour via Grand Ave & Chatsworth St
-
-- **Affected Routes**: `Route 63`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Schedule**: Beginning Fri Dec 18 at 2:00 AM until further notice
-- **Corridors & Intersections**: Grand Ave & Chatsworth St; Grand Ave & Dale St; Grand Ave & Grotto St; Grand Ave & Victoria St; Grand Ave (Milton St to Grotto St)
-- **Closed Stops**: Grand Ave & Victoria St (Stop #3126), Grand Ave & Grotto St (Stop #3128), Grand Ave & Victoria St (Stop #3183), Stop #3124, Stop #3130, Stop #3181, Stop #3078
-
-**Summary**: Route 63 detoured off Grand Ave from Milton St to Grotto St beginning Fri Dec 18 at 2:00 AM until further notice due to construction. Board at: Grand Ave & Chatsworth St - Stop #3124 (eastbound); Grand Ave & Dale St - Stop #3130 (eastbound).
-
-> 💡 **Rider Action**: Board at: Grand Ave & Chatsworth St - Stop #3124 (eastbound); Grand Ave & Dale St - Stop #3130 (eastbound)
-
-> 🔄 **Detour Path**: Eastbound buses will travel regular route on Grand Ave to Milton St, left on Milton, right on Summit Ave, right on Grotto St, left on Grand Ave, and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/63)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 63 detoured off Grand Ave from Milton St to Grotto St beginning Fri Dec 18 at 2:00 AM until further notice due to construction
-
-```text
-For eastbound Route 63 get on/off buses at:
-Grand Ave & Chatsworth St - Stop #3124 (eastbound)
-Grand Ave & Dale St - Stop #3130 (eastbound)
-
-For westbound Route 63 get on/off buses at:
-Grand Ave & Grotto St - Stop #3181 (westbound)
-Grand Ave & Chatsworth St - Stop #3078 (westbound)
-
-Eastbound buses will travel regular route on Grand Ave to Milton St, left on Milton, right on Summit Ave, right on Grotto St, left on Grand Ave, and resume regular route.
-
-Westbound buses will travel regular route on Grand Ave to Avon St, right on Avon, left on Summit Ave, left on Milton St, right on Grand Ave, and resume regular route.
-
-Affected stops:
-Grand Ave & Victoria St - Stop #3126 (eastbound)
-Grand Ave & Grotto St - Stop #3128 (eastbound)
-Grand Ave & Victoria St - Stop #3183 (westbound)
-```
-
-</details>
-
----
-
 ### ⚠️ Route 64: Detour via 5th St & Jackson St
 
 - **Affected Routes**: `Route 64`
@@ -1043,6 +991,53 @@ Minnehaha Ave & Grotto St - Stop #15063 (eastbound)
 Minnehaha Ave & St Albans St - Stop #15064 (eastbound)
 Minnehaha Ave & St Albans St - Stop #15091 (westbound)
 Minnehaha Ave & Grotto St - Stop #15092 (westbound)
+```
+
+</details>
+
+---
+
+### ⚠️ Route 72: Detour via Selby Ave & Mackubin St
+
+- **Affected Routes**: `Route 72`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Schedule**: Beginning Tue Dec 22 at 8:00 AM until further notice
+- **Corridors & Intersections**: Selby Ave & Mackubin St; Selby Ave & Farrington St; right on Selby Ave & resume regular route.
+
+Affected st; Selby Ave & Western Ave; Selby Ave & Arundel St
+- **Closed Stops**: Selby & Arundel Station (Stop #17029), Selby Ave & Western Ave (Stop #17030), Selby Ave & Arundel St (Stop #17028), Stop #17026, Stop #17034, Stop #17031, Stop #17027
+
+**Summary**: Route 72 detoured off Selby Ave from Arundel St to Western Ave beginning Tue Dec 22 at 8:00 AM until further notice due to construction. Board at: Selby Ave & Mackubin St - Stop #17026 (eastbound); Selby Ave & Farrington St - Stop #17034 (eastbound).
+
+> 💡 **Rider Action**: Board at: Selby Ave & Mackubin St - Stop #17026 (eastbound); Selby Ave & Farrington St - Stop #17034 (eastbound)
+
+> 🔄 **Detour Path**: Eastbound buses will travel regular route on Selby Ave to Arundel St, left on Arundel St, right on Marshall Ave, left on Selby Ave and resume regular route.
+
+[Official Agency Advisory](https://www.metrotransit.org/route/72)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 72 detoured off Selby Ave from Arundel St to Western Ave beginning Tue Dec 22 at 8:00 AM until further notice due to construction
+
+```text
+For eastbound Route 72 get on/off buses at:
+Selby Ave & Mackubin St - Stop #17026 (eastbound)
+Selby Ave & Farrington St - Stop #17034 (eastbound)
+
+For westbound Route 72 get on/off buses at:
+Selby & Western Station - Stop #17031 (westbound)
+Selby Ave & Mackubin St - Stop #17027 (westbound)
+
+Eastbound buses will travel regular route on Selby Ave to Arundel St, left on Arundel St, right on Marshall Ave, left on Selby Ave and resume regular route.
+
+Westbound buses will travel regular route on Selby Ave to Western Ave, right on Western Ave, left on Marshall Ave, left on Arundel St, right on Selby Ave and resume regular route.
+
+Affected stops:
+Selby & Arundel Station - Stop #17029 (eastbound)
+Selby Ave & Western Ave - Stop #17030 (eastbound)
+Selby Ave & Arundel St - Stop #17028 (westbound)
 ```
 
 </details>

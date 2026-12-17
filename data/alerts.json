@@ -1,323 +1,41 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-17T12:48:46.975Z",
-    "totalAlerts": 84,
-    "criticalCount": 21,
-    "moderateCount": 27,
+    "generatedAt": "2026-12-17T18:18:02.069Z",
+    "totalAlerts": 82,
+    "criticalCount": 18,
+    "moderateCount": 28,
     "minorCount": 36,
-    "affectedRoutesCount": 64,
+    "affectedRoutesCount": 63,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
     {
-      "id": "56398",
+      "id": "56411",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 3: Service Advisory",
-      "summary": "Westbound Route 3 trip departing Union Depot & Gate A1 at 5:03 AM will operate from Como Ave & Snelling Ave at 05:27 AM today",
+      "title": "Route 71: Service Canceled",
+      "summary": "Route 71 trip departing Inver Hills College & Shelter at 1:38 PM and three other trips canceled today",
       "affectedRoutes": [
-        "Route 3"
+        "Route 71"
       ],
-      "direction": "Westbound",
-      "intersections": [
-        "03 AM will operate from Como Ave & Snelling Ave"
-      ],
-      "closedStopIds": [
-        "11891",
-        "11893",
-        "10488",
-        "10489",
-        "10490",
-        "10491",
-        "10494",
-        "10496",
-        "10498",
-        "10501",
-        "20008",
-        "2611",
-        "50540",
-        "47074",
-        "49895",
-        "50126",
-        "50129",
-        "41241",
-        "18561",
-        "18563",
-        "18565",
-        "18566",
-        "18625",
-        "18626",
-        "1235",
-        "53041",
-        "826",
-        "828",
-        "831",
-        "832",
-        "836",
-        "838",
-        "840",
-        "843",
-        "847",
-        "849",
-        "852",
-        "860",
-        "861",
-        "864",
-        "5579",
-        "5583",
-        "5587",
-        "5589",
-        "5593",
-        "5594",
-        "56100",
-        "56164",
-        "52329",
-        "51108",
-        "51109"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "11891"
-        },
-        {
-          "id": "11893"
-        },
-        {
-          "id": "10488"
-        },
-        {
-          "id": "10489"
-        },
-        {
-          "id": "10490"
-        },
-        {
-          "id": "10491"
-        },
-        {
-          "id": "10494"
-        },
-        {
-          "id": "10496"
-        },
-        {
-          "id": "10498"
-        },
-        {
-          "id": "10501"
-        },
-        {
-          "id": "20008"
-        },
-        {
-          "id": "2611"
-        },
-        {
-          "id": "50540"
-        },
-        {
-          "id": "47074"
-        },
-        {
-          "id": "49895"
-        },
-        {
-          "id": "50126"
-        },
-        {
-          "id": "50129"
-        },
-        {
-          "id": "41241"
-        },
-        {
-          "id": "18561"
-        },
-        {
-          "id": "18563"
-        },
-        {
-          "id": "18565"
-        },
-        {
-          "id": "18566"
-        },
-        {
-          "id": "18625"
-        },
-        {
-          "id": "18626"
-        },
-        {
-          "id": "1235"
-        },
-        {
-          "id": "53041"
-        },
-        {
-          "id": "826"
-        },
-        {
-          "id": "828"
-        },
-        {
-          "id": "831"
-        },
-        {
-          "id": "832"
-        },
-        {
-          "id": "836"
-        },
-        {
-          "id": "838"
-        },
-        {
-          "id": "840"
-        },
-        {
-          "id": "843"
-        },
-        {
-          "id": "847"
-        },
-        {
-          "id": "849"
-        },
-        {
-          "id": "852"
-        },
-        {
-          "id": "860"
-        },
-        {
-          "id": "861"
-        },
-        {
-          "id": "864"
-        },
-        {
-          "id": "5579"
-        },
-        {
-          "id": "5583"
-        },
-        {
-          "id": "5587"
-        },
-        {
-          "id": "5589"
-        },
-        {
-          "id": "5593"
-        },
-        {
-          "id": "5594"
-        },
-        {
-          "id": "56100"
-        },
-        {
-          "id": "56164"
-        },
-        {
-          "id": "52329"
-        },
-        {
-          "id": "51108"
-        },
-        {
-          "id": "51109"
-        }
-      ],
+      "direction": "Both Directions",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-17T11:12:00.000Z",
-        "end": "2026-12-17T12:57:00.000Z"
+        "start": "2026-12-17T19:38:00.000Z",
+        "end": "2026-12-18T01:45:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/3",
-      "updatedAt": "2026-12-17T11:14:45.000Z",
-      "rawHeader": "Westbound Route 3 trip departing Union Depot & Gate A1 at 5:03 AM will operate from Como Ave & Snelling Ave at 05:27 AM today",
-      "rawDescription": ""
-    },
-    {
-      "id": "56400",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 9: Service Advisory",
-      "summary": "Westbound Route 9 trip departing 46th St Station & Gate H at 6:08 AM will operate from 42nd Ave S & 38th St E at 06:16 AM today",
-      "affectedRoutes": [
-        "Route 9"
-      ],
-      "direction": "Westbound",
-      "intersections": [
-        "08 AM will operate from 42nd Ave S & 38th St E"
-      ],
-      "closedStopIds": [
-        "17574",
-        "17575",
-        "16297",
-        "16298",
-        "16299",
-        "4478",
-        "48896",
-        "51551",
-        "51555",
-        "51556",
-        "51632"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "17574"
-        },
-        {
-          "id": "17575"
-        },
-        {
-          "id": "16297"
-        },
-        {
-          "id": "16298"
-        },
-        {
-          "id": "16299"
-        },
-        {
-          "id": "4478"
-        },
-        {
-          "id": "48896"
-        },
-        {
-          "id": "51551"
-        },
-        {
-          "id": "51555"
-        },
-        {
-          "id": "51556"
-        },
-        {
-          "id": "51632"
-        }
-      ],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-17T12:08:00.000Z",
-        "end": "2026-12-17T14:11:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/9",
-      "updatedAt": "2026-12-17T12:07:57.000Z",
-      "rawHeader": "Westbound Route 9 trip departing 46th St Station & Gate H at 6:08 AM will operate from 42nd Ave S & 38th St E at 06:16 AM today",
-      "rawDescription": ""
+      "url": "https://www.metrotransit.org/route/71",
+      "updatedAt": "2026-12-17T16:20:13.000Z",
+      "rawHeader": "Route 71 trip departing Inver Hills College & Shelter at 1:38 PM and three other trips canceled today",
+      "rawDescription": "Affected northbound trips:\r\ndeparting Inver Hills College & Shelter at 1:38 PM\r\ndeparting Inver Hills College & Shelter at 4:38 PM\r\n\nAffected southbound trips:\r\ndeparting Interstate 35E Co Rd E P&R & Walmart at 3:08 PM\r\ndeparting Interstate 35E Co Rd E P&R & Walmart at 6:11 PM"
     },
     {
       "id": "55857",
@@ -335,13 +53,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-17T13:01:00.000Z",
-        "end": "2026-12-17T14:49:00.000Z"
+        "start": "2026-12-18T13:01:00.000Z",
+        "end": "2026-12-18T14:49:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/440",
-      "updatedAt": "2026-12-17T12:31:01.000Z",
+      "updatedAt": "2026-12-17T15:04:01.000Z",
       "rawHeader": "Northbound Route 440 trip departing Cedar Ave & Apple Valley Stn NB Platform at 7:01 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -361,13 +79,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-17T12:26:00.000Z",
-        "end": "2026-12-17T14:11:00.000Z"
+        "start": "2026-12-18T12:26:00.000Z",
+        "end": "2026-12-18T14:11:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-17T11:56:02.000Z",
+      "updatedAt": "2026-12-17T14:26:01.000Z",
       "rawHeader": "Northbound Route 446 trip departing Diffley Rd & Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -387,13 +105,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-17T13:40:00.000Z",
-        "end": "2026-12-17T15:08:00.000Z"
+        "start": "2026-12-18T13:40:00.000Z",
+        "end": "2026-12-18T15:08:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-17T06:00:02.000Z",
+      "updatedAt": "2026-12-17T15:23:01.000Z",
       "rawHeader": "Southbound Route 446 trip departing 46th St Station & Gate J at 7:40 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -413,13 +131,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-17T13:08:00.000Z",
-        "end": "2026-12-17T14:56:00.000Z"
+        "start": "2026-12-18T13:08:00.000Z",
+        "end": "2026-12-18T14:56:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-17T12:38:01.000Z",
+      "updatedAt": "2026-12-17T15:11:01.000Z",
       "rawHeader": "Northbound Route 460 trip departing Savage P&R & Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -439,13 +157,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-17T13:00:00.000Z",
-        "end": "2026-12-17T15:59:00.000Z"
+        "start": "2026-12-21T13:00:00.000Z",
+        "end": "2026-12-21T15:59:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-17T12:30:02.000Z",
+      "updatedAt": "2026-12-17T16:14:01.000Z",
       "rawHeader": "Northbound Route 460 trips departing Burnsville Transit Station Bay C at 7:00 AM and departing Burnsville Transit Station Bay C at 8:30 AM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -491,13 +209,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-17T13:25:00.000Z",
-        "end": "2026-12-17T15:25:00.000Z"
+        "start": "2026-12-21T13:25:00.000Z",
+        "end": "2026-12-21T15:25:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-17T06:00:02.000Z",
+      "updatedAt": "2026-12-17T15:40:02.000Z",
       "rawHeader": "Northbound Route 470 trip departing Rosemount Transit Station & P&R at 7:25 AM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -569,13 +287,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-17T12:35:00.000Z",
-        "end": "2026-12-17T14:12:00.000Z"
+        "start": "2026-12-18T12:35:00.000Z",
+        "end": "2026-12-18T14:12:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/475",
-      "updatedAt": "2026-12-17T12:05:00.000Z",
+      "updatedAt": "2026-12-17T14:27:01.000Z",
       "rawHeader": "Northbound Route 475 trip departing Cedar Ave & Apple Valley Stn NB Platform at 6:35 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -649,13 +367,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-17T11:54:00.000Z",
-        "end": "2026-12-17T15:03:00.000Z"
+        "start": "2026-12-18T11:54:00.000Z",
+        "end": "2026-12-18T15:03:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-17T11:24:01.000Z",
+      "updatedAt": "2026-12-17T15:18:01.000Z",
       "rawHeader": "Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave & Apple Valley Stn NB Platform at 7:19 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -764,198 +482,59 @@
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
     {
-      "id": "56401",
+      "id": "56407",
       "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 542: Service Canceled",
-      "summary": "Route 542 trips departing American Blvd & Social Security Admin at 6:01 AM and departing MOA Transit Station Gate G at 6:39 AM canceled today",
+      "severity": "Moderate",
+      "title": "METRO B Line: Detour via Selby Ave & Mackubin St",
+      "summary": "METRO B Line detoured off Selby Ave from Arundel St to Western Ave beginning Tue Dec 22 at 8:00 AM until further notice due to construction. Board at: Selby & Dale Station - Stop #17022 (eastbound); Selby Ave & Mackubin St - Stop #17026 (eastbound); Selby Ave & Farrington St - Stop #17034 (eastbound).",
       "affectedRoutes": [
-        "Route 542"
+        "METRO B Line"
       ],
       "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-17T12:08:00.000Z",
-        "end": "2026-12-17T14:01:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/542",
-      "updatedAt": "2026-12-17T12:08:59.000Z",
-      "rawHeader": "Route 542 trips departing American Blvd & Social Security Admin at 6:01 AM and departing MOA Transit Station Gate G at 6:39 AM canceled today",
-      "rawDescription": ""
-    },
-    {
-      "id": "56399",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 777: Service Advisory",
-      "summary": "Eastbound Route 777 trip departing Reserve Transit Station & Cheshire Lane at 6:04 AM will operate from Station 73 Park & Ride & #10905 Hwy 55 at 6:30 AM today",
-      "affectedRoutes": [
-        "Route 777"
+      "intersections": [
+        "Selby Ave & Mackubin St",
+        "Selby Ave & Farrington St",
+        "right on Selby Ave & resume regular route.\n\nAffected st",
+        "Selby Ave (Arundel St to Western Ave)"
       ],
-      "direction": "Eastbound",
-      "intersections": [],
       "closedStopIds": [
-        "10905",
-        "44741",
-        "44742",
-        "44743",
-        "44744",
-        "44745",
-        "44759",
-        "44760",
-        "44761",
-        "44762",
-        "44763",
-        "50405",
-        "50406",
-        "50407",
-        "50408",
-        "50409",
-        "50410",
-        "50411",
-        "50412",
-        "50413",
-        "50414",
-        "50415",
-        "50416",
-        "47630",
-        "47652",
-        "47691",
-        "47692",
-        "48152",
-        "48153",
-        "48420",
-        "51104",
-        "52051",
-        "52052",
-        "53367",
-        "53368"
+        "17029",
+        "17022",
+        "17026",
+        "17034",
+        "11885"
       ],
       "closedStopDetails": [
         {
-          "id": "10905"
+          "id": "17029",
+          "name": "Selby & Arundel Station",
+          "direction": "eastbound"
         },
         {
-          "id": "44741"
+          "id": "17022"
         },
         {
-          "id": "44742"
+          "id": "17026"
         },
         {
-          "id": "44743"
+          "id": "17034"
         },
         {
-          "id": "44744"
-        },
-        {
-          "id": "44745"
-        },
-        {
-          "id": "44759"
-        },
-        {
-          "id": "44760"
-        },
-        {
-          "id": "44761"
-        },
-        {
-          "id": "44762"
-        },
-        {
-          "id": "44763"
-        },
-        {
-          "id": "50405"
-        },
-        {
-          "id": "50406"
-        },
-        {
-          "id": "50407"
-        },
-        {
-          "id": "50408"
-        },
-        {
-          "id": "50409"
-        },
-        {
-          "id": "50410"
-        },
-        {
-          "id": "50411"
-        },
-        {
-          "id": "50412"
-        },
-        {
-          "id": "50413"
-        },
-        {
-          "id": "50414"
-        },
-        {
-          "id": "50415"
-        },
-        {
-          "id": "50416"
-        },
-        {
-          "id": "47630"
-        },
-        {
-          "id": "47652"
-        },
-        {
-          "id": "47691"
-        },
-        {
-          "id": "47692"
-        },
-        {
-          "id": "48152"
-        },
-        {
-          "id": "48153"
-        },
-        {
-          "id": "48420"
-        },
-        {
-          "id": "51104"
-        },
-        {
-          "id": "52051"
-        },
-        {
-          "id": "52052"
-        },
-        {
-          "id": "53367"
-        },
-        {
-          "id": "53368"
+          "id": "11885"
         }
       ],
-      "riderAlternative": null,
-      "detourDetails": null,
+      "riderAlternative": "Board at: Selby & Dale Station - Stop #17022 (eastbound); Selby Ave & Mackubin St - Stop #17026 (eastbound); Selby Ave & Farrington St - Stop #17034 (eastbound)",
+      "detourDetails": "Eastbound buses will travel regular route on Selby Ave to Arundel St, left on Arundel St, right on Marshall Ave, left on Selby Ave and resume regular route.",
       "activePeriod": {
-        "start": "2026-12-17T12:04:00.000Z",
-        "end": "2026-12-17T13:56:00.000Z"
+        "start": "2026-12-22T14:00:00.000Z",
+        "textDescription": "Beginning Tue Dec 22 at 8:00 AM until further notice"
       },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/777",
-      "updatedAt": "2026-12-17T11:52:31.000Z",
-      "rawHeader": "Eastbound Route 777 trip departing Reserve Transit Station & Cheshire Lane at 6:04 AM will operate from Station 73 P&R & #10905 Hwy 55 at 6:30 AM today",
-      "rawDescription": ""
+      "cause": "CONSTRUCTION",
+      "effect": "DETOUR",
+      "url": "https://www.metrotransit.org/route/bline",
+      "updatedAt": "2026-12-17T14:55:12.000Z",
+      "rawHeader": "METRO B Line detoured off Selby Ave from Arundel St to Western Ave beginning Tue Dec 22 at 8:00 AM until further notice due to construction",
+      "rawDescription": "Get on/off eastbound buses at:\r\nSelby & Dale Station - Stop #17022 (eastbound)\r\nSelby Ave & Mackubin St - Stop #17026 (eastbound)\r\nSelby Ave & Farrington St - Stop #17034 (eastbound)\r\nJohn Ireland & Marshall Station - Stop #11885 (northbound)\r\n\nNo westbound stops missed.\r\n\nEastbound buses will travel regular route on Selby Ave to Arundel St, left on Arundel St, right on Marshall Ave, left on Selby Ave and resume regular route.\r\n\nWestbound buses will travel regular route on Selby Ave to Western Ave, right on Western Ave, left on Marshall Ave, left on Arundel St, right on Selby Ave and resume regular route.\r\n\nAffected stops:\r\nSelby & Arundel Station - Stop #17029 (eastbound)"
     },
     {
       "id": "54762",
@@ -1513,74 +1092,6 @@
       "rawDescription": "Get on/off buses at:\r\nGrand Ave & Grotto St - Stop #3181 (westbound)\r\nGrand Ave & Chatsworth St - Stop #3078 (westbound)"
     },
     {
-      "id": "56349",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 63: Detour via Grand Ave & Chatsworth St",
-      "summary": "Route 63 detoured off Grand Ave from Milton St to Grotto St beginning Fri Dec 18 at 2:00 AM until further notice due to construction. Board at: Grand Ave & Chatsworth St - Stop #3124 (eastbound); Grand Ave & Dale St - Stop #3130 (eastbound).",
-      "affectedRoutes": [
-        "Route 63"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Grand Ave & Chatsworth St",
-        "Grand Ave & Dale St",
-        "Grand Ave & Grotto St",
-        "Grand Ave & Victoria St",
-        "Grand Ave (Milton St to Grotto St)"
-      ],
-      "closedStopIds": [
-        "3126",
-        "3128",
-        "3183",
-        "3124",
-        "3130",
-        "3181",
-        "3078"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "3126",
-          "name": "Grand Ave & Victoria St",
-          "direction": "eastbound"
-        },
-        {
-          "id": "3128",
-          "name": "Grand Ave & Grotto St",
-          "direction": "eastbound"
-        },
-        {
-          "id": "3183",
-          "name": "Grand Ave & Victoria St",
-          "direction": "westbound"
-        },
-        {
-          "id": "3124"
-        },
-        {
-          "id": "3130"
-        },
-        {
-          "id": "3181"
-        },
-        {
-          "id": "3078"
-        }
-      ],
-      "riderAlternative": "Board at: Grand Ave & Chatsworth St - Stop #3124 (eastbound); Grand Ave & Dale St - Stop #3130 (eastbound)",
-      "detourDetails": "Eastbound buses will travel regular route on Grand Ave to Milton St, left on Milton, right on Summit Ave, right on Grotto St, left on Grand Ave, and resume regular route.",
-      "activePeriod": {
-        "start": "2026-12-18T08:00:00.000Z",
-        "textDescription": "Beginning Fri Dec 18 at 2:00 AM until further notice"
-      },
-      "cause": "CONSTRUCTION",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/63",
-      "updatedAt": "2026-12-17T09:01:02.000Z",
-      "rawHeader": "Route 63 detoured off Grand Ave from Milton St to Grotto St beginning Fri Dec 18 at 2:00 AM until further notice due to construction",
-      "rawDescription": "For eastbound Route 63 get on/off buses at:\r\nGrand Ave & Chatsworth St - Stop #3124 (eastbound)\r\nGrand Ave & Dale St - Stop #3130 (eastbound)\r\n\nFor westbound Route 63 get on/off buses at:\r\nGrand Ave & Grotto St - Stop #3181 (westbound)\r\nGrand Ave & Chatsworth St - Stop #3078 (westbound)\r\n\nEastbound buses will travel regular route on Grand Ave to Milton St, left on Milton, right on Summit Ave, right on Grotto St, left on Grand Ave, and resume regular route.\r\n\nWestbound buses will travel regular route on Grand Ave to Avon St, right on Avon, left on Summit Ave, left on Milton St, right on Grand Ave, and resume regular route.\r\n\nAffected stops:\r\nGrand Ave & Victoria St - Stop #3126 (eastbound)\r\nGrand Ave & Grotto St - Stop #3128 (eastbound)\r\nGrand Ave & Victoria St - Stop #3183 (westbound)"
-    },
-    {
       "id": "51765",
       "agency": "Metro Transit",
       "severity": "Moderate",
@@ -1699,6 +1210,74 @@
       "updatedAt": "2026-12-17T11:30:02.000Z",
       "rawHeader": "Route 67 detoured off Minnehaha Ave from Grotto St to Pierce Butler Route beginning Thu Dec 17 at 6:00 AM until further notice due to construction",
       "rawDescription": "For eastbound Route 67 get on/off buses at:\r\nMinnehaha Ave & Avon St - Stop #15062 (eastbound)\r\nMinnehaha Ave & Dale St - Stop #15065 (eastbound)\r\n\nFor westbound Route 67 get on/off buses at:\r\nMinnehaha Ave & Dale St - Stop #15090 (westbound)\r\nMinnehaha Ave & Avon St - Stop #15093 (westbound)\r\n\nEastbound buses will travel regular route on Minnehaha Ave to Grotto St, left on Grotto St, right on Pierce Butler Route, left on Minnehaha Ave and resume regular route.\r\n\nWestbound buses will travel regular route on Minnehaha Ave to Pierce Butler Route, right on Pierce Butler Route, left on Grotto St, right on Minnehaha Ave and resume regular route.\r\n\nAffected stops:\r\nMinnehaha Ave & Grotto St - Stop #15063 (eastbound)\r\nMinnehaha Ave & St Albans St - Stop #15064 (eastbound)\r\nMinnehaha Ave & St Albans St - Stop #15091 (westbound)\r\nMinnehaha Ave & Grotto St - Stop #15092 (westbound)"
+    },
+    {
+      "id": "56408",
+      "agency": "Metro Transit",
+      "severity": "Moderate",
+      "title": "Route 72: Detour via Selby Ave & Mackubin St",
+      "summary": "Route 72 detoured off Selby Ave from Arundel St to Western Ave beginning Tue Dec 22 at 8:00 AM until further notice due to construction. Board at: Selby Ave & Mackubin St - Stop #17026 (eastbound); Selby Ave & Farrington St - Stop #17034 (eastbound).",
+      "affectedRoutes": [
+        "Route 72"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "Selby Ave & Mackubin St",
+        "Selby Ave & Farrington St",
+        "right on Selby Ave & resume regular route.\n\nAffected st",
+        "Selby Ave & Western Ave",
+        "Selby Ave & Arundel St"
+      ],
+      "closedStopIds": [
+        "17029",
+        "17030",
+        "17028",
+        "17026",
+        "17034",
+        "17031",
+        "17027"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "17029",
+          "name": "Selby & Arundel Station",
+          "direction": "eastbound"
+        },
+        {
+          "id": "17030",
+          "name": "Selby Ave & Western Ave",
+          "direction": "eastbound"
+        },
+        {
+          "id": "17028",
+          "name": "Selby Ave & Arundel St",
+          "direction": "westbound"
+        },
+        {
+          "id": "17026"
+        },
+        {
+          "id": "17034"
+        },
+        {
+          "id": "17031"
+        },
+        {
+          "id": "17027"
+        }
+      ],
+      "riderAlternative": "Board at: Selby Ave & Mackubin St - Stop #17026 (eastbound); Selby Ave & Farrington St - Stop #17034 (eastbound)",
+      "detourDetails": "Eastbound buses will travel regular route on Selby Ave to Arundel St, left on Arundel St, right on Marshall Ave, left on Selby Ave and resume regular route.",
+      "activePeriod": {
+        "start": "2026-12-22T14:00:00.000Z",
+        "textDescription": "Beginning Tue Dec 22 at 8:00 AM until further notice"
+      },
+      "cause": "CONSTRUCTION",
+      "effect": "DETOUR",
+      "url": "https://www.metrotransit.org/route/72",
+      "updatedAt": "2026-12-17T14:59:49.000Z",
+      "rawHeader": "Route 72 detoured off Selby Ave from Arundel St to Western Ave beginning Tue Dec 22 at 8:00 AM until further notice due to construction",
+      "rawDescription": "For eastbound Route 72 get on/off buses at:\r\nSelby Ave & Mackubin St - Stop #17026 (eastbound)\r\nSelby Ave & Farrington St - Stop #17034 (eastbound)\r\n\nFor westbound Route 72 get on/off buses at:\r\nSelby & Western Station - Stop #17031 (westbound)\r\nSelby Ave & Mackubin St - Stop #17027 (westbound)\r\n\nEastbound buses will travel regular route on Selby Ave to Arundel St, left on Arundel St, right on Marshall Ave, left on Selby Ave and resume regular route.\r\n\nWestbound buses will travel regular route on Selby Ave to Western Ave, right on Western Ave, left on Marshall Ave, left on Arundel St, right on Selby Ave and resume regular route.\r\n\nAffected stops:\r\nSelby & Arundel Station - Stop #17029 (eastbound)\r\nSelby Ave & Western Ave - Stop #17030 (eastbound)\r\nSelby Ave & Arundel St - Stop #17028 (westbound)"
     },
     {
       "id": "41775",
