@@ -2,19 +2,118 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-82-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-88-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-23-red)](#-critical-disruptions)
 [![Moderate](https://img.shields.io/badge/Moderate-29-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-36-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-63-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-64-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-18T09:23:00.494Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-18T16:08:36.701Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (1) • **METRO B Line** (1) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (1) • **Route 72** (2) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (3) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (1) • **METRO B Line** (2) • **METRO Blue Line** (2) • **METRO E Line** (2) • **METRO Gold Line** (1) • **Route 2** (2) • **Route 7** (1) • **Route 9** (2) • **Route 10** (1) • **Route 11** (4) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (1) • **Route 72** (2) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (2) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (2) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
+
+### 🚨 METRO B Line: Eastbound 8:29 AM Trip Canceled (Lake St W & France Ave S)
+
+- **Affected Routes**: `METRO B Line`
+- **Direction**: Eastbound
+- **Severity**: `Critical`
+
+**Summary**: Eastbound B Line trip departing Lake St W & France Ave S at 8:29 AM canceled today due to mechanical issue
+
+[Official Agency Advisory](https://www.metrotransit.org/route/bline)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Eastbound B Line trip departing Lake St W & France Ave S at 8:29 AM canceled today due to mechanical issue
+
+</details>
+
+---
+
+### 🚨 METRO E Line: Southbound 10:53 AM Trip Canceled (Westgate Station - Gate A)
+
+- **Affected Routes**: `METRO E Line`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+
+**Summary**: Southbound E Line trip departing Westgate Station - Gate A at 10:53 AM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/eline)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound E Line trip departing Westgate Station - Gate A at 10:53 AM canceled today
+
+```text
+Updated at 9:56 AM to restore some previously canceled trips.
+```
+
+</details>
+
+---
+
+### 🚨 Route 2: Westbound 8:48 AM Trip Canceled (2nd Ave SE & 7th St SE)
+
+- **Affected Routes**: `Route 2`
+- **Direction**: Westbound
+- **Severity**: `Critical`
+
+**Summary**: Westbound Route 2 trip departing 2nd Ave SE & 7th St SE at 8:48 AM canceled
+
+[Official Agency Advisory](https://www.metrotransit.org/route/2)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Westbound Route 2 trip departing 2nd Ave SE & 7th St SE at 8:48 AM canceled
+
+</details>
+
+---
+
+### 🚨 Route 10: Service Canceled
+
+- **Affected Routes**: `Route 10`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 10 trips departing Leamington Ramp & Lower - Gate #7 at 10:51 AM and departing Northtown Transit Ctr Gate A at 12:06 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/10)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 10 trips departing Leamington Ramp & Lower - Gate #7 at 10:51 AM and departing Northtown Transit Ctr Gate A at 12:06 PM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 94: Westbound 8:54 AM Trip Canceled (Union Depot & Gate A1)
+
+- **Affected Routes**: `Route 94`
+- **Direction**: Westbound
+- **Severity**: `Critical`
+
+**Summary**: Westbound Route 94 trip departing Union Depot & Gate A1 at 8:54 AM canceled today due to mechanical issue
+
+[Official Agency Advisory](https://www.metrotransit.org/route/94)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Westbound Route 94 trip departing Union Depot & Gate A1 at 8:54 AM canceled today due to mechanical issue
+
+</details>
+
+---
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
@@ -447,6 +546,25 @@ Please review the affected trips and check your route schedule for alternative t
 
 ---
 
+### 🚨 Route 542: Eastbound 8:59 AM Trip Canceled (American Blvd & Social Security Admin)
+
+- **Affected Routes**: `Route 542`
+- **Direction**: Eastbound
+- **Severity**: `Critical`
+
+**Summary**: Eastbound Route 542 trip departing American Blvd & Social Security Admin at 8:59 AM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/542)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Eastbound Route 542 trip departing American Blvd & Social Security Admin at 8:59 AM canceled today
+
+</details>
+
+---
+
 ## ⚠️ Moderate Detours & Changes
 
 ### ⚠️ METRO B Line: Detour via Selby Ave & Mackubin St
@@ -654,6 +772,51 @@ Southbound buses will travel the regular route on 2nd St NE to 15th Ave NE, righ
 
 Affected stops:
 2nd St NE & 15th Ave NE - Stop #14664 (northbound)
+```
+
+</details>
+
+---
+
+### ⚠️ Route 11: Detour via 3rd Ave S & 24th St E
+
+- **Affected Routes**: `Route 11`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Corridors & Intersections**: 3rd Ave S & 24th St E; 3rd Ave S & Franklin Ave E; 3rd Ave S & 22nd St E; 3rd Ave S & 25th St E; right on 3rd Ave S & resume regular route.
+
+Affected st
+- **Closed Stops**: 3rd Ave S & 22nd St E (Stop #17764), 3rd Ave S & 24th St E (Stop #17708), Stop #17763, Stop #17765, Stop #17707, Stop #17709
+
+**Summary**: Route 11 detoured off 3rd Ave S from 24th St E to 22nd St E until later today. Board at: 3rd Ave S & 24th St E - Stop #17763 (northbound); 3rd Ave S & Franklin Ave E - Stop #17765 (northbound).
+
+> 💡 **Rider Action**: Board at: 3rd Ave S & 24th St E - Stop #17763 (northbound); 3rd Ave S & Franklin Ave E - Stop #17765 (northbound)
+
+> 🔄 **Detour Path**: Northbound buses will travel regular route on 3rd Ave S to 24th St E, left on 24th St E, right on Stevens Ave, right on 22nd St E, left on 3rd Ave S and resume regular route.
+
+[Official Agency Advisory](https://www.metrotransit.org/route/11)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 11 detoured off 3rd Ave S from 24th St E to 22nd St E until later today
+
+```text
+For northbound Route 11 get on/off buses at:
+3rd Ave S & 24th St E - Stop #17763 (northbound)
+3rd Ave S & Franklin Ave E - Stop #17765 (northbound)
+
+For southbound Route 11 get on/off buses at:
+3rd Ave S & 22nd St E - Stop #17707 (southbound)
+3rd Ave S & 25th St E - Stop #17709 (southbound)
+
+Northbound buses will travel regular route on 3rd Ave S to 24th St E, left on 24th St E, right on Stevens Ave, right on 22nd St E, left on 3rd Ave S and resume regular route.
+
+Southbound buses will travel regular route on 3rd Ave S to 22nd St E, right on 22nd St E, left on Stevens Ave, left on 24th St E, right on 3rd Ave S and resume regular route.
+
+Affected stops:
+3rd Ave S & 22nd St E - Stop #17764 (northbound)
+3rd Ave S & 24th St E - Stop #17708 (southbound)
 ```
 
 </details>
@@ -1305,52 +1468,6 @@ Affected direction: Westbound
 Affected stops:
 77th St W & Pillsbury Ave S - Stop #48628 (westbound)
 77th St W & Lyndale Ave S - Stop #51642 (westbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 540: Detour via 77th St W & Best Buy Dr
-
-- **Affected Routes**: `Route 540`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Schedule**: Beginning Wed Dec 16 at 8:00 AM until further notice
-- **Corridors & Intersections**: 77th St W & Best Buy Dr; Lyndale Ave S & 77th St W; 77th St E & 2nd Ave S; 77th St W & Lyndale Ave S; 77th St W & Tom Wood Way
-- **Closed Stops**: 77th St W & Lyndale Ave S (Stop #51643), 77th St W & Tom Wood Way (Stop #48615), 77th St W & Pillsbury Ave S (Stop #48616), 77th St W & Nicollet Ave S (Stop #48617), Stop #51640, Stop #51868, Stop #48618
-
-**Summary**: Route 540 detoured off 77th St from Lyndale Ave to Nicollet Ave beginning Wed Dec 16 at 8:00 AM until further notice due to construction. Board at: 77th St W & Best Buy Driveway - Stop #51640 (eastbound); Lyndale Ave S & 77th St W - Stop #51868 (northbound); Temporary stop on 77th St E just past Nicollet Ave S (eastbound).
-
-> 💡 **Rider Action**: Board at: 77th St W & Best Buy Driveway - Stop #51640 (eastbound); Lyndale Ave S & 77th St W - Stop #51868 (northbound); Temporary stop on 77th St E just past Nicollet Ave S (eastbound)
-
-> 🔄 **Detour Path**: Eastbound buses will travel regular route on 77th St to Lyndale Ave, left on Lyndale Ave, right on 76th St, right on Nicollet Ave, left on 77th St and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/540)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 540 detoured off 77th St from Lyndale Ave to Nicollet Ave beginning Wed Dec 16 at 8:00 AM until further notice due to construction
-
-```text
-Get on/off eastbound buses at:
-77th St W & Best Buy Driveway - Stop #51640 (eastbound)
-Lyndale Ave S & 77th St W - Stop #51868 (northbound)
-Temporary stop on 77th St E just past Nicollet Ave S (eastbound)
-77th St E & 2nd Ave S - Stop #48618 (eastbound)
-
-No westbound stops missed.
-
-Eastbound buses will travel regular route on 77th St to Lyndale Ave, left on Lyndale Ave, right on 76th St, right on Nicollet Ave, left on 77th St and resume regular route.
-
-Affected direction: Eastbound
-
-Affected stops:
-77th St W & Lyndale Ave S - Stop #51643 (eastbound)
-77th St W & Tom Wood Way - Stop #48615 (eastbound)
-77th St W & Pillsbury Ave S - Stop #48616 (eastbound)
-77th St W & Nicollet Ave S - Stop #48617 (eastbound)
 ```
 
 </details>
