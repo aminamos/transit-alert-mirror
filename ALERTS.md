@@ -2,76 +2,114 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-88-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-23-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-29-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-98-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-34-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-28-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-36-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-64-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-70-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-18T16:08:36.701Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-18T21:01:34.119Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (1) • **METRO B Line** (2) • **METRO Blue Line** (2) • **METRO E Line** (2) • **METRO Gold Line** (1) • **Route 2** (2) • **Route 7** (1) • **Route 9** (2) • **Route 10** (1) • **Route 11** (4) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (1) • **Route 72** (2) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (2) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (2) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (2) • **METRO B Line** (2) • **METRO Blue Line** (2) • **METRO E Line** (2) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 3** (1) • **Route 4** (1) • **Route 7** (1) • **Route 9** (2) • **Route 10** (2) • **Route 11** (3) • **Route 14** (2) • **Route 17** (1) • **Route 18** (7) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (3) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (2) • **Route 72** (2) • **Route 74** (2) • **Route 83** (2) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 215** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 802** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (2) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
 
-### 🚨 METRO B Line: Eastbound 8:29 AM Trip Canceled (Lake St W & France Ave S)
+### 🚨 METRO A Line: Southbound 2:22 PM Trip Canceled (Rosedale Transit Center Gate A)
 
-- **Affected Routes**: `METRO B Line`
-- **Direction**: Eastbound
+- **Affected Routes**: `METRO A Line`
+- **Direction**: Southbound
 - **Severity**: `Critical`
 
-**Summary**: Eastbound B Line trip departing Lake St W & France Ave S at 8:29 AM canceled today due to mechanical issue
+**Summary**: Southbound A Line trip departing Rosedale Transit Center Gate A at 2:22 PM canceled today due to maintenance work
+
+[Official Agency Advisory](https://www.metrotransit.org/route/aline)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound A Line trip departing Rosedale Transit Center Gate A at 2:22 PM canceled today due to maintenance work
+
+</details>
+
+---
+
+### 🚨 METRO B Line: Service Canceled
+
+- **Affected Routes**: `METRO B Line`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: B Line trips departing Lake St W & France Ave S
+
+**Summary**: B Line trips departing Lake St W & France Ave S at 1:51 PM and departing Union Depot & Gate A1 at 3:22 PM canceled today
 
 [Official Agency Advisory](https://www.metrotransit.org/route/bline)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Eastbound B Line trip departing Lake St W & France Ave S at 8:29 AM canceled today due to mechanical issue
+**Header**: B Line trips departing Lake St W & France Ave S at 1:51 PM and departing Union Depot & Gate A1 at 3:22 PM canceled today
 
 </details>
 
 ---
 
-### 🚨 METRO E Line: Southbound 10:53 AM Trip Canceled (Westgate Station - Gate A)
+### 🚨 METRO E Line: Service Canceled
 
 - **Affected Routes**: `METRO E Line`
-- **Direction**: Southbound
+- **Direction**: Both Directions
 - **Severity**: `Critical`
 
-**Summary**: Southbound E Line trip departing Westgate Station - Gate A at 10:53 AM canceled today
+**Summary**: E Line trips departing Westgate Station - Gate A at 1:31 PM and departing Southdale Transit Center - Gate A at 2:48 PM canceled today
 
 [Official Agency Advisory](https://www.metrotransit.org/route/eline)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Southbound E Line trip departing Westgate Station - Gate A at 10:53 AM canceled today
-
-```text
-Updated at 9:56 AM to restore some previously canceled trips.
-```
+**Header**: E Line trips departing Westgate Station - Gate A at 1:31 PM and departing Southdale Transit Center - Gate A at 2:48 PM canceled today
 
 </details>
 
 ---
 
-### 🚨 Route 2: Westbound 8:48 AM Trip Canceled (2nd Ave SE & 7th St SE)
+### 🚨 Route 3: Service Canceled
 
-- **Affected Routes**: `Route 2`
-- **Direction**: Westbound
+- **Affected Routes**: `Route 3`
+- **Direction**: Both Directions
 - **Severity**: `Critical`
+- **Corridors & Intersections**: Route 3 trips departing Washington Ave & 10th Ave N
 
-**Summary**: Westbound Route 2 trip departing 2nd Ave SE & 7th St SE at 8:48 AM canceled
+**Summary**: Route 3 trips departing Washington Ave & 10th Ave N at 3:00 PM and departing Union Depot & Gate A1 at 4:25 PM canceled today
 
-[Official Agency Advisory](https://www.metrotransit.org/route/2)
+[Official Agency Advisory](https://www.metrotransit.org/route/3)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Westbound Route 2 trip departing 2nd Ave SE & 7th St SE at 8:48 AM canceled
+**Header**: Route 3 trips departing Washington Ave & 10th Ave N at 3:00 PM and departing Union Depot & Gate A1 at 4:25 PM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 4: Service Advisory
+
+- **Affected Routes**: `Route 4`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+- **Corridors & Intersections**: Cub Foods Svc Rd & 39th Ave
+- **Closed Stops**: Stop #14153, Stop #17916, Stop #17917, Stop #17919, Stop #17921, Stop #17922, Stop #17923, Stop #17925 *(+42 more)*
+
+**Summary**: Southbound Route 4 trip departing Silver Lk & Cub Foods Svc Rd / 39th Ave at 1:27 PM will start from Lyndale & Lake. Previous stops missed
+
+[Official Agency Advisory](https://www.metrotransit.org/route/4)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound Route 4 trip departing Silver Lk & Cub Foods Svc Rd / 39th Ave at 1:27 PM will start from Lyndale & Lake. Previous stops missed
 
 </details>
 
@@ -83,33 +121,203 @@ Updated at 9:56 AM to restore some previously canceled trips.
 - **Direction**: Both Directions
 - **Severity**: `Critical`
 
-**Summary**: Route 10 trips departing Leamington Ramp & Lower - Gate #7 at 10:51 AM and departing Northtown Transit Ctr Gate A at 12:06 PM canceled today
+**Summary**: Route 10 trip departing Leamington Ramp & Lower - Gate #7 at 1:52 PM and six other trips canceled today
 
 [Official Agency Advisory](https://www.metrotransit.org/route/10)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 10 trips departing Leamington Ramp & Lower - Gate #7 at 10:51 AM and departing Northtown Transit Ctr Gate A at 12:06 PM canceled today
+**Header**: Route 10 trip departing Leamington Ramp & Lower - Gate #7 at 1:52 PM and six other trips canceled today
+
+```text
+Affected northbound trips:
+departing Leamington Ramp & Lower - Gate #7 at 1:52 PM
+departing Leamington Ramp & Lower - Gate #7 at 4:41 PM
+departing Leamington Ramp & Lower - Gate #7 at 6:47 PM
+departing Leamington Ramp & Lower - Gate #7 at 9:06 PM
+
+Affected southbound trips:
+departing Northtown Transit Ctr Gate A at 3:15 PM
+departing 53rd Ave NE & Petco at 5:44 PM
+departing Northtown Transit Ctr Gate A at 8:04 PM
+```
 
 </details>
 
 ---
 
-### 🚨 Route 94: Westbound 8:54 AM Trip Canceled (Union Depot & Gate A1)
+### 🚨 Route 10: Southbound 3:15 PM Trip Canceled (22nd Ave NE & Edison High - Gate A)
 
-- **Affected Routes**: `Route 94`
-- **Direction**: Westbound
+- **Affected Routes**: `Route 10`
+- **Direction**: Southbound
 - **Severity**: `Critical`
 
-**Summary**: Westbound Route 94 trip departing Union Depot & Gate A1 at 8:54 AM canceled today due to mechanical issue
+**Summary**: Southbound Route 10 trip departing 22nd Ave NE & Edison High - Gate A at 3:15 PM canceled today
 
-[Official Agency Advisory](https://www.metrotransit.org/route/94)
+[Official Agency Advisory](https://www.metrotransit.org/route/10)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Westbound Route 94 trip departing Union Depot & Gate A1 at 8:54 AM canceled today due to mechanical issue
+**Header**: Southbound Route 10 trip departing 22nd Ave NE & Edison High - Gate A at 3:15 PM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 14: Northbound 1:49 PM Trip Canceled (66th St E & Richfield Pkwy / 16th Ave)
+
+- **Affected Routes**: `Route 14`
+- **Direction**: Northbound
+- **Severity**: `Critical`
+
+**Summary**: Northbound Route 14 trip departing 66th St E & Richfield Pkwy / 16th Ave at 1:49 PM canceled today due to mechanical issue
+
+[Official Agency Advisory](https://www.metrotransit.org/route/14)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Northbound Route 14 trip departing 66th St E & Richfield Pkwy / 16th Ave at 1:49 PM canceled today due to mechanical issue
+
+</details>
+
+---
+
+### 🚨 Route 17: Eastbound 1:14 PM Trip Canceled (Blake Rd Station)
+
+- **Affected Routes**: `Route 17`
+- **Direction**: Eastbound
+- **Severity**: `Critical`
+
+**Summary**: Eastbound Route 17 trip departing Blake Rd Station at 1:14 PM canceled today due to mechanical issue
+
+[Official Agency Advisory](https://www.metrotransit.org/route/17)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Eastbound Route 17 trip departing Blake Rd Station at 1:14 PM canceled today due to mechanical issue
+
+</details>
+
+---
+
+### 🚨 Route 18: Northbound 1:28 PM Trip Canceled (2nd Ave S Loop & American Blvd)
+
+- **Affected Routes**: `Route 18`
+- **Direction**: Northbound
+- **Severity**: `Critical`
+- **Closed Stops**: Stop #17988, Stop #17990, Stop #17992, Stop #17994, Stop #17996, Stop #17998, Stop #52937, Stop #56800 *(+10 more)*
+
+**Summary**: Northbound Route 18 trip departing 2nd Ave S Loop & American Blvd at 1:28 PM canceled today due to mechanical issue
+
+[Official Agency Advisory](https://www.metrotransit.org/route/18)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Northbound Route 18 trip departing 2nd Ave S Loop & American Blvd at 1:28 PM canceled today due to mechanical issue
+
+</details>
+
+---
+
+### 🚨 Route 61: Service Canceled
+
+- **Affected Routes**: `Route 61`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 61 trips departing Ramp A/7th St Transit Center at 3:12 PM and departing Smith & 5th St Station at 4:43 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/61)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 61 trips departing Ramp A/7th St Transit Center at 3:12 PM and departing Smith & 5th St Station at 4:43 PM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 71: Service Canceled
+
+- **Affected Routes**: `Route 71`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 71 trip departing Inver Hills College & Shelter at 1:38 PM and three other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/71)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 71 trip departing Inver Hills College & Shelter at 1:38 PM and three other trips canceled today
+
+```text
+Affected northbound trips:
+departing Inver Hills College & Shelter at 1:38 PM
+departing Inver Hills College & Shelter at 4:38 PM
+
+Affected southbound trips:
+departing Interstate 35E Co Rd E P&R & Walmart at 3:08 PM
+departing Interstate 35E Co Rd E P&R & Walmart at 6:11 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 83: Service Canceled
+
+- **Affected Routes**: `Route 83`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 83 trip departing Montreal Cir & Summit Brewing at 12:33 PM and six other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/83)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 83 trip departing Montreal Cir & Summit Brewing at 12:33 PM and six other trips canceled today
+
+```text
+Affected northbound trips:
+departing Montreal Cir & Summit Brewing at 12:33 PM
+departing Montreal Cir & Summit Brewing at 2:02 PM
+departing Montreal Cir & Summit Brewing at 4:01 PM
+departing Montreal Cir & Summit Brewing at 6:02 PM
+
+Affected southbound trips:
+departing Rosedale Transit Center Gate B at 1:16 PM
+departing Rosedale Transit Center Gate B at 3:15 PM
+departing Rosedale Transit Center Gate B at 5:16 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 215: Service Canceled
+
+- **Affected Routes**: `Route 215`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 215 trips departing Maplewood Mall Transit Center & Gate A at 2:16 PM and departing Sun Ray Transit Center & Gate E at 2:44 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/215)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 215 trips departing Maplewood Mall Transit Center & Gate A at 2:16 PM and departing Sun Ray Transit Center & Gate E at 2:44 PM canceled today
 
 </details>
 
@@ -546,20 +754,87 @@ Please review the affected trips and check your route schedule for alternative t
 
 ---
 
-### 🚨 Route 542: Eastbound 8:59 AM Trip Canceled (American Blvd & Social Security Admin)
+### 🚨 Route 802: Service Canceled
 
-- **Affected Routes**: `Route 542`
-- **Direction**: Eastbound
+- **Affected Routes**: `Route 802`
+- **Direction**: Both Directions
 - **Severity**: `Critical`
 
-**Summary**: Eastbound Route 542 trip departing American Blvd & Social Security Admin at 8:59 AM canceled today
+**Summary**: Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today
 
-[Official Agency Advisory](https://www.metrotransit.org/route/542)
+[Official Agency Advisory](https://www.metrotransit.org/route/802)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Eastbound Route 542 trip departing American Blvd & Social Security Admin at 8:59 AM canceled today
+**Header**: Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today
+
+```text
+Affected northbound trips:
+departing Northtown Transit Ctr Gate E at 12:34 PM
+departing Northtown Transit Ctr Gate E at 2:34 PM
+departing Northtown Transit Ctr Gate E at 4:34 PM
+
+Affected southbound trips:
+departing Anoka Tech College & Main Entrance at 11:43 AM
+departing Anoka Tech College & Main Entrance at 1:42 PM
+departing Anoka Tech College & Main Entrance at 3:42 PM
+departing Anoka Tech College & Main Entrance at 5:45 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 805: Service Canceled
+
+- **Affected Routes**: `Route 805`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: departing 1st Ave S & Monroe St; 38 PM
+departing 1st Ave S & Monroe St; 36 PM
+departing 1st Ave S & Monroe St
+
+**Summary**: Route 805 trip departing Northtown Transit Ctr Gate D at 11:34 AM and six other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/805)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 805 trip departing Northtown Transit Ctr Gate D at 11:34 AM and six other trips canceled today
+
+```text
+Affected northbound trips:
+departing Northtown Transit Ctr Gate D at 11:34 AM
+departing Northtown Transit Ctr Gate D at 1:34 PM
+departing Northtown Transit Ctr Gate D at 3:34 PM
+departing Northtown Transit Ctr Gate D at 5:34 PM
+
+Affected southbound trips:
+departing 1st Ave S & Monroe St at 12:38 PM
+departing 1st Ave S & Monroe St at 2:36 PM
+departing 1st Ave S & Monroe St at 4:36 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 850: Northbound 4:08 PM Trip Canceled (2nd Ave S & 11th St - Stop Group G)
+
+- **Affected Routes**: `Route 850`
+- **Direction**: Northbound
+- **Severity**: `Critical`
+
+**Summary**: Northbound Route 850 trip departing 2nd Ave S & 11th St - Stop Group G at 4:08 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/850)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Northbound Route 850 trip departing 2nd Ave S & 11th St - Stop Group G at 4:08 PM canceled today
 
 </details>
 
@@ -772,51 +1047,6 @@ Southbound buses will travel the regular route on 2nd St NE to 15th Ave NE, righ
 
 Affected stops:
 2nd St NE & 15th Ave NE - Stop #14664 (northbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 11: Detour via 3rd Ave S & 24th St E
-
-- **Affected Routes**: `Route 11`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: 3rd Ave S & 24th St E; 3rd Ave S & Franklin Ave E; 3rd Ave S & 22nd St E; 3rd Ave S & 25th St E; right on 3rd Ave S & resume regular route.
-
-Affected st
-- **Closed Stops**: 3rd Ave S & 22nd St E (Stop #17764), 3rd Ave S & 24th St E (Stop #17708), Stop #17763, Stop #17765, Stop #17707, Stop #17709
-
-**Summary**: Route 11 detoured off 3rd Ave S from 24th St E to 22nd St E until later today. Board at: 3rd Ave S & 24th St E - Stop #17763 (northbound); 3rd Ave S & Franklin Ave E - Stop #17765 (northbound).
-
-> 💡 **Rider Action**: Board at: 3rd Ave S & 24th St E - Stop #17763 (northbound); 3rd Ave S & Franklin Ave E - Stop #17765 (northbound)
-
-> 🔄 **Detour Path**: Northbound buses will travel regular route on 3rd Ave S to 24th St E, left on 24th St E, right on Stevens Ave, right on 22nd St E, left on 3rd Ave S and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/11)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 11 detoured off 3rd Ave S from 24th St E to 22nd St E until later today
-
-```text
-For northbound Route 11 get on/off buses at:
-3rd Ave S & 24th St E - Stop #17763 (northbound)
-3rd Ave S & Franklin Ave E - Stop #17765 (northbound)
-
-For southbound Route 11 get on/off buses at:
-3rd Ave S & 22nd St E - Stop #17707 (southbound)
-3rd Ave S & 25th St E - Stop #17709 (southbound)
-
-Northbound buses will travel regular route on 3rd Ave S to 24th St E, left on 24th St E, right on Stevens Ave, right on 22nd St E, left on 3rd Ave S and resume regular route.
-
-Southbound buses will travel regular route on 3rd Ave S to 22nd St E, right on 22nd St E, left on Stevens Ave, left on 24th St E, right on 3rd Ave S and resume regular route.
-
-Affected stops:
-3rd Ave S & 22nd St E - Stop #17764 (northbound)
-3rd Ave S & 24th St E - Stop #17708 (southbound)
 ```
 
 </details>
