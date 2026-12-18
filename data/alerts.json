@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-17T22:43:30.353Z",
-    "totalAlerts": 88,
-    "criticalCount": 23,
+    "generatedAt": "2026-12-18T02:03:20.828Z",
+    "totalAlerts": 82,
+    "criticalCount": 17,
     "moderateCount": 29,
     "minorCount": 36,
     "affectedRoutesCount": 63,
@@ -11,940 +11,6 @@
     ]
   },
   "alerts": [
-    {
-      "id": "56422",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO B Line: Service Canceled",
-      "summary": "B Line trip departing Union Depot & Gate A1 at 2:30 PM and two other trips canceled today",
-      "affectedRoutes": [
-        "METRO B Line"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "departing Lake St W & France Ave S"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-17T20:50:00.000Z",
-        "end": "2026-12-18T01:43:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/bline",
-      "updatedAt": "2026-12-17T20:51:13.000Z",
-      "rawHeader": "B Line trip departing Union Depot & Gate A1 at 2:30 PM and two other trips canceled today",
-      "rawDescription": "Affected eastbound trips:\r\ndeparting Lake St W & France Ave S at 3:58 PM\r\n\nAffected westbound trips:\r\ndeparting Union Depot & Gate A1 at 2:30 PM\r\ndeparting Union Depot & Gate A1 at 5:33 PM"
-    },
-    {
-      "id": "56428",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO B Line: Westbound 4:00 PM Trip Canceled (Union Depot & Gate A1)",
-      "summary": "Westbound B Line trip departing Union Depot & Gate A1 at 4:00 PM canceled today due to traffic",
-      "affectedRoutes": [
-        "METRO B Line"
-      ],
-      "direction": "Westbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-17T22:30:00.000Z",
-        "end": "2026-12-18T00:13:00.000Z"
-      },
-      "cause": "OTHER_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/bline",
-      "updatedAt": "2026-12-17T22:30:54.000Z",
-      "rawHeader": "Westbound B Line trip departing Union Depot & Gate A1 at 4:00 PM canceled today due to traffic",
-      "rawDescription": ""
-    },
-    {
-      "id": "56430",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO Gold Line: Eastbound 3:41 PM Trip Canceled (Smith & 5th St Station)",
-      "summary": "Eastbound Gold Line trip departing Smith & 5th St Station at 3:41 PM canceled",
-      "affectedRoutes": [
-        "METRO Gold Line"
-      ],
-      "direction": "Eastbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-17T22:34:00.000Z",
-        "end": "2026-12-17T23:15:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/gold",
-      "updatedAt": "2026-12-17T22:35:07.000Z",
-      "rawHeader": "Eastbound Gold Line trip departing Smith & 5th St Station at 3:41 PM canceled",
-      "rawDescription": ""
-    },
-    {
-      "id": "56429",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 38: Service Advisory",
-      "summary": "Eastbound Route 38 trip departing Bren Rd E & Blue Circle Dr at 4:20 PM will start from Lake & Hennepin. Previous stops missed due to mechanical issue",
-      "affectedRoutes": [
-        "Route 38"
-      ],
-      "direction": "Eastbound",
-      "intersections": [],
-      "closedStopIds": [
-        "16827",
-        "40250",
-        "3592",
-        "3615",
-        "43380",
-        "43587",
-        "4719",
-        "4721",
-        "4803",
-        "4804",
-        "4805",
-        "4806",
-        "4807",
-        "4808",
-        "4809",
-        "4810",
-        "4812",
-        "4813",
-        "4814",
-        "4818",
-        "4819",
-        "4820",
-        "48208",
-        "48209",
-        "48211",
-        "48212",
-        "48213",
-        "4822",
-        "4828",
-        "4829",
-        "48312",
-        "48313",
-        "4834",
-        "4836",
-        "48379",
-        "48392",
-        "4844",
-        "4848",
-        "4849",
-        "4850",
-        "4852",
-        "4853",
-        "4854",
-        "4855",
-        "4856",
-        "56512",
-        "52266",
-        "52523",
-        "4858",
-        "4859",
-        "4860",
-        "41302",
-        "41311",
-        "41703",
-        "4864",
-        "4866",
-        "4862",
-        "51029",
-        "51030",
-        "51120",
-        "50095",
-        "50109"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "16827"
-        },
-        {
-          "id": "40250"
-        },
-        {
-          "id": "3592"
-        },
-        {
-          "id": "3615"
-        },
-        {
-          "id": "43380"
-        },
-        {
-          "id": "43587"
-        },
-        {
-          "id": "4719"
-        },
-        {
-          "id": "4721"
-        },
-        {
-          "id": "4803"
-        },
-        {
-          "id": "4804"
-        },
-        {
-          "id": "4805"
-        },
-        {
-          "id": "4806"
-        },
-        {
-          "id": "4807"
-        },
-        {
-          "id": "4808"
-        },
-        {
-          "id": "4809"
-        },
-        {
-          "id": "4810"
-        },
-        {
-          "id": "4812"
-        },
-        {
-          "id": "4813"
-        },
-        {
-          "id": "4814"
-        },
-        {
-          "id": "4818"
-        },
-        {
-          "id": "4819"
-        },
-        {
-          "id": "4820"
-        },
-        {
-          "id": "48208"
-        },
-        {
-          "id": "48209"
-        },
-        {
-          "id": "48211"
-        },
-        {
-          "id": "48212"
-        },
-        {
-          "id": "48213"
-        },
-        {
-          "id": "4822"
-        },
-        {
-          "id": "4828"
-        },
-        {
-          "id": "4829"
-        },
-        {
-          "id": "48312"
-        },
-        {
-          "id": "48313"
-        },
-        {
-          "id": "4834"
-        },
-        {
-          "id": "4836"
-        },
-        {
-          "id": "48379"
-        },
-        {
-          "id": "48392"
-        },
-        {
-          "id": "4844"
-        },
-        {
-          "id": "4848"
-        },
-        {
-          "id": "4849"
-        },
-        {
-          "id": "4850"
-        },
-        {
-          "id": "4852"
-        },
-        {
-          "id": "4853"
-        },
-        {
-          "id": "4854"
-        },
-        {
-          "id": "4855"
-        },
-        {
-          "id": "4856"
-        },
-        {
-          "id": "56512"
-        },
-        {
-          "id": "52266"
-        },
-        {
-          "id": "52523"
-        },
-        {
-          "id": "4858"
-        },
-        {
-          "id": "4859"
-        },
-        {
-          "id": "4860"
-        },
-        {
-          "id": "41302"
-        },
-        {
-          "id": "41311"
-        },
-        {
-          "id": "41703"
-        },
-        {
-          "id": "4864"
-        },
-        {
-          "id": "4866"
-        },
-        {
-          "id": "4862"
-        },
-        {
-          "id": "51029"
-        },
-        {
-          "id": "51030"
-        },
-        {
-          "id": "51120"
-        },
-        {
-          "id": "50095"
-        },
-        {
-          "id": "50109"
-        }
-      ],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-17T22:32:00.000Z",
-        "end": "2026-12-18T00:53:00.000Z"
-      },
-      "cause": "TECHNICAL_PROBLEM",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/38",
-      "updatedAt": "2026-12-17T22:33:57.000Z",
-      "rawHeader": "Eastbound Route 38 trip departing Bren Rd E & Blue Circle Dr at 4:20 PM will start from Lake & Hennepin. Previous stops missed due to mechanical issue",
-      "rawDescription": ""
-    },
-    {
-      "id": "56427",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 68: Service Advisory",
-      "summary": "Northbound Route 68 trip departing South St & 5th Ave S at 3:39 PM will start from Jackson & 14th. Previous stops missed due to collision",
-      "affectedRoutes": [
-        "Route 68"
-      ],
-      "direction": "Northbound",
-      "intersections": [],
-      "closedStopIds": [
-        "47054",
-        "47055",
-        "42445",
-        "425",
-        "426",
-        "43286",
-        "43287",
-        "43288",
-        "40033",
-        "40088",
-        "40110",
-        "2565",
-        "2566",
-        "258",
-        "259",
-        "260",
-        "2605",
-        "2606",
-        "2607",
-        "2608",
-        "2609",
-        "261",
-        "2610",
-        "49112",
-        "50101",
-        "4988",
-        "49936",
-        "51470",
-        "51611",
-        "50667",
-        "10116",
-        "41293",
-        "48568",
-        "48569",
-        "57625",
-        "56425",
-        "56770",
-        "56771",
-        "53340",
-        "53402",
-        "53403",
-        "53404",
-        "53405",
-        "9676",
-        "9695",
-        "9696",
-        "9698",
-        "9754",
-        "9756",
-        "9757",
-        "9758",
-        "9759",
-        "9760",
-        "9761",
-        "9766",
-        "9767",
-        "9768",
-        "9769",
-        "9773",
-        "9775",
-        "9776",
-        "9778",
-        "9779",
-        "9780",
-        "9781",
-        "9782",
-        "9783",
-        "9784",
-        "9785",
-        "9786",
-        "9787",
-        "9788",
-        "9790",
-        "9791",
-        "9806",
-        "9808",
-        "9810",
-        "9812",
-        "9815",
-        "9816",
-        "9817",
-        "9818",
-        "9819",
-        "9820",
-        "9821",
-        "9822",
-        "9823",
-        "9825",
-        "9826",
-        "9827",
-        "9828",
-        "9829",
-        "9830",
-        "9832",
-        "9834",
-        "9839",
-        "9840",
-        "9841",
-        "9842",
-        "9843",
-        "9844",
-        "9845",
-        "9846",
-        "9847",
-        "9849",
-        "9850",
-        "9852",
-        "9854",
-        "9855",
-        "9859",
-        "9862",
-        "9864",
-        "9866",
-        "9870",
-        "9871",
-        "9872",
-        "9874",
-        "9875",
-        "9876",
-        "9877",
-        "9878",
-        "9881",
-        "9883",
-        "9884",
-        "9885",
-        "9886",
-        "9888",
-        "9890",
-        "9891",
-        "9893",
-        "9894"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "47054"
-        },
-        {
-          "id": "47055"
-        },
-        {
-          "id": "42445"
-        },
-        {
-          "id": "425"
-        },
-        {
-          "id": "426"
-        },
-        {
-          "id": "43286"
-        },
-        {
-          "id": "43287"
-        },
-        {
-          "id": "43288"
-        },
-        {
-          "id": "40033"
-        },
-        {
-          "id": "40088"
-        },
-        {
-          "id": "40110"
-        },
-        {
-          "id": "2565"
-        },
-        {
-          "id": "2566"
-        },
-        {
-          "id": "258"
-        },
-        {
-          "id": "259"
-        },
-        {
-          "id": "260"
-        },
-        {
-          "id": "2605"
-        },
-        {
-          "id": "2606"
-        },
-        {
-          "id": "2607"
-        },
-        {
-          "id": "2608"
-        },
-        {
-          "id": "2609"
-        },
-        {
-          "id": "261"
-        },
-        {
-          "id": "2610"
-        },
-        {
-          "id": "49112"
-        },
-        {
-          "id": "50101"
-        },
-        {
-          "id": "4988"
-        },
-        {
-          "id": "49936"
-        },
-        {
-          "id": "51470"
-        },
-        {
-          "id": "51611"
-        },
-        {
-          "id": "50667"
-        },
-        {
-          "id": "10116"
-        },
-        {
-          "id": "41293"
-        },
-        {
-          "id": "48568"
-        },
-        {
-          "id": "48569"
-        },
-        {
-          "id": "57625"
-        },
-        {
-          "id": "56425"
-        },
-        {
-          "id": "56770"
-        },
-        {
-          "id": "56771"
-        },
-        {
-          "id": "53340"
-        },
-        {
-          "id": "53402"
-        },
-        {
-          "id": "53403"
-        },
-        {
-          "id": "53404"
-        },
-        {
-          "id": "53405"
-        },
-        {
-          "id": "9676"
-        },
-        {
-          "id": "9695"
-        },
-        {
-          "id": "9696"
-        },
-        {
-          "id": "9698"
-        },
-        {
-          "id": "9754"
-        },
-        {
-          "id": "9756"
-        },
-        {
-          "id": "9757"
-        },
-        {
-          "id": "9758"
-        },
-        {
-          "id": "9759"
-        },
-        {
-          "id": "9760"
-        },
-        {
-          "id": "9761"
-        },
-        {
-          "id": "9766"
-        },
-        {
-          "id": "9767"
-        },
-        {
-          "id": "9768"
-        },
-        {
-          "id": "9769"
-        },
-        {
-          "id": "9773"
-        },
-        {
-          "id": "9775"
-        },
-        {
-          "id": "9776"
-        },
-        {
-          "id": "9778"
-        },
-        {
-          "id": "9779"
-        },
-        {
-          "id": "9780"
-        },
-        {
-          "id": "9781"
-        },
-        {
-          "id": "9782"
-        },
-        {
-          "id": "9783"
-        },
-        {
-          "id": "9784"
-        },
-        {
-          "id": "9785"
-        },
-        {
-          "id": "9786"
-        },
-        {
-          "id": "9787"
-        },
-        {
-          "id": "9788"
-        },
-        {
-          "id": "9790"
-        },
-        {
-          "id": "9791"
-        },
-        {
-          "id": "9806"
-        },
-        {
-          "id": "9808"
-        },
-        {
-          "id": "9810"
-        },
-        {
-          "id": "9812"
-        },
-        {
-          "id": "9815"
-        },
-        {
-          "id": "9816"
-        },
-        {
-          "id": "9817"
-        },
-        {
-          "id": "9818"
-        },
-        {
-          "id": "9819"
-        },
-        {
-          "id": "9820"
-        },
-        {
-          "id": "9821"
-        },
-        {
-          "id": "9822"
-        },
-        {
-          "id": "9823"
-        },
-        {
-          "id": "9825"
-        },
-        {
-          "id": "9826"
-        },
-        {
-          "id": "9827"
-        },
-        {
-          "id": "9828"
-        },
-        {
-          "id": "9829"
-        },
-        {
-          "id": "9830"
-        },
-        {
-          "id": "9832"
-        },
-        {
-          "id": "9834"
-        },
-        {
-          "id": "9839"
-        },
-        {
-          "id": "9840"
-        },
-        {
-          "id": "9841"
-        },
-        {
-          "id": "9842"
-        },
-        {
-          "id": "9843"
-        },
-        {
-          "id": "9844"
-        },
-        {
-          "id": "9845"
-        },
-        {
-          "id": "9846"
-        },
-        {
-          "id": "9847"
-        },
-        {
-          "id": "9849"
-        },
-        {
-          "id": "9850"
-        },
-        {
-          "id": "9852"
-        },
-        {
-          "id": "9854"
-        },
-        {
-          "id": "9855"
-        },
-        {
-          "id": "9859"
-        },
-        {
-          "id": "9862"
-        },
-        {
-          "id": "9864"
-        },
-        {
-          "id": "9866"
-        },
-        {
-          "id": "9870"
-        },
-        {
-          "id": "9871"
-        },
-        {
-          "id": "9872"
-        },
-        {
-          "id": "9874"
-        },
-        {
-          "id": "9875"
-        },
-        {
-          "id": "9876"
-        },
-        {
-          "id": "9877"
-        },
-        {
-          "id": "9878"
-        },
-        {
-          "id": "9881"
-        },
-        {
-          "id": "9883"
-        },
-        {
-          "id": "9884"
-        },
-        {
-          "id": "9885"
-        },
-        {
-          "id": "9886"
-        },
-        {
-          "id": "9888"
-        },
-        {
-          "id": "9890"
-        },
-        {
-          "id": "9891"
-        },
-        {
-          "id": "9893"
-        },
-        {
-          "id": "9894"
-        }
-      ],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-17T22:04:00.000Z",
-        "end": "2026-12-17T23:39:00.000Z"
-      },
-      "cause": "ACCIDENT",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/68",
-      "updatedAt": "2026-12-17T22:16:04.000Z",
-      "rawHeader": "Northbound Route 68 trip departing South St & 5th Ave S at 3:39 PM will start from Jackson & 14th. Previous stops missed due to collision",
-      "rawDescription": ""
-    },
-    {
-      "id": "56411",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 71: Service Canceled",
-      "summary": "Route 71 trip departing Inver Hills College & Shelter at 1:38 PM and three other trips canceled today",
-      "affectedRoutes": [
-        "Route 71"
-      ],
-      "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-17T19:38:00.000Z",
-        "end": "2026-12-18T01:45:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/71",
-      "updatedAt": "2026-12-17T19:08:01.000Z",
-      "rawHeader": "Route 71 trip departing Inver Hills College & Shelter at 1:38 PM and three other trips canceled today",
-      "rawDescription": "Affected northbound trips:\r\ndeparting Inver Hills College & Shelter at 1:38 PM\r\ndeparting Inver Hills College & Shelter at 4:38 PM\r\n\nAffected southbound trips:\r\ndeparting Interstate 35E Co Rd E P&R & Walmart at 3:08 PM\r\ndeparting Interstate 35E Co Rd E P&R & Walmart at 6:11 PM"
-    },
     {
       "id": "55857",
       "agency": "Metro Transit",
@@ -1091,13 +157,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-17T21:36:00.000Z",
-        "end": "2026-12-18T00:23:00.000Z"
+        "start": "2026-12-21T21:36:00.000Z",
+        "end": "2026-12-22T00:23:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-17T21:06:01.000Z",
+      "updatedAt": "2026-12-18T00:38:01.000Z",
       "rawHeader": "Southbound Route 460 trip departing Gateway Ramp & Platform at 3:36 PM, at 4:15 PM, and at 4:50 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "Affected southbound trips:\r\ndeparting Gateway Ramp & Platform at 3:36 PM\r\ndeparting Gateway Ramp & Platform at 4:15 PM\r\ndeparting Gateway Ramp & Platform at 4:50 PM\r\n\nMVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -1143,13 +209,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-17T21:42:00.000Z",
-        "end": "2026-12-17T23:41:00.000Z"
+        "start": "2026-12-21T21:42:00.000Z",
+        "end": "2026-12-21T23:41:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-17T21:12:00.000Z",
+      "updatedAt": "2026-12-17T23:56:01.000Z",
       "rawHeader": "Southbound Route 470 trip departing Gateway Ramp & Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -1169,13 +235,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-17T22:45:00.000Z",
-        "end": "2026-12-18T00:43:00.000Z"
+        "start": "2026-12-21T22:45:00.000Z",
+        "end": "2026-12-22T00:43:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "OTHER_EFFECT",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-17T22:15:02.000Z",
+      "updatedAt": "2026-12-18T00:58:01.000Z",
       "rawHeader": "Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -1221,13 +287,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-17T22:31:00.000Z",
-        "end": "2026-12-18T00:25:00.000Z"
+        "start": "2026-12-18T22:31:00.000Z",
+        "end": "2026-12-19T00:25:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-17T22:01:01.000Z",
+      "updatedAt": "2026-12-18T00:40:01.000Z",
       "rawHeader": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -1247,13 +313,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-17T21:27:00.000Z",
-        "end": "2026-12-17T23:34:00.000Z"
+        "start": "2026-12-21T21:27:00.000Z",
+        "end": "2026-12-21T23:34:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-17T20:57:02.000Z",
+      "updatedAt": "2026-12-17T23:49:01.000Z",
       "rawHeader": "Southbound Route 477 trips departing Gateway Ramp & Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -1301,13 +367,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-17T21:45:00.000Z",
-        "end": "2026-12-17T23:34:00.000Z"
+        "start": "2026-12-21T21:45:00.000Z",
+        "end": "2026-12-21T23:34:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-17T21:15:01.000Z",
+      "updatedAt": "2026-12-17T23:49:01.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -1327,13 +393,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-17T22:15:00.000Z",
-        "end": "2026-12-18T00:08:00.000Z"
+        "start": "2026-12-18T22:15:00.000Z",
+        "end": "2026-12-19T00:08:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-17T21:45:01.000Z",
+      "updatedAt": "2026-12-18T00:23:01.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -1353,13 +419,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-17T21:13:00.000Z",
-        "end": "2026-12-18T01:42:00.000Z"
+        "start": "2026-12-21T21:13:00.000Z",
+        "end": "2026-12-22T01:42:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-17T20:43:02.000Z",
+      "updatedAt": "2026-12-18T01:57:01.000Z",
       "rawHeader": "Southbound Route 490 trips departing Oak St SE & 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -1379,13 +445,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-17T22:33:00.000Z",
-        "end": "2026-12-18T00:57:00.000Z"
+        "start": "2026-12-18T22:33:00.000Z",
+        "end": "2026-12-19T00:57:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-17T22:03:01.000Z",
+      "updatedAt": "2026-12-18T01:12:01.000Z",
       "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },

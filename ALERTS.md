@@ -2,155 +2,19 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-88-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-23-red)](#-critical-disruptions)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-82-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
 [![Moderate](https://img.shields.io/badge/Moderate-29-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-36-lightgrey)](#-minor-advisories)
 [![Routes](https://img.shields.io/badge/Affected%20Routes-63-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-17T22:43:30.353Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-18T02:03:20.828Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (1) • **METRO B Line** (3) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (2) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (3) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (2) • **Route 68** (2) • **Route 71** (2) • **Route 72** (2) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (3) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (1) • **METRO B Line** (1) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (1) • **Route 72** (2) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (3) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
-
-### 🚨 METRO B Line: Service Canceled
-
-- **Affected Routes**: `METRO B Line`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-- **Corridors & Intersections**: departing Lake St W & France Ave S
-
-**Summary**: B Line trip departing Union Depot & Gate A1 at 2:30 PM and two other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/bline)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: B Line trip departing Union Depot & Gate A1 at 2:30 PM and two other trips canceled today
-
-```text
-Affected eastbound trips:
-departing Lake St W & France Ave S at 3:58 PM
-
-Affected westbound trips:
-departing Union Depot & Gate A1 at 2:30 PM
-departing Union Depot & Gate A1 at 5:33 PM
-```
-
-</details>
-
----
-
-### 🚨 METRO B Line: Westbound 4:00 PM Trip Canceled (Union Depot & Gate A1)
-
-- **Affected Routes**: `METRO B Line`
-- **Direction**: Westbound
-- **Severity**: `Critical`
-
-**Summary**: Westbound B Line trip departing Union Depot & Gate A1 at 4:00 PM canceled today due to traffic
-
-[Official Agency Advisory](https://www.metrotransit.org/route/bline)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Westbound B Line trip departing Union Depot & Gate A1 at 4:00 PM canceled today due to traffic
-
-</details>
-
----
-
-### 🚨 METRO Gold Line: Eastbound 3:41 PM Trip Canceled (Smith & 5th St Station)
-
-- **Affected Routes**: `METRO Gold Line`
-- **Direction**: Eastbound
-- **Severity**: `Critical`
-
-**Summary**: Eastbound Gold Line trip departing Smith & 5th St Station at 3:41 PM canceled
-
-[Official Agency Advisory](https://www.metrotransit.org/route/gold)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Eastbound Gold Line trip departing Smith & 5th St Station at 3:41 PM canceled
-
-</details>
-
----
-
-### 🚨 Route 38: Service Advisory
-
-- **Affected Routes**: `Route 38`
-- **Direction**: Eastbound
-- **Severity**: `Critical`
-- **Closed Stops**: Stop #16827, Stop #40250, Stop #3592, Stop #3615, Stop #43380, Stop #43587, Stop #4719, Stop #4721 *(+54 more)*
-
-**Summary**: Eastbound Route 38 trip departing Bren Rd E & Blue Circle Dr at 4:20 PM will start from Lake & Hennepin. Previous stops missed due to mechanical issue
-
-[Official Agency Advisory](https://www.metrotransit.org/route/38)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Eastbound Route 38 trip departing Bren Rd E & Blue Circle Dr at 4:20 PM will start from Lake & Hennepin. Previous stops missed due to mechanical issue
-
-</details>
-
----
-
-### 🚨 Route 68: Service Advisory
-
-- **Affected Routes**: `Route 68`
-- **Direction**: Northbound
-- **Severity**: `Critical`
-- **Closed Stops**: Stop #47054, Stop #47055, Stop #42445, Stop #425, Stop #426, Stop #43286, Stop #43287, Stop #43288 *(+123 more)*
-
-**Summary**: Northbound Route 68 trip departing South St & 5th Ave S at 3:39 PM will start from Jackson & 14th. Previous stops missed due to collision
-
-[Official Agency Advisory](https://www.metrotransit.org/route/68)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Northbound Route 68 trip departing South St & 5th Ave S at 3:39 PM will start from Jackson & 14th. Previous stops missed due to collision
-
-</details>
-
----
-
-### 🚨 Route 71: Service Canceled
-
-- **Affected Routes**: `Route 71`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 71 trip departing Inver Hills College & Shelter at 1:38 PM and three other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/71)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 71 trip departing Inver Hills College & Shelter at 1:38 PM and three other trips canceled today
-
-```text
-Affected northbound trips:
-departing Inver Hills College & Shelter at 1:38 PM
-departing Inver Hills College & Shelter at 4:38 PM
-
-Affected southbound trips:
-departing Interstate 35E Co Rd E P&R & Walmart at 3:08 PM
-departing Interstate 35E Co Rd E P&R & Walmart at 6:11 PM
-```
-
-</details>
-
----
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
