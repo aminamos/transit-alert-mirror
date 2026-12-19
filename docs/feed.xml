@@ -4,53 +4,35 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Fri, 18 Dec 2026 21:01:34 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:08:10 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] METRO A Line: Southbound 2:22 PM Trip Canceled (Rosedale Transit Center Gate A)</title>
-      <link>https://www.metrotransit.org/route/aline</link>
-      <guid isPermaLink="false">Metro Transit-56470-2026-12-18T20:16:24.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 20:16:24 GMT</pubDate>
-      <category>Critical</category>
-      <category>METRO A Line</category>
-      <description>Southbound A Line trip departing Rosedale Transit Center Gate A at 2:22 PM canceled today due to maintenance work</description>
-    </item>
-    <item>
-      <title>[Critical] METRO B Line: Service Canceled</title>
+      <title>[Critical] METRO B Line: Service Advisory</title>
       <link>https://www.metrotransit.org/route/bline</link>
-      <guid isPermaLink="false">Metro Transit-56463-2026-12-18T19:21:02.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 19:21:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-56488-2026-12-19T00:30:45.000Z</guid>
+      <pubDate>Sat, 19 Dec 2026 00:30:45 GMT</pubDate>
       <category>Critical</category>
       <category>METRO B Line</category>
-      <description>B Line trips departing Lake St W &amp; France Ave S at 1:51 PM and departing Union Depot &amp; Gate A1 at 3:22 PM canceled today</description>
+      <description>Eastbound B Line trip departing Lake St W &amp; France Ave S at 6:31 PM will start from Lake &amp; I-35W Station. Previous stops missed due to medical emergency</description>
     </item>
     <item>
-      <title>[Critical] METRO E Line: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/eline</link>
-      <guid isPermaLink="false">Metro Transit-56464-2026-12-18T19:05:24.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 19:05:24 GMT</pubDate>
+      <title>[Critical] METRO C Line: Southbound 6:30 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate I)</title>
+      <link>https://www.metrotransit.org/route/cline</link>
+      <guid isPermaLink="false">Metro Transit-56489-2026-12-19T01:06:40.000Z</guid>
+      <pubDate>Sat, 19 Dec 2026 01:06:40 GMT</pubDate>
       <category>Critical</category>
-      <category>METRO E Line</category>
-      <description>E Line trips departing Westgate Station - Gate A at 1:31 PM and departing Southdale Transit Center - Gate A at 2:48 PM canceled today</description>
+      <category>METRO C Line</category>
+      <description>Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 6:30 PM canceled today due to maintenance work</description>
     </item>
     <item>
-      <title>[Critical] Route 3: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/3</link>
-      <guid isPermaLink="false">Metro Transit-56471-2026-12-18T20:30:01.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 20:30:01 GMT</pubDate>
+      <title>[Critical] METRO D Line: Service Advisory</title>
+      <link>https://www.metrotransit.org/route/dline</link>
+      <guid isPermaLink="false">Metro Transit-56485-2026-12-18T22:40:51.000Z</guid>
+      <pubDate>Fri, 18 Dec 2026 22:40:51 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 3</category>
-      <description>Route 3 trips departing Washington Ave &amp; 10th Ave N at 3:00 PM and departing Union Depot &amp; Gate A1 at 4:25 PM canceled today</description>
-    </item>
-    <item>
-      <title>[Critical] Route 4: Service Advisory</title>
-      <link>https://www.metrotransit.org/route/4</link>
-      <guid isPermaLink="false">Metro Transit-56468-2026-12-18T19:52:03.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 19:52:03 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 4</category>
-      <description>Southbound Route 4 trip departing Silver Lk &amp; Cub Foods Svc Rd / 39th Ave at 1:27 PM will start from Lyndale &amp; Lake. Previous stops missed</description>
+      <category>METRO D Line</category>
+      <description>Northbound D Line trip departing MOA Transit Station Gate A at 5:09 PM will start from 7th St &amp; 5th Ave Station at 6:02 PM today due to police activity. Previous stops will be missed</description>
     </item>
     <item>
       <title>[Critical] Route 10: Service Canceled</title>
@@ -60,51 +42,6 @@
       <category>Critical</category>
       <category>Route 10</category>
       <description>Route 10 trip departing Leamington Ramp &amp; Lower - Gate #7 at 1:52 PM and six other trips canceled today</description>
-    </item>
-    <item>
-      <title>[Critical] Route 10: Southbound 3:15 PM Trip Canceled (22nd Ave NE &amp; Edison High - Gate A)</title>
-      <link>https://www.metrotransit.org/route/10</link>
-      <guid isPermaLink="false">Metro Transit-56474-2026-12-18T20:45:01.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 20:45:01 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 10</category>
-      <description>Southbound Route 10 trip departing 22nd Ave NE &amp; Edison High - Gate A at 3:15 PM canceled today</description>
-    </item>
-    <item>
-      <title>[Critical] Route 14: Northbound 1:49 PM Trip Canceled (66th St E &amp; Richfield Pkwy / 16th Ave)</title>
-      <link>https://www.metrotransit.org/route/14</link>
-      <guid isPermaLink="false">Metro Transit-56472-2026-12-18T20:25:53.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 20:25:53 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 14</category>
-      <description>Northbound Route 14 trip departing 66th St E &amp; Richfield Pkwy / 16th Ave at 1:49 PM canceled today due to mechanical issue</description>
-    </item>
-    <item>
-      <title>[Critical] Route 17: Eastbound 1:14 PM Trip Canceled (Blake Rd Station)</title>
-      <link>https://www.metrotransit.org/route/17</link>
-      <guid isPermaLink="false">Metro Transit-56466-2026-12-18T19:42:18.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 19:42:18 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 17</category>
-      <description>Eastbound Route 17 trip departing Blake Rd Station at 1:14 PM canceled today due to mechanical issue</description>
-    </item>
-    <item>
-      <title>[Critical] Route 18: Northbound 1:28 PM Trip Canceled (2nd Ave S Loop &amp; American Blvd)</title>
-      <link>https://www.metrotransit.org/route/18</link>
-      <guid isPermaLink="false">Metro Transit-56469-2026-12-18T20:07:50.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 20:07:50 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 18</category>
-      <description>Northbound Route 18 trip departing 2nd Ave S Loop &amp; American Blvd at 1:28 PM canceled today due to mechanical issue</description>
-    </item>
-    <item>
-      <title>[Critical] Route 61: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/61</link>
-      <guid isPermaLink="false">Metro Transit-56476-2026-12-18T20:42:01.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 20:42:01 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 61</category>
-      <description>Route 61 trips departing Ramp A/7th St Transit Center at 3:12 PM and departing Smith &amp; 5th St Station at 4:43 PM canceled today</description>
     </item>
     <item>
       <title>[Critical] Route 71: Service Canceled</title>
@@ -125,13 +62,13 @@
       <description>Route 83 trip departing Montreal Cir &amp; Summit Brewing at 12:33 PM and six other trips canceled today</description>
     </item>
     <item>
-      <title>[Critical] Route 215: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/215</link>
-      <guid isPermaLink="false">Metro Transit-56473-2026-12-18T20:29:21.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 20:29:21 GMT</pubDate>
+      <title>[Critical] Route 323: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/323</link>
+      <guid isPermaLink="false">Metro Transit-56486-2026-12-19T00:16:02.000Z</guid>
+      <pubDate>Sat, 19 Dec 2026 00:16:02 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 215</category>
-      <description>Route 215 trips departing Maplewood Mall Transit Center &amp; Gate A at 2:16 PM and departing Sun Ray Transit Center &amp; Gate E at 2:44 PM canceled today</description>
+      <category>Route 323</category>
+      <description>Route 323 trip departing Sun Ray Transit Center &amp; Gate C at 6:46 PM and twelve other trips canceled today</description>
     </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
@@ -226,8 +163,8 @@
     <item>
       <title>[Critical] Route 477: Southbound 4:31 PM Trip Canceled (Gateway Ramp &amp; Platform)</title>
       <link>https://www.metrotransit.org/route/477</link>
-      <guid isPermaLink="false">Metro Transit-55868-2026-12-18T06:00:02.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55868-2026-12-19T00:40:01.000Z</guid>
+      <pubDate>Sat, 19 Dec 2026 00:40:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 477</category>
       <description>Southbound Route 477 trip departing Gateway Ramp &amp; Platform at 4:31 PM canceled weekdays through Fri Jan 1</description>
@@ -262,8 +199,8 @@
     <item>
       <title>[Critical] Route 480: Southbound 4:15 PM Trip Canceled (Union Depot &amp; Gate A1)</title>
       <link>https://www.metrotransit.org/route/480</link>
-      <guid isPermaLink="false">Metro Transit-55873-2026-12-18T06:00:02.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55873-2026-12-19T00:23:01.000Z</guid>
+      <pubDate>Sat, 19 Dec 2026 00:23:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 480</category>
       <description>Southbound Route 480 trip departing Union Depot &amp; Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1</description>
@@ -280,8 +217,8 @@
     <item>
       <title>[Critical] Route 490: Southbound 4:33 PM Trip Canceled (Oak St SE &amp; 4th St SE)</title>
       <link>https://www.metrotransit.org/route/490</link>
-      <guid isPermaLink="false">Metro Transit-55875-2026-12-18T06:00:02.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55875-2026-12-18T22:03:02.000Z</guid>
+      <pubDate>Fri, 18 Dec 2026 22:03:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 490</category>
       <description>Southbound Route 490 trip departing Oak St SE &amp; 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1</description>
@@ -305,15 +242,6 @@
       <description>Route 805 trip departing Northtown Transit Ctr Gate D at 11:34 AM and six other trips canceled today</description>
     </item>
     <item>
-      <title>[Critical] Route 850: Northbound 4:08 PM Trip Canceled (2nd Ave S &amp; 11th St - Stop Group G)</title>
-      <link>https://www.metrotransit.org/route/850</link>
-      <guid isPermaLink="false">Metro Transit-56475-2026-12-18T20:33:29.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 20:33:29 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 850</category>
-      <description>Northbound Route 850 trip departing 2nd Ave S &amp; 11th St - Stop Group G at 4:08 PM canceled today</description>
-    </item>
-    <item>
       <title>[Moderate] METRO B Line: Detour via Selby Ave &amp; Mackubin St</title>
       <link>https://www.metrotransit.org/route/bline</link>
       <guid isPermaLink="false">Metro Transit-56407-2026-12-17T14:55:12.000Z</guid>
@@ -321,6 +249,15 @@
       <category>Moderate</category>
       <category>METRO B Line</category>
       <description>METRO B Line detoured off Selby Ave from Arundel St to Western Ave beginning Tue Dec 22 at 8:00 AM until further notice due to construction. Board at: Selby &amp; Dale Station - Stop #17022 (eastbound); Selby Ave &amp; Mackubin St - Stop #17026 (eastbound); Selby Ave &amp; Farrington St - Stop #17034 (eastbound). | Action: Board at: Selby &amp; Dale Station - Stop #17022 (eastbound); Selby Ave &amp; Mackubin St - Stop #17026 (eastbound); Selby Ave &amp; Farrington St - Stop #17034 (eastbound)</description>
+    </item>
+    <item>
+      <title>[Moderate] METRO Blue Line, METRO Green Line: Service Advisory</title>
+      <link>https://github.com/aminamos/transit-alert-mirror</link>
+      <guid isPermaLink="false">Metro Transit-52273-2026-12-18T22:00:02.000Z</guid>
+      <pubDate>Fri, 18 Dec 2026 22:00:02 GMT</pubDate>
+      <category>Moderate</category>
+      <category>METRO Blue Line, METRO Green Line</category>
+      <description>METRO Blue Line and Green Line service advisory: Transfer between trains at Government Plaza Station during the Vikings game on 12/20 from 4pm - 11:30pm</description>
     </item>
     <item>
       <title>[Moderate] METRO Blue Line: Service Advisory</title>
@@ -573,6 +510,15 @@
       <category>Minor</category>
       <category>METRO A Line</category>
       <description>Effective Saturday, Dec. 5, service changes begin on the METRO A Line</description>
+    </item>
+    <item>
+      <title>[Minor] METRO Blue Line: Service Advisory</title>
+      <link>https://www.metrotransit.org/route/blue</link>
+      <guid isPermaLink="false">Metro Transit-56487-2026-12-19T00:14:43.000Z</guid>
+      <pubDate>Sat, 19 Dec 2026 00:14:43 GMT</pubDate>
+      <category>Minor</category>
+      <category>METRO Blue Line</category>
+      <description>Northbound Blue Line trip departing Mall of America Station at 5:58 PM delayed up to 15 minutes today due to mechanical issue</description>
     </item>
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on the METRO E Line</title>

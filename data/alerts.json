@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-18T21:01:34.119Z",
-    "totalAlerts": 98,
-    "criticalCount": 34,
-    "moderateCount": 28,
-    "minorCount": 36,
+    "generatedAt": "2026-12-19T01:08:10.867Z",
+    "totalAlerts": 92,
+    "criticalCount": 26,
+    "moderateCount": 29,
+    "minorCount": 37,
     "affectedRoutesCount": 70,
     "agencies": [
       "Metro Transit"
@@ -12,341 +12,219 @@
   },
   "alerts": [
     {
-      "id": "56470",
+      "id": "56488",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "METRO A Line: Southbound 2:22 PM Trip Canceled (Rosedale Transit Center Gate A)",
-      "summary": "Southbound A Line trip departing Rosedale Transit Center Gate A at 2:22 PM canceled today due to maintenance work",
-      "affectedRoutes": [
-        "METRO A Line"
-      ],
-      "direction": "Southbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-18T20:22:00.000Z",
-        "end": "2026-12-18T21:55:00.000Z"
-      },
-      "cause": "MAINTENANCE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/aline",
-      "updatedAt": "2026-12-18T20:16:24.000Z",
-      "rawHeader": "Southbound A Line trip departing Rosedale Transit Center Gate A at 2:22 PM canceled today due to maintenance work",
-      "rawDescription": ""
-    },
-    {
-      "id": "56463",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO B Line: Service Canceled",
-      "summary": "B Line trips departing Lake St W & France Ave S at 1:51 PM and departing Union Depot & Gate A1 at 3:22 PM canceled today",
+      "title": "METRO B Line: Service Advisory",
+      "summary": "Eastbound B Line trip departing Lake St W & France Ave S at 6:31 PM will start from Lake & I-35W Station. Previous stops missed due to medical emergency",
       "affectedRoutes": [
         "METRO B Line"
       ],
-      "direction": "Both Directions",
-      "intersections": [
-        "B Line trips departing Lake St W & France Ave S"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-18T19:51:00.000Z",
-        "end": "2026-12-18T23:34:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/bline",
-      "updatedAt": "2026-12-18T19:21:02.000Z",
-      "rawHeader": "B Line trips departing Lake St W & France Ave S at 1:51 PM and departing Union Depot & Gate A1 at 3:22 PM canceled today",
-      "rawDescription": ""
-    },
-    {
-      "id": "56464",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO E Line: Service Canceled",
-      "summary": "E Line trips departing Westgate Station - Gate A at 1:31 PM and departing Southdale Transit Center - Gate A at 2:48 PM canceled today",
-      "affectedRoutes": [
-        "METRO E Line"
-      ],
-      "direction": "Both Directions",
+      "direction": "Eastbound",
       "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-18T19:31:00.000Z",
-        "end": "2026-12-18T22:46:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/eline",
-      "updatedAt": "2026-12-18T19:05:24.000Z",
-      "rawHeader": "E Line trips departing Westgate Station - Gate A at 1:31 PM and departing Southdale Transit Center - Gate A at 2:48 PM canceled today",
-      "rawDescription": ""
-    },
-    {
-      "id": "56471",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 3: Service Canceled",
-      "summary": "Route 3 trips departing Washington Ave & 10th Ave N at 3:00 PM and departing Union Depot & Gate A1 at 4:25 PM canceled today",
-      "affectedRoutes": [
-        "Route 3"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Route 3 trips departing Washington Ave & 10th Ave N"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-18T21:00:00.000Z",
-        "end": "2026-12-19T00:37:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/3",
-      "updatedAt": "2026-12-18T20:30:01.000Z",
-      "rawHeader": "Route 3 trips departing Washington Ave & 10th Ave N at 3:00 PM and departing Union Depot & Gate A1 at 4:25 PM canceled today",
-      "rawDescription": ""
-    },
-    {
-      "id": "56468",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 4: Service Advisory",
-      "summary": "Southbound Route 4 trip departing Silver Lk & Cub Foods Svc Rd / 39th Ave at 1:27 PM will start from Lyndale & Lake. Previous stops missed",
-      "affectedRoutes": [
-        "Route 4"
-      ],
-      "direction": "Southbound",
-      "intersections": [
-        "Cub Foods Svc Rd & 39th Ave"
-      ],
       "closedStopIds": [
-        "14153",
-        "17916",
-        "17917",
-        "17919",
-        "17921",
-        "17922",
-        "17923",
-        "17925",
-        "17927",
-        "17928",
-        "17931",
-        "17971",
-        "15553",
-        "15559",
-        "15562",
-        "15711",
-        "15991",
-        "15992",
-        "15998",
-        "15999",
-        "16002",
-        "16003",
-        "16015",
-        "16019",
-        "16023",
-        "16031",
-        "16032",
-        "16035",
-        "16041",
-        "16044",
-        "16045",
-        "16046",
-        "16057",
-        "56679",
-        "56700",
-        "56762",
-        "20046",
-        "20047",
-        "42298",
-        "42303",
-        "42306",
-        "42448",
-        "52033",
-        "14937",
-        "14947",
-        "102",
-        "103",
-        "104",
-        "106",
-        "11684"
+        "57314",
+        "57354",
+        "57355",
+        "57356",
+        "57359",
+        "5805",
+        "4866",
+        "4862"
       ],
       "closedStopDetails": [
         {
-          "id": "14153"
+          "id": "57314"
         },
         {
-          "id": "17916"
+          "id": "57354"
         },
         {
-          "id": "17917"
+          "id": "57355"
         },
         {
-          "id": "17919"
+          "id": "57356"
         },
         {
-          "id": "17921"
+          "id": "57359"
         },
         {
-          "id": "17922"
+          "id": "5805"
         },
         {
-          "id": "17923"
+          "id": "4866"
         },
         {
-          "id": "17925"
-        },
-        {
-          "id": "17927"
-        },
-        {
-          "id": "17928"
-        },
-        {
-          "id": "17931"
-        },
-        {
-          "id": "17971"
-        },
-        {
-          "id": "15553"
-        },
-        {
-          "id": "15559"
-        },
-        {
-          "id": "15562"
-        },
-        {
-          "id": "15711"
-        },
-        {
-          "id": "15991"
-        },
-        {
-          "id": "15992"
-        },
-        {
-          "id": "15998"
-        },
-        {
-          "id": "15999"
-        },
-        {
-          "id": "16002"
-        },
-        {
-          "id": "16003"
-        },
-        {
-          "id": "16015"
-        },
-        {
-          "id": "16019"
-        },
-        {
-          "id": "16023"
-        },
-        {
-          "id": "16031"
-        },
-        {
-          "id": "16032"
-        },
-        {
-          "id": "16035"
-        },
-        {
-          "id": "16041"
-        },
-        {
-          "id": "16044"
-        },
-        {
-          "id": "16045"
-        },
-        {
-          "id": "16046"
-        },
-        {
-          "id": "16057"
-        },
-        {
-          "id": "56679"
-        },
-        {
-          "id": "56700"
-        },
-        {
-          "id": "56762"
-        },
-        {
-          "id": "20046"
-        },
-        {
-          "id": "20047"
-        },
-        {
-          "id": "42298"
-        },
-        {
-          "id": "42303"
-        },
-        {
-          "id": "42306"
-        },
-        {
-          "id": "42448"
-        },
-        {
-          "id": "52033"
-        },
-        {
-          "id": "14937"
-        },
-        {
-          "id": "14947"
-        },
-        {
-          "id": "102"
-        },
-        {
-          "id": "103"
-        },
-        {
-          "id": "104"
-        },
-        {
-          "id": "106"
-        },
-        {
-          "id": "11684"
+          "id": "4862"
         }
       ],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-18T19:51:00.000Z",
-        "end": "2026-12-18T21:43:00.000Z"
+        "start": "2026-12-19T00:31:00.000Z",
+        "end": "2026-12-19T02:36:00.000Z"
       },
-      "cause": "UNKNOWN_CAUSE",
+      "cause": "MEDICAL_EMERGENCY",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/4",
-      "updatedAt": "2026-12-18T19:52:03.000Z",
-      "rawHeader": "Southbound Route 4 trip departing Silver Lk & Cub Foods Svc Rd / 39th Ave at 1:27 PM will start from Lyndale & Lake. Previous stops missed",
+      "url": "https://www.metrotransit.org/route/bline",
+      "updatedAt": "2026-12-19T00:30:45.000Z",
+      "rawHeader": "Eastbound B Line trip departing Lake St W & France Ave S at 6:31 PM will start from Lake & I-35W Station. Previous stops missed due to medical emergency",
+      "rawDescription": ""
+    },
+    {
+      "id": "56489",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "METRO C Line: Southbound 6:30 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate I)",
+      "summary": "Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 6:30 PM canceled today due to maintenance work",
+      "affectedRoutes": [
+        "METRO C Line"
+      ],
+      "direction": "Southbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-19T01:06:00.000Z",
+        "end": "2026-12-19T02:05:00.000Z"
+      },
+      "cause": "MAINTENANCE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/cline",
+      "updatedAt": "2026-12-19T01:06:40.000Z",
+      "rawHeader": "Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 6:30 PM canceled today due to maintenance work",
+      "rawDescription": ""
+    },
+    {
+      "id": "56485",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "METRO D Line: Service Advisory",
+      "summary": "Northbound D Line trip departing MOA Transit Station Gate A at 5:09 PM will start from 7th St & 5th Ave Station at 6:02 PM today due to police activity. Previous stops will be missed",
+      "affectedRoutes": [
+        "METRO D Line"
+      ],
+      "direction": "Northbound",
+      "intersections": [
+        "09 PM will start from 7th St & 5th Ave S"
+      ],
+      "closedStopIds": [
+        "52300",
+        "4513",
+        "47447",
+        "17897",
+        "17900",
+        "17902",
+        "17903",
+        "620",
+        "639",
+        "643",
+        "737",
+        "775",
+        "779",
+        "784",
+        "80138",
+        "56873",
+        "56921",
+        "56922",
+        "56923",
+        "56924",
+        "56925",
+        "56926",
+        "56927",
+        "56928",
+        "56929"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "52300"
+        },
+        {
+          "id": "4513"
+        },
+        {
+          "id": "47447"
+        },
+        {
+          "id": "17897"
+        },
+        {
+          "id": "17900"
+        },
+        {
+          "id": "17902"
+        },
+        {
+          "id": "17903"
+        },
+        {
+          "id": "620"
+        },
+        {
+          "id": "639"
+        },
+        {
+          "id": "643"
+        },
+        {
+          "id": "737"
+        },
+        {
+          "id": "775"
+        },
+        {
+          "id": "779"
+        },
+        {
+          "id": "784"
+        },
+        {
+          "id": "80138"
+        },
+        {
+          "id": "56873"
+        },
+        {
+          "id": "56921"
+        },
+        {
+          "id": "56922"
+        },
+        {
+          "id": "56923"
+        },
+        {
+          "id": "56924"
+        },
+        {
+          "id": "56925"
+        },
+        {
+          "id": "56926"
+        },
+        {
+          "id": "56927"
+        },
+        {
+          "id": "56928"
+        },
+        {
+          "id": "56929"
+        }
+      ],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-18T23:09:00.000Z",
+        "end": "2026-12-19T01:27:00.000Z"
+      },
+      "cause": "POLICE_ACTIVITY",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/dline",
+      "updatedAt": "2026-12-18T22:40:51.000Z",
+      "rawHeader": "Northbound D Line trip departing MOA Transit Station Gate A at 5:09 PM will start from 7th St & 5th Ave Station at 6:02 PM today due to police activity. Previous stops will be missed",
       "rawDescription": ""
     },
     {
@@ -374,210 +252,6 @@
       "updatedAt": "2026-12-18T19:45:49.000Z",
       "rawHeader": "Route 10 trip departing Leamington Ramp & Lower - Gate #7 at 1:52 PM and six other trips canceled today",
       "rawDescription": "Affected northbound trips:\r\ndeparting Leamington Ramp & Lower - Gate #7 at 1:52 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 4:41 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 6:47 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 9:06 PM\r\n\nAffected southbound trips:\r\ndeparting Northtown Transit Ctr Gate A at 3:15 PM\r\ndeparting 53rd Ave NE & Petco at 5:44 PM\r\ndeparting Northtown Transit Ctr Gate A at 8:04 PM"
-    },
-    {
-      "id": "56474",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 10: Southbound 3:15 PM Trip Canceled (22nd Ave NE & Edison High - Gate A)",
-      "summary": "Southbound Route 10 trip departing 22nd Ave NE & Edison High - Gate A at 3:15 PM canceled today",
-      "affectedRoutes": [
-        "Route 10"
-      ],
-      "direction": "Southbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-18T21:15:00.000Z",
-        "end": "2026-12-18T22:46:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/10",
-      "updatedAt": "2026-12-18T20:45:01.000Z",
-      "rawHeader": "Southbound Route 10 trip departing 22nd Ave NE & Edison High - Gate A at 3:15 PM canceled today",
-      "rawDescription": ""
-    },
-    {
-      "id": "56472",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 14: Northbound 1:49 PM Trip Canceled (66th St E & Richfield Pkwy / 16th Ave)",
-      "summary": "Northbound Route 14 trip departing 66th St E & Richfield Pkwy / 16th Ave at 1:49 PM canceled today due to mechanical issue",
-      "affectedRoutes": [
-        "Route 14"
-      ],
-      "direction": "Northbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-18T20:25:00.000Z",
-        "end": "2026-12-18T22:03:00.000Z"
-      },
-      "cause": "TECHNICAL_PROBLEM",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/14",
-      "updatedAt": "2026-12-18T20:25:53.000Z",
-      "rawHeader": "Northbound Route 14 trip departing 66th St E & Richfield Pkwy / 16th Ave at 1:49 PM canceled today due to mechanical issue",
-      "rawDescription": ""
-    },
-    {
-      "id": "56466",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 17: Eastbound 1:14 PM Trip Canceled (Blake Rd Station)",
-      "summary": "Eastbound Route 17 trip departing Blake Rd Station at 1:14 PM canceled today due to mechanical issue",
-      "affectedRoutes": [
-        "Route 17"
-      ],
-      "direction": "Eastbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-18T19:41:00.000Z",
-        "end": "2026-12-18T21:12:00.000Z"
-      },
-      "cause": "TECHNICAL_PROBLEM",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/17",
-      "updatedAt": "2026-12-18T19:42:18.000Z",
-      "rawHeader": "Eastbound Route 17 trip departing Blake Rd Station at 1:14 PM canceled today due to mechanical issue",
-      "rawDescription": ""
-    },
-    {
-      "id": "56469",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 18: Northbound 1:28 PM Trip Canceled (2nd Ave S Loop & American Blvd)",
-      "summary": "Northbound Route 18 trip departing 2nd Ave S Loop & American Blvd at 1:28 PM canceled today due to mechanical issue",
-      "affectedRoutes": [
-        "Route 18"
-      ],
-      "direction": "Northbound",
-      "intersections": [],
-      "closedStopIds": [
-        "17988",
-        "17990",
-        "17992",
-        "17994",
-        "17996",
-        "17998",
-        "52937",
-        "56800",
-        "1886",
-        "1887",
-        "1890",
-        "1900",
-        "1905",
-        "1911",
-        "1914",
-        "1920",
-        "19317",
-        "52309"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "17988"
-        },
-        {
-          "id": "17990"
-        },
-        {
-          "id": "17992"
-        },
-        {
-          "id": "17994"
-        },
-        {
-          "id": "17996"
-        },
-        {
-          "id": "17998"
-        },
-        {
-          "id": "52937"
-        },
-        {
-          "id": "56800"
-        },
-        {
-          "id": "1886"
-        },
-        {
-          "id": "1887"
-        },
-        {
-          "id": "1890"
-        },
-        {
-          "id": "1900"
-        },
-        {
-          "id": "1905"
-        },
-        {
-          "id": "1911"
-        },
-        {
-          "id": "1914"
-        },
-        {
-          "id": "1920"
-        },
-        {
-          "id": "19317"
-        },
-        {
-          "id": "52309"
-        }
-      ],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-18T20:07:00.000Z",
-        "end": "2026-12-18T21:23:00.000Z"
-      },
-      "cause": "TECHNICAL_PROBLEM",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/18",
-      "updatedAt": "2026-12-18T20:07:50.000Z",
-      "rawHeader": "Northbound Route 18 trip departing 2nd Ave S Loop & American Blvd at 1:28 PM canceled today due to mechanical issue",
-      "rawDescription": ""
-    },
-    {
-      "id": "56476",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 61: Service Canceled",
-      "summary": "Route 61 trips departing Ramp A/7th St Transit Center at 3:12 PM and departing Smith & 5th St Station at 4:43 PM canceled today",
-      "affectedRoutes": [
-        "Route 61"
-      ],
-      "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-18T21:12:00.000Z",
-        "end": "2026-12-19T00:59:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/61",
-      "updatedAt": "2026-12-18T20:42:01.000Z",
-      "rawHeader": "Route 61 trips departing Ramp A/7th St Transit Center at 3:12 PM and departing Smith & 5th St Station at 4:43 PM canceled today",
-      "rawDescription": ""
     },
     {
       "id": "56455",
@@ -632,13 +306,13 @@
       "rawDescription": "Affected northbound trips:\r\ndeparting Montreal Cir & Summit Brewing at 12:33 PM\r\ndeparting Montreal Cir & Summit Brewing at 2:02 PM\r\ndeparting Montreal Cir & Summit Brewing at 4:01 PM\r\ndeparting Montreal Cir & Summit Brewing at 6:02 PM\r\n\nAffected southbound trips:\r\ndeparting Rosedale Transit Center Gate B at 1:16 PM\r\ndeparting Rosedale Transit Center Gate B at 3:15 PM\r\ndeparting Rosedale Transit Center Gate B at 5:16 PM"
     },
     {
-      "id": "56473",
+      "id": "56486",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 215: Service Canceled",
-      "summary": "Route 215 trips departing Maplewood Mall Transit Center & Gate A at 2:16 PM and departing Sun Ray Transit Center & Gate E at 2:44 PM canceled today",
+      "title": "Route 323: Service Canceled",
+      "summary": "Route 323 trip departing Sun Ray Transit Center & Gate C at 6:46 PM and twelve other trips canceled today",
       "affectedRoutes": [
-        "Route 215"
+        "Route 323"
       ],
       "direction": "Both Directions",
       "intersections": [],
@@ -647,15 +321,15 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-18T20:29:00.000Z",
-        "end": "2026-12-18T22:08:00.000Z"
+        "start": "2026-12-19T00:46:00.000Z",
+        "end": "2026-12-19T08:04:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/215",
-      "updatedAt": "2026-12-18T20:29:21.000Z",
-      "rawHeader": "Route 215 trips departing Maplewood Mall Transit Center & Gate A at 2:16 PM and departing Sun Ray Transit Center & Gate E at 2:44 PM canceled today",
-      "rawDescription": ""
+      "url": "https://www.metrotransit.org/route/323",
+      "updatedAt": "2026-12-19T00:16:02.000Z",
+      "rawHeader": "Route 323 trip departing Sun Ray Transit Center & Gate C at 6:46 PM and twelve other trips canceled today",
+      "rawDescription": "Affected eastbound trips:\r\ndeparting Sun Ray Transit Center & Gate C at 6:46 PM\r\ndeparting Sun Ray Transit Center & Gate C at 7:46 PM\r\ndeparting Sun Ray Transit Center & Gate C at 8:46 PM\r\ndeparting Sun Ray Transit Center & Gate C at 9:45 PM\r\ndeparting Sun Ray Transit Center & Gate C at 10:45 PM\r\ndeparting Sun Ray Transit Center & Gate C at 11:45 PM\r\ndeparting Sun Ray Transit Center & Gate C at 12:45 AM\r\n\nAffected westbound trips:\r\ndeparting Woodlane Dr Station Gate B at 7:14 PM\r\ndeparting Woodlane Dr Station Gate B at 8:14 PM\r\ndeparting Woodlane Dr Station Gate B at 9:14 PM\r\ndeparting Woodlane Dr Station Gate B at 10:15 PM\r\ndeparting Woodlane Dr Station Gate B at 11:21 PM\r\ndeparting Woodlane Dr Station Gate B at 12:21 AM"
     },
     {
       "id": "55857",
@@ -933,13 +607,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-18T22:31:00.000Z",
-        "end": "2026-12-19T00:25:00.000Z"
+        "start": "2026-12-21T22:31:00.000Z",
+        "end": "2026-12-22T00:25:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-18T06:00:02.000Z",
+      "updatedAt": "2026-12-19T00:40:01.000Z",
       "rawHeader": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -1039,13 +713,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-18T22:15:00.000Z",
-        "end": "2026-12-19T00:08:00.000Z"
+        "start": "2026-12-21T22:15:00.000Z",
+        "end": "2026-12-22T00:08:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-18T06:00:02.000Z",
+      "updatedAt": "2026-12-19T00:23:01.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -1091,13 +765,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-18T22:33:00.000Z",
-        "end": "2026-12-19T00:57:00.000Z"
+        "start": "2026-12-21T22:33:00.000Z",
+        "end": "2026-12-22T00:57:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-18T06:00:02.000Z",
+      "updatedAt": "2026-12-18T22:03:02.000Z",
       "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -1158,32 +832,6 @@
       "rawDescription": "Affected northbound trips:\r\ndeparting Northtown Transit Ctr Gate D at 11:34 AM\r\ndeparting Northtown Transit Ctr Gate D at 1:34 PM\r\ndeparting Northtown Transit Ctr Gate D at 3:34 PM\r\ndeparting Northtown Transit Ctr Gate D at 5:34 PM\r\n\nAffected southbound trips:\r\ndeparting 1st Ave S & Monroe St at 12:38 PM\r\ndeparting 1st Ave S & Monroe St at 2:36 PM\r\ndeparting 1st Ave S & Monroe St at 4:36 PM"
     },
     {
-      "id": "56475",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 850: Northbound 4:08 PM Trip Canceled (2nd Ave S & 11th St - Stop Group G)",
-      "summary": "Northbound Route 850 trip departing 2nd Ave S & 11th St - Stop Group G at 4:08 PM canceled today",
-      "affectedRoutes": [
-        "Route 850"
-      ],
-      "direction": "Northbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-18T22:08:00.000Z",
-        "end": "2026-12-18T23:38:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/850",
-      "updatedAt": "2026-12-18T20:33:29.000Z",
-      "rawHeader": "Northbound Route 850 trip departing 2nd Ave S & 11th St - Stop Group G at 4:08 PM canceled today",
-      "rawDescription": ""
-    },
-    {
       "id": "56407",
       "agency": "Metro Transit",
       "severity": "Moderate",
@@ -1237,6 +885,42 @@
       "updatedAt": "2026-12-17T14:55:12.000Z",
       "rawHeader": "METRO B Line detoured off Selby Ave from Arundel St to Western Ave beginning Tue Dec 22 at 8:00 AM until further notice due to construction",
       "rawDescription": "Get on/off eastbound buses at:\r\nSelby & Dale Station - Stop #17022 (eastbound)\r\nSelby Ave & Mackubin St - Stop #17026 (eastbound)\r\nSelby Ave & Farrington St - Stop #17034 (eastbound)\r\nJohn Ireland & Marshall Station - Stop #11885 (northbound)\r\n\nNo westbound stops missed.\r\n\nEastbound buses will travel regular route on Selby Ave to Arundel St, left on Arundel St, right on Marshall Ave, left on Selby Ave and resume regular route.\r\n\nWestbound buses will travel regular route on Selby Ave to Western Ave, right on Western Ave, left on Marshall Ave, left on Arundel St, right on Selby Ave and resume regular route.\r\n\nAffected stops:\r\nSelby & Arundel Station - Stop #17029 (eastbound)"
+    },
+    {
+      "id": "52273",
+      "agency": "Metro Transit",
+      "severity": "Moderate",
+      "title": "METRO Blue Line, METRO Green Line: Service Advisory",
+      "summary": "METRO Blue Line and Green Line service advisory: Transfer between trains at Government Plaza Station during the Vikings game on 12/20 from 4pm - 11:30pm",
+      "affectedRoutes": [
+        "METRO Blue Line",
+        "METRO Green Line"
+      ],
+      "direction": "Both Directions",
+      "intersections": [],
+      "closedStopIds": [
+        "56330",
+        "56338"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "56330"
+        },
+        {
+          "id": "56338"
+        }
+      ],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-20T22:00:00.000Z",
+        "end": "2026-12-21T05:30:00.000Z"
+      },
+      "cause": "OTHER_CAUSE",
+      "effect": "OTHER_EFFECT",
+      "updatedAt": "2026-12-18T22:00:02.000Z",
+      "rawHeader": "METRO Blue Line and Green Line service advisory: Transfer between trains at Government Plaza Station during the Vikings game on 12/20 from 4pm - 11:30pm",
+      "rawDescription": "Due to street closures around U.S. Bank Stadium Station during the Vikings game, please transfer between the METRO Blue and Green lines at Government Plaza Station instead.\r\n\nAffected stops:\r\nU.S. Bank Stadium Station (eastbound)\r\nU.S. Bank Stadium Station (northbound)\r\nU.S. Bank Stadium Station (southbound)\r\nU.S. Bank Stadium Station (westbound)"
     },
     {
       "id": "54762",
@@ -2599,6 +2283,32 @@
       "updatedAt": "2026-12-05T08:30:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on the METRO A Line",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for the METRO A Line: \r\nSchedule will be adjusted due to completion of 46th St. SE & Hiawatha Ave. construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
+    },
+    {
+      "id": "56487",
+      "agency": "Metro Transit",
+      "severity": "Minor",
+      "title": "METRO Blue Line: Service Advisory",
+      "summary": "Northbound Blue Line trip departing Mall of America Station at 5:58 PM delayed up to 15 minutes today due to mechanical issue",
+      "affectedRoutes": [
+        "METRO Blue Line"
+      ],
+      "direction": "Northbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-19T00:14:00.000Z",
+        "end": "2026-12-19T01:39:00.000Z"
+      },
+      "cause": "TECHNICAL_PROBLEM",
+      "effect": "OTHER_EFFECT",
+      "url": "https://www.metrotransit.org/route/blue",
+      "updatedAt": "2026-12-19T00:14:43.000Z",
+      "rawHeader": "Northbound Blue Line trip departing Mall of America Station at 5:58 PM delayed up to 15 minutes today due to mechanical issue",
+      "rawDescription": ""
     },
     {
       "id": "55476",
