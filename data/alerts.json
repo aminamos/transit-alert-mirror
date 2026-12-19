@@ -1,50 +1,50 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-19T13:59:30.658Z",
-    "totalAlerts": 84,
-    "criticalCount": 19,
+    "generatedAt": "2026-12-19T18:17:27.147Z",
+    "totalAlerts": 85,
+    "criticalCount": 20,
     "moderateCount": 29,
     "minorCount": 36,
-    "affectedRoutesCount": 65,
+    "affectedRoutesCount": 66,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
     {
-      "id": "56494",
+      "id": "56502",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "METRO C Line: 6:38 AM Trip Canceled (Brooklyn Ctr Transit Ctr Gate I)",
-      "summary": "C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 6:38 AM canceled today due to mechanical issue",
+      "title": "METRO C Line: Southbound 11:31 AM Trip Canceled (Brooklyn Ctr Transit Ctr Gate I)",
+      "summary": "Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 11:31 AM canceled today due to mechanical issue",
       "affectedRoutes": [
         "METRO C Line"
       ],
-      "direction": "All",
+      "direction": "Southbound",
       "intersections": [],
       "closedStopIds": [],
       "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-19T13:12:00.000Z",
-        "end": "2026-12-19T14:08:00.000Z"
+        "start": "2026-12-19T17:57:00.000Z",
+        "end": "2026-12-19T19:05:00.000Z"
       },
       "cause": "TECHNICAL_PROBLEM",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/cline",
-      "updatedAt": "2026-12-19T13:13:08.000Z",
-      "rawHeader": "C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 6:38 AM canceled today due to mechanical issue",
+      "updatedAt": "2026-12-19T17:58:13.000Z",
+      "rawHeader": "Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 11:31 AM canceled today due to mechanical issue",
       "rawDescription": ""
     },
     {
-      "id": "56495",
+      "id": "56501",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 18: Northbound 7:11 AM Trip Canceled (104th St W & Bloomington Fwy W)",
-      "summary": "Northbound Route 18 trip departing 104th St W & Bloomington Fwy W at 7:11 AM canceled today due to mechanical issue",
+      "title": "METRO D Line: Northbound 11:44 AM Trip Canceled (MOA Transit Station Gate A)",
+      "summary": "Northbound D Line trip departing MOA Transit Station Gate A at 11:44 AM canceled today due to medical emergency",
       "affectedRoutes": [
-        "Route 18"
+        "METRO D Line"
       ],
       "direction": "Northbound",
       "intersections": [],
@@ -53,14 +53,40 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-19T13:34:00.000Z",
-        "end": "2026-12-19T15:11:00.000Z"
+        "start": "2026-12-19T17:44:00.000Z",
+        "end": "2026-12-19T19:57:00.000Z"
       },
-      "cause": "TECHNICAL_PROBLEM",
+      "cause": "MEDICAL_EMERGENCY",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/18",
-      "updatedAt": "2026-12-19T13:35:04.000Z",
-      "rawHeader": "Northbound Route 18 trip departing 104th St W & Bloomington Fwy W at 7:11 AM canceled today due to mechanical issue",
+      "url": "https://www.metrotransit.org/route/dline",
+      "updatedAt": "2026-12-19T17:40:42.000Z",
+      "rawHeader": "Northbound D Line trip departing MOA Transit Station Gate A at 11:44 AM canceled today due to medical emergency",
+      "rawDescription": ""
+    },
+    {
+      "id": "56500",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "METRO E Line: Northbound 10:27 AM Trip Canceled (Southdale Transit Center - Gate A)",
+      "summary": "Northbound E Line trip departing Southdale Transit Center - Gate A at 10:27 AM canceled today",
+      "affectedRoutes": [
+        "METRO E Line"
+      ],
+      "direction": "Northbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-19T16:42:00.000Z",
+        "end": "2026-12-19T18:21:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/eline",
+      "updatedAt": "2026-12-19T16:42:46.000Z",
+      "rawHeader": "Northbound E Line trip departing Southdale Transit Center - Gate A at 10:27 AM canceled today",
       "rawDescription": ""
     },
     {

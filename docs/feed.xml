@@ -4,26 +4,35 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Sat, 19 Dec 2026 13:59:30 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:17:27 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] METRO C Line: 6:38 AM Trip Canceled (Brooklyn Ctr Transit Ctr Gate I)</title>
+      <title>[Critical] METRO C Line: Southbound 11:31 AM Trip Canceled (Brooklyn Ctr Transit Ctr Gate I)</title>
       <link>https://www.metrotransit.org/route/cline</link>
-      <guid isPermaLink="false">Metro Transit-56494-2026-12-19T13:13:08.000Z</guid>
-      <pubDate>Sat, 19 Dec 2026 13:13:08 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-56502-2026-12-19T17:58:13.000Z</guid>
+      <pubDate>Sat, 19 Dec 2026 17:58:13 GMT</pubDate>
       <category>Critical</category>
       <category>METRO C Line</category>
-      <description>C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 6:38 AM canceled today due to mechanical issue</description>
+      <description>Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 11:31 AM canceled today due to mechanical issue</description>
     </item>
     <item>
-      <title>[Critical] Route 18: Northbound 7:11 AM Trip Canceled (104th St W &amp; Bloomington Fwy W)</title>
-      <link>https://www.metrotransit.org/route/18</link>
-      <guid isPermaLink="false">Metro Transit-56495-2026-12-19T13:35:04.000Z</guid>
-      <pubDate>Sat, 19 Dec 2026 13:35:04 GMT</pubDate>
+      <title>[Critical] METRO D Line: Northbound 11:44 AM Trip Canceled (MOA Transit Station Gate A)</title>
+      <link>https://www.metrotransit.org/route/dline</link>
+      <guid isPermaLink="false">Metro Transit-56501-2026-12-19T17:40:42.000Z</guid>
+      <pubDate>Sat, 19 Dec 2026 17:40:42 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 18</category>
-      <description>Northbound Route 18 trip departing 104th St W &amp; Bloomington Fwy W at 7:11 AM canceled today due to mechanical issue</description>
+      <category>METRO D Line</category>
+      <description>Northbound D Line trip departing MOA Transit Station Gate A at 11:44 AM canceled today due to medical emergency</description>
+    </item>
+    <item>
+      <title>[Critical] METRO E Line: Northbound 10:27 AM Trip Canceled (Southdale Transit Center - Gate A)</title>
+      <link>https://www.metrotransit.org/route/eline</link>
+      <guid isPermaLink="false">Metro Transit-56500-2026-12-19T16:42:46.000Z</guid>
+      <pubDate>Sat, 19 Dec 2026 16:42:46 GMT</pubDate>
+      <category>Critical</category>
+      <category>METRO E Line</category>
+      <description>Northbound E Line trip departing Southdale Transit Center - Gate A at 10:27 AM canceled today</description>
     </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
