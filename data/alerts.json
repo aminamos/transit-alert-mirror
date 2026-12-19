@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-19T07:42:26.501Z",
-    "totalAlerts": 83,
-    "criticalCount": 18,
+    "generatedAt": "2026-12-19T13:59:30.658Z",
+    "totalAlerts": 84,
+    "criticalCount": 19,
     "moderateCount": 29,
     "minorCount": 36,
     "affectedRoutesCount": 65,
@@ -12,30 +12,56 @@
   },
   "alerts": [
     {
-      "id": "56486",
+      "id": "56494",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 323: Service Canceled",
-      "summary": "Route 323 trip departing Sun Ray Transit Center & Gate C at 6:46 PM and twelve other trips canceled today",
+      "title": "METRO C Line: 6:38 AM Trip Canceled (Brooklyn Ctr Transit Ctr Gate I)",
+      "summary": "C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 6:38 AM canceled today due to mechanical issue",
       "affectedRoutes": [
-        "Route 323"
+        "METRO C Line"
       ],
-      "direction": "Both Directions",
+      "direction": "All",
       "intersections": [],
       "closedStopIds": [],
       "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-19T00:46:00.000Z",
-        "end": "2026-12-19T08:04:00.000Z"
+        "start": "2026-12-19T13:12:00.000Z",
+        "end": "2026-12-19T14:08:00.000Z"
       },
-      "cause": "UNKNOWN_CAUSE",
+      "cause": "TECHNICAL_PROBLEM",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/323",
-      "updatedAt": "2026-12-19T06:00:01.000Z",
-      "rawHeader": "Route 323 trip departing Sun Ray Transit Center & Gate C at 6:46 PM and twelve other trips canceled today",
-      "rawDescription": "Affected eastbound trips:\r\ndeparting Sun Ray Transit Center & Gate C at 6:46 PM\r\ndeparting Sun Ray Transit Center & Gate C at 7:46 PM\r\ndeparting Sun Ray Transit Center & Gate C at 8:46 PM\r\ndeparting Sun Ray Transit Center & Gate C at 9:45 PM\r\ndeparting Sun Ray Transit Center & Gate C at 10:45 PM\r\ndeparting Sun Ray Transit Center & Gate C at 11:45 PM\r\ndeparting Sun Ray Transit Center & Gate C at 12:45 AM\r\n\nAffected westbound trips:\r\ndeparting Woodlane Dr Station Gate B at 7:14 PM\r\ndeparting Woodlane Dr Station Gate B at 8:14 PM\r\ndeparting Woodlane Dr Station Gate B at 9:14 PM\r\ndeparting Woodlane Dr Station Gate B at 10:15 PM\r\ndeparting Woodlane Dr Station Gate B at 11:21 PM\r\ndeparting Woodlane Dr Station Gate B at 12:21 AM"
+      "url": "https://www.metrotransit.org/route/cline",
+      "updatedAt": "2026-12-19T13:13:08.000Z",
+      "rawHeader": "C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 6:38 AM canceled today due to mechanical issue",
+      "rawDescription": ""
+    },
+    {
+      "id": "56495",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 18: Northbound 7:11 AM Trip Canceled (104th St W & Bloomington Fwy W)",
+      "summary": "Northbound Route 18 trip departing 104th St W & Bloomington Fwy W at 7:11 AM canceled today due to mechanical issue",
+      "affectedRoutes": [
+        "Route 18"
+      ],
+      "direction": "Northbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-19T13:34:00.000Z",
+        "end": "2026-12-19T15:11:00.000Z"
+      },
+      "cause": "TECHNICAL_PROBLEM",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/18",
+      "updatedAt": "2026-12-19T13:35:04.000Z",
+      "rawHeader": "Northbound Route 18 trip departing 104th St W & Bloomington Fwy W at 7:11 AM canceled today due to mechanical issue",
+      "rawDescription": ""
     },
     {
       "id": "55857",
@@ -2537,7 +2563,7 @@
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "STOP_MOVED",
-      "updatedAt": "2026-12-19T06:00:01.000Z",
+      "updatedAt": "2026-12-19T09:30:01.000Z",
       "rawHeader": "Larpenteur Ave & Birmingham St - Stop #42002 (eastbound) and Larpenteur Ave & Birmingham St - Stop #5376 (westbound) are permanently eliminated for Route 64 beginning Sat Dec 19 at 4:00 AM",
       "rawDescription": "For eastbound Route 64 get on/off buses at:\r\nLarpenteur Ave & Barclay St - Stop #5374 (westbound)\r\nLarpenteur Ave & Clarence St - Stop #5377 (westbound)\r\n\nFor westbound Route 64 get on/off buses at:\r\nLarpenteur Ave & Clarence St - Stop #42001 (eastbound)\r\nLarpenteur Ave & Barclay St - Stop #42004 (eastbound)"
     },

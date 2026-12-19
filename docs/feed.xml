@@ -4,17 +4,26 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Sat, 19 Dec 2026 07:42:26 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:59:30 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] Route 323: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/323</link>
-      <guid isPermaLink="false">Metro Transit-56486-2026-12-19T06:00:01.000Z</guid>
-      <pubDate>Sat, 19 Dec 2026 06:00:01 GMT</pubDate>
+      <title>[Critical] METRO C Line: 6:38 AM Trip Canceled (Brooklyn Ctr Transit Ctr Gate I)</title>
+      <link>https://www.metrotransit.org/route/cline</link>
+      <guid isPermaLink="false">Metro Transit-56494-2026-12-19T13:13:08.000Z</guid>
+      <pubDate>Sat, 19 Dec 2026 13:13:08 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 323</category>
-      <description>Route 323 trip departing Sun Ray Transit Center &amp; Gate C at 6:46 PM and twelve other trips canceled today</description>
+      <category>METRO C Line</category>
+      <description>C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 6:38 AM canceled today due to mechanical issue</description>
+    </item>
+    <item>
+      <title>[Critical] Route 18: Northbound 7:11 AM Trip Canceled (104th St W &amp; Bloomington Fwy W)</title>
+      <link>https://www.metrotransit.org/route/18</link>
+      <guid isPermaLink="false">Metro Transit-56495-2026-12-19T13:35:04.000Z</guid>
+      <pubDate>Sat, 19 Dec 2026 13:35:04 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 18</category>
+      <description>Northbound Route 18 trip departing 104th St W &amp; Bloomington Fwy W at 7:11 AM canceled today due to mechanical issue</description>
     </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
@@ -622,8 +631,8 @@
     <item>
       <title>[Minor] Route 64: Service Advisory</title>
       <link>https://github.com/aminamos/transit-alert-mirror</link>
-      <guid isPermaLink="false">Metro Transit-55980-2026-12-19T06:00:01.000Z</guid>
-      <pubDate>Sat, 19 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55980-2026-12-19T09:30:01.000Z</guid>
+      <pubDate>Sat, 19 Dec 2026 09:30:01 GMT</pubDate>
       <category>Minor</category>
       <category>Route 64</category>
       <description>Larpenteur Ave &amp; Birmingham St - Stop #42002 (eastbound) and Larpenteur Ave &amp; Birmingham St - Stop #5376 (westbound) are permanently eliminated for Route 64 beginning Sat Dec 19 at 4:00 AM. Board at: Larpenteur Ave &amp; Barclay St - Stop #5374 (westbound); Larpenteur Ave &amp; Clarence St - Stop #5377 (westbound). | Action: Board at: Larpenteur Ave &amp; Barclay St - Stop #5374 (westbound); Larpenteur Ave &amp; Clarence St - Stop #5377 (westbound)</description>
