@@ -2,172 +2,19 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-92-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-26-red)](#-critical-disruptions)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-83-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-18-red)](#-critical-disruptions)
 [![Moderate](https://img.shields.io/badge/Moderate-29-orange)](#-moderate-detours--changes)
-[![Minor](https://img.shields.io/badge/Minor-37-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-70-brightgreen)](#-routes-index)
+[![Minor](https://img.shields.io/badge/Minor-36-lightgrey)](#-minor-advisories)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-65-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-19T01:08:10.867Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-19T07:42:26.501Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (1) • **METRO B Line** (2) • **METRO Blue Line** (4) • **METRO C Line** (1) • **METRO D Line** (1) • **METRO E Line** (1) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 10** (1) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (2) • **Route 72** (2) • **Route 74** (2) • **Route 83** (2) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 323** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 802** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (1) • **METRO B Line** (1) • **METRO Blue Line** (3) • **METRO E Line** (1) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (1) • **Route 72** (2) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 323** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
-
-### 🚨 METRO B Line: Service Advisory
-
-- **Affected Routes**: `METRO B Line`
-- **Direction**: Eastbound
-- **Severity**: `Critical`
-- **Closed Stops**: Stop #57314, Stop #57354, Stop #57355, Stop #57356, Stop #57359, Stop #5805, Stop #4866, Stop #4862
-
-**Summary**: Eastbound B Line trip departing Lake St W & France Ave S at 6:31 PM will start from Lake & I-35W Station. Previous stops missed due to medical emergency
-
-[Official Agency Advisory](https://www.metrotransit.org/route/bline)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Eastbound B Line trip departing Lake St W & France Ave S at 6:31 PM will start from Lake & I-35W Station. Previous stops missed due to medical emergency
-
-</details>
-
----
-
-### 🚨 METRO C Line: Southbound 6:30 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate I)
-
-- **Affected Routes**: `METRO C Line`
-- **Direction**: Southbound
-- **Severity**: `Critical`
-
-**Summary**: Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 6:30 PM canceled today due to maintenance work
-
-[Official Agency Advisory](https://www.metrotransit.org/route/cline)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 6:30 PM canceled today due to maintenance work
-
-</details>
-
----
-
-### 🚨 METRO D Line: Service Advisory
-
-- **Affected Routes**: `METRO D Line`
-- **Direction**: Northbound
-- **Severity**: `Critical`
-- **Corridors & Intersections**: 09 PM will start from 7th St & 5th Ave S
-- **Closed Stops**: Stop #52300, Stop #4513, Stop #47447, Stop #17897, Stop #17900, Stop #17902, Stop #17903, Stop #620 *(+17 more)*
-
-**Summary**: Northbound D Line trip departing MOA Transit Station Gate A at 5:09 PM will start from 7th St & 5th Ave Station at 6:02 PM today due to police activity. Previous stops will be missed
-
-[Official Agency Advisory](https://www.metrotransit.org/route/dline)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Northbound D Line trip departing MOA Transit Station Gate A at 5:09 PM will start from 7th St & 5th Ave Station at 6:02 PM today due to police activity. Previous stops will be missed
-
-</details>
-
----
-
-### 🚨 Route 10: Service Canceled
-
-- **Affected Routes**: `Route 10`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 10 trip departing Leamington Ramp & Lower - Gate #7 at 1:52 PM and six other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/10)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 10 trip departing Leamington Ramp & Lower - Gate #7 at 1:52 PM and six other trips canceled today
-
-```text
-Affected northbound trips:
-departing Leamington Ramp & Lower - Gate #7 at 1:52 PM
-departing Leamington Ramp & Lower - Gate #7 at 4:41 PM
-departing Leamington Ramp & Lower - Gate #7 at 6:47 PM
-departing Leamington Ramp & Lower - Gate #7 at 9:06 PM
-
-Affected southbound trips:
-departing Northtown Transit Ctr Gate A at 3:15 PM
-departing 53rd Ave NE & Petco at 5:44 PM
-departing Northtown Transit Ctr Gate A at 8:04 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 71: Service Canceled
-
-- **Affected Routes**: `Route 71`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 71 trip departing Inver Hills College & Shelter at 1:38 PM and three other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/71)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 71 trip departing Inver Hills College & Shelter at 1:38 PM and three other trips canceled today
-
-```text
-Affected northbound trips:
-departing Inver Hills College & Shelter at 1:38 PM
-departing Inver Hills College & Shelter at 4:38 PM
-
-Affected southbound trips:
-departing Interstate 35E Co Rd E P&R & Walmart at 3:08 PM
-departing Interstate 35E Co Rd E P&R & Walmart at 6:11 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 83: Service Canceled
-
-- **Affected Routes**: `Route 83`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 83 trip departing Montreal Cir & Summit Brewing at 12:33 PM and six other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/83)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 83 trip departing Montreal Cir & Summit Brewing at 12:33 PM and six other trips canceled today
-
-```text
-Affected northbound trips:
-departing Montreal Cir & Summit Brewing at 12:33 PM
-departing Montreal Cir & Summit Brewing at 2:02 PM
-departing Montreal Cir & Summit Brewing at 4:01 PM
-departing Montreal Cir & Summit Brewing at 6:02 PM
-
-Affected southbound trips:
-departing Rosedale Transit Center Gate B at 1:16 PM
-departing Rosedale Transit Center Gate B at 3:15 PM
-departing Rosedale Transit Center Gate B at 5:16 PM
-```
-
-</details>
-
----
 
 ### 🚨 Route 323: Service Canceled
 
@@ -632,73 +479,6 @@ Please review the affected trips and check your route schedule for alternative t
 MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
 
 Please review the affected trips and check your route schedule for alternative travel options.
-```
-
-</details>
-
----
-
-### 🚨 Route 802: Service Canceled
-
-- **Affected Routes**: `Route 802`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/802)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today
-
-```text
-Affected northbound trips:
-departing Northtown Transit Ctr Gate E at 12:34 PM
-departing Northtown Transit Ctr Gate E at 2:34 PM
-departing Northtown Transit Ctr Gate E at 4:34 PM
-
-Affected southbound trips:
-departing Anoka Tech College & Main Entrance at 11:43 AM
-departing Anoka Tech College & Main Entrance at 1:42 PM
-departing Anoka Tech College & Main Entrance at 3:42 PM
-departing Anoka Tech College & Main Entrance at 5:45 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 805: Service Canceled
-
-- **Affected Routes**: `Route 805`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-- **Corridors & Intersections**: departing 1st Ave S & Monroe St; 38 PM
-departing 1st Ave S & Monroe St; 36 PM
-departing 1st Ave S & Monroe St
-
-**Summary**: Route 805 trip departing Northtown Transit Ctr Gate D at 11:34 AM and six other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/805)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 805 trip departing Northtown Transit Ctr Gate D at 11:34 AM and six other trips canceled today
-
-```text
-Affected northbound trips:
-departing Northtown Transit Ctr Gate D at 11:34 AM
-departing Northtown Transit Ctr Gate D at 1:34 PM
-departing Northtown Transit Ctr Gate D at 3:34 PM
-departing Northtown Transit Ctr Gate D at 5:34 PM
-
-Affected southbound trips:
-departing 1st Ave S & Monroe St at 12:38 PM
-departing 1st Ave S & Monroe St at 2:36 PM
-departing 1st Ave S & Monroe St at 4:36 PM
 ```
 
 </details>
@@ -1746,25 +1526,6 @@ Schedule will be adjusted due to completion of 46th St. SE & Hiawatha Ave. const
 
 View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
 ```
-
-</details>
-
----
-
-### ℹ️ METRO Blue Line: Service Advisory
-
-- **Affected Routes**: `METRO Blue Line`
-- **Direction**: Northbound
-- **Severity**: `Minor`
-
-**Summary**: Northbound Blue Line trip departing Mall of America Station at 5:58 PM delayed up to 15 minutes today due to mechanical issue
-
-[Official Agency Advisory](https://www.metrotransit.org/route/blue)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Northbound Blue Line trip departing Mall of America Station at 5:58 PM delayed up to 15 minutes today due to mechanical issue
 
 </details>
 
