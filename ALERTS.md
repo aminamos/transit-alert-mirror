@@ -2,72 +2,55 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-85-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-20-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-29-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-87-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-21-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-30-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-36-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-66-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-67-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-19T18:17:27.147Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-19T21:58:43.968Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (1) • **METRO B Line** (1) • **METRO Blue Line** (3) • **METRO C Line** (1) • **METRO D Line** (1) • **METRO E Line** (2) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (1) • **Route 72** (2) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (1) • **METRO B Line** (1) • **METRO Blue Line** (3) • **METRO E Line** (1) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (4) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (3) • **Route 64** (5) • **Route 64D** (1) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (1) • **Route 72** (2) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 725** (1) • **Route 801** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
 
-### 🚨 METRO C Line: Southbound 11:31 AM Trip Canceled (Brooklyn Ctr Transit Ctr Gate I)
+### 🚨 Route 11: Service Canceled
 
-- **Affected Routes**: `METRO C Line`
-- **Direction**: Southbound
+- **Affected Routes**: `Route 11`
+- **Direction**: Both Directions
 - **Severity**: `Critical`
+- **Corridors & Intersections**: 27 PM and departing Nicollet Ave S & 46th St E
 
-**Summary**: Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 11:31 AM canceled today due to mechanical issue
+**Summary**: Route 11 trips departing Columbia Heights Transit Center C at 2:27 PM and departing Nicollet Ave S & 46th St E at 3:37 PM canceled today due to maintenance work
 
-[Official Agency Advisory](https://www.metrotransit.org/route/cline)
+[Official Agency Advisory](https://www.metrotransit.org/route/11)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 11:31 AM canceled today due to mechanical issue
+**Header**: Route 11 trips departing Columbia Heights Transit Center C at 2:27 PM and departing Nicollet Ave S & 46th St E at 3:37 PM canceled today due to maintenance work
 
 </details>
 
 ---
 
-### 🚨 METRO D Line: Northbound 11:44 AM Trip Canceled (MOA Transit Station Gate A)
+### 🚨 Route 63: Service Advisory
 
-- **Affected Routes**: `METRO D Line`
-- **Direction**: Northbound
+- **Affected Routes**: `Route 63`
+- **Direction**: Eastbound
 - **Severity**: `Critical`
+- **Closed Stops**: Stop #15795, Stop #15796, Stop #15798, Stop #15799, Stop #15801, Stop #15803, Stop #3104, Stop #3108 *(+18 more)*
 
-**Summary**: Northbound D Line trip departing MOA Transit Station Gate A at 11:44 AM canceled today due to medical emergency
+**Summary**: Eastbound Route 63 trip departing Westgate Station at 2:43 PM will start from Grand & Dale. Previous stops missed
 
-[Official Agency Advisory](https://www.metrotransit.org/route/dline)
+[Official Agency Advisory](https://www.metrotransit.org/route/63)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Northbound D Line trip departing MOA Transit Station Gate A at 11:44 AM canceled today due to medical emergency
-
-</details>
-
----
-
-### 🚨 METRO E Line: Northbound 10:27 AM Trip Canceled (Southdale Transit Center - Gate A)
-
-- **Affected Routes**: `METRO E Line`
-- **Direction**: Northbound
-- **Severity**: `Critical`
-
-**Summary**: Northbound E Line trip departing Southdale Transit Center - Gate A at 10:27 AM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/eline)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Northbound E Line trip departing Southdale Transit Center - Gate A at 10:27 AM canceled today
+**Header**: Eastbound Route 63 trip departing Westgate Station at 2:43 PM will start from Grand & Dale. Previous stops missed
 
 </details>
 
@@ -499,6 +482,57 @@ MVTA will be temporarily removing a limited number of morning and afternoon trip
 
 Please review the affected trips and check your route schedule for alternative travel options.
 ```
+
+</details>
+
+---
+
+### 🚨 Route 725: Service Canceled
+
+- **Affected Routes**: `Route 725`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: Route 725 trip departing 5th St NW & 1st Ave N; departing 5th St NW & 1st Ave N; 26 PM
+departing 5th St NW & 1st Ave N
+
+**Summary**: Route 725 trip departing 5th St NW & 1st Ave NW at 6:26 PM and three other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/725)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 725 trip departing 5th St NW & 1st Ave NW at 6:26 PM and three other trips canceled today
+
+```text
+Affected eastbound trips:
+departing 5th St NW & 1st Ave NW at 6:26 PM
+departing 5th St NW & 1st Ave NW at 8:27 PM
+
+Affected westbound trips:
+departing Northtown Transit Ctr Gate D at 7:15 PM
+departing Northtown Transit Ctr Gate D at 9:15 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 805: Service Canceled
+
+- **Affected Routes**: `Route 805`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: Route 805 trips departing 1st Ave S & Monroe St
+
+**Summary**: Route 805 trips departing 1st Ave S & Monroe St at 4:08 PM and departing Northtown Transit Ctr Gate D at 5:04 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/805)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 805 trips departing 1st Ave S & Monroe St at 4:08 PM and departing Northtown Transit Ctr Gate D at 5:04 PM canceled today
 
 </details>
 
@@ -1029,6 +1063,44 @@ Wacouta St & 5th St / 6th St - Stop #11842 (northbound)
 Get on/off buses at:
 Beebe Rd & Maple Pond Homes - Stop #5337 (southbound)
 Beebe Rd & Larpenteur Ave - Stop #5338 (southbound)
+```
+
+</details>
+
+---
+
+### ⚠️ Route 64, Route 64D: Detour via Co Rd B (Germain St to Kennard St)
+
+- **Affected Routes**: `Route 64` `Route 64D`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Corridors & Intersections**: Co Rd B (Germain St to Kennard St)
+- **Closed Stops**: Co Rd B & Kennard St (Stop #5270), Stop #5269, Stop #5271
+
+**Summary**: Eastbound Route 64D detoured off Co Rd B from Germain St to Kennard St until later today due to utility work. Board at: Co Rd B & Germain St - Stop #5269 (eastbound); Co Rd B & Prosperity Ave - Stop #5271 (eastbound).
+
+> 💡 **Rider Action**: Board at: Co Rd B & Germain St - Stop #5269 (eastbound); Co Rd B & Prosperity Ave - Stop #5271 (eastbound)
+
+> 🔄 **Detour Path**: Eastbound buses will travel regular route on Co Rd B to Germain St, left on Germain St, right on Sandhurst Ave, right on Kennard St, left on Co Rd B and resume regular route.
+
+[Official Agency Advisory](https://www.metrotransit.org/route/64)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Eastbound Route 64D detoured off Co Rd B from Germain St to Kennard St until later today due to utility work
+
+```text
+Get on/off buses at:
+Co Rd B & Germain St - Stop #5269 (eastbound)
+Co Rd B & Prosperity Ave - Stop #5271 (eastbound)
+
+Eastbound buses will travel regular route on Co Rd B to Germain St, left on Germain St, right on Sandhurst Ave, right on Kennard St, left on Co Rd B and resume regular route.
+
+Westbound buses will follow regular route.
+
+Affected stops:
+Co Rd B & Kennard St - Stop #5270 (eastbound)
 ```
 
 </details>

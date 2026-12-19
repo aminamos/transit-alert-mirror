@@ -1,92 +1,174 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-19T18:17:27.147Z",
-    "totalAlerts": 85,
-    "criticalCount": 20,
-    "moderateCount": 29,
+    "generatedAt": "2026-12-19T21:58:43.968Z",
+    "totalAlerts": 87,
+    "criticalCount": 21,
+    "moderateCount": 30,
     "minorCount": 36,
-    "affectedRoutesCount": 66,
+    "affectedRoutesCount": 67,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
     {
-      "id": "56502",
+      "id": "56512",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "METRO C Line: Southbound 11:31 AM Trip Canceled (Brooklyn Ctr Transit Ctr Gate I)",
-      "summary": "Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 11:31 AM canceled today due to mechanical issue",
+      "title": "Route 11: Service Canceled",
+      "summary": "Route 11 trips departing Columbia Heights Transit Center C at 2:27 PM and departing Nicollet Ave S & 46th St E at 3:37 PM canceled today due to maintenance work",
       "affectedRoutes": [
-        "METRO C Line"
+        "Route 11"
       ],
-      "direction": "Southbound",
-      "intersections": [],
+      "direction": "Both Directions",
+      "intersections": [
+        "27 PM and departing Nicollet Ave S & 46th St E"
+      ],
       "closedStopIds": [],
       "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-19T17:57:00.000Z",
-        "end": "2026-12-19T19:05:00.000Z"
+        "start": "2026-12-19T21:40:00.000Z",
+        "end": "2026-12-19T23:35:00.000Z"
       },
-      "cause": "TECHNICAL_PROBLEM",
+      "cause": "MAINTENANCE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/cline",
-      "updatedAt": "2026-12-19T17:58:13.000Z",
-      "rawHeader": "Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 11:31 AM canceled today due to mechanical issue",
+      "url": "https://www.metrotransit.org/route/11",
+      "updatedAt": "2026-12-19T21:40:35.000Z",
+      "rawHeader": "Route 11 trips departing Columbia Heights Transit Center C at 2:27 PM and departing Nicollet Ave S & 46th St E at 3:37 PM canceled today due to maintenance work",
       "rawDescription": ""
     },
     {
-      "id": "56501",
+      "id": "56511",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "METRO D Line: Northbound 11:44 AM Trip Canceled (MOA Transit Station Gate A)",
-      "summary": "Northbound D Line trip departing MOA Transit Station Gate A at 11:44 AM canceled today due to medical emergency",
+      "title": "Route 63: Service Advisory",
+      "summary": "Eastbound Route 63 trip departing Westgate Station at 2:43 PM will start from Grand & Dale. Previous stops missed",
       "affectedRoutes": [
-        "METRO D Line"
+        "Route 63"
       ],
-      "direction": "Northbound",
+      "direction": "Eastbound",
       "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
+      "closedStopIds": [
+        "15795",
+        "15796",
+        "15798",
+        "15799",
+        "15801",
+        "15803",
+        "3104",
+        "3108",
+        "3112",
+        "3114",
+        "3116",
+        "3119",
+        "3121",
+        "3122",
+        "3124",
+        "3126",
+        "3128",
+        "18669",
+        "18673",
+        "18675",
+        "16955",
+        "16956",
+        "56943",
+        "56945",
+        "56946",
+        "56250"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "15795"
+        },
+        {
+          "id": "15796"
+        },
+        {
+          "id": "15798"
+        },
+        {
+          "id": "15799"
+        },
+        {
+          "id": "15801"
+        },
+        {
+          "id": "15803"
+        },
+        {
+          "id": "3104"
+        },
+        {
+          "id": "3108"
+        },
+        {
+          "id": "3112"
+        },
+        {
+          "id": "3114"
+        },
+        {
+          "id": "3116"
+        },
+        {
+          "id": "3119"
+        },
+        {
+          "id": "3121"
+        },
+        {
+          "id": "3122"
+        },
+        {
+          "id": "3124"
+        },
+        {
+          "id": "3126"
+        },
+        {
+          "id": "3128"
+        },
+        {
+          "id": "18669"
+        },
+        {
+          "id": "18673"
+        },
+        {
+          "id": "18675"
+        },
+        {
+          "id": "16955"
+        },
+        {
+          "id": "16956"
+        },
+        {
+          "id": "56943"
+        },
+        {
+          "id": "56945"
+        },
+        {
+          "id": "56946"
+        },
+        {
+          "id": "56250"
+        }
+      ],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-19T17:44:00.000Z",
-        "end": "2026-12-19T19:57:00.000Z"
-      },
-      "cause": "MEDICAL_EMERGENCY",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/dline",
-      "updatedAt": "2026-12-19T17:40:42.000Z",
-      "rawHeader": "Northbound D Line trip departing MOA Transit Station Gate A at 11:44 AM canceled today due to medical emergency",
-      "rawDescription": ""
-    },
-    {
-      "id": "56500",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO E Line: Northbound 10:27 AM Trip Canceled (Southdale Transit Center - Gate A)",
-      "summary": "Northbound E Line trip departing Southdale Transit Center - Gate A at 10:27 AM canceled today",
-      "affectedRoutes": [
-        "METRO E Line"
-      ],
-      "direction": "Northbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-19T16:42:00.000Z",
-        "end": "2026-12-19T18:21:00.000Z"
+        "start": "2026-12-19T20:49:00.000Z",
+        "end": "2026-12-19T22:37:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/eline",
-      "updatedAt": "2026-12-19T16:42:46.000Z",
-      "rawHeader": "Northbound E Line trip departing Southdale Transit Center - Gate A at 10:27 AM canceled today",
+      "url": "https://www.metrotransit.org/route/63",
+      "updatedAt": "2026-12-19T20:52:16.000Z",
+      "rawHeader": "Eastbound Route 63 trip departing Westgate Station at 2:43 PM will start from Grand & Dale. Previous stops missed",
       "rawDescription": ""
     },
     {
@@ -532,6 +614,64 @@
       "updatedAt": "2026-12-19T01:12:01.000Z",
       "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
+    },
+    {
+      "id": "56506",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 725: Service Canceled",
+      "summary": "Route 725 trip departing 5th St NW & 1st Ave NW at 6:26 PM and three other trips canceled today",
+      "affectedRoutes": [
+        "Route 725"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "Route 725 trip departing 5th St NW & 1st Ave N",
+        "departing 5th St NW & 1st Ave N",
+        "26 PM\ndeparting 5th St NW & 1st Ave N"
+      ],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-20T00:26:00.000Z",
+        "end": "2026-12-20T04:54:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/725",
+      "updatedAt": "2026-12-19T19:37:58.000Z",
+      "rawHeader": "Route 725 trip departing 5th St NW & 1st Ave NW at 6:26 PM and three other trips canceled today",
+      "rawDescription": "Affected eastbound trips:\r\ndeparting 5th St NW & 1st Ave NW at 6:26 PM\r\ndeparting 5th St NW & 1st Ave NW at 8:27 PM\r\n\nAffected westbound trips:\r\ndeparting Northtown Transit Ctr Gate D at 7:15 PM\r\ndeparting Northtown Transit Ctr Gate D at 9:15 PM"
+    },
+    {
+      "id": "56505",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 805: Service Canceled",
+      "summary": "Route 805 trips departing 1st Ave S & Monroe St at 4:08 PM and departing Northtown Transit Ctr Gate D at 5:04 PM canceled today",
+      "affectedRoutes": [
+        "Route 805"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "Route 805 trips departing 1st Ave S & Monroe St"
+      ],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-19T22:08:00.000Z",
+        "end": "2026-12-20T00:48:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/805",
+      "updatedAt": "2026-12-19T21:38:01.000Z",
+      "rawHeader": "Route 805 trips departing 1st Ave S & Monroe St at 4:08 PM and departing Northtown Transit Ctr Gate D at 5:04 PM canceled today",
+      "rawDescription": ""
     },
     {
       "id": "56407",
@@ -1268,6 +1408,51 @@
       "updatedAt": "2026-12-18T13:30:01.000Z",
       "rawHeader": "Beebe Rd & Mounds Park Academy - Stop #48194 (southbound) is closed for Route 64 beginning Fri Dec 18 at 8:00 AM until further notice due to construction",
       "rawDescription": "Get on/off buses at:\r\nBeebe Rd & Maple Pond Homes - Stop #5337 (southbound)\r\nBeebe Rd & Larpenteur Ave - Stop #5338 (southbound)"
+    },
+    {
+      "id": "56510",
+      "agency": "Metro Transit",
+      "severity": "Moderate",
+      "title": "Route 64, Route 64D: Detour via Co Rd B (Germain St to Kennard St)",
+      "summary": "Eastbound Route 64D detoured off Co Rd B from Germain St to Kennard St until later today due to utility work. Board at: Co Rd B & Germain St - Stop #5269 (eastbound); Co Rd B & Prosperity Ave - Stop #5271 (eastbound).",
+      "affectedRoutes": [
+        "Route 64",
+        "Route 64D"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "Co Rd B (Germain St to Kennard St)"
+      ],
+      "closedStopIds": [
+        "5270",
+        "5269",
+        "5271"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "5270",
+          "name": "Co Rd B & Kennard St",
+          "direction": "eastbound"
+        },
+        {
+          "id": "5269"
+        },
+        {
+          "id": "5271"
+        }
+      ],
+      "riderAlternative": "Board at: Co Rd B & Germain St - Stop #5269 (eastbound); Co Rd B & Prosperity Ave - Stop #5271 (eastbound)",
+      "detourDetails": "Eastbound buses will travel regular route on Co Rd B to Germain St, left on Germain St, right on Sandhurst Ave, right on Kennard St, left on Co Rd B and resume regular route.",
+      "activePeriod": {
+        "start": "2026-12-19T20:46:00.000Z",
+        "end": "2026-12-19T23:58:19.000Z"
+      },
+      "cause": "MAINTENANCE",
+      "effect": "DETOUR",
+      "url": "https://www.metrotransit.org/route/64",
+      "updatedAt": "2026-12-19T20:46:21.000Z",
+      "rawHeader": "Eastbound Route 64D detoured off Co Rd B from Germain St to Kennard St until later today due to utility work",
+      "rawDescription": "Get on/off buses at:\r\nCo Rd B & Germain St - Stop #5269 (eastbound)\r\nCo Rd B & Prosperity Ave - Stop #5271 (eastbound)\r\n\nEastbound buses will travel regular route on Co Rd B to Germain St, left on Germain St, right on Sandhurst Ave, right on Kennard St, left on Co Rd B and resume regular route.\r\n\nWestbound buses will follow regular route.\r\n\nAffected stops:\r\nCo Rd B & Kennard St - Stop #5270 (eastbound)"
     },
     {
       "id": "56360",
