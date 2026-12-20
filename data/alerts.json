@@ -1,16 +1,310 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-20T18:14:15.312Z",
-    "totalAlerts": 83,
-    "criticalCount": 17,
+    "generatedAt": "2026-12-20T22:13:53.061Z",
+    "totalAlerts": 84,
+    "criticalCount": 19,
     "moderateCount": 29,
-    "minorCount": 37,
+    "minorCount": 36,
     "affectedRoutesCount": 64,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
+    {
+      "id": "56537",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "METRO E Line: Southbound 2:21 PM Trip Canceled (Westgate Station - Gate A)",
+      "summary": "Southbound E Line trip departing Westgate Station - Gate A at 2:21 PM canceled today due to mechanical issue",
+      "affectedRoutes": [
+        "METRO E Line"
+      ],
+      "direction": "Southbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-20T20:26:00.000Z",
+        "end": "2026-12-20T22:20:00.000Z"
+      },
+      "cause": "TECHNICAL_PROBLEM",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/eline",
+      "updatedAt": "2026-12-20T20:27:37.000Z",
+      "rawHeader": "Southbound E Line trip departing Westgate Station - Gate A at 2:21 PM canceled today due to mechanical issue",
+      "rawDescription": ""
+    },
+    {
+      "id": "56539",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 14: Southbound 3:10 PM Trip Canceled (Robbinsdale Transit Center & Gate A)",
+      "summary": "Southbound Route 14 trip departing Robbinsdale Transit Center & Gate A at 3:10 PM canceled from Washington & 10th at 3:30 PM today due to traffic",
+      "affectedRoutes": [
+        "Route 14"
+      ],
+      "direction": "Southbound",
+      "intersections": [],
+      "closedStopIds": [
+        "17857",
+        "17876",
+        "17881",
+        "17882",
+        "17884",
+        "17885",
+        "17887",
+        "17888",
+        "17890",
+        "17891",
+        "51648",
+        "51832",
+        "51834",
+        "51880",
+        "51881",
+        "40472",
+        "41542",
+        "19495",
+        "15391",
+        "15393",
+        "15395",
+        "15397",
+        "15399",
+        "15401",
+        "15567",
+        "15571",
+        "15575",
+        "15579",
+        "15580",
+        "15583",
+        "15587",
+        "15591",
+        "15595",
+        "15599",
+        "15603",
+        "15604",
+        "15607",
+        "15611",
+        "15615",
+        "15619",
+        "15623",
+        "15624",
+        "15627",
+        "15628",
+        "15650",
+        "15655",
+        "15656",
+        "15660",
+        "15664",
+        "15668",
+        "16406",
+        "57672",
+        "755",
+        "758",
+        "77",
+        "79",
+        "4429",
+        "430",
+        "57010",
+        "57011"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "17857"
+        },
+        {
+          "id": "17876"
+        },
+        {
+          "id": "17881"
+        },
+        {
+          "id": "17882"
+        },
+        {
+          "id": "17884"
+        },
+        {
+          "id": "17885"
+        },
+        {
+          "id": "17887"
+        },
+        {
+          "id": "17888"
+        },
+        {
+          "id": "17890"
+        },
+        {
+          "id": "17891"
+        },
+        {
+          "id": "51648"
+        },
+        {
+          "id": "51832"
+        },
+        {
+          "id": "51834"
+        },
+        {
+          "id": "51880"
+        },
+        {
+          "id": "51881"
+        },
+        {
+          "id": "40472"
+        },
+        {
+          "id": "41542"
+        },
+        {
+          "id": "19495"
+        },
+        {
+          "id": "15391"
+        },
+        {
+          "id": "15393"
+        },
+        {
+          "id": "15395"
+        },
+        {
+          "id": "15397"
+        },
+        {
+          "id": "15399"
+        },
+        {
+          "id": "15401"
+        },
+        {
+          "id": "15567"
+        },
+        {
+          "id": "15571"
+        },
+        {
+          "id": "15575"
+        },
+        {
+          "id": "15579"
+        },
+        {
+          "id": "15580"
+        },
+        {
+          "id": "15583"
+        },
+        {
+          "id": "15587"
+        },
+        {
+          "id": "15591"
+        },
+        {
+          "id": "15595"
+        },
+        {
+          "id": "15599"
+        },
+        {
+          "id": "15603"
+        },
+        {
+          "id": "15604"
+        },
+        {
+          "id": "15607"
+        },
+        {
+          "id": "15611"
+        },
+        {
+          "id": "15615"
+        },
+        {
+          "id": "15619"
+        },
+        {
+          "id": "15623"
+        },
+        {
+          "id": "15624"
+        },
+        {
+          "id": "15627"
+        },
+        {
+          "id": "15628"
+        },
+        {
+          "id": "15650"
+        },
+        {
+          "id": "15655"
+        },
+        {
+          "id": "15656"
+        },
+        {
+          "id": "15660"
+        },
+        {
+          "id": "15664"
+        },
+        {
+          "id": "15668"
+        },
+        {
+          "id": "16406"
+        },
+        {
+          "id": "57672"
+        },
+        {
+          "id": "755"
+        },
+        {
+          "id": "758"
+        },
+        {
+          "id": "77"
+        },
+        {
+          "id": "79"
+        },
+        {
+          "id": "4429"
+        },
+        {
+          "id": "430"
+        },
+        {
+          "id": "57010"
+        },
+        {
+          "id": "57011"
+        }
+      ],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-20T22:01:00.000Z",
+        "end": "2026-12-20T23:14:00.000Z"
+      },
+      "cause": "OTHER_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/14",
+      "updatedAt": "2026-12-20T22:02:46.000Z",
+      "rawHeader": "Southbound Route 14 trip departing Robbinsdale Transit Center & Gate A at 3:10 PM canceled from Washington & 10th at 3:30 PM today due to traffic",
+      "rawDescription": ""
+    },
     {
       "id": "55857",
       "agency": "Metro Transit",
@@ -542,7 +836,7 @@
       },
       "cause": "OTHER_CAUSE",
       "effect": "OTHER_EFFECT",
-      "updatedAt": "2026-12-20T06:00:01.000Z",
+      "updatedAt": "2026-12-20T21:30:01.000Z",
       "rawHeader": "METRO Blue Line and Green Line service advisory: Transfer between trains at Government Plaza Station during the Vikings game on 12/20 from 4pm - 11:30pm",
       "rawDescription": "Due to street closures around U.S. Bank Stadium Station during the Vikings game, please transfer between the METRO Blue and Green lines at Government Plaza Station instead.\r\n\nAffected stops:\r\nU.S. Bank Stadium Station (eastbound)\r\nU.S. Bank Stadium Station (northbound)\r\nU.S. Bank Stadium Station (southbound)\r\nU.S. Bank Stadium Station (westbound)"
     },
@@ -1933,126 +2227,6 @@
       "updatedAt": "2026-12-20T06:00:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on the METRO E Line",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for the METRO E Line: \r\nNorthbound weekday trips will depart Southdale Transit Center 2-6 minutes earlier between 9:50 a.m. and 6:30 p.m.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
-    },
-    {
-      "id": "56531",
-      "agency": "Metro Transit",
-      "severity": "Minor",
-      "title": "METRO Green Line: Service Advisory",
-      "summary": "Westbound Green Line trip departing Central Station at 11:01 AM delayed up to 15 minutes today due to mechanical issue",
-      "affectedRoutes": [
-        "METRO Green Line"
-      ],
-      "direction": "Westbound",
-      "intersections": [],
-      "closedStopIds": [
-        "56332",
-        "56333",
-        "56027",
-        "56028",
-        "56029",
-        "56030",
-        "56031",
-        "56032",
-        "56033",
-        "56034",
-        "56035",
-        "56036",
-        "56037",
-        "56038",
-        "56039",
-        "56040",
-        "56041",
-        "56042",
-        "56043",
-        "56330",
-        "51423",
-        "51424",
-        "56339"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "56332"
-        },
-        {
-          "id": "56333"
-        },
-        {
-          "id": "56027"
-        },
-        {
-          "id": "56028"
-        },
-        {
-          "id": "56029"
-        },
-        {
-          "id": "56030"
-        },
-        {
-          "id": "56031"
-        },
-        {
-          "id": "56032"
-        },
-        {
-          "id": "56033"
-        },
-        {
-          "id": "56034"
-        },
-        {
-          "id": "56035"
-        },
-        {
-          "id": "56036"
-        },
-        {
-          "id": "56037"
-        },
-        {
-          "id": "56038"
-        },
-        {
-          "id": "56039"
-        },
-        {
-          "id": "56040"
-        },
-        {
-          "id": "56041"
-        },
-        {
-          "id": "56042"
-        },
-        {
-          "id": "56043"
-        },
-        {
-          "id": "56330"
-        },
-        {
-          "id": "51423"
-        },
-        {
-          "id": "51424"
-        },
-        {
-          "id": "56339"
-        }
-      ],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-20T17:23:00.000Z",
-        "end": "2026-12-20T18:48:00.000Z"
-      },
-      "cause": "TECHNICAL_PROBLEM",
-      "effect": "OTHER_EFFECT",
-      "url": "https://www.metrotransit.org/route/green",
-      "updatedAt": "2026-12-20T17:24:40.000Z",
-      "rawHeader": "Westbound Green Line trip departing Central Station at 11:01 AM delayed up to 15 minutes today due to mechanical issue",
-      "rawDescription": ""
     },
     {
       "id": "55477",

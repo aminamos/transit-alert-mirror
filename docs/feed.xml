@@ -4,9 +4,27 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Sun, 20 Dec 2026 18:14:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:13:53 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
+    <item>
+      <title>[Critical] METRO E Line: Southbound 2:21 PM Trip Canceled (Westgate Station - Gate A)</title>
+      <link>https://www.metrotransit.org/route/eline</link>
+      <guid isPermaLink="false">Metro Transit-56537-2026-12-20T20:27:37.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 20:27:37 GMT</pubDate>
+      <category>Critical</category>
+      <category>METRO E Line</category>
+      <description>Southbound E Line trip departing Westgate Station - Gate A at 2:21 PM canceled today due to mechanical issue</description>
+    </item>
+    <item>
+      <title>[Critical] Route 14: Southbound 3:10 PM Trip Canceled (Robbinsdale Transit Center &amp; Gate A)</title>
+      <link>https://www.metrotransit.org/route/14</link>
+      <guid isPermaLink="false">Metro Transit-56539-2026-12-20T22:02:46.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 22:02:46 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 14</category>
+      <description>Southbound Route 14 trip departing Robbinsdale Transit Center &amp; Gate A at 3:10 PM canceled from Washington &amp; 10th at 3:30 PM today due to traffic</description>
+    </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
       <link>https://www.metrotransit.org/route/440</link>
@@ -172,8 +190,8 @@
     <item>
       <title>[Moderate] METRO Blue Line, METRO Green Line: Service Advisory</title>
       <link>https://github.com/aminamos/transit-alert-mirror</link>
-      <guid isPermaLink="false">Metro Transit-52273-2026-12-20T06:00:01.000Z</guid>
-      <pubDate>Sun, 20 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-52273-2026-12-20T21:30:01.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 21:30:01 GMT</pubDate>
       <category>Moderate</category>
       <category>METRO Blue Line, METRO Green Line</category>
       <description>METRO Blue Line and Green Line service advisory: Transfer between trains at Government Plaza Station during the Vikings game on 12/20 from 4pm - 11:30pm</description>
@@ -438,15 +456,6 @@
       <category>Minor</category>
       <category>METRO E Line</category>
       <description>Effective Saturday, Dec. 5, service changes begin on the METRO E Line</description>
-    </item>
-    <item>
-      <title>[Minor] METRO Green Line: Service Advisory</title>
-      <link>https://www.metrotransit.org/route/green</link>
-      <guid isPermaLink="false">Metro Transit-56531-2026-12-20T17:24:40.000Z</guid>
-      <pubDate>Sun, 20 Dec 2026 17:24:40 GMT</pubDate>
-      <category>Minor</category>
-      <category>METRO Green Line</category>
-      <description>Westbound Green Line trip departing Central Station at 11:01 AM delayed up to 15 minutes today due to mechanical issue</description>
     </item>
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 2</title>
