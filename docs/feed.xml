@@ -4,26 +4,26 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Sat, 19 Dec 2026 21:58:43 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:48:14 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] Route 11: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/11</link>
-      <guid isPermaLink="false">Metro Transit-56512-2026-12-19T21:40:35.000Z</guid>
-      <pubDate>Sat, 19 Dec 2026 21:40:35 GMT</pubDate>
+      <title>[Critical] METRO D Line: Service Advisory</title>
+      <link>https://www.metrotransit.org/route/dline</link>
+      <guid isPermaLink="false">Metro Transit-56515-2026-12-19T22:54:03.000Z</guid>
+      <pubDate>Sat, 19 Dec 2026 22:54:03 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 11</category>
-      <description>Route 11 trips departing Columbia Heights Transit Center C at 2:27 PM and departing Nicollet Ave S &amp; 46th St E at 3:37 PM canceled today due to maintenance work</description>
+      <category>METRO D Line</category>
+      <description>Southbound D Line trip departing Brooklyn Ctr Transit Ctr at 5:23 PM will start from 7th &amp; Olson Hwy. Previous stops missed due to collision</description>
     </item>
     <item>
-      <title>[Critical] Route 63: Service Advisory</title>
-      <link>https://www.metrotransit.org/route/63</link>
-      <guid isPermaLink="false">Metro Transit-56511-2026-12-19T20:52:16.000Z</guid>
-      <pubDate>Sat, 19 Dec 2026 20:52:16 GMT</pubDate>
+      <title>[Critical] Route 10: Northbound 5:14 PM Trip Canceled (Leamington Ramp &amp; Lower - Gate #7)</title>
+      <link>https://www.metrotransit.org/route/10</link>
+      <guid isPermaLink="false">Metro Transit-56516-2026-12-19T23:36:22.000Z</guid>
+      <pubDate>Sat, 19 Dec 2026 23:36:22 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 63</category>
-      <description>Eastbound Route 63 trip departing Westgate Station at 2:43 PM will start from Grand &amp; Dale. Previous stops missed</description>
+      <category>Route 10</category>
+      <description>Northbound Route 10 trip departing Leamington Ramp &amp; Lower - Gate #7 at 5:14 PM canceled today due to police activity</description>
     </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
@@ -181,8 +181,8 @@
     <item>
       <title>[Critical] Route 725: Service Canceled</title>
       <link>https://www.metrotransit.org/route/725</link>
-      <guid isPermaLink="false">Metro Transit-56506-2026-12-19T19:37:58.000Z</guid>
-      <pubDate>Sat, 19 Dec 2026 19:37:58 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-56506-2026-12-19T23:56:01.000Z</guid>
+      <pubDate>Sat, 19 Dec 2026 23:56:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 725</category>
       <description>Route 725 trip departing 5th St NW &amp; 1st Ave NW at 6:26 PM and three other trips canceled today</description>

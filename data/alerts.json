@@ -1,174 +1,124 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-19T21:58:43.968Z",
+    "generatedAt": "2026-12-20T00:48:14.221Z",
     "totalAlerts": 87,
     "criticalCount": 21,
     "moderateCount": 30,
     "minorCount": 36,
-    "affectedRoutesCount": 67,
+    "affectedRoutesCount": 69,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
     {
-      "id": "56512",
+      "id": "56515",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 11: Service Canceled",
-      "summary": "Route 11 trips departing Columbia Heights Transit Center C at 2:27 PM and departing Nicollet Ave S & 46th St E at 3:37 PM canceled today due to maintenance work",
+      "title": "METRO D Line: Service Advisory",
+      "summary": "Southbound D Line trip departing Brooklyn Ctr Transit Ctr at 5:23 PM will start from 7th & Olson Hwy. Previous stops missed due to collision",
       "affectedRoutes": [
-        "Route 11"
+        "METRO D Line"
       ],
-      "direction": "Both Directions",
-      "intersections": [
-        "27 PM and departing Nicollet Ave S & 46th St E"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-19T21:40:00.000Z",
-        "end": "2026-12-19T23:35:00.000Z"
-      },
-      "cause": "MAINTENANCE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/11",
-      "updatedAt": "2026-12-19T21:40:35.000Z",
-      "rawHeader": "Route 11 trips departing Columbia Heights Transit Center C at 2:27 PM and departing Nicollet Ave S & 46th St E at 3:37 PM canceled today due to maintenance work",
-      "rawDescription": ""
-    },
-    {
-      "id": "56511",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 63: Service Advisory",
-      "summary": "Eastbound Route 63 trip departing Westgate Station at 2:43 PM will start from Grand & Dale. Previous stops missed",
-      "affectedRoutes": [
-        "Route 63"
-      ],
-      "direction": "Eastbound",
+      "direction": "Southbound",
       "intersections": [],
       "closedStopIds": [
-        "15795",
-        "15796",
-        "15798",
-        "15799",
-        "15801",
-        "15803",
-        "3104",
-        "3108",
-        "3112",
-        "3114",
-        "3116",
-        "3119",
-        "3121",
-        "3122",
-        "3124",
-        "3126",
-        "3128",
-        "18669",
-        "18673",
-        "18675",
-        "16955",
-        "16956",
-        "56943",
-        "56945",
-        "56946",
-        "56250"
+        "9087",
+        "9173",
+        "9577",
+        "9589",
+        "9611",
+        "11146",
+        "11161",
+        "56823",
+        "56903",
+        "56904",
+        "56905",
+        "56906",
+        "56907",
+        "56908"
       ],
       "closedStopDetails": [
         {
-          "id": "15795"
+          "id": "9087"
         },
         {
-          "id": "15796"
+          "id": "9173"
         },
         {
-          "id": "15798"
+          "id": "9577"
         },
         {
-          "id": "15799"
+          "id": "9589"
         },
         {
-          "id": "15801"
+          "id": "9611"
         },
         {
-          "id": "15803"
+          "id": "11146"
         },
         {
-          "id": "3104"
+          "id": "11161"
         },
         {
-          "id": "3108"
+          "id": "56823"
         },
         {
-          "id": "3112"
+          "id": "56903"
         },
         {
-          "id": "3114"
+          "id": "56904"
         },
         {
-          "id": "3116"
+          "id": "56905"
         },
         {
-          "id": "3119"
+          "id": "56906"
         },
         {
-          "id": "3121"
+          "id": "56907"
         },
         {
-          "id": "3122"
-        },
-        {
-          "id": "3124"
-        },
-        {
-          "id": "3126"
-        },
-        {
-          "id": "3128"
-        },
-        {
-          "id": "18669"
-        },
-        {
-          "id": "18673"
-        },
-        {
-          "id": "18675"
-        },
-        {
-          "id": "16955"
-        },
-        {
-          "id": "16956"
-        },
-        {
-          "id": "56943"
-        },
-        {
-          "id": "56945"
-        },
-        {
-          "id": "56946"
-        },
-        {
-          "id": "56250"
+          "id": "56908"
         }
       ],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-19T20:49:00.000Z",
-        "end": "2026-12-19T22:37:00.000Z"
+        "start": "2026-12-19T23:23:00.000Z",
+        "end": "2026-12-20T01:35:00.000Z"
       },
-      "cause": "UNKNOWN_CAUSE",
+      "cause": "ACCIDENT",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/63",
-      "updatedAt": "2026-12-19T20:52:16.000Z",
-      "rawHeader": "Eastbound Route 63 trip departing Westgate Station at 2:43 PM will start from Grand & Dale. Previous stops missed",
+      "url": "https://www.metrotransit.org/route/dline",
+      "updatedAt": "2026-12-19T22:54:03.000Z",
+      "rawHeader": "Southbound D Line trip departing Brooklyn Ctr Transit Ctr at 5:23 PM will start from 7th & Olson Hwy. Previous stops missed due to collision",
+      "rawDescription": ""
+    },
+    {
+      "id": "56516",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 10: Northbound 5:14 PM Trip Canceled (Leamington Ramp & Lower - Gate #7)",
+      "summary": "Northbound Route 10 trip departing Leamington Ramp & Lower - Gate #7 at 5:14 PM canceled today due to police activity",
+      "affectedRoutes": [
+        "Route 10"
+      ],
+      "direction": "Northbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-19T23:36:00.000Z",
+        "end": "2026-12-20T01:00:00.000Z"
+      },
+      "cause": "POLICE_ACTIVITY",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/10",
+      "updatedAt": "2026-12-19T23:36:22.000Z",
+      "rawHeader": "Northbound Route 10 trip departing Leamington Ramp & Lower - Gate #7 at 5:14 PM canceled today due to police activity",
       "rawDescription": ""
     },
     {
@@ -641,7 +591,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/725",
-      "updatedAt": "2026-12-19T19:37:58.000Z",
+      "updatedAt": "2026-12-19T23:56:01.000Z",
       "rawHeader": "Route 725 trip departing 5th St NW & 1st Ave NW at 6:26 PM and three other trips canceled today",
       "rawDescription": "Affected eastbound trips:\r\ndeparting 5th St NW & 1st Ave NW at 6:26 PM\r\ndeparting 5th St NW & 1st Ave NW at 8:27 PM\r\n\nAffected westbound trips:\r\ndeparting Northtown Transit Ctr Gate D at 7:15 PM\r\ndeparting Northtown Transit Ctr Gate D at 9:15 PM"
     },
@@ -1445,7 +1395,7 @@
       "detourDetails": "Eastbound buses will travel regular route on Co Rd B to Germain St, left on Germain St, right on Sandhurst Ave, right on Kennard St, left on Co Rd B and resume regular route.",
       "activePeriod": {
         "start": "2026-12-19T20:46:00.000Z",
-        "end": "2026-12-19T23:58:19.000Z"
+        "end": "2026-12-20T02:46:18.000Z"
       },
       "cause": "MAINTENANCE",
       "effect": "DETOUR",

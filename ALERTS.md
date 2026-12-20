@@ -6,51 +6,50 @@
 [![Critical](https://img.shields.io/badge/Critical-21-red)](#-critical-disruptions)
 [![Moderate](https://img.shields.io/badge/Moderate-30-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-36-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-67-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-69-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-19T21:58:43.968Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-20T00:48:14.221Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (1) • **METRO B Line** (1) • **METRO Blue Line** (3) • **METRO E Line** (1) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (4) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (3) • **Route 64** (5) • **Route 64D** (1) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (1) • **Route 72** (2) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 725** (1) • **Route 801** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (1) • **METRO B Line** (1) • **METRO Blue Line** (3) • **METRO D Line** (1) • **METRO E Line** (1) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 10** (1) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (5) • **Route 64D** (1) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (1) • **Route 72** (2) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 725** (1) • **Route 801** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
 
-### 🚨 Route 11: Service Canceled
+### 🚨 METRO D Line: Service Advisory
 
-- **Affected Routes**: `Route 11`
-- **Direction**: Both Directions
+- **Affected Routes**: `METRO D Line`
+- **Direction**: Southbound
 - **Severity**: `Critical`
-- **Corridors & Intersections**: 27 PM and departing Nicollet Ave S & 46th St E
+- **Closed Stops**: Stop #9087, Stop #9173, Stop #9577, Stop #9589, Stop #9611, Stop #11146, Stop #11161, Stop #56823 *(+6 more)*
 
-**Summary**: Route 11 trips departing Columbia Heights Transit Center C at 2:27 PM and departing Nicollet Ave S & 46th St E at 3:37 PM canceled today due to maintenance work
+**Summary**: Southbound D Line trip departing Brooklyn Ctr Transit Ctr at 5:23 PM will start from 7th & Olson Hwy. Previous stops missed due to collision
 
-[Official Agency Advisory](https://www.metrotransit.org/route/11)
+[Official Agency Advisory](https://www.metrotransit.org/route/dline)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 11 trips departing Columbia Heights Transit Center C at 2:27 PM and departing Nicollet Ave S & 46th St E at 3:37 PM canceled today due to maintenance work
+**Header**: Southbound D Line trip departing Brooklyn Ctr Transit Ctr at 5:23 PM will start from 7th & Olson Hwy. Previous stops missed due to collision
 
 </details>
 
 ---
 
-### 🚨 Route 63: Service Advisory
+### 🚨 Route 10: Northbound 5:14 PM Trip Canceled (Leamington Ramp & Lower - Gate #7)
 
-- **Affected Routes**: `Route 63`
-- **Direction**: Eastbound
+- **Affected Routes**: `Route 10`
+- **Direction**: Northbound
 - **Severity**: `Critical`
-- **Closed Stops**: Stop #15795, Stop #15796, Stop #15798, Stop #15799, Stop #15801, Stop #15803, Stop #3104, Stop #3108 *(+18 more)*
 
-**Summary**: Eastbound Route 63 trip departing Westgate Station at 2:43 PM will start from Grand & Dale. Previous stops missed
+**Summary**: Northbound Route 10 trip departing Leamington Ramp & Lower - Gate #7 at 5:14 PM canceled today due to police activity
 
-[Official Agency Advisory](https://www.metrotransit.org/route/63)
+[Official Agency Advisory](https://www.metrotransit.org/route/10)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Eastbound Route 63 trip departing Westgate Station at 2:43 PM will start from Grand & Dale. Previous stops missed
+**Header**: Northbound Route 10 trip departing Leamington Ramp & Lower - Gate #7 at 5:14 PM canceled today due to police activity
 
 </details>
 
