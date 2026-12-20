@@ -2,55 +2,34 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-85-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-19-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-30-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-83-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-18-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-29-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-36-lightgrey)](#-minor-advisories)
 [![Routes](https://img.shields.io/badge/Affected%20Routes-65-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-20T06:01:41.284Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-20T13:09:27.398Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (1) • **METRO B Line** (1) • **METRO Blue Line** (3) • **METRO E Line** (1) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (4) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (5) • **Route 64D** (1) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (1) • **Route 72** (2) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (1) • **METRO B Line** (1) • **METRO Blue Line** (3) • **METRO D Line** (1) • **METRO E Line** (1) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (1) • **Route 72** (2) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
 
-### 🚨 Route 38: Eastbound 10:32 PM Trip Canceled (Lake & Hennepin Station)
+### 🚨 METRO D Line: Northbound 7:07 AM Trip Canceled (MOA Transit Station Gate A)
 
-- **Affected Routes**: `Route 38`
-- **Direction**: Eastbound
+- **Affected Routes**: `METRO D Line`
+- **Direction**: Northbound
 - **Severity**: `Critical`
-- **Closed Stops**: Stop #53134, Stop #57191, Stop #57204, Stop #57355, Stop #57500, Stop #57501, Stop #12561, Stop #12565 *(+38 more)*
 
-**Summary**: Eastbound Route 38 trip departing Lake & Hennepin Station at 10:32 PM canceled today
+**Summary**: Northbound D Line trip departing MOA Transit Station Gate A at 7:07 AM canceled today due to mechanical issue
 
-[Official Agency Advisory](https://www.metrotransit.org/route/38)
+[Official Agency Advisory](https://www.metrotransit.org/route/dline)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Eastbound Route 38 trip departing Lake & Hennepin Station at 10:32 PM canceled today
-
-</details>
-
----
-
-### 🚨 Route 38: Service Advisory
-
-- **Affected Routes**: `Route 38`
-- **Direction**: Westbound
-- **Severity**: `Critical`
-- **Closed Stops**: Stop #12518, Stop #12511, Stop #12512, Stop #49392, Stop #17566, Stop #4287, Stop #42032, Stop #12544 *(+13 more)*
-
-**Summary**: Westbound Route 38 trip departing Minnesota Veterans Home & Bldg 4 at 11:27 PM will operate from 38th St Station & Gate B at 11:40 PM today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/38)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Westbound Route 38 trip departing Minnesota Veterans Home & Bldg 4 at 11:27 PM will operate from 38th St Station & Gate B at 11:40 PM today
+**Header**: Northbound D Line trip departing MOA Transit Station Gate A at 7:07 AM canceled today due to mechanical issue
 
 </details>
 
@@ -1012,44 +991,6 @@ Wacouta St & 5th St / 6th St - Stop #11842 (northbound)
 Get on/off buses at:
 Beebe Rd & Maple Pond Homes - Stop #5337 (southbound)
 Beebe Rd & Larpenteur Ave - Stop #5338 (southbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 64, Route 64D: Detour via Co Rd B (Germain St to Kennard St)
-
-- **Affected Routes**: `Route 64` `Route 64D`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: Co Rd B (Germain St to Kennard St)
-- **Closed Stops**: Co Rd B & Kennard St (Stop #5270), Stop #5269, Stop #5271
-
-**Summary**: Eastbound Route 64D detoured off Co Rd B from Germain St to Kennard St until later today due to utility work. Board at: Co Rd B & Germain St - Stop #5269 (eastbound); Co Rd B & Prosperity Ave - Stop #5271 (eastbound).
-
-> 💡 **Rider Action**: Board at: Co Rd B & Germain St - Stop #5269 (eastbound); Co Rd B & Prosperity Ave - Stop #5271 (eastbound)
-
-> 🔄 **Detour Path**: Eastbound buses will travel regular route on Co Rd B to Germain St, left on Germain St, right on Sandhurst Ave, right on Kennard St, left on Co Rd B and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/64)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Eastbound Route 64D detoured off Co Rd B from Germain St to Kennard St until later today due to utility work
-
-```text
-Get on/off buses at:
-Co Rd B & Germain St - Stop #5269 (eastbound)
-Co Rd B & Prosperity Ave - Stop #5271 (eastbound)
-
-Eastbound buses will travel regular route on Co Rd B to Germain St, left on Germain St, right on Sandhurst Ave, right on Kennard St, left on Co Rd B and resume regular route.
-
-Westbound buses will follow regular route.
-
-Affected stops:
-Co Rd B & Kennard St - Stop #5270 (eastbound)
 ```
 
 </details>

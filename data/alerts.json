@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-20T06:01:41.284Z",
-    "totalAlerts": 85,
-    "criticalCount": 19,
-    "moderateCount": 30,
+    "generatedAt": "2026-12-20T13:09:27.398Z",
+    "totalAlerts": 83,
+    "criticalCount": 18,
+    "moderateCount": 29,
     "minorCount": 36,
     "affectedRoutesCount": 65,
     "agencies": [
@@ -12,327 +12,29 @@
   },
   "alerts": [
     {
-      "id": "56526",
+      "id": "56528",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 38: Eastbound 10:32 PM Trip Canceled (Lake & Hennepin Station)",
-      "summary": "Eastbound Route 38 trip departing Lake & Hennepin Station at 10:32 PM canceled today",
+      "title": "METRO D Line: Northbound 7:07 AM Trip Canceled (MOA Transit Station Gate A)",
+      "summary": "Northbound D Line trip departing MOA Transit Station Gate A at 7:07 AM canceled today due to mechanical issue",
       "affectedRoutes": [
-        "Route 38"
+        "METRO D Line"
       ],
-      "direction": "Eastbound",
+      "direction": "Northbound",
       "intersections": [],
-      "closedStopIds": [
-        "53134",
-        "57191",
-        "57204",
-        "57355",
-        "57500",
-        "57501",
-        "12561",
-        "12565",
-        "12577",
-        "12585",
-        "12594",
-        "12599",
-        "12606",
-        "12618",
-        "12622",
-        "12626",
-        "12541",
-        "12537",
-        "12533",
-        "12525",
-        "12529",
-        "16832",
-        "16835",
-        "12550",
-        "12551",
-        "12545",
-        "16488",
-        "16489",
-        "16492",
-        "16493",
-        "16494",
-        "4280",
-        "42032",
-        "47792",
-        "40262",
-        "40664",
-        "40668",
-        "41920",
-        "17516",
-        "17524",
-        "51542",
-        "56111",
-        "56112",
-        "12513",
-        "12519",
-        "110"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "53134"
-        },
-        {
-          "id": "57191"
-        },
-        {
-          "id": "57204"
-        },
-        {
-          "id": "57355"
-        },
-        {
-          "id": "57500"
-        },
-        {
-          "id": "57501"
-        },
-        {
-          "id": "12561"
-        },
-        {
-          "id": "12565"
-        },
-        {
-          "id": "12577"
-        },
-        {
-          "id": "12585"
-        },
-        {
-          "id": "12594"
-        },
-        {
-          "id": "12599"
-        },
-        {
-          "id": "12606"
-        },
-        {
-          "id": "12618"
-        },
-        {
-          "id": "12622"
-        },
-        {
-          "id": "12626"
-        },
-        {
-          "id": "12541"
-        },
-        {
-          "id": "12537"
-        },
-        {
-          "id": "12533"
-        },
-        {
-          "id": "12525"
-        },
-        {
-          "id": "12529"
-        },
-        {
-          "id": "16832"
-        },
-        {
-          "id": "16835"
-        },
-        {
-          "id": "12550"
-        },
-        {
-          "id": "12551"
-        },
-        {
-          "id": "12545"
-        },
-        {
-          "id": "16488"
-        },
-        {
-          "id": "16489"
-        },
-        {
-          "id": "16492"
-        },
-        {
-          "id": "16493"
-        },
-        {
-          "id": "16494"
-        },
-        {
-          "id": "4280"
-        },
-        {
-          "id": "42032"
-        },
-        {
-          "id": "47792"
-        },
-        {
-          "id": "40262"
-        },
-        {
-          "id": "40664"
-        },
-        {
-          "id": "40668"
-        },
-        {
-          "id": "41920"
-        },
-        {
-          "id": "17516"
-        },
-        {
-          "id": "17524"
-        },
-        {
-          "id": "51542"
-        },
-        {
-          "id": "56111"
-        },
-        {
-          "id": "56112"
-        },
-        {
-          "id": "12513"
-        },
-        {
-          "id": "12519"
-        },
-        {
-          "id": "110"
-        }
-      ],
+      "closedStopIds": [],
+      "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-20T05:17:00.000Z",
-        "end": "2026-12-20T06:10:00.000Z"
+        "start": "2026-12-20T13:07:00.000Z",
+        "end": "2026-12-20T15:09:00.000Z"
       },
-      "cause": "UNKNOWN_CAUSE",
+      "cause": "TECHNICAL_PROBLEM",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/38",
-      "updatedAt": "2026-12-20T05:18:48.000Z",
-      "rawHeader": "Eastbound Route 38 trip departing Lake & Hennepin Station at 10:32 PM canceled today",
-      "rawDescription": ""
-    },
-    {
-      "id": "56527",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 38: Service Advisory",
-      "summary": "Westbound Route 38 trip departing Minnesota Veterans Home & Bldg 4 at 11:27 PM will operate from 38th St Station & Gate B at 11:40 PM today",
-      "affectedRoutes": [
-        "Route 38"
-      ],
-      "direction": "Westbound",
-      "intersections": [],
-      "closedStopIds": [
-        "12518",
-        "12511",
-        "12512",
-        "49392",
-        "17566",
-        "4287",
-        "42032",
-        "12544",
-        "12549",
-        "16494",
-        "16496",
-        "16497",
-        "16498",
-        "12524",
-        "12532",
-        "12536",
-        "12540",
-        "12552",
-        "57502",
-        "56126",
-        "56127"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "12518"
-        },
-        {
-          "id": "12511"
-        },
-        {
-          "id": "12512"
-        },
-        {
-          "id": "49392"
-        },
-        {
-          "id": "17566"
-        },
-        {
-          "id": "4287"
-        },
-        {
-          "id": "42032"
-        },
-        {
-          "id": "12544"
-        },
-        {
-          "id": "12549"
-        },
-        {
-          "id": "16494"
-        },
-        {
-          "id": "16496"
-        },
-        {
-          "id": "16497"
-        },
-        {
-          "id": "16498"
-        },
-        {
-          "id": "12524"
-        },
-        {
-          "id": "12532"
-        },
-        {
-          "id": "12536"
-        },
-        {
-          "id": "12540"
-        },
-        {
-          "id": "12552"
-        },
-        {
-          "id": "57502"
-        },
-        {
-          "id": "56126"
-        },
-        {
-          "id": "56127"
-        }
-      ],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-20T05:27:00.000Z",
-        "end": "2026-12-20T07:37:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/38",
-      "updatedAt": "2026-12-20T05:20:58.000Z",
-      "rawHeader": "Westbound Route 38 trip departing Minnesota Veterans Home & Bldg 4 at 11:27 PM will operate from 38th St Station & Gate B at 11:40 PM today",
+      "url": "https://www.metrotransit.org/route/dline",
+      "updatedAt": "2026-12-20T13:01:16.000Z",
+      "rawHeader": "Northbound D Line trip departing MOA Transit Station Gate A at 7:07 AM canceled today due to mechanical issue",
       "rawDescription": ""
     },
     {
@@ -1514,51 +1216,6 @@
       "updatedAt": "2026-12-18T13:30:01.000Z",
       "rawHeader": "Beebe Rd & Mounds Park Academy - Stop #48194 (southbound) is closed for Route 64 beginning Fri Dec 18 at 8:00 AM until further notice due to construction",
       "rawDescription": "Get on/off buses at:\r\nBeebe Rd & Maple Pond Homes - Stop #5337 (southbound)\r\nBeebe Rd & Larpenteur Ave - Stop #5338 (southbound)"
-    },
-    {
-      "id": "56510",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 64, Route 64D: Detour via Co Rd B (Germain St to Kennard St)",
-      "summary": "Eastbound Route 64D detoured off Co Rd B from Germain St to Kennard St until later today due to utility work. Board at: Co Rd B & Germain St - Stop #5269 (eastbound); Co Rd B & Prosperity Ave - Stop #5271 (eastbound).",
-      "affectedRoutes": [
-        "Route 64",
-        "Route 64D"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Co Rd B (Germain St to Kennard St)"
-      ],
-      "closedStopIds": [
-        "5270",
-        "5269",
-        "5271"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "5270",
-          "name": "Co Rd B & Kennard St",
-          "direction": "eastbound"
-        },
-        {
-          "id": "5269"
-        },
-        {
-          "id": "5271"
-        }
-      ],
-      "riderAlternative": "Board at: Co Rd B & Germain St - Stop #5269 (eastbound); Co Rd B & Prosperity Ave - Stop #5271 (eastbound)",
-      "detourDetails": "Eastbound buses will travel regular route on Co Rd B to Germain St, left on Germain St, right on Sandhurst Ave, right on Kennard St, left on Co Rd B and resume regular route.",
-      "activePeriod": {
-        "start": "2026-12-19T20:46:00.000Z",
-        "end": "2026-12-20T08:01:18.000Z"
-      },
-      "cause": "MAINTENANCE",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/64",
-      "updatedAt": "2026-12-19T20:46:21.000Z",
-      "rawHeader": "Eastbound Route 64D detoured off Co Rd B from Germain St to Kennard St until later today due to utility work",
-      "rawDescription": "Get on/off buses at:\r\nCo Rd B & Germain St - Stop #5269 (eastbound)\r\nCo Rd B & Prosperity Ave - Stop #5271 (eastbound)\r\n\nEastbound buses will travel regular route on Co Rd B to Germain St, left on Germain St, right on Sandhurst Ave, right on Kennard St, left on Co Rd B and resume regular route.\r\n\nWestbound buses will follow regular route.\r\n\nAffected stops:\r\nCo Rd B & Kennard St - Stop #5270 (eastbound)"
     },
     {
       "id": "56360",

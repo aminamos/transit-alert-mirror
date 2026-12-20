@@ -4,26 +4,17 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Sun, 20 Dec 2026 06:01:41 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:09:27 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] Route 38: Eastbound 10:32 PM Trip Canceled (Lake &amp; Hennepin Station)</title>
-      <link>https://www.metrotransit.org/route/38</link>
-      <guid isPermaLink="false">Metro Transit-56526-2026-12-20T05:18:48.000Z</guid>
-      <pubDate>Sun, 20 Dec 2026 05:18:48 GMT</pubDate>
+      <title>[Critical] METRO D Line: Northbound 7:07 AM Trip Canceled (MOA Transit Station Gate A)</title>
+      <link>https://www.metrotransit.org/route/dline</link>
+      <guid isPermaLink="false">Metro Transit-56528-2026-12-20T13:01:16.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 13:01:16 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 38</category>
-      <description>Eastbound Route 38 trip departing Lake &amp; Hennepin Station at 10:32 PM canceled today</description>
-    </item>
-    <item>
-      <title>[Critical] Route 38: Service Advisory</title>
-      <link>https://www.metrotransit.org/route/38</link>
-      <guid isPermaLink="false">Metro Transit-56527-2026-12-20T05:20:58.000Z</guid>
-      <pubDate>Sun, 20 Dec 2026 05:20:58 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 38</category>
-      <description>Westbound Route 38 trip departing Minnesota Veterans Home &amp; Bldg 4 at 11:27 PM will operate from 38th St Station &amp; Gate B at 11:40 PM today</description>
+      <category>METRO D Line</category>
+      <description>Northbound D Line trip departing MOA Transit Station Gate A at 7:07 AM canceled today due to mechanical issue</description>
     </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
@@ -312,15 +303,6 @@
       <category>Moderate</category>
       <category>Route 64</category>
       <description>Beebe Rd &amp; Mounds Park Academy - Stop #48194 (southbound) is closed for Route 64 beginning Fri Dec 18 at 8:00 AM until further notice due to construction. Board at: Beebe Rd &amp; Maple Pond Homes - Stop #5337 (southbound); Beebe Rd &amp; Larpenteur Ave - Stop #5338 (southbound). | Action: Board at: Beebe Rd &amp; Maple Pond Homes - Stop #5337 (southbound); Beebe Rd &amp; Larpenteur Ave - Stop #5338 (southbound)</description>
-    </item>
-    <item>
-      <title>[Moderate] Route 64, Route 64D: Detour via Co Rd B (Germain St to Kennard St)</title>
-      <link>https://www.metrotransit.org/route/64</link>
-      <guid isPermaLink="false">Metro Transit-56510-2026-12-19T20:46:21.000Z</guid>
-      <pubDate>Sat, 19 Dec 2026 20:46:21 GMT</pubDate>
-      <category>Moderate</category>
-      <category>Route 64, Route 64D</category>
-      <description>Eastbound Route 64D detoured off Co Rd B from Germain St to Kennard St until later today due to utility work. Board at: Co Rd B &amp; Germain St - Stop #5269 (eastbound); Co Rd B &amp; Prosperity Ave - Stop #5271 (eastbound). | Action: Board at: Co Rd B &amp; Germain St - Stop #5269 (eastbound); Co Rd B &amp; Prosperity Ave - Stop #5271 (eastbound)</description>
     </item>
     <item>
       <title>[Moderate] Route 67: Detour via Minnehaha Ave &amp; Avon St</title>
