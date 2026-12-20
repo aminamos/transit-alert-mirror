@@ -4,32 +4,32 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Sun, 20 Dec 2026 00:48:14 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:01:41 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] METRO D Line: Service Advisory</title>
-      <link>https://www.metrotransit.org/route/dline</link>
-      <guid isPermaLink="false">Metro Transit-56515-2026-12-19T22:54:03.000Z</guid>
-      <pubDate>Sat, 19 Dec 2026 22:54:03 GMT</pubDate>
+      <title>[Critical] Route 38: Eastbound 10:32 PM Trip Canceled (Lake &amp; Hennepin Station)</title>
+      <link>https://www.metrotransit.org/route/38</link>
+      <guid isPermaLink="false">Metro Transit-56526-2026-12-20T05:18:48.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 05:18:48 GMT</pubDate>
       <category>Critical</category>
-      <category>METRO D Line</category>
-      <description>Southbound D Line trip departing Brooklyn Ctr Transit Ctr at 5:23 PM will start from 7th &amp; Olson Hwy. Previous stops missed due to collision</description>
+      <category>Route 38</category>
+      <description>Eastbound Route 38 trip departing Lake &amp; Hennepin Station at 10:32 PM canceled today</description>
     </item>
     <item>
-      <title>[Critical] Route 10: Northbound 5:14 PM Trip Canceled (Leamington Ramp &amp; Lower - Gate #7)</title>
-      <link>https://www.metrotransit.org/route/10</link>
-      <guid isPermaLink="false">Metro Transit-56516-2026-12-19T23:36:22.000Z</guid>
-      <pubDate>Sat, 19 Dec 2026 23:36:22 GMT</pubDate>
+      <title>[Critical] Route 38: Service Advisory</title>
+      <link>https://www.metrotransit.org/route/38</link>
+      <guid isPermaLink="false">Metro Transit-56527-2026-12-20T05:20:58.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 05:20:58 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 10</category>
-      <description>Northbound Route 10 trip departing Leamington Ramp &amp; Lower - Gate #7 at 5:14 PM canceled today due to police activity</description>
+      <category>Route 38</category>
+      <description>Westbound Route 38 trip departing Minnesota Veterans Home &amp; Bldg 4 at 11:27 PM will operate from 38th St Station &amp; Gate B at 11:40 PM today</description>
     </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
       <link>https://www.metrotransit.org/route/440</link>
-      <guid isPermaLink="false">Metro Transit-55857-2026-12-18T15:04:01.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 15:04:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55857-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 440</category>
       <description>Northbound Route 440 trip departing Cedar Ave &amp; Apple Valley Station Northbound Platform at 7:01 AM canceled on weekdays through Fri Jan 1</description>
@@ -37,8 +37,8 @@
     <item>
       <title>[Critical] Route 446: Northbound 6:26 AM Trip Canceled (Diffley Rd &amp; Braddock Tr)</title>
       <link>https://www.metrotransit.org/route/446</link>
-      <guid isPermaLink="false">Metro Transit-55858-2026-12-18T14:26:01.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 14:26:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55858-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 446</category>
       <description>Northbound Route 446 trip departing Diffley Rd &amp; Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1</description>
@@ -46,8 +46,8 @@
     <item>
       <title>[Critical] Route 446: Southbound 7:40 AM Trip Canceled (46th St Station &amp; Gate J)</title>
       <link>https://www.metrotransit.org/route/446</link>
-      <guid isPermaLink="false">Metro Transit-55859-2026-12-18T15:23:00.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 15:23:00 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55859-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 446</category>
       <description>Southbound Route 446 trip departing 46th St Station &amp; Gate J at 7:40 AM canceled on weekdays through Fri Jan 1</description>
@@ -55,8 +55,8 @@
     <item>
       <title>[Critical] Route 460: Northbound 7:08 AM Trip Canceled (Savage Park &amp; Ride &amp; Huntington Ave)</title>
       <link>https://www.metrotransit.org/route/460</link>
-      <guid isPermaLink="false">Metro Transit-55861-2026-12-18T15:11:01.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 15:11:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55861-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 460</category>
       <description>Northbound Route 460 trip departing Savage Park &amp; Ride &amp; Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1</description>
@@ -64,8 +64,8 @@
     <item>
       <title>[Critical] Route 460: Service Canceled</title>
       <link>https://www.metrotransit.org/route/460</link>
-      <guid isPermaLink="false">Metro Transit-55862-2026-12-17T16:14:01.000Z</guid>
-      <pubDate>Thu, 17 Dec 2026 16:14:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55862-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 460</category>
       <description>Northbound Route 460 trips departing Burnsville Transit Station Bay C at 7:00 AM and departing Burnsville Transit Station Bay C at 8:30 AM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -73,8 +73,8 @@
     <item>
       <title>[Critical] Route 460: Service Canceled</title>
       <link>https://www.metrotransit.org/route/460</link>
-      <guid isPermaLink="false">Metro Transit-55863-2026-12-18T00:38:01.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 00:38:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55863-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 460</category>
       <description>Southbound Route 460 trip departing Gateway Ramp &amp; Platform at 3:36 PM, at 4:15 PM, and at 4:50 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -82,8 +82,8 @@
     <item>
       <title>[Critical] Route 470: Northbound 7:25 AM Trip Canceled (Rosemount Transit Station &amp; Park &amp; Ride)</title>
       <link>https://www.metrotransit.org/route/470</link>
-      <guid isPermaLink="false">Metro Transit-55864-2026-12-17T15:40:02.000Z</guid>
-      <pubDate>Thu, 17 Dec 2026 15:40:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55864-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 470</category>
       <description>Northbound Route 470 trip departing Rosemount Transit Station &amp; Park &amp; Ride at 7:25 AM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -91,8 +91,8 @@
     <item>
       <title>[Critical] Route 470: Southbound 3:42 PM Trip Canceled (Gateway Ramp &amp; Platform)</title>
       <link>https://www.metrotransit.org/route/470</link>
-      <guid isPermaLink="false">Metro Transit-55866-2026-12-17T23:56:01.000Z</guid>
-      <pubDate>Thu, 17 Dec 2026 23:56:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55866-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 470</category>
       <description>Southbound Route 470 trip departing Gateway Ramp &amp; Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -100,8 +100,8 @@
     <item>
       <title>[Critical] Route 470: Southbound 4:45 PM Trip Canceled (4th Ave S &amp; 3rd St S)</title>
       <link>https://www.metrotransit.org/route/470</link>
-      <guid isPermaLink="false">Metro Transit-55988-2026-12-18T00:58:01.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 00:58:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55988-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 470</category>
       <description>Southbound Route 470 trip departing 4th Ave S &amp; 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -109,8 +109,8 @@
     <item>
       <title>[Critical] Route 475: Northbound 6:35 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
       <link>https://www.metrotransit.org/route/475</link>
-      <guid isPermaLink="false">Metro Transit-55867-2026-12-18T14:27:01.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 14:27:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55867-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 475</category>
       <description>Northbound Route 475 trip departing Cedar Ave &amp; Apple Valley Station Northbound Platform at 6:35 AM canceled weekdays through Fri Jan 1</description>
@@ -118,8 +118,8 @@
     <item>
       <title>[Critical] Route 477: Southbound 4:31 PM Trip Canceled (Gateway Ramp &amp; Platform)</title>
       <link>https://www.metrotransit.org/route/477</link>
-      <guid isPermaLink="false">Metro Transit-55868-2026-12-19T00:40:01.000Z</guid>
-      <pubDate>Sat, 19 Dec 2026 00:40:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55868-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 477</category>
       <description>Southbound Route 477 trip departing Gateway Ramp &amp; Platform at 4:31 PM canceled weekdays through Fri Jan 1</description>
@@ -127,8 +127,8 @@
     <item>
       <title>[Critical] Route 477: Service Canceled</title>
       <link>https://www.metrotransit.org/route/477</link>
-      <guid isPermaLink="false">Metro Transit-55869-2026-12-17T23:49:01.000Z</guid>
-      <pubDate>Thu, 17 Dec 2026 23:49:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55869-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 477</category>
       <description>Southbound Route 477 trips departing Gateway Ramp &amp; Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31</description>
@@ -136,8 +136,8 @@
     <item>
       <title>[Critical] Route 480: Service Canceled</title>
       <link>https://www.metrotransit.org/route/480</link>
-      <guid isPermaLink="false">Metro Transit-55870-2026-12-18T15:18:01.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 15:18:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55870-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 480</category>
       <description>Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave &amp; Apple Valley Station Northbound Platform at 7:19 AM canceled weekdays through Fri Jan 1</description>
@@ -145,8 +145,8 @@
     <item>
       <title>[Critical] Route 480: Southbound 3:45 PM Trip Canceled (Union Depot &amp; Gate A1)</title>
       <link>https://www.metrotransit.org/route/480</link>
-      <guid isPermaLink="false">Metro Transit-55871-2026-12-17T23:49:01.000Z</guid>
-      <pubDate>Thu, 17 Dec 2026 23:49:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55871-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 480</category>
       <description>Southbound Route 480 trip departing Union Depot &amp; Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -154,8 +154,8 @@
     <item>
       <title>[Critical] Route 480: Southbound 4:15 PM Trip Canceled (Union Depot &amp; Gate A1)</title>
       <link>https://www.metrotransit.org/route/480</link>
-      <guid isPermaLink="false">Metro Transit-55873-2026-12-19T00:23:01.000Z</guid>
-      <pubDate>Sat, 19 Dec 2026 00:23:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55873-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 480</category>
       <description>Southbound Route 480 trip departing Union Depot &amp; Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1</description>
@@ -163,8 +163,8 @@
     <item>
       <title>[Critical] Route 490: Service Canceled</title>
       <link>https://www.metrotransit.org/route/490</link>
-      <guid isPermaLink="false">Metro Transit-55874-2026-12-18T01:57:01.000Z</guid>
-      <pubDate>Fri, 18 Dec 2026 01:57:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55874-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 490</category>
       <description>Southbound Route 490 trips departing Oak St SE &amp; 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -172,29 +172,11 @@
     <item>
       <title>[Critical] Route 490: Southbound 4:33 PM Trip Canceled (Oak St SE &amp; 4th St SE)</title>
       <link>https://www.metrotransit.org/route/490</link>
-      <guid isPermaLink="false">Metro Transit-55875-2026-12-19T01:12:01.000Z</guid>
-      <pubDate>Sat, 19 Dec 2026 01:12:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55875-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 490</category>
       <description>Southbound Route 490 trip departing Oak St SE &amp; 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1</description>
-    </item>
-    <item>
-      <title>[Critical] Route 725: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/725</link>
-      <guid isPermaLink="false">Metro Transit-56506-2026-12-19T23:56:01.000Z</guid>
-      <pubDate>Sat, 19 Dec 2026 23:56:01 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 725</category>
-      <description>Route 725 trip departing 5th St NW &amp; 1st Ave NW at 6:26 PM and three other trips canceled today</description>
-    </item>
-    <item>
-      <title>[Critical] Route 805: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/805</link>
-      <guid isPermaLink="false">Metro Transit-56505-2026-12-19T21:38:01.000Z</guid>
-      <pubDate>Sat, 19 Dec 2026 21:38:01 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 805</category>
-      <description>Route 805 trips departing 1st Ave S &amp; Monroe St at 4:08 PM and departing Northtown Transit Ctr Gate D at 5:04 PM canceled today</description>
     </item>
     <item>
       <title>[Moderate] METRO B Line: Detour via Selby Ave &amp; Mackubin St</title>
@@ -208,8 +190,8 @@
     <item>
       <title>[Moderate] METRO Blue Line, METRO Green Line: Service Advisory</title>
       <link>https://github.com/aminamos/transit-alert-mirror</link>
-      <guid isPermaLink="false">Metro Transit-52273-2026-12-19T06:00:01.000Z</guid>
-      <pubDate>Sat, 19 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-52273-2026-12-20T06:00:01.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:01 GMT</pubDate>
       <category>Moderate</category>
       <category>METRO Blue Line, METRO Green Line</category>
       <description>METRO Blue Line and Green Line service advisory: Transfer between trains at Government Plaza Station during the Vikings game on 12/20 from 4pm - 11:30pm</description>
@@ -226,8 +208,8 @@
     <item>
       <title>[Moderate] METRO Blue Line: Stop Closed at Selected Stop</title>
       <link>https://www.metrotransit.org/route/blue</link>
-      <guid isPermaLink="false">Metro Transit-56160-2026-12-15T06:00:02.000Z</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-56160-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Moderate</category>
       <category>METRO Blue Line</category>
       <description>METRO Blue Line: Fort Snelling Station Park &amp; Ride North Lot closed temporarily beginning Mon Dec 21 until further notice due to staging of construction materials</description>
@@ -469,8 +451,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on the METRO A Line</title>
       <link>https://www.metrotransit.org/route/aline</link>
-      <guid isPermaLink="false">Metro Transit-55475-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55475-2026-12-20T06:00:01.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:01 GMT</pubDate>
       <category>Minor</category>
       <category>METRO A Line</category>
       <description>Effective Saturday, Dec. 5, service changes begin on the METRO A Line</description>
@@ -478,8 +460,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on the METRO E Line</title>
       <link>https://www.metrotransit.org/route/eline</link>
-      <guid isPermaLink="false">Metro Transit-55476-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55476-2026-12-20T06:00:01.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:01 GMT</pubDate>
       <category>Minor</category>
       <category>METRO E Line</category>
       <description>Effective Saturday, Dec. 5, service changes begin on the METRO E Line</description>
@@ -487,8 +469,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 2</title>
       <link>https://www.metrotransit.org/route/2</link>
-      <guid isPermaLink="false">Metro Transit-55477-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55477-2026-12-20T06:00:01.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:01 GMT</pubDate>
       <category>Minor</category>
       <category>Route 2</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 2</description>
@@ -496,8 +478,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 7</title>
       <link>https://www.metrotransit.org/route/7</link>
-      <guid isPermaLink="false">Metro Transit-55478-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55478-2026-12-20T06:00:01.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:01 GMT</pubDate>
       <category>Minor</category>
       <category>Route 7</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 7</description>
@@ -505,8 +487,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 9</title>
       <link>https://www.metrotransit.org/route/9</link>
-      <guid isPermaLink="false">Metro Transit-55481-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55481-2026-12-20T06:00:01.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:01 GMT</pubDate>
       <category>Minor</category>
       <category>Route 9</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 9</description>
@@ -532,8 +514,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 18</title>
       <link>https://www.metrotransit.org/route/18</link>
-      <guid isPermaLink="false">Metro Transit-55482-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55482-2026-12-20T06:00:01.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:01 GMT</pubDate>
       <category>Minor</category>
       <category>Route 18</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 18</description>
@@ -550,8 +532,8 @@
     <item>
       <title>[Minor] Route 18: Service Advisory</title>
       <link>https://www.metrotransit.org/route/18</link>
-      <guid isPermaLink="false">Metro Transit-56345-2026-12-16T15:11:56.000Z</guid>
-      <pubDate>Wed, 16 Dec 2026 15:11:56 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-56345-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Minor</category>
       <category>Route 18</category>
       <description>Nicollet Ave S &amp; Lake St W - Stop #52934 (southbound) is permanently eliminated for Route 18 beginning Mon Dec 21 due to stop consolidation</description>
@@ -559,8 +541,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 22</title>
       <link>https://www.metrotransit.org/route/22</link>
-      <guid isPermaLink="false">Metro Transit-55483-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55483-2026-12-20T06:00:01.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:01 GMT</pubDate>
       <category>Minor</category>
       <category>Route 22</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 22</description>
@@ -577,8 +559,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 27</title>
       <link>https://www.metrotransit.org/route/27</link>
-      <guid isPermaLink="false">Metro Transit-55484-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55484-2026-12-20T06:00:01.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:01 GMT</pubDate>
       <category>Minor</category>
       <category>Route 27</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 27</description>
@@ -586,8 +568,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 30</title>
       <link>https://www.metrotransit.org/route/30</link>
-      <guid isPermaLink="false">Metro Transit-55485-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55485-2026-12-20T06:00:01.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:01 GMT</pubDate>
       <category>Minor</category>
       <category>Route 30</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 30</description>
@@ -595,8 +577,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 32</title>
       <link>https://www.metrotransit.org/route/32</link>
-      <guid isPermaLink="false">Metro Transit-55486-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55486-2026-12-20T06:00:01.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:01 GMT</pubDate>
       <category>Minor</category>
       <category>Route 32</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 32</description>
@@ -604,8 +586,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 38</title>
       <link>https://www.metrotransit.org/route/38</link>
-      <guid isPermaLink="false">Metro Transit-55487-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55487-2026-12-20T06:00:01.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:01 GMT</pubDate>
       <category>Minor</category>
       <category>Route 38</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 38</description>
@@ -613,8 +595,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 54</title>
       <link>https://www.metrotransit.org/route/54</link>
-      <guid isPermaLink="false">Metro Transit-55489-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55489-2026-12-20T06:00:01.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:01 GMT</pubDate>
       <category>Minor</category>
       <category>Route 54</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 54</description>
@@ -622,8 +604,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 61</title>
       <link>https://www.metrotransit.org/route/61</link>
-      <guid isPermaLink="false">Metro Transit-55491-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55491-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Minor</category>
       <category>Route 61</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 61</description>
@@ -631,8 +613,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 62</title>
       <link>https://www.metrotransit.org/route/62</link>
-      <guid isPermaLink="false">Metro Transit-55492-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55492-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Minor</category>
       <category>Route 62</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 62</description>
@@ -640,8 +622,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 63</title>
       <link>https://www.metrotransit.org/route/63</link>
-      <guid isPermaLink="false">Metro Transit-55493-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55493-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Minor</category>
       <category>Route 63</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 63</description>
@@ -649,8 +631,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 64</title>
       <link>https://www.metrotransit.org/route/63</link>
-      <guid isPermaLink="false">Metro Transit-55494-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55494-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Minor</category>
       <category>Route 64</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 64</description>
@@ -667,8 +649,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 65</title>
       <link>https://www.metrotransit.org/route/65</link>
-      <guid isPermaLink="false">Metro Transit-55495-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55495-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Minor</category>
       <category>Route 65</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 65</description>
@@ -676,8 +658,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 67</title>
       <link>https://www.metrotransit.org/route/67</link>
-      <guid isPermaLink="false">Metro Transit-55496-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55496-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Minor</category>
       <category>Route 67</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 67</description>
@@ -685,8 +667,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 68</title>
       <link>https://www.metrotransit.org/route/68</link>
-      <guid isPermaLink="false">Metro Transit-55497-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55497-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Minor</category>
       <category>Route 68</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 68</description>
@@ -694,8 +676,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 71</title>
       <link>https://www.metrotransit.org/route/71</link>
-      <guid isPermaLink="false">Metro Transit-55498-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55498-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Minor</category>
       <category>Route 71</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 71</description>
@@ -703,8 +685,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 72</title>
       <link>https://www.metrotransit.org/route/72</link>
-      <guid isPermaLink="false">Metro Transit-55499-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55499-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Minor</category>
       <category>Route 72</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 72</description>
@@ -712,8 +694,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 74</title>
       <link>https://www.metrotransit.org/route/74</link>
-      <guid isPermaLink="false">Metro Transit-55500-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55500-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Minor</category>
       <category>Route 74</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 74</description>
@@ -721,8 +703,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 83</title>
       <link>https://www.metrotransit.org/route/83</link>
-      <guid isPermaLink="false">Metro Transit-55501-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55501-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Minor</category>
       <category>Route 83</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 83</description>
@@ -730,8 +712,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 87</title>
       <link>https://www.metrotransit.org/route/87</link>
-      <guid isPermaLink="false">Metro Transit-55502-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55502-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Minor</category>
       <category>Route 87</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 87</description>
@@ -748,8 +730,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 225</title>
       <link>https://www.metrotransit.org/route/225</link>
-      <guid isPermaLink="false">Metro Transit-55503-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55503-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Minor</category>
       <category>Route 225</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 225</description>
@@ -757,8 +739,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 227</title>
       <link>https://www.metrotransit.org/route/227</link>
-      <guid isPermaLink="false">Metro Transit-55504-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55504-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Minor</category>
       <category>Route 227</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 227</description>
@@ -766,8 +748,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 540/542</title>
       <link>https://www.metrotransit.org/route/540</link>
-      <guid isPermaLink="false">Metro Transit-55505-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55505-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Minor</category>
       <category>Route 540</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 540/542</description>
@@ -775,8 +757,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 645</title>
       <link>https://www.metrotransit.org/route/645</link>
-      <guid isPermaLink="false">Metro Transit-55506-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55506-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Minor</category>
       <category>Route 645</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 645</description>
@@ -784,8 +766,8 @@
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 801</title>
       <link>https://www.metrotransit.org/route/801</link>
-      <guid isPermaLink="false">Metro Transit-55507-2026-12-05T08:30:01.000Z</guid>
-      <pubDate>Sat, 05 Dec 2026 08:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55507-2026-12-20T06:00:02.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:02 GMT</pubDate>
       <category>Minor</category>
       <category>Route 801</category>
       <description>Effective Saturday, Dec. 5, service changes begin on Route 801</description>

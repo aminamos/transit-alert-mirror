@@ -1,124 +1,338 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-20T00:48:14.221Z",
-    "totalAlerts": 87,
-    "criticalCount": 21,
+    "generatedAt": "2026-12-20T06:01:41.284Z",
+    "totalAlerts": 85,
+    "criticalCount": 19,
     "moderateCount": 30,
     "minorCount": 36,
-    "affectedRoutesCount": 69,
+    "affectedRoutesCount": 65,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
     {
-      "id": "56515",
+      "id": "56526",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "METRO D Line: Service Advisory",
-      "summary": "Southbound D Line trip departing Brooklyn Ctr Transit Ctr at 5:23 PM will start from 7th & Olson Hwy. Previous stops missed due to collision",
+      "title": "Route 38: Eastbound 10:32 PM Trip Canceled (Lake & Hennepin Station)",
+      "summary": "Eastbound Route 38 trip departing Lake & Hennepin Station at 10:32 PM canceled today",
       "affectedRoutes": [
-        "METRO D Line"
+        "Route 38"
       ],
-      "direction": "Southbound",
+      "direction": "Eastbound",
       "intersections": [],
       "closedStopIds": [
-        "9087",
-        "9173",
-        "9577",
-        "9589",
-        "9611",
-        "11146",
-        "11161",
-        "56823",
-        "56903",
-        "56904",
-        "56905",
-        "56906",
-        "56907",
-        "56908"
+        "53134",
+        "57191",
+        "57204",
+        "57355",
+        "57500",
+        "57501",
+        "12561",
+        "12565",
+        "12577",
+        "12585",
+        "12594",
+        "12599",
+        "12606",
+        "12618",
+        "12622",
+        "12626",
+        "12541",
+        "12537",
+        "12533",
+        "12525",
+        "12529",
+        "16832",
+        "16835",
+        "12550",
+        "12551",
+        "12545",
+        "16488",
+        "16489",
+        "16492",
+        "16493",
+        "16494",
+        "4280",
+        "42032",
+        "47792",
+        "40262",
+        "40664",
+        "40668",
+        "41920",
+        "17516",
+        "17524",
+        "51542",
+        "56111",
+        "56112",
+        "12513",
+        "12519",
+        "110"
       ],
       "closedStopDetails": [
         {
-          "id": "9087"
+          "id": "53134"
         },
         {
-          "id": "9173"
+          "id": "57191"
         },
         {
-          "id": "9577"
+          "id": "57204"
         },
         {
-          "id": "9589"
+          "id": "57355"
         },
         {
-          "id": "9611"
+          "id": "57500"
         },
         {
-          "id": "11146"
+          "id": "57501"
         },
         {
-          "id": "11161"
+          "id": "12561"
         },
         {
-          "id": "56823"
+          "id": "12565"
         },
         {
-          "id": "56903"
+          "id": "12577"
         },
         {
-          "id": "56904"
+          "id": "12585"
         },
         {
-          "id": "56905"
+          "id": "12594"
         },
         {
-          "id": "56906"
+          "id": "12599"
         },
         {
-          "id": "56907"
+          "id": "12606"
         },
         {
-          "id": "56908"
+          "id": "12618"
+        },
+        {
+          "id": "12622"
+        },
+        {
+          "id": "12626"
+        },
+        {
+          "id": "12541"
+        },
+        {
+          "id": "12537"
+        },
+        {
+          "id": "12533"
+        },
+        {
+          "id": "12525"
+        },
+        {
+          "id": "12529"
+        },
+        {
+          "id": "16832"
+        },
+        {
+          "id": "16835"
+        },
+        {
+          "id": "12550"
+        },
+        {
+          "id": "12551"
+        },
+        {
+          "id": "12545"
+        },
+        {
+          "id": "16488"
+        },
+        {
+          "id": "16489"
+        },
+        {
+          "id": "16492"
+        },
+        {
+          "id": "16493"
+        },
+        {
+          "id": "16494"
+        },
+        {
+          "id": "4280"
+        },
+        {
+          "id": "42032"
+        },
+        {
+          "id": "47792"
+        },
+        {
+          "id": "40262"
+        },
+        {
+          "id": "40664"
+        },
+        {
+          "id": "40668"
+        },
+        {
+          "id": "41920"
+        },
+        {
+          "id": "17516"
+        },
+        {
+          "id": "17524"
+        },
+        {
+          "id": "51542"
+        },
+        {
+          "id": "56111"
+        },
+        {
+          "id": "56112"
+        },
+        {
+          "id": "12513"
+        },
+        {
+          "id": "12519"
+        },
+        {
+          "id": "110"
         }
       ],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-19T23:23:00.000Z",
-        "end": "2026-12-20T01:35:00.000Z"
+        "start": "2026-12-20T05:17:00.000Z",
+        "end": "2026-12-20T06:10:00.000Z"
       },
-      "cause": "ACCIDENT",
+      "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/dline",
-      "updatedAt": "2026-12-19T22:54:03.000Z",
-      "rawHeader": "Southbound D Line trip departing Brooklyn Ctr Transit Ctr at 5:23 PM will start from 7th & Olson Hwy. Previous stops missed due to collision",
+      "url": "https://www.metrotransit.org/route/38",
+      "updatedAt": "2026-12-20T05:18:48.000Z",
+      "rawHeader": "Eastbound Route 38 trip departing Lake & Hennepin Station at 10:32 PM canceled today",
       "rawDescription": ""
     },
     {
-      "id": "56516",
+      "id": "56527",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 10: Northbound 5:14 PM Trip Canceled (Leamington Ramp & Lower - Gate #7)",
-      "summary": "Northbound Route 10 trip departing Leamington Ramp & Lower - Gate #7 at 5:14 PM canceled today due to police activity",
+      "title": "Route 38: Service Advisory",
+      "summary": "Westbound Route 38 trip departing Minnesota Veterans Home & Bldg 4 at 11:27 PM will operate from 38th St Station & Gate B at 11:40 PM today",
       "affectedRoutes": [
-        "Route 10"
+        "Route 38"
       ],
-      "direction": "Northbound",
+      "direction": "Westbound",
       "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
+      "closedStopIds": [
+        "12518",
+        "12511",
+        "12512",
+        "49392",
+        "17566",
+        "4287",
+        "42032",
+        "12544",
+        "12549",
+        "16494",
+        "16496",
+        "16497",
+        "16498",
+        "12524",
+        "12532",
+        "12536",
+        "12540",
+        "12552",
+        "57502",
+        "56126",
+        "56127"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "12518"
+        },
+        {
+          "id": "12511"
+        },
+        {
+          "id": "12512"
+        },
+        {
+          "id": "49392"
+        },
+        {
+          "id": "17566"
+        },
+        {
+          "id": "4287"
+        },
+        {
+          "id": "42032"
+        },
+        {
+          "id": "12544"
+        },
+        {
+          "id": "12549"
+        },
+        {
+          "id": "16494"
+        },
+        {
+          "id": "16496"
+        },
+        {
+          "id": "16497"
+        },
+        {
+          "id": "16498"
+        },
+        {
+          "id": "12524"
+        },
+        {
+          "id": "12532"
+        },
+        {
+          "id": "12536"
+        },
+        {
+          "id": "12540"
+        },
+        {
+          "id": "12552"
+        },
+        {
+          "id": "57502"
+        },
+        {
+          "id": "56126"
+        },
+        {
+          "id": "56127"
+        }
+      ],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-19T23:36:00.000Z",
-        "end": "2026-12-20T01:00:00.000Z"
+        "start": "2026-12-20T05:27:00.000Z",
+        "end": "2026-12-20T07:37:00.000Z"
       },
-      "cause": "POLICE_ACTIVITY",
+      "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/10",
-      "updatedAt": "2026-12-19T23:36:22.000Z",
-      "rawHeader": "Northbound Route 10 trip departing Leamington Ramp & Lower - Gate #7 at 5:14 PM canceled today due to police activity",
+      "url": "https://www.metrotransit.org/route/38",
+      "updatedAt": "2026-12-20T05:20:58.000Z",
+      "rawHeader": "Westbound Route 38 trip departing Minnesota Veterans Home & Bldg 4 at 11:27 PM will operate from 38th St Station & Gate B at 11:40 PM today",
       "rawDescription": ""
     },
     {
@@ -143,7 +357,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/440",
-      "updatedAt": "2026-12-18T15:04:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Northbound Route 440 trip departing Cedar Ave & Apple Valley Stn NB Platform at 7:01 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -169,7 +383,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-18T14:26:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Northbound Route 446 trip departing Diffley Rd & Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -195,7 +409,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-18T15:23:00.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Southbound Route 446 trip departing 46th St Station & Gate J at 7:40 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -221,7 +435,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-18T15:11:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Northbound Route 460 trip departing Savage P&R & Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -247,7 +461,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-17T16:14:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Northbound Route 460 trips departing Burnsville Transit Station Bay C at 7:00 AM and departing Burnsville Transit Station Bay C at 8:30 AM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -273,7 +487,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-18T00:38:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Southbound Route 460 trip departing Gateway Ramp & Platform at 3:36 PM, at 4:15 PM, and at 4:50 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "Affected southbound trips:\r\ndeparting Gateway Ramp & Platform at 3:36 PM\r\ndeparting Gateway Ramp & Platform at 4:15 PM\r\ndeparting Gateway Ramp & Platform at 4:50 PM\r\n\nMVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -299,7 +513,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-17T15:40:02.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Northbound Route 470 trip departing Rosemount Transit Station & P&R at 7:25 AM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -325,7 +539,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-17T23:56:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Southbound Route 470 trip departing Gateway Ramp & Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -351,7 +565,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "OTHER_EFFECT",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-18T00:58:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -377,7 +591,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/475",
-      "updatedAt": "2026-12-18T14:27:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Northbound Route 475 trip departing Cedar Ave & Apple Valley Stn NB Platform at 6:35 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -403,7 +617,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-19T00:40:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -429,7 +643,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-17T23:49:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Southbound Route 477 trips departing Gateway Ramp & Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -457,7 +671,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-18T15:18:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave & Apple Valley Stn NB Platform at 7:19 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -483,7 +697,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-17T23:49:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -509,7 +723,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-19T00:23:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -535,7 +749,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-18T01:57:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Southbound Route 490 trips departing Oak St SE & 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -561,67 +775,9 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-19T01:12:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
-    },
-    {
-      "id": "56506",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 725: Service Canceled",
-      "summary": "Route 725 trip departing 5th St NW & 1st Ave NW at 6:26 PM and three other trips canceled today",
-      "affectedRoutes": [
-        "Route 725"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Route 725 trip departing 5th St NW & 1st Ave N",
-        "departing 5th St NW & 1st Ave N",
-        "26 PM\ndeparting 5th St NW & 1st Ave N"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-20T00:26:00.000Z",
-        "end": "2026-12-20T04:54:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/725",
-      "updatedAt": "2026-12-19T23:56:01.000Z",
-      "rawHeader": "Route 725 trip departing 5th St NW & 1st Ave NW at 6:26 PM and three other trips canceled today",
-      "rawDescription": "Affected eastbound trips:\r\ndeparting 5th St NW & 1st Ave NW at 6:26 PM\r\ndeparting 5th St NW & 1st Ave NW at 8:27 PM\r\n\nAffected westbound trips:\r\ndeparting Northtown Transit Ctr Gate D at 7:15 PM\r\ndeparting Northtown Transit Ctr Gate D at 9:15 PM"
-    },
-    {
-      "id": "56505",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 805: Service Canceled",
-      "summary": "Route 805 trips departing 1st Ave S & Monroe St at 4:08 PM and departing Northtown Transit Ctr Gate D at 5:04 PM canceled today",
-      "affectedRoutes": [
-        "Route 805"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Route 805 trips departing 1st Ave S & Monroe St"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-19T22:08:00.000Z",
-        "end": "2026-12-20T00:48:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/805",
-      "updatedAt": "2026-12-19T21:38:01.000Z",
-      "rawHeader": "Route 805 trips departing 1st Ave S & Monroe St at 4:08 PM and departing Northtown Transit Ctr Gate D at 5:04 PM canceled today",
-      "rawDescription": ""
     },
     {
       "id": "56407",
@@ -710,7 +866,7 @@
       },
       "cause": "OTHER_CAUSE",
       "effect": "OTHER_EFFECT",
-      "updatedAt": "2026-12-19T06:00:01.000Z",
+      "updatedAt": "2026-12-20T06:00:01.000Z",
       "rawHeader": "METRO Blue Line and Green Line service advisory: Transfer between trains at Government Plaza Station during the Vikings game on 12/20 from 4pm - 11:30pm",
       "rawDescription": "Due to street closures around U.S. Bank Stadium Station during the Vikings game, please transfer between the METRO Blue and Green lines at Government Plaza Station instead.\r\n\nAffected stops:\r\nU.S. Bank Stadium Station (eastbound)\r\nU.S. Bank Stadium Station (northbound)\r\nU.S. Bank Stadium Station (southbound)\r\nU.S. Bank Stadium Station (westbound)"
     },
@@ -781,7 +937,7 @@
       "cause": "CONSTRUCTION",
       "effect": "OTHER_EFFECT",
       "url": "https://www.metrotransit.org/route/blue",
-      "updatedAt": "2026-12-15T06:00:02.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "METRO Blue Line: Fort Snelling Station Park & Ride North Lot closed temporarily beginning Mon Dec 21 until further notice due to staging of construction materials",
       "rawDescription": "Beginning Monday, Dec. 21, the Fort Snelling North Park & Ride lot will be closed until further notice to accommodate the staging of construction materials for the 2027 Renew the Blue project.\r\n\nAlternate Parking\r\n- Fort Snelling Park & Ride South Lot\r\n- 30th Avenue Park & Ride"
     },
@@ -1395,7 +1551,7 @@
       "detourDetails": "Eastbound buses will travel regular route on Co Rd B to Germain St, left on Germain St, right on Sandhurst Ave, right on Kennard St, left on Co Rd B and resume regular route.",
       "activePeriod": {
         "start": "2026-12-19T20:46:00.000Z",
-        "end": "2026-12-20T02:46:18.000Z"
+        "end": "2026-12-20T08:01:18.000Z"
       },
       "cause": "MAINTENANCE",
       "effect": "DETOUR",
@@ -2117,7 +2273,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/aline",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on the METRO A Line",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for the METRO A Line: \r\nSchedule will be adjusted due to completion of 46th St. SE & Hiawatha Ave. construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2143,7 +2299,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/eline",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on the METRO E Line",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for the METRO E Line: \r\nNorthbound weekday trips will depart Southdale Transit Center 2-6 minutes earlier between 9:50 a.m. and 6:30 p.m.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2169,7 +2325,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/2",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 2",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 2: \r\nSchedule will be adjusted due to the completion of Franklin Ave. construction.\r\nBuses will return to Franklin Ave. between Lyndale Ave. and Chicago Ave.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2195,7 +2351,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/7",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 7",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 7: \r\nSchedule will be adjusted due to completion of 46th St. E & Hiawatha Ave. construction and to better reflect current travel time.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2221,7 +2377,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/9",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 9",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 9: \r\nSchedule will be adjusted due to completion of 46th St. E & Hiawatha Ave. construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2299,7 +2455,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/18",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 18",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 18: \r\nBuses will travel on Nicollet Ave. between 31st St. and 29th St./Cecil Newman Ln.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2366,7 +2522,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "STOP_MOVED",
       "url": "https://www.metrotransit.org/route/18",
-      "updatedAt": "2026-12-16T15:11:56.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Nicollet Ave S & Lake St W - Stop #52934 (southbound) is permanently eliminated for Route 18 beginning Mon Dec 21 due to stop consolidation",
       "rawDescription": "This bus stop is being permanently eliminated, please get on/off buses at the new stop on Nicollet Ave between Lake St and 31st St."
     },
@@ -2392,7 +2548,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/22",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 22",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 22: \r\nSchedule will be adjusted due to the suspension of construction of Cedar Ave. between Lake St. E. and Franklin Ave. E. during winter.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2459,7 +2615,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/27",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 27",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 27: \r\nBuses will travel on Nicollet Ave from Lake St. to 26th/28th St.\r\nBuses will no longer travel on 1st Ave S, Blaisdell Ave, or W 29th St.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2485,7 +2641,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/30",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 30",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 30: \r\nSchedule will be adjusted due to completion of Hwy 280 construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2511,7 +2667,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/32",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 32",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 32: \r\nSchedule will be adjusted due to completion of Rosedale Transit Center construction.\r\nSame service, simpler name - \"B\" and \"F\" route letters will be removed.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2537,7 +2693,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/38",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 38",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 38: \r\nSchedule will be adjusted to better reflect travel time"
     },
@@ -2563,7 +2719,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/54",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 54",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 54: \r\nSchedule will be adjusted due to completion of E. 7th St. and Arcade St. construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2589,7 +2745,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/61",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 61",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 61: \r\nSchedule will be adjusted due to completion of E. 7th St. and Arcade St. construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2615,7 +2771,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/62",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 62",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 62: \r\nSchedule will be adjusted due to completion of Rice St. construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2641,7 +2797,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/63",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 63",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 63: \r\nSchedule will be adjusted due to completion of E. 7th St. construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2667,7 +2823,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/63",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 64",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 64: \r\nSchedule will be adjusted due to completion of E. 7th St. construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2750,7 +2906,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/65",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 65",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 65: \r\nRoute will begin running every 30 minutes on Sundays.\r\n\nSchedule will be adjusted due to completion of both the Rosedale Transit Center and Dale St. construction projects.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2776,7 +2932,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/67",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 67",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 67: \r\n    Schedule will be adjusted to better reflect travel time.\r\n\n    All westbound trips will depart 5 minutes earlier.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2802,7 +2958,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/68",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 68",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 68: \r\nBuses will travel on L'Orient St. between Pennsylvania Ave. and Cayuga St.\r\nA new stop will be added at L'Orient St. and Cayuga St.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2828,7 +2984,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/71",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 71",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 71: \r\n71K trips will be replaced by new 71E with service to Co. Rd. E Park & Ride via Edgerton St.\r\n\nBuses will no longer travel along Little Canada Rd.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2854,7 +3010,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/72",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 72",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 72: \r\nSchedule will be adjusted due to completion of E. 7th St. construction.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2880,7 +3036,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/74",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 74",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 74: \r\nSchedule will be adjusted due to completion of 46th St. & Hiawatha Ave. and E. 7th St. construction projects.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2906,7 +3062,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/83",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 83",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 83: \r\nSchedule will be adjusted for better connections at Rosedale Transit Center.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2932,7 +3088,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/87",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 87",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 87: \r\nRoute will begin running every 30 minutes on Sundays.\r\nSchedule will be adjusted due to completion of Rosedale Transit Center construction.\r\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -2999,7 +3155,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/225",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 225",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 225: \r\nSchedule will be adjusted for better connections at Rosedale Transit Center.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -3025,7 +3181,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/227",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 227",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 227: \r\nSchedule will be adjusted for better connections at Rosedale Transit Center.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -3051,7 +3207,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/540",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 540/542",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 540: \r\nSchedule will be adjusted to better reflect travel time.\r\n\nIn Normandale Office Park, buses will travel via American Blvd./Norman Center Dr. to W. 83rd St. to Normandale Lake Blvd.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -3077,7 +3233,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/645",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 645",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 645: \r\nEastbound buses will travel on Wayzata Blvd. between General Mills Blvd. and Louisiana Ave. Park & Ride.\r\n\nStops will be added along Wayzata Blvd.\r\n\nTimepoint at Wayzata Blvd. & General Mills Blvd. will be removed.\r\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     },
@@ -3103,7 +3259,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "MODIFIED_SERVICE",
       "url": "https://www.metrotransit.org/route/801",
-      "updatedAt": "2026-12-05T08:30:01.000Z",
+      "updatedAt": "2026-12-20T06:00:02.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on Route 801",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for Route 801: \r\nSchedule will be adjusted for better connections at Rosedale Transit Center.\r\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
     }
