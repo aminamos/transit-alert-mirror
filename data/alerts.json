@@ -1,42 +1,16 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-20T13:09:27.398Z",
+    "generatedAt": "2026-12-20T18:14:15.312Z",
     "totalAlerts": 83,
-    "criticalCount": 18,
+    "criticalCount": 17,
     "moderateCount": 29,
-    "minorCount": 36,
-    "affectedRoutesCount": 65,
+    "minorCount": 37,
+    "affectedRoutesCount": 64,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
-    {
-      "id": "56528",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO D Line: Northbound 7:07 AM Trip Canceled (MOA Transit Station Gate A)",
-      "summary": "Northbound D Line trip departing MOA Transit Station Gate A at 7:07 AM canceled today due to mechanical issue",
-      "affectedRoutes": [
-        "METRO D Line"
-      ],
-      "direction": "Northbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-20T13:07:00.000Z",
-        "end": "2026-12-20T15:09:00.000Z"
-      },
-      "cause": "TECHNICAL_PROBLEM",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/dline",
-      "updatedAt": "2026-12-20T13:01:16.000Z",
-      "rawHeader": "Northbound D Line trip departing MOA Transit Station Gate A at 7:07 AM canceled today due to mechanical issue",
-      "rawDescription": ""
-    },
     {
       "id": "55857",
       "agency": "Metro Transit",
@@ -1959,6 +1933,126 @@
       "updatedAt": "2026-12-20T06:00:01.000Z",
       "rawHeader": "Effective Saturday, Dec. 5, service changes begin on the METRO E Line",
       "rawDescription": "Effective Saturday, Dec. 5 the following service changes begin for the METRO E Line: \r\nNorthbound weekday trips will depart Southdale Transit Center 2-6 minutes earlier between 9:50 a.m. and 6:30 p.m.\r\n\nView a preview of the updated schedule by selecting \"Schedule effective Dec. 5\" at the link shown."
+    },
+    {
+      "id": "56531",
+      "agency": "Metro Transit",
+      "severity": "Minor",
+      "title": "METRO Green Line: Service Advisory",
+      "summary": "Westbound Green Line trip departing Central Station at 11:01 AM delayed up to 15 minutes today due to mechanical issue",
+      "affectedRoutes": [
+        "METRO Green Line"
+      ],
+      "direction": "Westbound",
+      "intersections": [],
+      "closedStopIds": [
+        "56332",
+        "56333",
+        "56027",
+        "56028",
+        "56029",
+        "56030",
+        "56031",
+        "56032",
+        "56033",
+        "56034",
+        "56035",
+        "56036",
+        "56037",
+        "56038",
+        "56039",
+        "56040",
+        "56041",
+        "56042",
+        "56043",
+        "56330",
+        "51423",
+        "51424",
+        "56339"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "56332"
+        },
+        {
+          "id": "56333"
+        },
+        {
+          "id": "56027"
+        },
+        {
+          "id": "56028"
+        },
+        {
+          "id": "56029"
+        },
+        {
+          "id": "56030"
+        },
+        {
+          "id": "56031"
+        },
+        {
+          "id": "56032"
+        },
+        {
+          "id": "56033"
+        },
+        {
+          "id": "56034"
+        },
+        {
+          "id": "56035"
+        },
+        {
+          "id": "56036"
+        },
+        {
+          "id": "56037"
+        },
+        {
+          "id": "56038"
+        },
+        {
+          "id": "56039"
+        },
+        {
+          "id": "56040"
+        },
+        {
+          "id": "56041"
+        },
+        {
+          "id": "56042"
+        },
+        {
+          "id": "56043"
+        },
+        {
+          "id": "56330"
+        },
+        {
+          "id": "51423"
+        },
+        {
+          "id": "51424"
+        },
+        {
+          "id": "56339"
+        }
+      ],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-20T17:23:00.000Z",
+        "end": "2026-12-20T18:48:00.000Z"
+      },
+      "cause": "TECHNICAL_PROBLEM",
+      "effect": "OTHER_EFFECT",
+      "url": "https://www.metrotransit.org/route/green",
+      "updatedAt": "2026-12-20T17:24:40.000Z",
+      "rawHeader": "Westbound Green Line trip departing Central Station at 11:01 AM delayed up to 15 minutes today due to mechanical issue",
+      "rawDescription": ""
     },
     {
       "id": "55477",

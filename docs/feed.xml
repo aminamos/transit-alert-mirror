@@ -4,18 +4,9 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Sun, 20 Dec 2026 13:09:27 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:14:15 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
-    <item>
-      <title>[Critical] METRO D Line: Northbound 7:07 AM Trip Canceled (MOA Transit Station Gate A)</title>
-      <link>https://www.metrotransit.org/route/dline</link>
-      <guid isPermaLink="false">Metro Transit-56528-2026-12-20T13:01:16.000Z</guid>
-      <pubDate>Sun, 20 Dec 2026 13:01:16 GMT</pubDate>
-      <category>Critical</category>
-      <category>METRO D Line</category>
-      <description>Northbound D Line trip departing MOA Transit Station Gate A at 7:07 AM canceled today due to mechanical issue</description>
-    </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
       <link>https://www.metrotransit.org/route/440</link>
@@ -447,6 +438,15 @@
       <category>Minor</category>
       <category>METRO E Line</category>
       <description>Effective Saturday, Dec. 5, service changes begin on the METRO E Line</description>
+    </item>
+    <item>
+      <title>[Minor] METRO Green Line: Service Advisory</title>
+      <link>https://www.metrotransit.org/route/green</link>
+      <guid isPermaLink="false">Metro Transit-56531-2026-12-20T17:24:40.000Z</guid>
+      <pubDate>Sun, 20 Dec 2026 17:24:40 GMT</pubDate>
+      <category>Minor</category>
+      <category>METRO Green Line</category>
+      <description>Westbound Green Line trip departing Central Station at 11:01 AM delayed up to 15 minutes today due to mechanical issue</description>
     </item>
     <item>
       <title>[Minor] Effective Saturday, Dec. 5, Service Changes Begin on Route 2</title>
