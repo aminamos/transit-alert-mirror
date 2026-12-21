@@ -2,54 +2,110 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-84-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-19-red)](#-critical-disruptions)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-87-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-22-red)](#-critical-disruptions)
 [![Moderate](https://img.shields.io/badge/Moderate-29-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-36-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-64-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-66-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-20T22:13:53.061Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-21T01:57:21.609Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (1) • **METRO B Line** (1) • **METRO Blue Line** (3) • **METRO E Line** (2) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (3) • **Route 14** (2) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (1) • **Route 72** (2) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (1) • **METRO B Line** (1) • **METRO Blue Line** (3) • **METRO C Line** (1) • **METRO D Line** (3) • **METRO E Line** (1) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (1) • **Route 72** (2) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (2) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
 
-### 🚨 METRO E Line: Southbound 2:21 PM Trip Canceled (Westgate Station - Gate A)
+### 🚨 METRO C Line: Southbound 6:27 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate I)
 
-- **Affected Routes**: `METRO E Line`
+- **Affected Routes**: `METRO C Line`
 - **Direction**: Southbound
 - **Severity**: `Critical`
 
-**Summary**: Southbound E Line trip departing Westgate Station - Gate A at 2:21 PM canceled today due to mechanical issue
+**Summary**: Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 6:27 PM canceled
 
-[Official Agency Advisory](https://www.metrotransit.org/route/eline)
+[Official Agency Advisory](https://www.metrotransit.org/route/cline)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Southbound E Line trip departing Westgate Station - Gate A at 2:21 PM canceled today due to mechanical issue
+**Header**: Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 6:27 PM canceled
 
 </details>
 
 ---
 
-### 🚨 Route 14: Southbound 3:10 PM Trip Canceled (Robbinsdale Transit Center & Gate A)
+### 🚨 METRO D Line: Southbound 6:11 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate F)
 
-- **Affected Routes**: `Route 14`
+- **Affected Routes**: `METRO D Line`
 - **Direction**: Southbound
 - **Severity**: `Critical`
-- **Closed Stops**: Stop #17857, Stop #17876, Stop #17881, Stop #17882, Stop #17884, Stop #17885, Stop #17887, Stop #17888 *(+52 more)*
 
-**Summary**: Southbound Route 14 trip departing Robbinsdale Transit Center & Gate A at 3:10 PM canceled from Washington & 10th at 3:30 PM today due to traffic
+**Summary**: Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 6:11 PM canceled today due to mechanical issue
 
-[Official Agency Advisory](https://www.metrotransit.org/route/14)
+[Official Agency Advisory](https://www.metrotransit.org/route/dline)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Southbound Route 14 trip departing Robbinsdale Transit Center & Gate A at 3:10 PM canceled from Washington & 10th at 3:30 PM today due to traffic
+**Header**: Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 6:11 PM canceled today due to mechanical issue
+
+</details>
+
+---
+
+### 🚨 METRO D Line: Southbound 6:47 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate F)
+
+- **Affected Routes**: `METRO D Line`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+
+**Summary**: Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 6:47 PM canceled today due to special event
+
+[Official Agency Advisory](https://www.metrotransit.org/route/dline)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 6:47 PM canceled today due to special event
+
+</details>
+
+---
+
+### 🚨 METRO D Line: Southbound 7:12 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate F)
+
+- **Affected Routes**: `METRO D Line`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+
+**Summary**: Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 7:12 PM canceled today due to medical emergency
+
+[Official Agency Advisory](https://www.metrotransit.org/route/dline)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 7:12 PM canceled today due to medical emergency
+
+</details>
+
+---
+
+### 🚨 Route 94: Westbound 6:54 PM Trip Canceled (Union Depot & Gate A1)
+
+- **Affected Routes**: `Route 94`
+- **Direction**: Westbound
+- **Severity**: `Critical`
+
+**Summary**: Westbound Route 94 trip departing Union Depot & Gate A1 at 6:54 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/94)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Westbound Route 94 trip departing Union Depot & Gate A1 at 6:54 PM canceled today
 
 </details>
 

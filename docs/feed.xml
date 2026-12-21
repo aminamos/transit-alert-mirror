@@ -4,26 +4,53 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Sun, 20 Dec 2026 22:13:53 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:57:21 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] METRO E Line: Southbound 2:21 PM Trip Canceled (Westgate Station - Gate A)</title>
-      <link>https://www.metrotransit.org/route/eline</link>
-      <guid isPermaLink="false">Metro Transit-56537-2026-12-20T20:27:37.000Z</guid>
-      <pubDate>Sun, 20 Dec 2026 20:27:37 GMT</pubDate>
+      <title>[Critical] METRO C Line: Southbound 6:27 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate I)</title>
+      <link>https://www.metrotransit.org/route/cline</link>
+      <guid isPermaLink="false">Metro Transit-56543-2026-12-21T01:04:26.000Z</guid>
+      <pubDate>Mon, 21 Dec 2026 01:04:26 GMT</pubDate>
       <category>Critical</category>
-      <category>METRO E Line</category>
-      <description>Southbound E Line trip departing Westgate Station - Gate A at 2:21 PM canceled today due to mechanical issue</description>
+      <category>METRO C Line</category>
+      <description>Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 6:27 PM canceled</description>
     </item>
     <item>
-      <title>[Critical] Route 14: Southbound 3:10 PM Trip Canceled (Robbinsdale Transit Center &amp; Gate A)</title>
-      <link>https://www.metrotransit.org/route/14</link>
-      <guid isPermaLink="false">Metro Transit-56539-2026-12-20T22:02:46.000Z</guid>
-      <pubDate>Sun, 20 Dec 2026 22:02:46 GMT</pubDate>
+      <title>[Critical] METRO D Line: Southbound 6:11 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate F)</title>
+      <link>https://www.metrotransit.org/route/dline</link>
+      <guid isPermaLink="false">Metro Transit-56542-2026-12-21T00:21:49.000Z</guid>
+      <pubDate>Mon, 21 Dec 2026 00:21:49 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 14</category>
-      <description>Southbound Route 14 trip departing Robbinsdale Transit Center &amp; Gate A at 3:10 PM canceled from Washington &amp; 10th at 3:30 PM today due to traffic</description>
+      <category>METRO D Line</category>
+      <description>Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 6:11 PM canceled today due to mechanical issue</description>
+    </item>
+    <item>
+      <title>[Critical] METRO D Line: Southbound 6:47 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate F)</title>
+      <link>https://www.metrotransit.org/route/dline</link>
+      <guid isPermaLink="false">Metro Transit-56545-2026-12-21T01:09:02.000Z</guid>
+      <pubDate>Mon, 21 Dec 2026 01:09:02 GMT</pubDate>
+      <category>Critical</category>
+      <category>METRO D Line</category>
+      <description>Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 6:47 PM canceled today due to special event</description>
+    </item>
+    <item>
+      <title>[Critical] METRO D Line: Southbound 7:12 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate F)</title>
+      <link>https://www.metrotransit.org/route/dline</link>
+      <guid isPermaLink="false">Metro Transit-56546-2026-12-21T01:45:16.000Z</guid>
+      <pubDate>Mon, 21 Dec 2026 01:45:16 GMT</pubDate>
+      <category>Critical</category>
+      <category>METRO D Line</category>
+      <description>Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 7:12 PM canceled today due to medical emergency</description>
+    </item>
+    <item>
+      <title>[Critical] Route 94: Westbound 6:54 PM Trip Canceled (Union Depot &amp; Gate A1)</title>
+      <link>https://www.metrotransit.org/route/94</link>
+      <guid isPermaLink="false">Metro Transit-56544-2026-12-21T01:06:07.000Z</guid>
+      <pubDate>Mon, 21 Dec 2026 01:06:07 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 94</category>
+      <description>Westbound Route 94 trip departing Union Depot &amp; Gate A1 at 6:54 PM canceled today</description>
     </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>

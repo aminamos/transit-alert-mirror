@@ -1,24 +1,24 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-20T22:13:53.061Z",
-    "totalAlerts": 84,
-    "criticalCount": 19,
+    "generatedAt": "2026-12-21T01:57:21.609Z",
+    "totalAlerts": 87,
+    "criticalCount": 22,
     "moderateCount": 29,
     "minorCount": 36,
-    "affectedRoutesCount": 64,
+    "affectedRoutesCount": 66,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
     {
-      "id": "56537",
+      "id": "56543",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "METRO E Line: Southbound 2:21 PM Trip Canceled (Westgate Station - Gate A)",
-      "summary": "Southbound E Line trip departing Westgate Station - Gate A at 2:21 PM canceled today due to mechanical issue",
+      "title": "METRO C Line: Southbound 6:27 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate I)",
+      "summary": "Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 6:27 PM canceled",
       "affectedRoutes": [
-        "METRO E Line"
+        "METRO C Line"
       ],
       "direction": "Southbound",
       "intersections": [],
@@ -27,282 +27,118 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-20T20:26:00.000Z",
-        "end": "2026-12-20T22:20:00.000Z"
+        "start": "2026-12-21T01:03:00.000Z",
+        "end": "2026-12-21T02:01:00.000Z"
       },
-      "cause": "TECHNICAL_PROBLEM",
+      "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/eline",
-      "updatedAt": "2026-12-20T20:27:37.000Z",
-      "rawHeader": "Southbound E Line trip departing Westgate Station - Gate A at 2:21 PM canceled today due to mechanical issue",
+      "url": "https://www.metrotransit.org/route/cline",
+      "updatedAt": "2026-12-21T01:04:26.000Z",
+      "rawHeader": "Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 6:27 PM canceled",
       "rawDescription": ""
     },
     {
-      "id": "56539",
+      "id": "56542",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 14: Southbound 3:10 PM Trip Canceled (Robbinsdale Transit Center & Gate A)",
-      "summary": "Southbound Route 14 trip departing Robbinsdale Transit Center & Gate A at 3:10 PM canceled from Washington & 10th at 3:30 PM today due to traffic",
+      "title": "METRO D Line: Southbound 6:11 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate F)",
+      "summary": "Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 6:11 PM canceled today due to mechanical issue",
       "affectedRoutes": [
-        "Route 14"
+        "METRO D Line"
       ],
       "direction": "Southbound",
       "intersections": [],
-      "closedStopIds": [
-        "17857",
-        "17876",
-        "17881",
-        "17882",
-        "17884",
-        "17885",
-        "17887",
-        "17888",
-        "17890",
-        "17891",
-        "51648",
-        "51832",
-        "51834",
-        "51880",
-        "51881",
-        "40472",
-        "41542",
-        "19495",
-        "15391",
-        "15393",
-        "15395",
-        "15397",
-        "15399",
-        "15401",
-        "15567",
-        "15571",
-        "15575",
-        "15579",
-        "15580",
-        "15583",
-        "15587",
-        "15591",
-        "15595",
-        "15599",
-        "15603",
-        "15604",
-        "15607",
-        "15611",
-        "15615",
-        "15619",
-        "15623",
-        "15624",
-        "15627",
-        "15628",
-        "15650",
-        "15655",
-        "15656",
-        "15660",
-        "15664",
-        "15668",
-        "16406",
-        "57672",
-        "755",
-        "758",
-        "77",
-        "79",
-        "4429",
-        "430",
-        "57010",
-        "57011"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "17857"
-        },
-        {
-          "id": "17876"
-        },
-        {
-          "id": "17881"
-        },
-        {
-          "id": "17882"
-        },
-        {
-          "id": "17884"
-        },
-        {
-          "id": "17885"
-        },
-        {
-          "id": "17887"
-        },
-        {
-          "id": "17888"
-        },
-        {
-          "id": "17890"
-        },
-        {
-          "id": "17891"
-        },
-        {
-          "id": "51648"
-        },
-        {
-          "id": "51832"
-        },
-        {
-          "id": "51834"
-        },
-        {
-          "id": "51880"
-        },
-        {
-          "id": "51881"
-        },
-        {
-          "id": "40472"
-        },
-        {
-          "id": "41542"
-        },
-        {
-          "id": "19495"
-        },
-        {
-          "id": "15391"
-        },
-        {
-          "id": "15393"
-        },
-        {
-          "id": "15395"
-        },
-        {
-          "id": "15397"
-        },
-        {
-          "id": "15399"
-        },
-        {
-          "id": "15401"
-        },
-        {
-          "id": "15567"
-        },
-        {
-          "id": "15571"
-        },
-        {
-          "id": "15575"
-        },
-        {
-          "id": "15579"
-        },
-        {
-          "id": "15580"
-        },
-        {
-          "id": "15583"
-        },
-        {
-          "id": "15587"
-        },
-        {
-          "id": "15591"
-        },
-        {
-          "id": "15595"
-        },
-        {
-          "id": "15599"
-        },
-        {
-          "id": "15603"
-        },
-        {
-          "id": "15604"
-        },
-        {
-          "id": "15607"
-        },
-        {
-          "id": "15611"
-        },
-        {
-          "id": "15615"
-        },
-        {
-          "id": "15619"
-        },
-        {
-          "id": "15623"
-        },
-        {
-          "id": "15624"
-        },
-        {
-          "id": "15627"
-        },
-        {
-          "id": "15628"
-        },
-        {
-          "id": "15650"
-        },
-        {
-          "id": "15655"
-        },
-        {
-          "id": "15656"
-        },
-        {
-          "id": "15660"
-        },
-        {
-          "id": "15664"
-        },
-        {
-          "id": "15668"
-        },
-        {
-          "id": "16406"
-        },
-        {
-          "id": "57672"
-        },
-        {
-          "id": "755"
-        },
-        {
-          "id": "758"
-        },
-        {
-          "id": "77"
-        },
-        {
-          "id": "79"
-        },
-        {
-          "id": "4429"
-        },
-        {
-          "id": "430"
-        },
-        {
-          "id": "57010"
-        },
-        {
-          "id": "57011"
-        }
-      ],
+      "closedStopIds": [],
+      "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-20T22:01:00.000Z",
-        "end": "2026-12-20T23:14:00.000Z"
+        "start": "2026-12-21T00:21:00.000Z",
+        "end": "2026-12-21T02:23:00.000Z"
+      },
+      "cause": "TECHNICAL_PROBLEM",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/dline",
+      "updatedAt": "2026-12-21T00:21:49.000Z",
+      "rawHeader": "Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 6:11 PM canceled today due to mechanical issue",
+      "rawDescription": ""
+    },
+    {
+      "id": "56545",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "METRO D Line: Southbound 6:47 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate F)",
+      "summary": "Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 6:47 PM canceled today due to special event",
+      "affectedRoutes": [
+        "METRO D Line"
+      ],
+      "direction": "Southbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-21T01:08:00.000Z",
+        "end": "2026-12-21T02:59:00.000Z"
       },
       "cause": "OTHER_CAUSE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/14",
-      "updatedAt": "2026-12-20T22:02:46.000Z",
-      "rawHeader": "Southbound Route 14 trip departing Robbinsdale Transit Center & Gate A at 3:10 PM canceled from Washington & 10th at 3:30 PM today due to traffic",
+      "url": "https://www.metrotransit.org/route/dline",
+      "updatedAt": "2026-12-21T01:09:02.000Z",
+      "rawHeader": "Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 6:47 PM canceled today due to special event",
+      "rawDescription": ""
+    },
+    {
+      "id": "56546",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "METRO D Line: Southbound 7:12 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate F)",
+      "summary": "Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 7:12 PM canceled today due to medical emergency",
+      "affectedRoutes": [
+        "METRO D Line"
+      ],
+      "direction": "Southbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-21T01:44:00.000Z",
+        "end": "2026-12-21T03:23:00.000Z"
+      },
+      "cause": "MEDICAL_EMERGENCY",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/dline",
+      "updatedAt": "2026-12-21T01:45:16.000Z",
+      "rawHeader": "Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 7:12 PM canceled today due to medical emergency",
+      "rawDescription": ""
+    },
+    {
+      "id": "56544",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 94: Westbound 6:54 PM Trip Canceled (Union Depot & Gate A1)",
+      "summary": "Westbound Route 94 trip departing Union Depot & Gate A1 at 6:54 PM canceled today",
+      "affectedRoutes": [
+        "Route 94"
+      ],
+      "direction": "Westbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-21T01:05:00.000Z",
+        "end": "2026-12-21T02:27:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/94",
+      "updatedAt": "2026-12-21T01:06:07.000Z",
+      "rawHeader": "Westbound Route 94 trip departing Union Depot & Gate A1 at 6:54 PM canceled today",
       "rawDescription": ""
     },
     {
