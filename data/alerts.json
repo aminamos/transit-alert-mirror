@@ -1,146 +1,16 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-21T01:57:21.609Z",
-    "totalAlerts": 87,
-    "criticalCount": 22,
-    "moderateCount": 29,
+    "generatedAt": "2026-12-21T08:44:02.516Z",
+    "totalAlerts": 81,
+    "criticalCount": 17,
+    "moderateCount": 28,
     "minorCount": 36,
-    "affectedRoutesCount": 66,
+    "affectedRoutesCount": 63,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
-    {
-      "id": "56543",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO C Line: Southbound 6:27 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate I)",
-      "summary": "Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 6:27 PM canceled",
-      "affectedRoutes": [
-        "METRO C Line"
-      ],
-      "direction": "Southbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-21T01:03:00.000Z",
-        "end": "2026-12-21T02:01:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/cline",
-      "updatedAt": "2026-12-21T01:04:26.000Z",
-      "rawHeader": "Southbound C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 6:27 PM canceled",
-      "rawDescription": ""
-    },
-    {
-      "id": "56542",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO D Line: Southbound 6:11 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate F)",
-      "summary": "Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 6:11 PM canceled today due to mechanical issue",
-      "affectedRoutes": [
-        "METRO D Line"
-      ],
-      "direction": "Southbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-21T00:21:00.000Z",
-        "end": "2026-12-21T02:23:00.000Z"
-      },
-      "cause": "TECHNICAL_PROBLEM",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/dline",
-      "updatedAt": "2026-12-21T00:21:49.000Z",
-      "rawHeader": "Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 6:11 PM canceled today due to mechanical issue",
-      "rawDescription": ""
-    },
-    {
-      "id": "56545",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO D Line: Southbound 6:47 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate F)",
-      "summary": "Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 6:47 PM canceled today due to special event",
-      "affectedRoutes": [
-        "METRO D Line"
-      ],
-      "direction": "Southbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-21T01:08:00.000Z",
-        "end": "2026-12-21T02:59:00.000Z"
-      },
-      "cause": "OTHER_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/dline",
-      "updatedAt": "2026-12-21T01:09:02.000Z",
-      "rawHeader": "Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 6:47 PM canceled today due to special event",
-      "rawDescription": ""
-    },
-    {
-      "id": "56546",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO D Line: Southbound 7:12 PM Trip Canceled (Brooklyn Ctr Transit Ctr Gate F)",
-      "summary": "Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 7:12 PM canceled today due to medical emergency",
-      "affectedRoutes": [
-        "METRO D Line"
-      ],
-      "direction": "Southbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-21T01:44:00.000Z",
-        "end": "2026-12-21T03:23:00.000Z"
-      },
-      "cause": "MEDICAL_EMERGENCY",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/dline",
-      "updatedAt": "2026-12-21T01:45:16.000Z",
-      "rawHeader": "Southbound D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 7:12 PM canceled today due to medical emergency",
-      "rawDescription": ""
-    },
-    {
-      "id": "56544",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 94: Westbound 6:54 PM Trip Canceled (Union Depot & Gate A1)",
-      "summary": "Westbound Route 94 trip departing Union Depot & Gate A1 at 6:54 PM canceled today",
-      "affectedRoutes": [
-        "Route 94"
-      ],
-      "direction": "Westbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-21T01:05:00.000Z",
-        "end": "2026-12-21T02:27:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/94",
-      "updatedAt": "2026-12-21T01:06:07.000Z",
-      "rawHeader": "Westbound Route 94 trip departing Union Depot & Gate A1 at 6:54 PM canceled today",
-      "rawDescription": ""
-    },
     {
       "id": "55857",
       "agency": "Metro Transit",
@@ -163,7 +33,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/440",
-      "updatedAt": "2026-12-20T06:00:02.000Z",
+      "updatedAt": "2026-12-21T06:00:01.000Z",
       "rawHeader": "Northbound Route 440 trip departing Cedar Ave & Apple Valley Stn NB Platform at 7:01 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -189,7 +59,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-20T06:00:02.000Z",
+      "updatedAt": "2026-12-21T06:00:01.000Z",
       "rawHeader": "Northbound Route 446 trip departing Diffley Rd & Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -215,7 +85,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-20T06:00:02.000Z",
+      "updatedAt": "2026-12-21T06:00:01.000Z",
       "rawHeader": "Southbound Route 446 trip departing 46th St Station & Gate J at 7:40 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -241,7 +111,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-20T06:00:02.000Z",
+      "updatedAt": "2026-12-21T06:00:01.000Z",
       "rawHeader": "Northbound Route 460 trip departing Savage P&R & Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -267,7 +137,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-20T06:00:02.000Z",
+      "updatedAt": "2026-12-21T06:00:01.000Z",
       "rawHeader": "Northbound Route 460 trips departing Burnsville Transit Station Bay C at 7:00 AM and departing Burnsville Transit Station Bay C at 8:30 AM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -293,7 +163,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-20T06:00:02.000Z",
+      "updatedAt": "2026-12-21T06:00:01.000Z",
       "rawHeader": "Southbound Route 460 trip departing Gateway Ramp & Platform at 3:36 PM, at 4:15 PM, and at 4:50 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "Affected southbound trips:\r\ndeparting Gateway Ramp & Platform at 3:36 PM\r\ndeparting Gateway Ramp & Platform at 4:15 PM\r\ndeparting Gateway Ramp & Platform at 4:50 PM\r\n\nMVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -319,7 +189,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-20T06:00:02.000Z",
+      "updatedAt": "2026-12-21T06:00:01.000Z",
       "rawHeader": "Northbound Route 470 trip departing Rosemount Transit Station & P&R at 7:25 AM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -345,7 +215,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-20T06:00:02.000Z",
+      "updatedAt": "2026-12-21T06:00:02.000Z",
       "rawHeader": "Southbound Route 470 trip departing Gateway Ramp & Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -371,7 +241,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "OTHER_EFFECT",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-20T06:00:02.000Z",
+      "updatedAt": "2026-12-21T06:00:02.000Z",
       "rawHeader": "Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -397,7 +267,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/475",
-      "updatedAt": "2026-12-20T06:00:02.000Z",
+      "updatedAt": "2026-12-21T06:00:02.000Z",
       "rawHeader": "Northbound Route 475 trip departing Cedar Ave & Apple Valley Stn NB Platform at 6:35 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -423,7 +293,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-20T06:00:02.000Z",
+      "updatedAt": "2026-12-21T06:00:02.000Z",
       "rawHeader": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -449,7 +319,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-20T06:00:02.000Z",
+      "updatedAt": "2026-12-21T06:00:02.000Z",
       "rawHeader": "Southbound Route 477 trips departing Gateway Ramp & Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -477,7 +347,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-20T06:00:02.000Z",
+      "updatedAt": "2026-12-21T06:00:02.000Z",
       "rawHeader": "Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave & Apple Valley Stn NB Platform at 7:19 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -503,7 +373,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-20T06:00:02.000Z",
+      "updatedAt": "2026-12-21T06:00:02.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -529,7 +399,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-20T06:00:02.000Z",
+      "updatedAt": "2026-12-21T06:00:02.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -555,7 +425,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-20T06:00:02.000Z",
+      "updatedAt": "2026-12-21T06:00:02.000Z",
       "rawHeader": "Southbound Route 490 trips departing Oak St SE & 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -581,7 +451,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-20T06:00:02.000Z",
+      "updatedAt": "2026-12-21T06:00:02.000Z",
       "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -636,45 +506,9 @@
       "cause": "CONSTRUCTION",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/bline",
-      "updatedAt": "2026-12-17T14:55:12.000Z",
+      "updatedAt": "2026-12-21T06:00:02.000Z",
       "rawHeader": "METRO B Line detoured off Selby Ave from Arundel St to Western Ave beginning Tue Dec 22 at 8:00 AM until further notice due to construction",
       "rawDescription": "Get on/off eastbound buses at:\r\nSelby & Dale Station - Stop #17022 (eastbound)\r\nSelby Ave & Mackubin St - Stop #17026 (eastbound)\r\nSelby Ave & Farrington St - Stop #17034 (eastbound)\r\nJohn Ireland & Marshall Station - Stop #11885 (northbound)\r\n\nNo westbound stops missed.\r\n\nEastbound buses will travel regular route on Selby Ave to Arundel St, left on Arundel St, right on Marshall Ave, left on Selby Ave and resume regular route.\r\n\nWestbound buses will travel regular route on Selby Ave to Western Ave, right on Western Ave, left on Marshall Ave, left on Arundel St, right on Selby Ave and resume regular route.\r\n\nAffected stops:\r\nSelby & Arundel Station - Stop #17029 (eastbound)"
-    },
-    {
-      "id": "52273",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "METRO Blue Line, METRO Green Line: Service Advisory",
-      "summary": "METRO Blue Line and Green Line service advisory: Transfer between trains at Government Plaza Station during the Vikings game on 12/20 from 4pm - 11:30pm",
-      "affectedRoutes": [
-        "METRO Blue Line",
-        "METRO Green Line"
-      ],
-      "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [
-        "56330",
-        "56338"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "56330"
-        },
-        {
-          "id": "56338"
-        }
-      ],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-20T22:00:00.000Z",
-        "end": "2026-12-21T05:30:00.000Z"
-      },
-      "cause": "OTHER_CAUSE",
-      "effect": "OTHER_EFFECT",
-      "updatedAt": "2026-12-20T21:30:01.000Z",
-      "rawHeader": "METRO Blue Line and Green Line service advisory: Transfer between trains at Government Plaza Station during the Vikings game on 12/20 from 4pm - 11:30pm",
-      "rawDescription": "Due to street closures around U.S. Bank Stadium Station during the Vikings game, please transfer between the METRO Blue and Green lines at Government Plaza Station instead.\r\n\nAffected stops:\r\nU.S. Bank Stadium Station (eastbound)\r\nU.S. Bank Stadium Station (northbound)\r\nU.S. Bank Stadium Station (southbound)\r\nU.S. Bank Stadium Station (westbound)"
     },
     {
       "id": "54762",
@@ -743,7 +577,7 @@
       "cause": "CONSTRUCTION",
       "effect": "OTHER_EFFECT",
       "url": "https://www.metrotransit.org/route/blue",
-      "updatedAt": "2026-12-20T06:00:02.000Z",
+      "updatedAt": "2026-12-21T08:30:02.000Z",
       "rawHeader": "METRO Blue Line: Fort Snelling Station Park & Ride North Lot closed temporarily beginning Mon Dec 21 until further notice due to staging of construction materials",
       "rawDescription": "Beginning Monday, Dec. 21, the Fort Snelling North Park & Ride lot will be closed until further notice to accommodate the staging of construction materials for the 2027 Renew the Blue project.\r\n\nAlternate Parking\r\n- Fort Snelling Park & Ride South Lot\r\n- 30th Avenue Park & Ride"
     },
@@ -1459,7 +1293,7 @@
       "cause": "CONSTRUCTION",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/72",
-      "updatedAt": "2026-12-17T14:59:49.000Z",
+      "updatedAt": "2026-12-21T06:00:02.000Z",
       "rawHeader": "Route 72 detoured off Selby Ave from Arundel St to Western Ave beginning Tue Dec 22 at 8:00 AM until further notice due to construction",
       "rawDescription": "For eastbound Route 72 get on/off buses at:\r\nSelby Ave & Mackubin St - Stop #17026 (eastbound)\r\nSelby Ave & Farrington St - Stop #17034 (eastbound)\r\n\nFor westbound Route 72 get on/off buses at:\r\nSelby & Western Station - Stop #17031 (westbound)\r\nSelby Ave & Mackubin St - Stop #17027 (westbound)\r\n\nEastbound buses will travel regular route on Selby Ave to Arundel St, left on Arundel St, right on Marshall Ave, left on Selby Ave and resume regular route.\r\n\nWestbound buses will travel regular route on Selby Ave to Western Ave, right on Western Ave, left on Marshall Ave, left on Arundel St, right on Selby Ave and resume regular route.\r\n\nAffected stops:\r\nSelby & Arundel Station - Stop #17029 (eastbound)\r\nSelby Ave & Western Ave - Stop #17030 (eastbound)\r\nSelby Ave & Arundel St - Stop #17028 (westbound)"
     },
@@ -2283,7 +2117,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "STOP_MOVED",
       "url": "https://www.metrotransit.org/route/18",
-      "updatedAt": "2026-12-20T06:00:02.000Z",
+      "updatedAt": "2026-12-21T08:30:02.000Z",
       "rawHeader": "Nicollet Ave S & Lake St W - Stop #52934 (southbound) is permanently eliminated for Route 18 beginning Mon Dec 21 due to stop consolidation",
       "rawDescription": "This bus stop is being permanently eliminated, please get on/off buses at the new stop on Nicollet Ave between Lake St and 31st St."
     },
