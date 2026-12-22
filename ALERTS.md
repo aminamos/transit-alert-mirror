@@ -2,43 +2,175 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-84-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-20-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-28-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-89-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-26-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-27-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-36-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-65-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-67-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-21T18:49:25.540Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-22T01:16:37.602Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (1) • **METRO B Line** (1) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (2) • **Route 68** (1) • **Route 71** (2) • **Route 72** (2) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 802** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (1) • **METRO B Line** (1) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (3) • **Route 14** (2) • **Route 18** (6) • **Route 22** (1) • **Route 27** (4) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (1) • **Route 68** (1) • **Route 71** (1) • **Route 72** (3) • **Route 74** (2) • **Route 83** (2) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 323** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 725** (1) • **Route 801** (1) • **Route 802** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
 
-### 🚨 Route 71: Service Canceled
+### 🚨 Route 14: 6:07 PM Trip Canceled (Robbinsdale Transit Center & Gate A)
 
-- **Affected Routes**: `Route 71`
-- **Direction**: Both Directions
+- **Affected Routes**: `Route 14`
+- **Direction**: All
 - **Severity**: `Critical`
 
-**Summary**: Route 71 trip departing Inver Hills College & Shelter at 12:38 PM and three other trips canceled today
+**Summary**: Route 14 trip departing Robbinsdale Transit Center & Gate A at 6:07 PM canceled today due to maintenance work
 
-[Official Agency Advisory](https://www.metrotransit.org/route/71)
+[Official Agency Advisory](https://www.metrotransit.org/route/14)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 71 trip departing Inver Hills College & Shelter at 12:38 PM and three other trips canceled today
+**Header**: Route 14 trip departing Robbinsdale Transit Center & Gate A at 6:07 PM canceled today due to maintenance work
+
+</details>
+
+---
+
+### 🚨 Route 27: Eastbound 6:00 PM Trip Canceled (Uptown Transit Station - Gates D/E)
+
+- **Affected Routes**: `Route 27`
+- **Direction**: Eastbound
+- **Severity**: `Critical`
+
+**Summary**: Eastbound Route 27 trip departing Uptown Transit Station - Gates D/E at 6:00 PM canceled today due to maintenance work
+
+[Official Agency Advisory](https://www.metrotransit.org/route/27)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Eastbound Route 27 trip departing Uptown Transit Station - Gates D/E at 6:00 PM canceled today due to maintenance work
+
+</details>
+
+---
+
+### 🚨 Route 27: Westbound 6:45 PM Trip Canceled (Aldi Driveway & Wendys)
+
+- **Affected Routes**: `Route 27`
+- **Direction**: Westbound
+- **Severity**: `Critical`
+
+**Summary**: Westbound Route 27 trip departing Aldi Driveway & Wendys at 6:45 PM canceled today due to maintenance work
+
+[Official Agency Advisory](https://www.metrotransit.org/route/27)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Westbound Route 27 trip departing Aldi Driveway & Wendys at 6:45 PM canceled today due to maintenance work
+
+</details>
+
+---
+
+### 🚨 Route 72: Service Canceled
+
+- **Affected Routes**: `Route 72`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: Route 72 trip departing Pascal St N & Central Ave W; departing Pascal St N & Central Ave W; 49 PM
+departing Pascal St N & Central Ave W; 50 PM
+departing Pascal St N & Central Ave W; 53 PM
+departing Pascal St N & Central Ave W
+
+**Summary**: Route 72 trip departing Pascal St N & Central Ave W at 3:49 PM and seven other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/72)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 72 trip departing Pascal St N & Central Ave W at 3:49 PM and seven other trips canceled today
+
+```text
+Affected eastbound trips:
+departing Pascal St N & Central Ave W at 3:49 PM
+departing Pascal St N & Central Ave W at 5:50 PM
+departing Pascal St N & Central Ave W at 7:53 PM
+departing Pascal St N & Central Ave W at 9:53 PM
+
+Affected westbound trips:
+departing Sun Ray Transit Center & Gate D at 3:50 PM
+departing Sun Ray Transit Center & Gate D at 4:50 PM
+departing Sun Ray Transit Center & Gate D at 6:53 PM
+departing Sun Ray Transit Center & Gate D at 8:53 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 83: Service Canceled
+
+- **Affected Routes**: `Route 83`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 83 trip departing Rosedale Transit Center Gate B at 3:45 PM and three other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/83)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 83 trip departing Rosedale Transit Center Gate B at 3:45 PM and three other trips canceled today
 
 ```text
 Affected northbound trips:
-departing Inver Hills College & Shelter at 12:38 PM
-departing Inver Hills College & Shelter at 3:38 PM
+departing Montreal Cir & Summit Brewing at 4:31 PM
+departing Montreal Cir & Summit Brewing at 6:33 PM
 
 Affected southbound trips:
-departing Interstate 35E Co Rd E P&R & Walmart at 2:09 PM
-departing Interstate 35E Co Rd E P&R & Walmart at 5:09 PM
+departing Rosedale Transit Center Gate B at 3:45 PM
+departing Rosedale Transit Center Gate B at 5:47 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 323: Service Canceled
+
+- **Affected Routes**: `Route 323`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 323 trip departing Sun Ray Transit Center & Gate C at 6:46 PM and twelve other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/323)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 323 trip departing Sun Ray Transit Center & Gate C at 6:46 PM and twelve other trips canceled today
+
+```text
+Affected eastbound trips:
+departing Sun Ray Transit Center & Gate C at 6:46 PM
+departing Sun Ray Transit Center & Gate C at 7:46 PM
+departing Sun Ray Transit Center & Gate C at 8:46 PM
+departing Sun Ray Transit Center & Gate C at 9:45 PM
+departing Sun Ray Transit Center & Gate C at 10:45 PM
+departing Sun Ray Transit Center & Gate C at 11:45 PM
+departing Sun Ray Transit Center & Gate C at 12:45 AM
+
+Affected westbound trips:
+departing Woodlane Dr Station Gate B at 7:14 PM
+departing Woodlane Dr Station Gate B at 8:14 PM
+departing Woodlane Dr Station Gate B at 9:14 PM
+departing Woodlane Dr Station Gate B at 10:15 PM
+departing Woodlane Dr Station Gate B at 11:21 PM
+departing Woodlane Dr Station Gate B at 12:21 AM
 ```
 
 </details>
@@ -470,6 +602,37 @@ Please review the affected trips and check your route schedule for alternative t
 MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
 
 Please review the affected trips and check your route schedule for alternative travel options.
+```
+
+</details>
+
+---
+
+### 🚨 Route 725: Service Canceled
+
+- **Affected Routes**: `Route 725`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: Route 725 trip departing 5th St NW & 1st Ave N; departing 5th St NW & 1st Ave N; 21 PM
+departing 5th St NW & 1st Ave N
+
+**Summary**: Route 725 trip departing 5th St NW & 1st Ave NW at 6:21 PM and three other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/725)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 725 trip departing 5th St NW & 1st Ave NW at 6:21 PM and three other trips canceled today
+
+```text
+Affected eastbound trips:
+departing 5th St NW & 1st Ave NW at 6:21 PM
+departing 5th St NW & 1st Ave NW at 8:26 PM
+
+Affected westbound trips:
+departing Northtown Transit Ctr Gate D at 7:15 PM
+departing Northtown Transit Ctr Gate D at 9:15 PM
 ```
 
 </details>
@@ -1041,54 +1204,6 @@ Wacouta St & 5th St / 6th St - Stop #11842 (northbound)
 Get on/off buses at:
 Beebe Rd & Maple Pond Homes - Stop #5337 (southbound)
 Beebe Rd & Larpenteur Ave - Stop #5338 (southbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 67: Detour via Minnehaha Ave & Avon St
-
-- **Affected Routes**: `Route 67`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Schedule**: Beginning Thu Dec 17 at 6:00 AM until further notice
-- **Corridors & Intersections**: Minnehaha Ave & Avon St; Minnehaha Ave & Dale St; right on Minnehaha Ave & resume regular route.
-
-Affected st; Minnehaha Ave & Grotto St; Minnehaha Ave & St Albans St
-- **Closed Stops**: Minnehaha Ave & Grotto St (Stop #15063), Minnehaha Ave & St Albans St (Stop #15064), Minnehaha Ave & St Albans St (Stop #15091), Minnehaha Ave & Grotto St (Stop #15092), Stop #15062, Stop #15065, Stop #15090, Stop #15093
-
-**Summary**: Route 67 detoured off Minnehaha Ave from Grotto St to Pierce Butler Route beginning Thu Dec 17 at 6:00 AM until further notice due to construction. Board at: Minnehaha Ave & Avon St - Stop #15062 (eastbound); Minnehaha Ave & Dale St - Stop #15065 (eastbound).
-
-> 💡 **Rider Action**: Board at: Minnehaha Ave & Avon St - Stop #15062 (eastbound); Minnehaha Ave & Dale St - Stop #15065 (eastbound)
-
-> 🔄 **Detour Path**: Eastbound buses will travel regular route on Minnehaha Ave to Grotto St, left on Grotto St, right on Pierce Butler Route, left on Minnehaha Ave and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/67)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 67 detoured off Minnehaha Ave from Grotto St to Pierce Butler Route beginning Thu Dec 17 at 6:00 AM until further notice due to construction
-
-```text
-For eastbound Route 67 get on/off buses at:
-Minnehaha Ave & Avon St - Stop #15062 (eastbound)
-Minnehaha Ave & Dale St - Stop #15065 (eastbound)
-
-For westbound Route 67 get on/off buses at:
-Minnehaha Ave & Dale St - Stop #15090 (westbound)
-Minnehaha Ave & Avon St - Stop #15093 (westbound)
-
-Eastbound buses will travel regular route on Minnehaha Ave to Grotto St, left on Grotto St, right on Pierce Butler Route, left on Minnehaha Ave and resume regular route.
-
-Westbound buses will travel regular route on Minnehaha Ave to Pierce Butler Route, right on Pierce Butler Route, left on Grotto St, right on Minnehaha Ave and resume regular route.
-
-Affected stops:
-Minnehaha Ave & Grotto St - Stop #15063 (eastbound)
-Minnehaha Ave & St Albans St - Stop #15064 (eastbound)
-Minnehaha Ave & St Albans St - Stop #15091 (westbound)
-Minnehaha Ave & Grotto St - Stop #15092 (westbound)
 ```
 
 </details>

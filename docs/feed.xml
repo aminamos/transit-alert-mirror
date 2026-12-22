@@ -4,17 +4,62 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Mon, 21 Dec 2026 18:49:25 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:16:37 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] Route 71: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/71</link>
-      <guid isPermaLink="false">Metro Transit-56553-2026-12-21T18:08:01.000Z</guid>
-      <pubDate>Mon, 21 Dec 2026 18:08:01 GMT</pubDate>
+      <title>[Critical] Route 14: 6:07 PM Trip Canceled (Robbinsdale Transit Center &amp; Gate A)</title>
+      <link>https://www.metrotransit.org/route/14</link>
+      <guid isPermaLink="false">Metro Transit-56567-2026-12-22T00:43:58.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 00:43:58 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 71</category>
-      <description>Route 71 trip departing Inver Hills College &amp; Shelter at 12:38 PM and three other trips canceled today</description>
+      <category>Route 14</category>
+      <description>Route 14 trip departing Robbinsdale Transit Center &amp; Gate A at 6:07 PM canceled today due to maintenance work</description>
+    </item>
+    <item>
+      <title>[Critical] Route 27: Eastbound 6:00 PM Trip Canceled (Uptown Transit Station - Gates D/E)</title>
+      <link>https://www.metrotransit.org/route/27</link>
+      <guid isPermaLink="false">Metro Transit-56565-2026-12-22T00:12:33.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 00:12:33 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 27</category>
+      <description>Eastbound Route 27 trip departing Uptown Transit Station - Gates D/E at 6:00 PM canceled today due to maintenance work</description>
+    </item>
+    <item>
+      <title>[Critical] Route 27: Westbound 6:45 PM Trip Canceled (Aldi Driveway &amp; Wendys)</title>
+      <link>https://www.metrotransit.org/route/27</link>
+      <guid isPermaLink="false">Metro Transit-56568-2026-12-22T00:44:52.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 00:44:52 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 27</category>
+      <description>Westbound Route 27 trip departing Aldi Driveway &amp; Wendys at 6:45 PM canceled today due to maintenance work</description>
+    </item>
+    <item>
+      <title>[Critical] Route 72: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/72</link>
+      <guid isPermaLink="false">Metro Transit-56558-2026-12-21T22:27:23.000Z</guid>
+      <pubDate>Mon, 21 Dec 2026 22:27:23 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 72</category>
+      <description>Route 72 trip departing Pascal St N &amp; Central Ave W at 3:49 PM and seven other trips canceled today</description>
+    </item>
+    <item>
+      <title>[Critical] Route 83: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/83</link>
+      <guid isPermaLink="false">Metro Transit-56557-2026-12-21T22:12:11.000Z</guid>
+      <pubDate>Mon, 21 Dec 2026 22:12:11 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 83</category>
+      <description>Route 83 trip departing Rosedale Transit Center Gate B at 3:45 PM and three other trips canceled today</description>
+    </item>
+    <item>
+      <title>[Critical] Route 323: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/323</link>
+      <guid isPermaLink="false">Metro Transit-56566-2026-12-22T00:25:48.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 00:25:48 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 323</category>
+      <description>Route 323 trip departing Sun Ray Transit Center &amp; Gate C at 6:46 PM and twelve other trips canceled today</description>
     </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
@@ -64,8 +109,8 @@
     <item>
       <title>[Critical] Route 460: Service Canceled</title>
       <link>https://www.metrotransit.org/route/460</link>
-      <guid isPermaLink="false">Metro Transit-55863-2026-12-21T06:00:01.000Z</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55863-2026-12-22T00:38:01.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 00:38:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 460</category>
       <description>Southbound Route 460 trip departing Gateway Ramp &amp; Platform at 3:36 PM, at 4:15 PM, and at 4:50 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -82,8 +127,8 @@
     <item>
       <title>[Critical] Route 470: Southbound 3:42 PM Trip Canceled (Gateway Ramp &amp; Platform)</title>
       <link>https://www.metrotransit.org/route/470</link>
-      <guid isPermaLink="false">Metro Transit-55866-2026-12-21T06:00:02.000Z</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55866-2026-12-21T23:56:02.000Z</guid>
+      <pubDate>Mon, 21 Dec 2026 23:56:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 470</category>
       <description>Southbound Route 470 trip departing Gateway Ramp &amp; Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -91,8 +136,8 @@
     <item>
       <title>[Critical] Route 470: Southbound 4:45 PM Trip Canceled (4th Ave S &amp; 3rd St S)</title>
       <link>https://www.metrotransit.org/route/470</link>
-      <guid isPermaLink="false">Metro Transit-55988-2026-12-21T06:00:02.000Z</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55988-2026-12-22T00:58:01.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 00:58:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 470</category>
       <description>Southbound Route 470 trip departing 4th Ave S &amp; 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -109,8 +154,8 @@
     <item>
       <title>[Critical] Route 477: Southbound 4:31 PM Trip Canceled (Gateway Ramp &amp; Platform)</title>
       <link>https://www.metrotransit.org/route/477</link>
-      <guid isPermaLink="false">Metro Transit-55868-2026-12-21T06:00:02.000Z</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55868-2026-12-22T00:40:01.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 00:40:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 477</category>
       <description>Southbound Route 477 trip departing Gateway Ramp &amp; Platform at 4:31 PM canceled weekdays through Fri Jan 1</description>
@@ -118,8 +163,8 @@
     <item>
       <title>[Critical] Route 477: Service Canceled</title>
       <link>https://www.metrotransit.org/route/477</link>
-      <guid isPermaLink="false">Metro Transit-55869-2026-12-21T06:00:02.000Z</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55869-2026-12-21T23:49:01.000Z</guid>
+      <pubDate>Mon, 21 Dec 2026 23:49:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 477</category>
       <description>Southbound Route 477 trips departing Gateway Ramp &amp; Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31</description>
@@ -136,8 +181,8 @@
     <item>
       <title>[Critical] Route 480: Southbound 3:45 PM Trip Canceled (Union Depot &amp; Gate A1)</title>
       <link>https://www.metrotransit.org/route/480</link>
-      <guid isPermaLink="false">Metro Transit-55871-2026-12-21T06:00:02.000Z</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55871-2026-12-21T23:49:01.000Z</guid>
+      <pubDate>Mon, 21 Dec 2026 23:49:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 480</category>
       <description>Southbound Route 480 trip departing Union Depot &amp; Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -145,8 +190,8 @@
     <item>
       <title>[Critical] Route 480: Southbound 4:15 PM Trip Canceled (Union Depot &amp; Gate A1)</title>
       <link>https://www.metrotransit.org/route/480</link>
-      <guid isPermaLink="false">Metro Transit-55873-2026-12-21T06:00:02.000Z</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55873-2026-12-22T00:23:02.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 00:23:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 480</category>
       <description>Southbound Route 480 trip departing Union Depot &amp; Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1</description>
@@ -154,8 +199,8 @@
     <item>
       <title>[Critical] Route 490: Service Canceled</title>
       <link>https://www.metrotransit.org/route/490</link>
-      <guid isPermaLink="false">Metro Transit-55874-2026-12-21T06:00:02.000Z</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55874-2026-12-21T20:43:01.000Z</guid>
+      <pubDate>Mon, 21 Dec 2026 20:43:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 490</category>
       <description>Southbound Route 490 trips departing Oak St SE &amp; 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -163,11 +208,20 @@
     <item>
       <title>[Critical] Route 490: Southbound 4:33 PM Trip Canceled (Oak St SE &amp; 4th St SE)</title>
       <link>https://www.metrotransit.org/route/490</link>
-      <guid isPermaLink="false">Metro Transit-55875-2026-12-21T06:00:02.000Z</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55875-2026-12-22T01:12:01.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 01:12:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 490</category>
       <description>Southbound Route 490 trip departing Oak St SE &amp; 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1</description>
+    </item>
+    <item>
+      <title>[Critical] Route 725: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/725</link>
+      <guid isPermaLink="false">Metro Transit-56564-2026-12-21T23:51:35.000Z</guid>
+      <pubDate>Mon, 21 Dec 2026 23:51:35 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 725</category>
+      <description>Route 725 trip departing 5th St NW &amp; 1st Ave NW at 6:21 PM and three other trips canceled today</description>
     </item>
     <item>
       <title>[Critical] Route 802: Service Canceled</title>
@@ -312,15 +366,6 @@
       <category>Moderate</category>
       <category>Route 64</category>
       <description>Beebe Rd &amp; Mounds Park Academy - Stop #48194 (southbound) is closed for Route 64 beginning Fri Dec 18 at 8:00 AM until further notice due to construction. Board at: Beebe Rd &amp; Maple Pond Homes - Stop #5337 (southbound); Beebe Rd &amp; Larpenteur Ave - Stop #5338 (southbound). | Action: Board at: Beebe Rd &amp; Maple Pond Homes - Stop #5337 (southbound); Beebe Rd &amp; Larpenteur Ave - Stop #5338 (southbound)</description>
-    </item>
-    <item>
-      <title>[Moderate] Route 67: Detour via Minnehaha Ave &amp; Avon St</title>
-      <link>https://www.metrotransit.org/route/67</link>
-      <guid isPermaLink="false">Metro Transit-56360-2026-12-17T11:30:02.000Z</guid>
-      <pubDate>Thu, 17 Dec 2026 11:30:02 GMT</pubDate>
-      <category>Moderate</category>
-      <category>Route 67</category>
-      <description>Route 67 detoured off Minnehaha Ave from Grotto St to Pierce Butler Route beginning Thu Dec 17 at 6:00 AM until further notice due to construction. Board at: Minnehaha Ave &amp; Avon St - Stop #15062 (eastbound); Minnehaha Ave &amp; Dale St - Stop #15065 (eastbound). | Action: Board at: Minnehaha Ave &amp; Avon St - Stop #15062 (eastbound); Minnehaha Ave &amp; Dale St - Stop #15065 (eastbound)</description>
     </item>
     <item>
       <title>[Moderate] Route 72: Detour via Selby Ave &amp; Mackubin St</title>
