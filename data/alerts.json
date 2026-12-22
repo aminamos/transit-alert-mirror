@@ -1,43 +1,363 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-22T16:37:03.647Z",
-    "totalAlerts": 83,
-    "criticalCount": 18,
-    "moderateCount": 28,
+    "generatedAt": "2026-12-22T21:51:50.651Z",
+    "totalAlerts": 87,
+    "criticalCount": 24,
+    "moderateCount": 26,
     "minorCount": 37,
-    "affectedRoutesCount": 64,
+    "affectedRoutesCount": 66,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
     {
-      "id": "56579",
+      "id": "56585",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "METRO B Line: 10:03 AM Trip Canceled (Lake St W & France Ave S)",
-      "summary": "B Line trip departing Lake St W & France Ave S at 10:03 AM canceled today due to maintenance work",
+      "title": "METRO D Line: Service Advisory",
+      "summary": "Northbound D Line trip departing MOA Transit Station Gate A at 2:21 PM will operate from Chicago & Lake at 2:53 PM today due to traffic",
       "affectedRoutes": [
-        "METRO B Line"
+        "METRO D Line"
       ],
-      "direction": "All",
+      "direction": "Northbound",
+      "intersections": [],
+      "closedStopIds": [
+        "47447",
+        "620",
+        "639",
+        "643",
+        "737",
+        "775",
+        "779",
+        "784",
+        "80138",
+        "56873",
+        "56921",
+        "56922",
+        "56923",
+        "56924",
+        "56925",
+        "52300",
+        "4513"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "47447"
+        },
+        {
+          "id": "620"
+        },
+        {
+          "id": "639"
+        },
+        {
+          "id": "643"
+        },
+        {
+          "id": "737"
+        },
+        {
+          "id": "775"
+        },
+        {
+          "id": "779"
+        },
+        {
+          "id": "784"
+        },
+        {
+          "id": "80138"
+        },
+        {
+          "id": "56873"
+        },
+        {
+          "id": "56921"
+        },
+        {
+          "id": "56922"
+        },
+        {
+          "id": "56923"
+        },
+        {
+          "id": "56924"
+        },
+        {
+          "id": "56925"
+        },
+        {
+          "id": "52300"
+        },
+        {
+          "id": "4513"
+        }
+      ],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-22T20:50:00.000Z",
+        "end": "2026-12-22T22:39:00.000Z"
+      },
+      "cause": "OTHER_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/dline",
+      "updatedAt": "2026-12-22T20:51:39.000Z",
+      "rawHeader": "Northbound D Line trip departing MOA Transit Station Gate A at 2:21 PM will operate from Chicago & Lake at 2:53 PM today due to traffic",
+      "rawDescription": ""
+    },
+    {
+      "id": "56586",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 10: Southbound 2:45 PM Trip Canceled (Northtown Transit Ctr Gate A)",
+      "summary": "Southbound Route 10 trip departing Northtown Transit Ctr Gate A at 2:45 PM canceled from Central & 50th at 3:02 PM today due to police activity",
+      "affectedRoutes": [
+        "Route 10"
+      ],
+      "direction": "Southbound",
+      "intersections": [],
+      "closedStopIds": [
+        "19250",
+        "19308",
+        "19327",
+        "19337",
+        "12282",
+        "17145",
+        "17146",
+        "17150",
+        "17154",
+        "17157",
+        "17161",
+        "17162",
+        "17165",
+        "17166",
+        "17170",
+        "17175",
+        "17179",
+        "17180",
+        "17183",
+        "17187",
+        "17188",
+        "17192",
+        "17195",
+        "17200",
+        "17207",
+        "17212",
+        "17216",
+        "17220",
+        "17225",
+        "17227",
+        "17976",
+        "17978",
+        "17980",
+        "17982",
+        "17984",
+        "17986",
+        "46801",
+        "52344",
+        "49303",
+        "53966",
+        "56073"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "19250"
+        },
+        {
+          "id": "19308"
+        },
+        {
+          "id": "19327"
+        },
+        {
+          "id": "19337"
+        },
+        {
+          "id": "12282"
+        },
+        {
+          "id": "17145"
+        },
+        {
+          "id": "17146"
+        },
+        {
+          "id": "17150"
+        },
+        {
+          "id": "17154"
+        },
+        {
+          "id": "17157"
+        },
+        {
+          "id": "17161"
+        },
+        {
+          "id": "17162"
+        },
+        {
+          "id": "17165"
+        },
+        {
+          "id": "17166"
+        },
+        {
+          "id": "17170"
+        },
+        {
+          "id": "17175"
+        },
+        {
+          "id": "17179"
+        },
+        {
+          "id": "17180"
+        },
+        {
+          "id": "17183"
+        },
+        {
+          "id": "17187"
+        },
+        {
+          "id": "17188"
+        },
+        {
+          "id": "17192"
+        },
+        {
+          "id": "17195"
+        },
+        {
+          "id": "17200"
+        },
+        {
+          "id": "17207"
+        },
+        {
+          "id": "17212"
+        },
+        {
+          "id": "17216"
+        },
+        {
+          "id": "17220"
+        },
+        {
+          "id": "17225"
+        },
+        {
+          "id": "17227"
+        },
+        {
+          "id": "17976"
+        },
+        {
+          "id": "17978"
+        },
+        {
+          "id": "17980"
+        },
+        {
+          "id": "17982"
+        },
+        {
+          "id": "17984"
+        },
+        {
+          "id": "17986"
+        },
+        {
+          "id": "46801"
+        },
+        {
+          "id": "52344"
+        },
+        {
+          "id": "49303"
+        },
+        {
+          "id": "53966"
+        },
+        {
+          "id": "56073"
+        }
+      ],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-22T21:38:00.000Z",
+        "end": "2026-12-22T22:50:00.000Z"
+      },
+      "cause": "POLICE_ACTIVITY",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/10",
+      "updatedAt": "2026-12-22T21:39:48.000Z",
+      "rawHeader": "Southbound Route 10 trip departing Northtown Transit Ctr Gate A at 2:45 PM canceled from Central & 50th at 3:02 PM today due to police activity",
+      "rawDescription": ""
+    },
+    {
+      "id": "56580",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 30: Service Canceled",
+      "summary": "Route 30 trip departing Westgate Station - Gate B at 2:09 PM and ten other trips canceled today",
+      "affectedRoutes": [
+        "Route 30"
+      ],
+      "direction": "Both Directions",
       "intersections": [
-        "B Line trip departing Lake St W & France Ave S"
+        "departing Knox Ave N & Golden Valley Rd",
+        "55 PM\ndeparting Knox Ave N & Golden Valley Rd",
+        "24 PM\ndeparting Knox Ave N & Golden Valley Rd"
       ],
       "closedStopIds": [],
       "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-22T16:03:00.000Z",
-        "end": "2026-12-22T18:06:00.000Z"
+        "start": "2026-12-22T20:09:00.000Z",
+        "end": "2026-12-23T05:17:00.000Z"
       },
-      "cause": "MAINTENANCE",
+      "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/bline",
-      "updatedAt": "2026-12-22T15:58:23.000Z",
-      "rawHeader": "B Line trip departing Lake St W & France Ave S at 10:03 AM canceled today due to maintenance work",
-      "rawDescription": ""
+      "url": "https://www.metrotransit.org/route/30",
+      "updatedAt": "2026-12-22T19:39:02.000Z",
+      "rawHeader": "Route 30 trip departing Westgate Station - Gate B at 2:09 PM and ten other trips canceled today",
+      "rawDescription": "Affected eastbound trips:\r\ndeparting Knox Ave N & Golden Valley Rd at 2:55 PM\r\ndeparting Knox Ave N & Golden Valley Rd at 4:24 PM\r\ndeparting Knox Ave N & Golden Valley Rd at 5:56 PM\r\ndeparting Golden Valley Rd Turn & Xerxes Ave N at 7:25 PM\r\ndeparting Golden Valley Rd Turn & Xerxes Ave N at 8:55 PM\r\n\nAffected westbound trips:\r\ndeparting Westgate Station - Gate B at 2:09 PM\r\ndeparting Westgate Station - Gate B at 3:39 PM\r\ndeparting Westgate Station - Gate B at 5:09 PM\r\ndeparting Westgate Station - Gate B at 6:40 PM\r\ndeparting Westgate Station - Gate B at 8:11 PM\r\ndeparting Westgate Station - Gate B at 9:41 PM"
+    },
+    {
+      "id": "56581",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 72: Service Canceled",
+      "summary": "Route 72 trip departing Sun Ray Transit Center & Gate D at 4:50 PM and five other trips canceled today",
+      "affectedRoutes": [
+        "Route 72"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "departing Pascal St N & Central Ave W",
+        "50 PM\ndeparting Pascal St N & Central Ave W",
+        "53 PM\ndeparting Pascal St N & Central Ave W"
+      ],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-22T22:50:00.000Z",
+        "end": "2026-12-23T05:35:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/72",
+      "updatedAt": "2026-12-22T17:18:07.000Z",
+      "rawHeader": "Route 72 trip departing Sun Ray Transit Center & Gate D at 4:50 PM and five other trips canceled today",
+      "rawDescription": "Affected eastbound trips:\r\ndeparting Pascal St N & Central Ave W at 5:50 PM\r\ndeparting Pascal St N & Central Ave W at 7:53 PM\r\ndeparting Pascal St N & Central Ave W at 9:53 PM\r\n\nAffected westbound trips:\r\ndeparting Sun Ray Transit Center & Gate D at 4:50 PM\r\ndeparting Sun Ray Transit Center & Gate D at 6:53 PM\r\ndeparting Sun Ray Transit Center & Gate D at 8:53 PM"
     },
     {
       "id": "55857",
@@ -191,7 +511,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-22T06:00:01.000Z",
+      "updatedAt": "2026-12-22T21:06:00.000Z",
       "rawHeader": "Southbound Route 460 trip departing Gateway Ramp & Platform at 3:36 PM, at 4:15 PM, and at 4:50 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "Affected southbound trips:\r\ndeparting Gateway Ramp & Platform at 3:36 PM\r\ndeparting Gateway Ramp & Platform at 4:15 PM\r\ndeparting Gateway Ramp & Platform at 4:50 PM\r\n\nMVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -243,7 +563,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-22T06:00:01.000Z",
+      "updatedAt": "2026-12-22T21:12:01.000Z",
       "rawHeader": "Southbound Route 470 trip departing Gateway Ramp & Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -347,7 +667,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-22T06:00:01.000Z",
+      "updatedAt": "2026-12-22T20:57:00.000Z",
       "rawHeader": "Southbound Route 477 trips departing Gateway Ramp & Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -401,7 +721,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-22T06:00:01.000Z",
+      "updatedAt": "2026-12-22T21:15:01.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -427,7 +747,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-22T06:00:01.000Z",
+      "updatedAt": "2026-12-22T21:45:01.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -453,7 +773,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-22T06:00:01.000Z",
+      "updatedAt": "2026-12-22T20:43:01.000Z",
       "rawHeader": "Southbound Route 490 trips departing Oak St SE & 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -484,58 +804,86 @@
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
     {
-      "id": "56407",
+      "id": "56588",
       "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "METRO B Line: Detour via Selby Ave & Mackubin St",
-      "summary": "METRO B Line detoured off Selby Ave from Arundel St to Western Ave until further notice due to construction. Board at: Selby & Dale Station - Stop #17022 (eastbound); Selby Ave & Mackubin St - Stop #17026 (eastbound); Selby Ave & Farrington St - Stop #17034 (eastbound).",
+      "severity": "Critical",
+      "title": "Route 540: Service Canceled",
+      "summary": "Route 540 trip departing MOA Transit Station Gate G at 2:56 PM and two other trips canceled today",
       "affectedRoutes": [
-        "METRO B Line"
+        "Route 540"
+      ],
+      "direction": "Westbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-22T21:44:00.000Z",
+        "end": "2026-12-23T01:27:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/540",
+      "updatedAt": "2026-12-22T21:44:53.000Z",
+      "rawHeader": "Route 540 trip departing MOA Transit Station Gate G at 2:56 PM and two other trips canceled today",
+      "rawDescription": "Affected westbound trips:\r\ndeparting MOA Transit Station Gate G at 2:56 PM\r\ndeparting MOA Transit Station Gate G at 4:25 PM\r\ndeparting MOA Transit Station Gate G at 5:55 PM"
+    },
+    {
+      "id": "56587",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 542: Service Canceled",
+      "summary": "Route 542 trip departing American Blvd & Social Security Admin at 3:30 PM and two other trips canceled today due to mechanical issue",
+      "affectedRoutes": [
+        "Route 542"
+      ],
+      "direction": "Eastbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-22T21:43:00.000Z",
+        "end": "2026-12-23T01:53:00.000Z"
+      },
+      "cause": "TECHNICAL_PROBLEM",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/542",
+      "updatedAt": "2026-12-22T21:43:58.000Z",
+      "rawHeader": "Route 542 trip departing American Blvd & Social Security Admin at 3:30 PM and two other trips canceled today due to mechanical issue",
+      "rawDescription": "Affected eastbound trips:\r\ndeparting American Blvd & Social Security Admin at 3:30 PM\r\ndeparting American Blvd & Social Security Admin at 5:01 PM\r\ndeparting American Blvd & Social Security Admin at 6:28 PM"
+    },
+    {
+      "id": "56582",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 805: Service Canceled",
+      "summary": "Route 805 trip departing Northtown Transit Ctr Gate D at 12:04 PM and six other trips canceled today",
+      "affectedRoutes": [
+        "Route 805"
       ],
       "direction": "Both Directions",
       "intersections": [
-        "Selby Ave & Mackubin St",
-        "Selby Ave & Farrington St",
-        "right on Selby Ave & resume regular route.\n\nAffected st",
-        "Selby Ave (Arundel St to Western Ave)"
+        "departing 1st Ave S & Monroe St",
+        "08 PM\ndeparting 1st Ave S & Monroe St",
+        "06 PM\ndeparting 1st Ave S & Monroe St"
       ],
-      "closedStopIds": [
-        "17029",
-        "17022",
-        "17026",
-        "17034",
-        "11885"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "17029",
-          "name": "Selby & Arundel Station",
-          "direction": "eastbound"
-        },
-        {
-          "id": "17022"
-        },
-        {
-          "id": "17026"
-        },
-        {
-          "id": "17034"
-        },
-        {
-          "id": "11885"
-        }
-      ],
-      "riderAlternative": "Board at: Selby & Dale Station - Stop #17022 (eastbound); Selby Ave & Mackubin St - Stop #17026 (eastbound); Selby Ave & Farrington St - Stop #17034 (eastbound)",
-      "detourDetails": "Eastbound buses will travel regular route on Selby Ave to Arundel St, left on Arundel St, right on Marshall Ave, left on Selby Ave and resume regular route.",
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-22T13:33:00.000Z"
+        "start": "2026-12-22T18:04:00.000Z",
+        "end": "2026-12-23T01:47:00.000Z"
       },
-      "cause": "CONSTRUCTION",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/bline",
-      "updatedAt": "2026-12-22T13:33:49.000Z",
-      "rawHeader": "METRO B Line detoured off Selby Ave from Arundel St to Western Ave until further notice due to construction",
-      "rawDescription": "Get on/off eastbound buses at:\r\nSelby & Dale Station - Stop #17022 (eastbound)\r\nSelby Ave & Mackubin St - Stop #17026 (eastbound)\r\nSelby Ave & Farrington St - Stop #17034 (eastbound)\r\nJohn Ireland & Marshall Station - Stop #11885 (northbound)\r\n\nNo westbound stops missed.\r\n\nEastbound buses will travel regular route on Selby Ave to Arundel St, left on Arundel St, right on Marshall Ave, left on Selby Ave and resume regular route.\r\n\nWestbound buses will travel regular route on Selby Ave to Western Ave, right on Western Ave, left on Marshall Ave, left on Arundel St, right on Selby Ave and resume regular route.\r\n\nAffected stops:\r\nSelby & Arundel Station - Stop #17029 (eastbound)"
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/805",
+      "updatedAt": "2026-12-22T17:34:01.000Z",
+      "rawHeader": "Route 805 trip departing Northtown Transit Ctr Gate D at 12:04 PM and six other trips canceled today",
+      "rawDescription": "Affected northbound trips:\r\ndeparting Northtown Transit Ctr Gate D at 12:04 PM\r\ndeparting Northtown Transit Ctr Gate D at 2:04 PM\r\ndeparting Northtown Transit Ctr Gate D at 4:04 PM\r\ndeparting Northtown Transit Ctr Gate D at 6:04 PM\r\n\nAffected southbound trips:\r\ndeparting 1st Ave S & Monroe St at 1:08 PM\r\ndeparting 1st Ave S & Monroe St at 3:06 PM\r\ndeparting 1st Ave S & Monroe St at 5:08 PM"
     },
     {
       "id": "54762",
@@ -1196,8 +1544,8 @@
         "Jackson St & Timberlake Rd",
         "Jackson St & Wheelock Pkwy",
         "Arlington Ave E & Jackson St",
-        "Timberlake Rd N & Klainert St",
-        "Jackson (Timberlake Rd to Timberlake Rd)"
+        "left on Arlington Ave & resume regular route.\n\nAffected st",
+        "Timberlake Rd N & Klainert St"
       ],
       "closedStopIds": [
         "18043",
@@ -1276,85 +1624,17 @@
         }
       ],
       "riderAlternative": "Board at: Jackson St & Timberlake Rd - Stop #49670 (northbound); Jackson St & Wheelock Pkwy - Stop #49673 (northbound)",
-      "detourDetails": "Northbound buses will travel regular route on Arlington to Jackson, right on Jackson, continue to Timberlake Rd, continue past Timberlake Rd to to Wheelock Pkwy E and resume regular route.",
+      "detourDetails": "Northbound buses will travel regular route on Jackson St to Timberlake Rd, continue on Jackson St to Larpenteur Ave, left on Larpenteur Ave and resume regular route.",
       "activePeriod": {
         "start": "2026-12-22T12:31:00.000Z",
-        "end": "2026-12-22T18:36:18.000Z"
+        "end": "2026-12-22T23:50:18.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/68",
-      "updatedAt": "2026-12-22T12:31:03.000Z",
+      "updatedAt": "2026-12-22T19:00:20.000Z",
       "rawHeader": "Route 68 detoured off Jackson from Timberlake Rd to Timberlake Rd",
-      "rawDescription": "For northbound Route 68 get on/off buses at:\r\nJackson St & Timberlake Rd - Stop #49670 (northbound)\r\nJackson St & Wheelock Pkwy - Stop #49673 (northbound)\r\n\nFor southbound Route 68 get on/off buses at:\r\nJackson St & Wheelock Pkwy - Stop #49677 (southbound)\r\nArlington Ave E & Jackson St - Stop #40095 (eastbound)\r\n\n\r\nNorthbound buses will travel regular route on Arlington to Jackson, right on Jackson, continue to Timberlake Rd, continue past Timberlake Rd to to Wheelock Pkwy E and resume regular route. \r\n\nSouthbound buses will travel regular route on Jackson St to Timberlake Rd, continue on Timberlake to Arlington, left on Arlington and resume regular route. \r\n\nAffected stops:\r\nTimberlake Rd S & #1479 - Stop #18043 (eastbound)\r\nTimberlake Rd N & Klainert St - Stop #18045 (northbound)\r\nTimberlake Rd N & Biglow Lane (N) - Stop #43563 (northbound)\r\nTimberlake Rd N & #1581 - Stop #43791 (northbound)\r\nTimberlake Rd N & #1581 - Stop #18095 (eastbound)\r\nTimberlake Rd & Biglow Lane (N) - Stop #18096 (southbound)\r\nTimberlake Rd N & Klainert St - Stop #18098 (southbound)\r\nTimberlake Rd S & #1479 - Stop #43773 (westbound)"
-    },
-    {
-      "id": "56408",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 72: Detour via Selby Ave & Mackubin St",
-      "summary": "Route 72 detoured off Selby Ave from Arundel St to Western Ave beginning Tue Dec 22 at 8:00 AM until further notice due to construction. Board at: Selby Ave & Mackubin St - Stop #17026 (eastbound); Selby Ave & Farrington St - Stop #17034 (eastbound).",
-      "affectedRoutes": [
-        "Route 72"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Selby Ave & Mackubin St",
-        "Selby Ave & Farrington St",
-        "right on Selby Ave & resume regular route.\n\nAffected st",
-        "Selby Ave & Western Ave",
-        "Selby Ave & Arundel St"
-      ],
-      "closedStopIds": [
-        "17029",
-        "17030",
-        "17028",
-        "17026",
-        "17034",
-        "17031",
-        "17027"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "17029",
-          "name": "Selby & Arundel Station",
-          "direction": "eastbound"
-        },
-        {
-          "id": "17030",
-          "name": "Selby Ave & Western Ave",
-          "direction": "eastbound"
-        },
-        {
-          "id": "17028",
-          "name": "Selby Ave & Arundel St",
-          "direction": "westbound"
-        },
-        {
-          "id": "17026"
-        },
-        {
-          "id": "17034"
-        },
-        {
-          "id": "17031"
-        },
-        {
-          "id": "17027"
-        }
-      ],
-      "riderAlternative": "Board at: Selby Ave & Mackubin St - Stop #17026 (eastbound); Selby Ave & Farrington St - Stop #17034 (eastbound)",
-      "detourDetails": "Eastbound buses will travel regular route on Selby Ave to Arundel St, left on Arundel St, right on Marshall Ave, left on Selby Ave and resume regular route.",
-      "activePeriod": {
-        "start": "2026-12-22T14:00:00.000Z",
-        "textDescription": "Beginning Tue Dec 22 at 8:00 AM until further notice"
-      },
-      "cause": "CONSTRUCTION",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/72",
-      "updatedAt": "2026-12-22T13:30:02.000Z",
-      "rawHeader": "Route 72 detoured off Selby Ave from Arundel St to Western Ave beginning Tue Dec 22 at 8:00 AM until further notice due to construction",
-      "rawDescription": "For eastbound Route 72 get on/off buses at:\r\nSelby Ave & Mackubin St - Stop #17026 (eastbound)\r\nSelby Ave & Farrington St - Stop #17034 (eastbound)\r\n\nFor westbound Route 72 get on/off buses at:\r\nSelby & Western Station - Stop #17031 (westbound)\r\nSelby Ave & Mackubin St - Stop #17027 (westbound)\r\n\nEastbound buses will travel regular route on Selby Ave to Arundel St, left on Arundel St, right on Marshall Ave, left on Selby Ave and resume regular route.\r\n\nWestbound buses will travel regular route on Selby Ave to Western Ave, right on Western Ave, left on Marshall Ave, left on Arundel St, right on Selby Ave and resume regular route.\r\n\nAffected stops:\r\nSelby & Arundel Station - Stop #17029 (eastbound)\r\nSelby Ave & Western Ave - Stop #17030 (eastbound)\r\nSelby Ave & Arundel St - Stop #17028 (westbound)"
+      "rawDescription": "Update on 12/22 at 1pm: Travel directions updated for better clarification.\r\n\nFor northbound Route 68 get on/off buses at:\r\nJackson St & Timberlake Rd - Stop #49670 (northbound)\r\nJackson St & Wheelock Pkwy - Stop #49673 (northbound)\r\n\nFor southbound Route 68 get on/off buses at:\r\nJackson St & Wheelock Pkwy - Stop #49677 (southbound)\r\nArlington Ave E & Jackson St - Stop #40095 (eastbound)\r\n\nNorthbound buses will travel regular route on Jackson St to Timberlake Rd, continue on Jackson St to Larpenteur Ave, left on Larpenteur Ave and resume regular route.\r\n \r\nSouthbound buses will travel regular route on Jackson St to Timberlake Rd, continue on Jackson St to Arlington Ave, left on Arlington Ave and resume regular route.\r\n\nAffected stops:\r\nTimberlake Rd S & #1479 - Stop #18043 (eastbound)\r\nTimberlake Rd N & Klainert St - Stop #18045 (northbound)\r\nTimberlake Rd N & Biglow Lane (N) - Stop #43563 (northbound)\r\nTimberlake Rd N & #1581 - Stop #43791 (northbound)\r\nTimberlake Rd N & #1581 - Stop #18095 (eastbound)\r\nTimberlake Rd & Biglow Lane (N) - Stop #18096 (southbound)\r\nTimberlake Rd N & Klainert St - Stop #18098 (southbound)\r\nTimberlake Rd S & #1479 - Stop #43773 (westbound)"
     },
     {
       "id": "41775",

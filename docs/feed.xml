@@ -4,17 +4,44 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Tue, 22 Dec 2026 16:37:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:51:50 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] METRO B Line: 10:03 AM Trip Canceled (Lake St W &amp; France Ave S)</title>
-      <link>https://www.metrotransit.org/route/bline</link>
-      <guid isPermaLink="false">Metro Transit-56579-2026-12-22T15:58:23.000Z</guid>
-      <pubDate>Tue, 22 Dec 2026 15:58:23 GMT</pubDate>
+      <title>[Critical] METRO D Line: Service Advisory</title>
+      <link>https://www.metrotransit.org/route/dline</link>
+      <guid isPermaLink="false">Metro Transit-56585-2026-12-22T20:51:39.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 20:51:39 GMT</pubDate>
       <category>Critical</category>
-      <category>METRO B Line</category>
-      <description>B Line trip departing Lake St W &amp; France Ave S at 10:03 AM canceled today due to maintenance work</description>
+      <category>METRO D Line</category>
+      <description>Northbound D Line trip departing MOA Transit Station Gate A at 2:21 PM will operate from Chicago &amp; Lake at 2:53 PM today due to traffic</description>
+    </item>
+    <item>
+      <title>[Critical] Route 10: Southbound 2:45 PM Trip Canceled (Northtown Transit Ctr Gate A)</title>
+      <link>https://www.metrotransit.org/route/10</link>
+      <guid isPermaLink="false">Metro Transit-56586-2026-12-22T21:39:48.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 21:39:48 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 10</category>
+      <description>Southbound Route 10 trip departing Northtown Transit Ctr Gate A at 2:45 PM canceled from Central &amp; 50th at 3:02 PM today due to police activity</description>
+    </item>
+    <item>
+      <title>[Critical] Route 30: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/30</link>
+      <guid isPermaLink="false">Metro Transit-56580-2026-12-22T19:39:02.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 19:39:02 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 30</category>
+      <description>Route 30 trip departing Westgate Station - Gate B at 2:09 PM and ten other trips canceled today</description>
+    </item>
+    <item>
+      <title>[Critical] Route 72: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/72</link>
+      <guid isPermaLink="false">Metro Transit-56581-2026-12-22T17:18:07.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 17:18:07 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 72</category>
+      <description>Route 72 trip departing Sun Ray Transit Center &amp; Gate D at 4:50 PM and five other trips canceled today</description>
     </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
@@ -64,8 +91,8 @@
     <item>
       <title>[Critical] Route 460: Service Canceled</title>
       <link>https://www.metrotransit.org/route/460</link>
-      <guid isPermaLink="false">Metro Transit-55863-2026-12-22T06:00:01.000Z</guid>
-      <pubDate>Tue, 22 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55863-2026-12-22T21:06:00.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 21:06:00 GMT</pubDate>
       <category>Critical</category>
       <category>Route 460</category>
       <description>Southbound Route 460 trip departing Gateway Ramp &amp; Platform at 3:36 PM, at 4:15 PM, and at 4:50 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -82,8 +109,8 @@
     <item>
       <title>[Critical] Route 470: Southbound 3:42 PM Trip Canceled (Gateway Ramp &amp; Platform)</title>
       <link>https://www.metrotransit.org/route/470</link>
-      <guid isPermaLink="false">Metro Transit-55866-2026-12-22T06:00:01.000Z</guid>
-      <pubDate>Tue, 22 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55866-2026-12-22T21:12:01.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 21:12:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 470</category>
       <description>Southbound Route 470 trip departing Gateway Ramp &amp; Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -118,8 +145,8 @@
     <item>
       <title>[Critical] Route 477: Service Canceled</title>
       <link>https://www.metrotransit.org/route/477</link>
-      <guid isPermaLink="false">Metro Transit-55869-2026-12-22T06:00:01.000Z</guid>
-      <pubDate>Tue, 22 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55869-2026-12-22T20:57:00.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 20:57:00 GMT</pubDate>
       <category>Critical</category>
       <category>Route 477</category>
       <description>Southbound Route 477 trips departing Gateway Ramp &amp; Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31</description>
@@ -136,8 +163,8 @@
     <item>
       <title>[Critical] Route 480: Southbound 3:45 PM Trip Canceled (Union Depot &amp; Gate A1)</title>
       <link>https://www.metrotransit.org/route/480</link>
-      <guid isPermaLink="false">Metro Transit-55871-2026-12-22T06:00:01.000Z</guid>
-      <pubDate>Tue, 22 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55871-2026-12-22T21:15:01.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 21:15:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 480</category>
       <description>Southbound Route 480 trip departing Union Depot &amp; Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -145,8 +172,8 @@
     <item>
       <title>[Critical] Route 480: Southbound 4:15 PM Trip Canceled (Union Depot &amp; Gate A1)</title>
       <link>https://www.metrotransit.org/route/480</link>
-      <guid isPermaLink="false">Metro Transit-55873-2026-12-22T06:00:01.000Z</guid>
-      <pubDate>Tue, 22 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55873-2026-12-22T21:45:01.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 21:45:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 480</category>
       <description>Southbound Route 480 trip departing Union Depot &amp; Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1</description>
@@ -154,8 +181,8 @@
     <item>
       <title>[Critical] Route 490: Service Canceled</title>
       <link>https://www.metrotransit.org/route/490</link>
-      <guid isPermaLink="false">Metro Transit-55874-2026-12-22T06:00:01.000Z</guid>
-      <pubDate>Tue, 22 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55874-2026-12-22T20:43:01.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 20:43:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 490</category>
       <description>Southbound Route 490 trips departing Oak St SE &amp; 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -170,13 +197,31 @@
       <description>Southbound Route 490 trip departing Oak St SE &amp; 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1</description>
     </item>
     <item>
-      <title>[Moderate] METRO B Line: Detour via Selby Ave &amp; Mackubin St</title>
-      <link>https://www.metrotransit.org/route/bline</link>
-      <guid isPermaLink="false">Metro Transit-56407-2026-12-22T13:33:49.000Z</guid>
-      <pubDate>Tue, 22 Dec 2026 13:33:49 GMT</pubDate>
-      <category>Moderate</category>
-      <category>METRO B Line</category>
-      <description>METRO B Line detoured off Selby Ave from Arundel St to Western Ave until further notice due to construction. Board at: Selby &amp; Dale Station - Stop #17022 (eastbound); Selby Ave &amp; Mackubin St - Stop #17026 (eastbound); Selby Ave &amp; Farrington St - Stop #17034 (eastbound). | Action: Board at: Selby &amp; Dale Station - Stop #17022 (eastbound); Selby Ave &amp; Mackubin St - Stop #17026 (eastbound); Selby Ave &amp; Farrington St - Stop #17034 (eastbound)</description>
+      <title>[Critical] Route 540: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/540</link>
+      <guid isPermaLink="false">Metro Transit-56588-2026-12-22T21:44:53.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 21:44:53 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 540</category>
+      <description>Route 540 trip departing MOA Transit Station Gate G at 2:56 PM and two other trips canceled today</description>
+    </item>
+    <item>
+      <title>[Critical] Route 542: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/542</link>
+      <guid isPermaLink="false">Metro Transit-56587-2026-12-22T21:43:58.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 21:43:58 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 542</category>
+      <description>Route 542 trip departing American Blvd &amp; Social Security Admin at 3:30 PM and two other trips canceled today due to mechanical issue</description>
+    </item>
+    <item>
+      <title>[Critical] Route 805: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/805</link>
+      <guid isPermaLink="false">Metro Transit-56582-2026-12-22T17:34:01.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 17:34:01 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 805</category>
+      <description>Route 805 trip departing Northtown Transit Ctr Gate D at 12:04 PM and six other trips canceled today</description>
     </item>
     <item>
       <title>[Moderate] METRO Blue Line: Service Advisory</title>
@@ -298,20 +343,11 @@
     <item>
       <title>[Moderate] Route 68: Detour via Jackson St &amp; Timberlake Rd</title>
       <link>https://www.metrotransit.org/route/68</link>
-      <guid isPermaLink="false">Metro Transit-56573-2026-12-22T12:31:03.000Z</guid>
-      <pubDate>Tue, 22 Dec 2026 12:31:03 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-56573-2026-12-22T19:00:20.000Z</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:20 GMT</pubDate>
       <category>Moderate</category>
       <category>Route 68</category>
       <description>Route 68 detoured off Jackson from Timberlake Rd to Timberlake Rd. Board at: Jackson St &amp; Timberlake Rd - Stop #49670 (northbound); Jackson St &amp; Wheelock Pkwy - Stop #49673 (northbound). | Action: Board at: Jackson St &amp; Timberlake Rd - Stop #49670 (northbound); Jackson St &amp; Wheelock Pkwy - Stop #49673 (northbound)</description>
-    </item>
-    <item>
-      <title>[Moderate] Route 72: Detour via Selby Ave &amp; Mackubin St</title>
-      <link>https://www.metrotransit.org/route/72</link>
-      <guid isPermaLink="false">Metro Transit-56408-2026-12-22T13:30:02.000Z</guid>
-      <pubDate>Tue, 22 Dec 2026 13:30:02 GMT</pubDate>
-      <category>Moderate</category>
-      <category>Route 72</category>
-      <description>Route 72 detoured off Selby Ave from Arundel St to Western Ave beginning Tue Dec 22 at 8:00 AM until further notice due to construction. Board at: Selby Ave &amp; Mackubin St - Stop #17026 (eastbound); Selby Ave &amp; Farrington St - Stop #17034 (eastbound). | Action: Board at: Selby Ave &amp; Mackubin St - Stop #17026 (eastbound); Selby Ave &amp; Farrington St - Stop #17034 (eastbound)</description>
     </item>
     <item>
       <title>[Moderate] Route 156, Route 578, Route 824, Route 827, Route 850, Route 882, Route 888: Stop Closed at 2nd Ave S &amp; 9th St</title>
