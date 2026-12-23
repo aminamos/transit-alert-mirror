@@ -2,19 +2,290 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-81-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-95-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-31-red)](#-critical-disruptions)
 [![Moderate](https://img.shields.io/badge/Moderate-27-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-37-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-63-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-71-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-23T09:46:45.818Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-23T17:09:26.828Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (1) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (1) • **Route 68** (1) • **Route 71** (1) • **Route 72** (3) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1) • **Systemwide** (1)
+**METRO A Line** (1) • **METRO B Line** (1) • **METRO Blue Line** (2) • **METRO E Line** (2) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 10** (1) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 25** (1) • **Route 27** (2) • **Route 30** (2) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (1) • **Route 68** (1) • **Route 71** (2) • **Route 72** (4) • **Route 74** (2) • **Route 83** (2) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 219** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 323** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (2) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 725** (1) • **Route 801** (1) • **Route 802** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1) • **Systemwide** (1)
 
 ## 🚨 Critical Disruptions
+
+### 🚨 METRO B Line: Service Canceled
+
+- **Affected Routes**: `METRO B Line`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: B Line trip departing Lake St W & France Ave S; departing Lake St W & France Ave S; 06 AM
+departing Lake St W & France Ave S
+
+**Summary**: B Line trip departing Lake St W & France Ave S at 7:06 AM and two other trips canceled today due to medical emergency
+
+[Official Agency Advisory](https://www.metrotransit.org/route/bline)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: B Line trip departing Lake St W & France Ave S at 7:06 AM and two other trips canceled today due to medical emergency
+
+```text
+Affected eastbound trips:
+departing Lake St W & France Ave S at 7:06 AM
+departing Lake St W & France Ave S at 10:03 AM
+
+Affected westbound trips:
+departing Union Depot & Gate A1 at 8:38 AM
+```
+
+</details>
+
+---
+
+### 🚨 METRO E Line: Service Canceled
+
+- **Affected Routes**: `METRO E Line`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: E Line trip departing Southdale Transit Center - Gate A at 7:02 AM and two other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/eline)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: E Line trip departing Southdale Transit Center - Gate A at 7:02 AM and two other trips canceled today
+
+```text
+Affected northbound trips:
+departing Southdale Transit Center - Gate A at 7:02 AM
+departing Southdale Transit Center - Gate A at 9:38 AM
+
+Affected southbound trips:
+departing Westgate Station - Gate A at 8:19 AM
+```
+
+</details>
+
+---
+
+### 🚨 Route 10: Service Canceled
+
+- **Affected Routes**: `Route 10`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 10 trips departing Northtown Transit Ctr Gate A at 8:06 AM and departing Leamington Ramp & Lower - Gate #7 at 9:21 AM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/10)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 10 trips departing Northtown Transit Ctr Gate A at 8:06 AM and departing Leamington Ramp & Lower - Gate #7 at 9:21 AM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 30: Service Canceled
+
+- **Affected Routes**: `Route 30`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 30 trips departing Westgate Station - Gate B at 7:41 PM and departing Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/30)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 30 trips departing Westgate Station - Gate B at 7:41 PM and departing Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 71: Service Canceled
+
+- **Affected Routes**: `Route 71`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: 11 PM
+departing McMenemy St & Roselawn Ave
+
+**Summary**: Route 71 trip departing Inver Hills College & Shelter at 1:38 PM and five other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/71)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 71 trip departing Inver Hills College & Shelter at 1:38 PM and five other trips canceled today
+
+```text
+Updated at 10:26 AM to cancel additional trips.
+
+Affected northbound trips:
+departing Inver Hills College & Shelter at 1:38 PM
+departing Inver Hills College & Shelter at 4:38 PM
+departing Concord Exchange & Armour Ave at 7:46 PM
+
+Affected southbound trips:
+departing Interstate 35E Co Rd E P&R & Walmart at 3:08 PM
+departing Interstate 35E Co Rd E P&R & Walmart at 6:11 PM
+departing McMenemy St & Roselawn Ave at 8:42 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 72: Service Canceled
+
+- **Affected Routes**: `Route 72`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: departing Pascal St N & Central Ave W; 50 PM
+departing Pascal St N & Central Ave W; 53 PM
+departing Pascal St N & Central Ave W
+
+**Summary**: Route 72 trip departing Sun Ray Transit Center & Gate D at 4:50 PM and five other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/72)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 72 trip departing Sun Ray Transit Center & Gate D at 4:50 PM and five other trips canceled today
+
+```text
+Affected eastbound trips:
+departing Pascal St N & Central Ave W at 5:50 PM
+departing Pascal St N & Central Ave W at 7:53 PM
+departing Pascal St N & Central Ave W at 9:53 PM
+
+Affected westbound trips:
+departing Sun Ray Transit Center & Gate D at 4:50 PM
+departing Sun Ray Transit Center & Gate D at 6:53 PM
+departing Sun Ray Transit Center & Gate D at 8:53 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 83: Service Canceled
+
+- **Affected Routes**: `Route 83`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 83 trip departing Rosedale Transit Center Gate B at 2:45 PM and three other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/83)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 83 trip departing Rosedale Transit Center Gate B at 2:45 PM and three other trips canceled today
+
+```text
+Affected northbound trips:
+departing Montreal Cir & Summit Brewing at 3:32 PM
+departing Montreal Cir & Summit Brewing at 5:32 PM
+
+Affected southbound trips:
+departing Rosedale Transit Center Gate B at 2:45 PM
+departing Rosedale Transit Center Gate B at 4:46 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 219: Service Canceled
+
+- **Affected Routes**: `Route 219`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 219 trip departing Sun Ray Transit Center & Gate B at 2:13 PM and seven other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/219)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 219 trip departing Sun Ray Transit Center & Gate B at 2:13 PM and seven other trips canceled today
+
+```text
+Affected northbound trips:
+departing Sun Ray Transit Center & Gate B at 2:13 PM
+departing Sun Ray Transit Center & Gate B at 4:13 PM
+departing Sun Ray Transit Center & Gate B at 6:13 PM
+departing Sun Ray Transit Center & Gate B at 8:13 PM
+
+Affected southbound trips:
+departing Maplewood Mall Transit Center & Gate A at 3:12 PM
+departing Maplewood Mall Transit Center & Gate A at 5:12 PM
+departing Maplewood Mall Transit Center & Gate A at 7:12 PM
+departing Maplewood Mall Transit Center & Gate A at 9:12 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 323: Service Canceled
+
+- **Affected Routes**: `Route 323`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 323 trip departing Sun Ray Transit Center & Gate C at 4:48 PM and sixteen other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/323)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 323 trip departing Sun Ray Transit Center & Gate C at 4:48 PM and sixteen other trips canceled today
+
+```text
+Updated at 10:29 AM to cancel additional trips.
+
+Affected eastbound trips:
+departing Sun Ray Transit Center & Gate C at 4:48 PM
+departing Sun Ray Transit Center & Gate C at 5:48 PM
+departing Sun Ray Transit Center & Gate C at 6:46 PM
+departing Sun Ray Transit Center & Gate C at 7:46 PM
+departing Sun Ray Transit Center & Gate C at 8:46 PM
+departing Sun Ray Transit Center & Gate C at 9:45 PM
+departing Sun Ray Transit Center & Gate C at 10:45 PM
+departing Sun Ray Transit Center & Gate C at 11:45 PM
+departing Sun Ray Transit Center & Gate C at 12:45 AM
+
+Affected westbound trips:
+departing Woodlane Dr Station Gate B at 5:20 PM
+departing Woodlane Dr Station Gate B at 6:21 PM
+departing Woodlane Dr Station Gate B at 7:14 PM
+departing Woodlane Dr Station Gate B at 8:14 PM
+departing Woodlane Dr Station Gate B at 9:14 PM
+departing Woodlane Dr Station Gate B at 10:15 PM
+departing Woodlane Dr Station Gate B at 11:21 PM
+departing Woodlane Dr Station Gate B at 12:21 AM
+```
+
+</details>
+
+---
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
@@ -447,6 +718,175 @@ Please review the affected trips and check your route schedule for alternative t
 
 ---
 
+### 🚨 Route 540: Service Canceled
+
+- **Affected Routes**: `Route 540`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: departing 83rd St W & Normandale Lake Blvd; 03 AM
+departing 83rd St W & Normandale Lake Blvd
+
+**Summary**: Route 540 trip departing MOA Transit Station Gate G at 8:26 AM and three other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/540)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 540 trip departing MOA Transit Station Gate G at 8:26 AM and three other trips canceled today
+
+```text
+Updated at 9:32 AM to cancel additional trips.
+
+Affected eastbound trips:
+departing 83rd St W & Normandale Lake Blvd at 10:03 AM
+departing 83rd St W & Normandale Lake Blvd at 12:33 PM
+
+Affected westbound trips:
+departing MOA Transit Station Gate G at 8:26 AM
+departing MOA Transit Station Gate G at 10:56 AM
+```
+
+</details>
+
+---
+
+### 🚨 Route 542: Service Canceled
+
+- **Affected Routes**: `Route 542`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 542 trip departing American Blvd & Social Security Admin at 8:59 AM and three other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/542)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 542 trip departing American Blvd & Social Security Admin at 8:59 AM and three other trips canceled today
+
+```text
+Updated at 9:34 AM to cancel additional trips.
+
+Affected eastbound trips:
+departing American Blvd & Social Security Admin at 8:59 AM
+departing American Blvd & Social Security Admin at 11:28 AM
+
+Affected westbound trips:
+departing MOA Transit Station Gate G at 9:40 AM
+departing MOA Transit Station Gate G at 12:10 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 725: Service Canceled
+
+- **Affected Routes**: `Route 725`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: Route 725 trip departing 5th St NW & 1st Ave N; departing 5th St NW & 1st Ave N; 22 PM
+departing 5th St NW & 1st Ave N; 16 PM
+departing 5th St NW & 1st Ave N; 21 PM
+departing 5th St NW & 1st Ave N
+
+**Summary**: Route 725 trip departing 5th St NW & 1st Ave NW at 2:22 PM and seven other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/725)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 725 trip departing 5th St NW & 1st Ave NW at 2:22 PM and seven other trips canceled today
+
+```text
+Affected eastbound trips:
+departing 5th St NW & 1st Ave NW at 2:22 PM
+departing 5th St NW & 1st Ave NW at 4:16 PM
+departing 5th St NW & 1st Ave NW at 6:21 PM
+departing 5th St NW & 1st Ave NW at 8:26 PM
+
+Affected westbound trips:
+departing Northtown Transit Ctr Gate D at 3:15 PM
+departing Northtown Transit Ctr Gate D at 5:15 PM
+departing Northtown Transit Ctr Gate D at 7:15 PM
+departing Northtown Transit Ctr Gate D at 9:15 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 802: Service Canceled
+
+- **Affected Routes**: `Route 802`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 802 trip departing Northtown Transit Ctr Gate E at 11:34 AM and six other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/802)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 802 trip departing Northtown Transit Ctr Gate E at 11:34 AM and six other trips canceled today
+
+```text
+Affected northbound trips:
+departing Northtown Transit Ctr Gate E at 11:34 AM
+departing Northtown Transit Ctr Gate E at 1:34 PM
+departing Northtown Transit Ctr Gate E at 3:34 PM
+departing Northtown Transit Ctr Gate E at 5:34 PM
+
+Affected southbound trips:
+departing Anoka Tech College & Main Entrance at 12:42 PM
+departing Anoka Tech College & Main Entrance at 2:42 PM
+departing Anoka Tech College & Main Entrance at 4:42 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 805: Service Canceled
+
+- **Affected Routes**: `Route 805`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: Route 805 trip departing 1st Ave S & Monroe St; departing 1st Ave S & Monroe St; 38 AM
+departing 1st Ave S & Monroe St; 38 PM
+departing 1st Ave S & Monroe St; 36 PM
+departing 1st Ave S & Monroe St
+
+**Summary**: Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/805)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today
+
+```text
+Affected northbound trips:
+departing Northtown Transit Ctr Gate D at 12:34 PM
+departing Northtown Transit Ctr Gate D at 2:34 PM
+departing Northtown Transit Ctr Gate D at 4:34 PM
+
+Affected southbound trips:
+departing 1st Ave S & Monroe St at 11:38 AM
+departing 1st Ave S & Monroe St at 1:38 PM
+departing 1st Ave S & Monroe St at 3:36 PM
+departing 1st Ave S & Monroe St at 5:38 PM
+```
+
+</details>
+
+---
+
 ## ⚠️ Moderate Detours & Changes
 
 ### ⚠️ METRO Blue Line: Service Advisory
@@ -725,6 +1165,62 @@ Get on/off buses at:
 Nicollet Ave S & 32nd St W - Stop #1212 (southbound)
 Temporary stop Nicollet Ave S & 34th St W (southbound)
 Nicollet Ave S & 35th St W - Stop #1216 (southbound)
+```
+
+</details>
+
+---
+
+### ⚠️ Route 25: Detour via Silver Lake Rd & Woodale Dr
+
+- **Affected Routes**: `Route 25`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Schedule**: Beginning Mon Dec 28 at 6:00 AM until further notice
+- **Corridors & Intersections**: Silver Lake Rd & Woodale Dr; Silver Lake Rd & County Rd; County Rd H2 (Silver Lake Rd to Long Lake Rd)
+- **Closed Stops**: Co Rd H-2 & Silver Lake Rd (Stop #14045), Co Rd H-2 & Red Oak Dr (Stop #14046), Co Rd H-2 & Scotland Green Apts (W) (Stop #40135), Co Rd H-2 & Scotland Green Apts (E) (Stop #14050), Co Rd H-2 & Long Lake Rd (Stop #14053), Co Rd H-2 & Long Lake Rd (Stop #40107), Co Rd H-2 & Scotland Green Apts (E) (Stop #14052), Co Rd H-2 & Scotland Green Apts (W) (Stop #14051) *(+6 more)*
+
+**Summary**: Route 25 detoured off County Rd H2 from Silver Lake Rd to Long Lake Rd beginning Mon Dec 28 at 6:00 AM until further notice due to construction. Board at: Silver Lake Rd & Woodale Dr - Stop #57236 (northbound); Temporary stop on Silver Lake Rd & County Rd H2 (northbound); Temporary stop on County Rd H2 & Skiba Dr (eastbound).
+
+> 💡 **Rider Action**: Board at: Silver Lake Rd & Woodale Dr - Stop #57236 (northbound); Temporary stop on Silver Lake Rd & County Rd H2 (northbound); Temporary stop on County Rd H2 & Skiba Dr (eastbound)
+
+> 🔄 **Detour Path**: Northbound buses will travel regular route on Silver Lake Rd to County Rd H2, continue on Silver Lake Rd to County Rd I, right on County Rd I, right on Mounds View Blvd, right on Long Lake Rd, left on County Rd H2 and resume regular route.
+
+[Official Agency Advisory](https://www.metrotransit.org/route/25)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 25 detoured off County Rd H2 from Silver Lake Rd to Long Lake Rd beginning Mon Dec 28 at 6:00 AM until further notice due to construction
+
+```text
+For northbound Route 25 get on/off buses at:
+Silver Lake Rd & Woodale Dr - Stop #57236 (northbound)
+Temporary stop on Silver Lake Rd & County Rd H2 (northbound)
+Temporary stop on County Rd H2 & Skiba Dr (eastbound)
+County Rd H2 & Edgewood Dr - Stop #57221 (eastbound)
+
+For southbound Route 25 get on/off buses at:
+County Rd H2 & Edgewood Dr - Stop #57234 (westbound)
+Temporary stop on County Rd H2 & Skiba Dr (westbound)
+Temporary stop on Silver Lake Rd & County Rd H2 (southbound)
+Silver Lake Rd & Woodale Dr - Stop #57237 (southbound)
+
+Northbound buses will travel regular route on Silver Lake Rd to County Rd H2, continue on Silver Lake Rd to County Rd I, right on County Rd I, right on Mounds View Blvd, right on Long Lake Rd, left on County Rd H2 and resume regular route.
+
+Southbound buses will travel regular route on County Rd H2 to Long Lake Rd, right on Long Lake Rd, left on Mounds View Blvd, left on Co Rd I, left on Silver Lake Rd, continue on Silver Lake Rd to County Rd H2 and resume regular route.
+
+Affected stops:
+Co Rd H-2 & Silver Lake Rd - Stop #14045 (eastbound)
+Co Rd H-2 & Red Oak Dr - Stop #14046 (eastbound)
+Co Rd H-2 & Scotland Green Apts (W) - Stop #40135 (eastbound)
+Co Rd H-2 & Scotland Green Apts (E) - Stop #14050 (eastbound)
+Co Rd H-2 & Long Lake Rd - Stop #14053 (eastbound)
+Co Rd H-2 & Long Lake Rd - Stop #40107 (westbound)
+Co Rd H-2 & Scotland Green Apts (E) - Stop #14052 (westbound)
+Co Rd H-2 & Scotland Green Apts (W) - Stop #14051 (westbound)
+Co Rd H-2 & Parkview Dr - Stop #14047 (westbound)
+Co Rd H-2 & Silver Lake Rd - Stop #14044 (westbound)
 ```
 
 </details>
@@ -1210,51 +1706,6 @@ Get on/off buses at:
 Get on/off buses at:
 France Ave S & 72nd St W - Stop #4374 (southbound)
 France Ave S & Parklawn Ave - Stop #20197 (southbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 540: Detour via 77th St E & Nicollet Ave S
-
-- **Affected Routes**: `Route 540`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Schedule**: Beginning Thu Dec 17 at 7:00 AM until further notice
-- **Corridors & Intersections**: 77th St E & Nicollet Ave S; Lyndale Ave S & 77th St W; 77th St W & Best Buy Dr; 77th St W & Pillsbury Ave S; 77th St W & Lyndale Ave S
-- **Closed Stops**: 77th St W & Pillsbury Ave S (Stop #48628), 77th St W & Lyndale Ave S (Stop #51642), Stop #48627, Stop #51869, Stop #51639
-
-**Summary**: Route 540 detoured off 77th St from Nicollet Ave to Lyndale Ave beginning Thu Dec 17 at 7:00 AM until further notice due to construction. Board at: 77th St E & Nicollet Ave S - Stop #48627 (westbound); Lyndale Ave S & 77th St W - Stop #51869 (southbound); 77th St W & Best Buy Driveway - Stop #51639 (westbound).
-
-> 💡 **Rider Action**: Board at: 77th St E & Nicollet Ave S - Stop #48627 (westbound); Lyndale Ave S & 77th St W - Stop #51869 (southbound); 77th St W & Best Buy Driveway - Stop #51639 (westbound)
-
-> 🔄 **Detour Path**: Eastbound buses will travel regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/540)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 540 detoured off 77th St from Nicollet Ave to Lyndale Ave beginning Thu Dec 17 at 7:00 AM until further notice due to construction
-
-```text
-Get on/off westbound buses at:
-77th St E & Nicollet Ave S - Stop #48627 (westbound)
-Lyndale Ave S & 77th St W - Stop #51869 (southbound)
-77th St W & Best Buy Driveway - Stop #51639 (westbound)
-
-No eastbound stops missed.
-
-Eastbound buses will travel regular route.
-
-Westbound buses will travel regular route on 77th St to Nicollet Ave, right on Nicollet Ave, left on 76th St, left on Lyndale Ave, right on 77th St and resume regular route.
-
-Affected direction: Westbound
-
-Affected stops:
-77th St W & Pillsbury Ave S - Stop #48628 (westbound)
-77th St W & Lyndale Ave S - Stop #51642 (westbound)
 ```
 
 </details>
