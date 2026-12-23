@@ -2,130 +2,19 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-87-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-21-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-28-orange)](#-moderate-detours--changes)
-[![Minor](https://img.shields.io/badge/Minor-38-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-65-brightgreen)](#-routes-index)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-81-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-27-orange)](#-moderate-detours--changes)
+[![Minor](https://img.shields.io/badge/Minor-37-lightgrey)](#-minor-advisories)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-63-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-23T02:04:42.324Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-23T09:46:45.818Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (1) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **METRO Red Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (3) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (1) • **Route 68** (2) • **Route 71** (1) • **Route 72** (4) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1) • **Systemwide** (1)
+**METRO A Line** (1) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (1) • **Route 68** (1) • **Route 71** (1) • **Route 72** (3) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1) • **Systemwide** (1)
 
 ## 🚨 Critical Disruptions
-
-### 🚨 METRO Red Line: Service Canceled
-
-- **Affected Routes**: `METRO Red Line`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Red Line trips departing Apple Valley Transit Station Gate A at 7:21 PM and departing MOA Transit Station Gate B at 7:56 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/red)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Red Line trips departing Apple Valley Transit Station Gate A at 7:21 PM and departing MOA Transit Station Gate B at 7:56 PM canceled today
-
-</details>
-
----
-
-### 🚨 Route 30: Service Canceled
-
-- **Affected Routes**: `Route 30`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-- **Corridors & Intersections**: departing Knox Ave N & Golden Valley Rd; 55 PM
-departing Knox Ave N & Golden Valley Rd; 24 PM
-departing Knox Ave N & Golden Valley Rd
-
-**Summary**: Route 30 trip departing Westgate Station - Gate B at 2:09 PM and ten other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/30)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 30 trip departing Westgate Station - Gate B at 2:09 PM and ten other trips canceled today
-
-```text
-Affected eastbound trips:
-departing Knox Ave N & Golden Valley Rd at 2:55 PM
-departing Knox Ave N & Golden Valley Rd at 4:24 PM
-departing Knox Ave N & Golden Valley Rd at 5:56 PM
-departing Golden Valley Rd Turn & Xerxes Ave N at 7:25 PM
-departing Golden Valley Rd Turn & Xerxes Ave N at 8:55 PM
-
-Affected westbound trips:
-departing Westgate Station - Gate B at 2:09 PM
-departing Westgate Station - Gate B at 3:39 PM
-departing Westgate Station - Gate B at 5:09 PM
-departing Westgate Station - Gate B at 6:40 PM
-departing Westgate Station - Gate B at 8:11 PM
-departing Westgate Station - Gate B at 9:41 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 30: Service Canceled
-
-- **Affected Routes**: `Route 30`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 30 trips departing Westgate Station - Gate B at 7:41 PM and departing Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/30)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 30 trips departing Westgate Station - Gate B at 7:41 PM and departing Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM canceled today
-
-</details>
-
----
-
-### 🚨 Route 72: Service Canceled
-
-- **Affected Routes**: `Route 72`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-- **Corridors & Intersections**: departing Pascal St N & Central Ave W; 50 PM
-departing Pascal St N & Central Ave W; 53 PM
-departing Pascal St N & Central Ave W
-
-**Summary**: Route 72 trip departing Sun Ray Transit Center & Gate D at 4:50 PM and five other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/72)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 72 trip departing Sun Ray Transit Center & Gate D at 4:50 PM and five other trips canceled today
-
-```text
-Affected eastbound trips:
-departing Pascal St N & Central Ave W at 5:50 PM
-departing Pascal St N & Central Ave W at 7:53 PM
-departing Pascal St N & Central Ave W at 9:53 PM
-
-Affected westbound trips:
-departing Sun Ray Transit Center & Gate D at 4:50 PM
-departing Sun Ray Transit Center & Gate D at 6:53 PM
-departing Sun Ray Transit Center & Gate D at 8:53 PM
-```
-
-</details>
-
----
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
@@ -1016,59 +905,6 @@ Beebe Rd & Larpenteur Ave - Stop #5338 (southbound)
 
 ---
 
-### ⚠️ Route 68: Detour via Jackson St & Timberlake Rd
-
-- **Affected Routes**: `Route 68`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: Jackson St & Timberlake Rd; Jackson St & Wheelock Pkwy; Arlington Ave E & Jackson St; left on Arlington Ave & resume regular route.
-
-Affected st; Timberlake Rd N & Klainert St
-- **Closed Stops**: Timberlake Rd S & #1479 (Stop #18043), Timberlake Rd N & Klainert St (Stop #18045), Timberlake Rd N & Biglow Lane (N) (Stop #43563), Timberlake Rd N & #1581 (Stop #43791), Timberlake Rd N & #1581 (Stop #18095), Timberlake Rd & Biglow Lane (N) (Stop #18096), Timberlake Rd N & Klainert St (Stop #18098), Timberlake Rd S & #1479 (Stop #43773) *(+6 more)*
-
-**Summary**: Route 68 detoured off Jackson from Timberlake Rd to Timberlake Rd. Board at: Jackson St & Timberlake Rd - Stop #49670 (northbound); Jackson St & Wheelock Pkwy - Stop #49673 (northbound).
-
-> 💡 **Rider Action**: Board at: Jackson St & Timberlake Rd - Stop #49670 (northbound); Jackson St & Wheelock Pkwy - Stop #49673 (northbound)
-
-> 🔄 **Detour Path**: Northbound buses will travel regular route on Jackson St to Timberlake Rd, continue on Jackson St to Larpenteur Ave, left on Larpenteur Ave and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/68)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 68 detoured off Jackson from Timberlake Rd to Timberlake Rd
-
-```text
-Update on 12/22 at 1pm: Travel directions updated for better clarification.
-
-For northbound Route 68 get on/off buses at:
-Jackson St & Timberlake Rd - Stop #49670 (northbound)
-Jackson St & Wheelock Pkwy - Stop #49673 (northbound)
-
-For southbound Route 68 get on/off buses at:
-Jackson St & Wheelock Pkwy - Stop #49677 (southbound)
-Arlington Ave E & Jackson St - Stop #40095 (eastbound)
-
-Northbound buses will travel regular route on Jackson St to Timberlake Rd, continue on Jackson St to Larpenteur Ave, left on Larpenteur Ave and resume regular route.
- 
-Southbound buses will travel regular route on Jackson St to Timberlake Rd, continue on Jackson St to Arlington Ave, left on Arlington Ave and resume regular route.
-
-Affected stops:
-Timberlake Rd S & #1479 - Stop #18043 (eastbound)
-Timberlake Rd N & Klainert St - Stop #18045 (northbound)
-Timberlake Rd N & Biglow Lane (N) - Stop #43563 (northbound)
-Timberlake Rd N & #1581 - Stop #43791 (northbound)
-Timberlake Rd N & #1581 - Stop #18095 (eastbound)
-Timberlake Rd & Biglow Lane (N) - Stop #18096 (southbound)
-Timberlake Rd N & Klainert St - Stop #18098 (southbound)
-Timberlake Rd S & #1479 - Stop #43773 (westbound)
-```
-
-</details>
-
----
-
 ### ⚠️ Route 72: Detour via Pacific St & Cypress St
 
 - **Affected Routes**: `Route 72`
@@ -1599,38 +1435,6 @@ Effective Saturday, Dec. 5 the following service changes begin for the METRO E L
 Northbound weekday trips will depart Southdale Transit Center 2-6 minutes earlier between 9:50 a.m. and 6:30 p.m.
 
 View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ METRO Green Line: Service Advisory
-
-- **Affected Routes**: `METRO Green Line`
-- **Direction**: Westbound
-- **Severity**: `Minor`
-- **Closed Stops**: Stop #56036, Stop #56037, Stop #56038, Stop #56039, Stop #56040, Stop #56041
-
-**Summary**: Green Line service advisory: expect delays westbound until later today due to car on tracks
-
-[Official Agency Advisory](https://www.metrotransit.org/route/green)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Green Line service advisory: expect delays westbound until later today due to car on tracks
-
-```text
-Thank you for your patience. We apologize for any inconvenience caused.
-
-Affected stops:
-Snelling Ave Station (westbound)
-Fairview Ave Station (westbound)
-Raymond Ave Station (westbound)
-Westgate Station (westbound)
-Prospect Park Station (westbound)
-Stadium Village Station (westbound)
 ```
 
 </details>
