@@ -1,54 +1,88 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-23T17:09:26.828Z",
-    "totalAlerts": 95,
-    "criticalCount": 31,
+    "generatedAt": "2026-12-23T22:46:40.116Z",
+    "totalAlerts": 111,
+    "criticalCount": 47,
     "moderateCount": 27,
     "minorCount": 37,
-    "affectedRoutesCount": 71,
+    "affectedRoutesCount": 79,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
     {
-      "id": "56609",
+      "id": "56640",
       "agency": "Metro Transit",
       "severity": "Critical",
       "title": "METRO B Line: Service Canceled",
-      "summary": "B Line trip departing Lake St W & France Ave S at 7:06 AM and two other trips canceled today due to medical emergency",
+      "summary": "B Line trip departing Union Depot & Gate A1 at 2:45 PM and sixteen other trips canceled today",
       "affectedRoutes": [
         "METRO B Line"
       ],
       "direction": "Both Directions",
       "intersections": [
-        "B Line trip departing Lake St W & France Ave S",
         "departing Lake St W & France Ave S",
-        "06 AM\ndeparting Lake St W & France Ave S"
+        "18 PM\ndeparting Lake St W & France Ave S",
+        "29 PM\ndeparting Lake St W & France Ave S",
+        "39 PM\ndeparting Lake St W & France Ave S",
+        "11 PM\ndeparting Lake St W & France Ave S"
       ],
       "closedStopIds": [],
       "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-23T13:11:00.000Z",
-        "end": "2026-12-23T18:06:00.000Z"
+        "start": "2026-12-23T21:16:00.000Z",
+        "end": "2026-12-24T06:32:00.000Z"
       },
-      "cause": "MEDICAL_EMERGENCY",
+      "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/bline",
-      "updatedAt": "2026-12-23T13:11:19.000Z",
-      "rawHeader": "B Line trip departing Lake St W & France Ave S at 7:06 AM and two other trips canceled today due to medical emergency",
-      "rawDescription": "Affected eastbound trips:\r\ndeparting Lake St W & France Ave S at 7:06 AM\r\ndeparting Lake St W & France Ave S at 10:03 AM\r\n\nAffected westbound trips:\r\ndeparting Union Depot & Gate A1 at 8:38 AM"
+      "updatedAt": "2026-12-23T21:17:21.000Z",
+      "rawHeader": "B Line trip departing Union Depot & Gate A1 at 2:45 PM and sixteen other trips canceled today",
+      "rawDescription": "Updated at 3:17 PM to cancel additional trips.\r\n\nAffected eastbound trips:\r\ndeparting Lake St W & France Ave S at 4:18 PM\r\ndeparting Lake St W & France Ave S at 4:29 PM\r\ndeparting Lake St W & France Ave S at 4:39 PM\r\ndeparting Lake St W & France Ave S at 6:11 PM\r\ndeparting Lake St W & France Ave S at 7:28 PM\r\ndeparting Lake St W & France Ave S at 7:40 PM\r\ndeparting Lake St W & France Ave S at 9:11 PM\r\ndeparting Lake St W & France Ave S at 10:27 PM\r\n\nAffected westbound trips:\r\ndeparting Union Depot & Gate A1 at 2:45 PM\r\ndeparting Union Depot & Gate A1 at 2:53 PM\r\ndeparting Union Depot & Gate A1 at 3:03 PM\r\ndeparting Union Depot & Gate A1 at 4:39 PM\r\ndeparting Union Depot & Gate A1 at 6:04 PM\r\ndeparting Union Depot & Gate A1 at 6:18 PM\r\ndeparting Union Depot & Gate A1 at 7:47 PM\r\ndeparting Union Depot & Gate A1 at 9:03 PM\r\ndeparting Union Depot & Gate A1 at 10:36 PM"
     },
     {
-      "id": "56617",
+      "id": "56634",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "METRO E Line: Service Canceled",
-      "summary": "E Line trip departing Southdale Transit Center - Gate A at 7:02 AM and two other trips canceled today",
+      "title": "METRO C Line: Service Canceled",
+      "summary": "C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 12:28 PM and sixteen other trips canceled today",
       "affectedRoutes": [
-        "METRO E Line"
+        "METRO C Line"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "departing 7th St & Park St",
+        "19 PM\ndeparting 7th St & Park St",
+        "57 PM\ndeparting 7th St & Park St",
+        "27 PM\ndeparting 7th St & Park St",
+        "45 PM\ndeparting 7th St & Park St"
+      ],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-23T19:30:00.000Z",
+        "end": "2026-12-24T05:48:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/cline",
+      "updatedAt": "2026-12-23T19:30:28.000Z",
+      "rawHeader": "C Line trip departing Brooklyn Ctr Transit Ctr Gate I at 12:28 PM and sixteen other trips canceled today",
+      "rawDescription": "Updated at 1:30 PM to cancel additional trips.\r\n\nAffected northbound trips:\r\ndeparting 7th St & Park Station at 1:19 PM\r\ndeparting 7th St & Park Station at 2:57 PM\r\ndeparting 7th St & Park Station at 3:27 PM\r\ndeparting 7th St & Park Station at 4:45 PM\r\ndeparting 7th St & Park Station at 5:16 PM\r\ndeparting 7th St & Park Station at 6:56 PM\r\ndeparting 7th St & Park Station at 8:42 PM\r\ndeparting 7th St & Park Station at 10:19 PM\r\n\nAffected southbound trips:\r\ndeparting Brooklyn Ctr Transit Ctr Gate I at 12:28 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate I at 2:07 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate I at 2:37 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate I at 3:53 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate I at 4:24 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate I at 5:39 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate I at 6:08 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate I at 7:44 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate I at 9:35 PM"
+    },
+    {
+      "id": "56635",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "METRO D Line: Service Canceled",
+      "summary": "D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 2:18 PM and sixteen other trips canceled today",
+      "affectedRoutes": [
+        "METRO D Line"
       ],
       "direction": "Both Directions",
       "intersections": [],
@@ -57,22 +91,164 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-23T14:51:00.000Z",
-        "end": "2026-12-23T17:33:00.000Z"
+        "start": "2026-12-23T21:47:00.000Z",
+        "end": "2026-12-24T06:06:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/eline",
-      "updatedAt": "2026-12-23T14:52:02.000Z",
-      "rawHeader": "E Line trip departing Southdale Transit Center - Gate A at 7:02 AM and two other trips canceled today",
-      "rawDescription": "Affected northbound trips:\r\ndeparting Southdale Transit Center - Gate A at 7:02 AM\r\ndeparting Southdale Transit Center - Gate A at 9:38 AM\r\n\nAffected southbound trips:\r\ndeparting Westgate Station - Gate A at 8:19 AM"
+      "url": "https://www.metrotransit.org/route/dline",
+      "updatedAt": "2026-12-23T21:48:16.000Z",
+      "rawHeader": "D Line trip departing Brooklyn Ctr Transit Ctr Gate F at 2:18 PM and sixteen other trips canceled today",
+      "rawDescription": "Updated at 3:48 PM to cancel additional trips.\r\n\nAffected northbound trips:\r\ndeparting MOA Transit Station Gate A at 2:40 PM\r\ndeparting MOA Transit Station Gate A at 3:58 PM\r\ndeparting MOA Transit Station Gate A at 4:19 PM\r\ndeparting MOA Transit Station Gate A at 5:09 PM\r\ndeparting MOA Transit Station Gate A at 6:01 PM\r\ndeparting MOA Transit Station Gate A at 7:28 PM\r\ndeparting MOA Transit Station Gate A at 8:28 PM\r\n\nAffected southbound trips:\r\ndeparting Brooklyn Ctr Transit Ctr Gate F at 2:18 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate F at 2:38 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate F at 3:28 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate F at 4:18 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate F at 5:38 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate F at 6:00 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate F at 6:46 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate F at 7:40 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate F at 8:56 PM\r\ndeparting Brooklyn Ctr Transit Ctr Gate F at 9:56 PM"
     },
     {
-      "id": "56616",
+      "id": "56652",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "METRO E Line: Northbound 3:08 PM Trip Canceled (Southdale Transit Center - Gate A)",
+      "summary": "Northbound E Line trip departing Southdale Transit Center - Gate A at 3:08 PM canceled today due to weather",
+      "affectedRoutes": [
+        "METRO E Line"
+      ],
+      "direction": "Northbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-23T21:13:00.000Z",
+        "end": "2026-12-23T23:08:00.000Z"
+      },
+      "cause": "WEATHER",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/eline",
+      "updatedAt": "2026-12-23T22:01:25.000Z",
+      "rawHeader": "Northbound E Line trip departing Southdale Transit Center - Gate A at 3:08 PM canceled today due to weather",
+      "rawDescription": "Updated at 4:00 PM to reflect entire trip canceled."
+    },
+    {
+      "id": "56641",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "METRO Gold Line: Service Canceled",
+      "summary": "Gold Line trip departing Woodlane Dr Station Gate A at 3:14 PM and nine other trips canceled today",
+      "affectedRoutes": [
+        "METRO Gold Line"
+      ],
+      "direction": "Both Directions",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-23T21:14:00.000Z",
+        "end": "2026-12-24T06:45:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/gold",
+      "updatedAt": "2026-12-23T20:44:02.000Z",
+      "rawHeader": "Gold Line trip departing Woodlane Dr Station Gate A at 3:14 PM and nine other trips canceled today",
+      "rawDescription": "Affected eastbound trips:\r\ndeparting Smith & 5th St Station at 4:01 PM\r\ndeparting Smith & 5th St Station at 5:41 PM\r\ndeparting Smith & 5th St Station at 7:26 PM\r\ndeparting Smith & 5th St Station at 9:11 PM\r\ndeparting Smith & 5th St Station at 11:11 PM\r\n\nAffected westbound trips:\r\ndeparting Woodlane Dr Station Gate A at 3:14 PM\r\ndeparting Woodlane Dr Station Gate A at 4:54 PM\r\ndeparting Woodlane Dr Station Gate A at 6:34 PM\r\ndeparting Woodlane Dr Station Gate A at 8:24 PM\r\ndeparting Woodlane Dr Station Gate A at 10:24 PM"
+    },
+    {
+      "id": "56644",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 2: Service Canceled",
+      "summary": "Route 2 trip departing Franklin Ave W & Hennepin Ave S at 1:51 PM and five other trips canceled today",
+      "affectedRoutes": [
+        "Route 2"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "Route 2 trip departing Franklin Ave W & Hennepin Ave S",
+        "departing Franklin Ave W & Hennepin Ave S",
+        "51 PM\ndeparting Franklin Ave W & Hennepin Ave S",
+        "50 PM\ndeparting Franklin Ave W & Hennepin Ave S",
+        "departing 2nd Ave SE & 7th St S"
+      ],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-23T19:51:00.000Z",
+        "end": "2026-12-24T02:32:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/2",
+      "updatedAt": "2026-12-23T19:44:53.000Z",
+      "rawHeader": "Route 2 trip departing Franklin Ave W & Hennepin Ave S at 1:51 PM and five other trips canceled today",
+      "rawDescription": "Affected eastbound trips:\r\ndeparting Franklin Ave W & Hennepin Ave S at 1:51 PM\r\ndeparting Franklin Ave W & Hennepin Ave S at 3:50 PM\r\ndeparting Franklin Ave W & Hennepin Ave S at 5:51 PM\r\n\nAffected westbound trips:\r\ndeparting 2nd Ave SE & 7th St SE at 2:49 PM\r\ndeparting 2nd Ave SE & 7th St SE at 4:48 PM\r\ndeparting 2nd Ave SE & 7th St SE at 6:50 PM"
+    },
+    {
+      "id": "56647",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 3: Service Canceled",
+      "summary": "Route 3 trips departing Washington Ave & 10th Ave N at 3:00 PM and departing Union Depot & Gate A1 at 4:25 PM canceled today",
+      "affectedRoutes": [
+        "Route 3"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "Route 3 trips departing Washington Ave & 10th Ave N"
+      ],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-23T21:00:00.000Z",
+        "end": "2026-12-24T00:37:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/3",
+      "updatedAt": "2026-12-23T20:40:06.000Z",
+      "rawHeader": "Route 3 trips departing Washington Ave & 10th Ave N at 3:00 PM and departing Union Depot & Gate A1 at 4:25 PM canceled today",
+      "rawDescription": ""
+    },
+    {
+      "id": "56645",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 5: Service Canceled",
+      "summary": "Route 5 trip departing Chicago Ave S & 56th St E at 3:07 PM and two other trips canceled today",
+      "affectedRoutes": [
+        "Route 5"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "Route 5 trip departing Chicago Ave S & 56th St E",
+        "departing Chicago Ave S & 56th St E",
+        "07 PM\ndeparting Chicago Ave S & 56th St E"
+      ],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-23T21:07:00.000Z",
+        "end": "2026-12-24T02:07:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/5",
+      "updatedAt": "2026-12-23T20:37:01.000Z",
+      "rawHeader": "Route 5 trip departing Chicago Ave S & 56th St E at 3:07 PM and two other trips canceled today",
+      "rawDescription": "Affected northbound trips:\r\ndeparting Chicago Ave S & 56th St E at 3:07 PM\r\ndeparting Chicago Ave S & 56th St E at 6:05 PM\r\n\nAffected southbound trips:\r\ndeparting Brooklyn Ctr Transit Ctr Gate C at 4:51 PM"
+    },
+    {
+      "id": "56631",
       "agency": "Metro Transit",
       "severity": "Critical",
       "title": "Route 10: Service Canceled",
-      "summary": "Route 10 trips departing Northtown Transit Ctr Gate A at 8:06 AM and departing Leamington Ramp & Lower - Gate #7 at 9:21 AM canceled today",
+      "summary": "Route 10 trip departing Leamington Ramp & Lower - Gate #7 at 12:42 PM and sixteen other trips canceled today",
       "affectedRoutes": [
         "Route 10"
       ],
@@ -83,15 +259,45 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-23T14:50:00.000Z",
-        "end": "2026-12-23T17:18:00.000Z"
+        "start": "2026-12-23T20:11:00.000Z",
+        "end": "2026-12-24T01:55:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/10",
-      "updatedAt": "2026-12-23T14:50:55.000Z",
-      "rawHeader": "Route 10 trips departing Northtown Transit Ctr Gate A at 8:06 AM and departing Leamington Ramp & Lower - Gate #7 at 9:21 AM canceled today",
-      "rawDescription": ""
+      "updatedAt": "2026-12-23T20:12:17.000Z",
+      "rawHeader": "Route 10 trip departing Leamington Ramp & Lower - Gate #7 at 12:42 PM and sixteen other trips canceled today",
+      "rawDescription": "Updated at 2:12 PM to cancel additional trips.\r\n\nAffected northbound trips:\r\ndeparting Leamington Ramp & Lower - Gate #7 at 12:42 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 12:52 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 1:22 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 2:41 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 2:51 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 3:41 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 4:11 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 4:51 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 5:42 PM\r\ndeparting Leamington Ramp & Lower - Gate #7 at 5:52 PM\r\n\nAffected southbound trips:\r\ndeparting 53rd Ave NE & Petco at 1:42 PM\r\ndeparting Northtown Transit Ctr Gate A at 2:16 PM\r\ndeparting Northtown Transit Ctr Gate A at 2:45 PM\r\ndeparting 53rd Ave NE & Petco at 3:41 PM\r\ndeparting Northtown Transit Ctr Gate A at 4:16 PM\r\ndeparting 53rd Ave NE & Petco at 4:42 PM\r\ndeparting 53rd Ave NE & Petco at 5:14 PM"
+    },
+    {
+      "id": "56630",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 18: Service Canceled",
+      "summary": "Route 18 trip departing 2nd Ave S Loop & American Blvd at 12:58 PM and four other trips canceled today",
+      "affectedRoutes": [
+        "Route 18"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "58 PM\ndeparting Nicollet Ave S & 66th St E",
+        "departing 4th Ave S & 3rd St S",
+        "07 PM\ndeparting 4th Ave S & 3rd St S"
+      ],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-23T20:03:00.000Z",
+        "end": "2026-12-24T01:45:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/18",
+      "updatedAt": "2026-12-23T20:03:49.000Z",
+      "rawHeader": "Route 18 trip departing 2nd Ave S Loop & American Blvd at 12:58 PM and four other trips canceled today",
+      "rawDescription": "Updated at 2:03 PM to cancel additional trips.\r\n\nAffected northbound trips:\r\ndeparting 2nd Ave S Loop & American Blvd at 12:58 PM\r\ndeparting Nicollet Ave S & 66th St E at 3:18 PM\r\ndeparting 104th St W & Bloomington Fwy W at 5:29 PM\r\n\nAffected southbound trips:\r\ndeparting 4th Ave S & 3rd St S at 2:07 PM\r\ndeparting 4th Ave S & 3rd St S at 4:35 PM"
     },
     {
       "id": "56620",
@@ -120,6 +326,32 @@
       "rawDescription": ""
     },
     {
+      "id": "56648",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 63: Service Canceled",
+      "summary": "Route 63 trips departing Westgate Station - Gate C at 7:44 PM and departing Sun Ray Transit Center & Gate A at 8:53 PM canceled today",
+      "affectedRoutes": [
+        "Route 63"
+      ],
+      "direction": "Both Directions",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-24T01:44:00.000Z",
+        "end": "2026-12-24T04:46:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/63",
+      "updatedAt": "2026-12-23T20:41:33.000Z",
+      "rawHeader": "Route 63 trips departing Westgate Station - Gate C at 7:44 PM and departing Sun Ray Transit Center & Gate A at 8:53 PM canceled today",
+      "rawDescription": ""
+    },
+    {
       "id": "56619",
       "agency": "Metro Transit",
       "severity": "Critical",
@@ -143,7 +375,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/71",
-      "updatedAt": "2026-12-23T16:26:51.000Z",
+      "updatedAt": "2026-12-23T19:08:02.000Z",
       "rawHeader": "Route 71 trip departing Inver Hills College & Shelter at 1:38 PM and five other trips canceled today",
       "rawDescription": "Updated at 10:26 AM to cancel additional trips.\r\n\nAffected northbound trips:\r\ndeparting Inver Hills College & Shelter at 1:38 PM\r\ndeparting Inver Hills College & Shelter at 4:38 PM\r\ndeparting Concord Exchange & Armour Ave at 7:46 PM\r\n\nAffected southbound trips:\r\ndeparting Interstate 35E Co Rd E P&R & Walmart at 3:08 PM\r\ndeparting Interstate 35E Co Rd E P&R & Walmart at 6:11 PM\r\ndeparting McMenemy St & Roselawn Ave at 8:42 PM"
     },
@@ -173,7 +405,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/72",
-      "updatedAt": "2026-12-23T16:25:29.000Z",
+      "updatedAt": "2026-12-23T22:20:01.000Z",
       "rawHeader": "Route 72 trip departing Sun Ray Transit Center & Gate D at 4:50 PM and five other trips canceled today",
       "rawDescription": "Affected eastbound trips:\r\ndeparting Pascal St N & Central Ave W at 5:50 PM\r\ndeparting Pascal St N & Central Ave W at 7:53 PM\r\ndeparting Pascal St N & Central Ave W at 9:53 PM\r\n\nAffected westbound trips:\r\ndeparting Sun Ray Transit Center & Gate D at 4:50 PM\r\ndeparting Sun Ray Transit Center & Gate D at 6:53 PM\r\ndeparting Sun Ray Transit Center & Gate D at 8:53 PM"
     },
@@ -199,9 +431,35 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/83",
-      "updatedAt": "2026-12-23T16:31:02.000Z",
+      "updatedAt": "2026-12-23T20:15:02.000Z",
       "rawHeader": "Route 83 trip departing Rosedale Transit Center Gate B at 2:45 PM and three other trips canceled today",
       "rawDescription": "Affected northbound trips:\r\ndeparting Montreal Cir & Summit Brewing at 3:32 PM\r\ndeparting Montreal Cir & Summit Brewing at 5:32 PM\r\n\nAffected southbound trips:\r\ndeparting Rosedale Transit Center Gate B at 2:45 PM\r\ndeparting Rosedale Transit Center Gate B at 4:46 PM"
+    },
+    {
+      "id": "56659",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 94: Westbound 4:24 PM Trip Canceled (Union Depot & Gate A1)",
+      "summary": "Westbound Route 94 trip departing Union Depot & Gate A1 at 4:24 PM canceled today due to maintenance work",
+      "affectedRoutes": [
+        "Route 94"
+      ],
+      "direction": "Westbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-23T22:35:00.000Z",
+        "end": "2026-12-24T00:06:00.000Z"
+      },
+      "cause": "MAINTENANCE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/94",
+      "updatedAt": "2026-12-23T22:36:54.000Z",
+      "rawHeader": "Westbound Route 94 trip departing Union Depot & Gate A1 at 4:24 PM canceled today due to maintenance work",
+      "rawDescription": ""
     },
     {
       "id": "56626",
@@ -225,7 +483,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/219",
-      "updatedAt": "2026-12-23T16:36:11.000Z",
+      "updatedAt": "2026-12-23T19:43:01.000Z",
       "rawHeader": "Route 219 trip departing Sun Ray Transit Center & Gate B at 2:13 PM and seven other trips canceled today",
       "rawDescription": "Affected northbound trips:\r\ndeparting Sun Ray Transit Center & Gate B at 2:13 PM\r\ndeparting Sun Ray Transit Center & Gate B at 4:13 PM\r\ndeparting Sun Ray Transit Center & Gate B at 6:13 PM\r\ndeparting Sun Ray Transit Center & Gate B at 8:13 PM\r\n\nAffected southbound trips:\r\ndeparting Maplewood Mall Transit Center & Gate A at 3:12 PM\r\ndeparting Maplewood Mall Transit Center & Gate A at 5:12 PM\r\ndeparting Maplewood Mall Transit Center & Gate A at 7:12 PM\r\ndeparting Maplewood Mall Transit Center & Gate A at 9:12 PM"
     },
@@ -251,9 +509,35 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/323",
-      "updatedAt": "2026-12-23T16:29:26.000Z",
+      "updatedAt": "2026-12-23T22:18:01.000Z",
       "rawHeader": "Route 323 trip departing Sun Ray Transit Center & Gate C at 4:48 PM and sixteen other trips canceled today",
       "rawDescription": "Updated at 10:29 AM to cancel additional trips.\r\n\nAffected eastbound trips:\r\ndeparting Sun Ray Transit Center & Gate C at 4:48 PM\r\ndeparting Sun Ray Transit Center & Gate C at 5:48 PM\r\ndeparting Sun Ray Transit Center & Gate C at 6:46 PM\r\ndeparting Sun Ray Transit Center & Gate C at 7:46 PM\r\ndeparting Sun Ray Transit Center & Gate C at 8:46 PM\r\ndeparting Sun Ray Transit Center & Gate C at 9:45 PM\r\ndeparting Sun Ray Transit Center & Gate C at 10:45 PM\r\ndeparting Sun Ray Transit Center & Gate C at 11:45 PM\r\ndeparting Sun Ray Transit Center & Gate C at 12:45 AM\r\n\nAffected westbound trips:\r\ndeparting Woodlane Dr Station Gate B at 5:20 PM\r\ndeparting Woodlane Dr Station Gate B at 6:21 PM\r\ndeparting Woodlane Dr Station Gate B at 7:14 PM\r\ndeparting Woodlane Dr Station Gate B at 8:14 PM\r\ndeparting Woodlane Dr Station Gate B at 9:14 PM\r\ndeparting Woodlane Dr Station Gate B at 10:15 PM\r\ndeparting Woodlane Dr Station Gate B at 11:21 PM\r\ndeparting Woodlane Dr Station Gate B at 12:21 AM"
+    },
+    {
+      "id": "56657",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 363: Southbound 3:45 PM Trip Canceled (5th St Transit Center Gate D)",
+      "summary": "Southbound Route 363 trip departing 5th St Transit Center Gate D at 3:45 PM canceled today due to weather",
+      "affectedRoutes": [
+        "Route 363"
+      ],
+      "direction": "Southbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-23T22:19:00.000Z",
+        "end": "2026-12-23T23:33:00.000Z"
+      },
+      "cause": "WEATHER",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/363",
+      "updatedAt": "2026-12-23T22:19:56.000Z",
+      "rawHeader": "Southbound Route 363 trip departing 5th St Transit Center Gate D at 3:45 PM canceled today due to weather",
+      "rawDescription": ""
     },
     {
       "id": "55857",
@@ -386,7 +670,7 @@
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
     {
-      "id": "55863",
+      "id": "56658",
       "agency": "Metro Transit",
       "severity": "Critical",
       "title": "Route 460: Service Canceled",
@@ -401,13 +685,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-23T21:36:00.000Z",
-        "end": "2026-12-24T00:23:00.000Z"
+        "start": "2026-12-24T09:00:00.000Z",
+        "end": "2026-12-25T08:30:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-23T06:00:01.000Z",
+      "updatedAt": "2026-12-23T22:24:03.000Z",
       "rawHeader": "Southbound Route 460 trip departing Gateway Ramp & Platform at 3:36 PM, at 4:15 PM, and at 4:50 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "Affected southbound trips:\r\ndeparting Gateway Ramp & Platform at 3:36 PM\r\ndeparting Gateway Ramp & Platform at 4:15 PM\r\ndeparting Gateway Ramp & Platform at 4:50 PM\r\n\nMVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -459,7 +743,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-23T06:00:01.000Z",
+      "updatedAt": "2026-12-23T21:12:01.000Z",
       "rawHeader": "Southbound Route 470 trip departing Gateway Ramp & Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -485,7 +769,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "OTHER_EFFECT",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-23T06:00:01.000Z",
+      "updatedAt": "2026-12-23T22:15:01.000Z",
       "rawHeader": "Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -537,7 +821,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-23T06:00:01.000Z",
+      "updatedAt": "2026-12-23T22:01:00.000Z",
       "rawHeader": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -563,7 +847,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-23T06:00:01.000Z",
+      "updatedAt": "2026-12-23T20:57:01.000Z",
       "rawHeader": "Southbound Route 477 trips departing Gateway Ramp & Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -617,7 +901,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-23T06:00:01.000Z",
+      "updatedAt": "2026-12-23T21:15:02.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -643,7 +927,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-23T06:00:01.000Z",
+      "updatedAt": "2026-12-23T21:45:02.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -669,7 +953,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-23T06:00:01.000Z",
+      "updatedAt": "2026-12-23T20:43:01.000Z",
       "rawHeader": "Southbound Route 490 trips departing Oak St SE & 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -695,47 +979,70 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-23T06:00:01.000Z",
+      "updatedAt": "2026-12-23T22:03:01.000Z",
       "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
     {
-      "id": "56608",
+      "id": "56642",
       "agency": "Metro Transit",
       "severity": "Critical",
       "title": "Route 540: Service Canceled",
-      "summary": "Route 540 trip departing MOA Transit Station Gate G at 8:26 AM and three other trips canceled today",
+      "summary": "Route 540 trip departing MOA Transit Station Gate G at 1:26 PM and two other trips canceled today",
       "affectedRoutes": [
         "Route 540"
       ],
-      "direction": "Both Directions",
-      "intersections": [
-        "departing 83rd St W & Normandale Lake Blvd",
-        "03 AM\ndeparting 83rd St W & Normandale Lake Blvd"
-      ],
+      "direction": "Westbound",
+      "intersections": [],
       "closedStopIds": [],
       "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-23T15:33:00.000Z",
-        "end": "2026-12-23T20:10:00.000Z"
+        "start": "2026-12-23T19:35:00.000Z",
+        "end": "2026-12-24T00:00:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/540",
-      "updatedAt": "2026-12-23T15:33:47.000Z",
-      "rawHeader": "Route 540 trip departing MOA Transit Station Gate G at 8:26 AM and three other trips canceled today",
-      "rawDescription": "Updated at 9:32 AM to cancel additional trips.\r\n\nAffected eastbound trips:\r\ndeparting 83rd St W & Normandale Lake Blvd at 10:03 AM\r\ndeparting 83rd St W & Normandale Lake Blvd at 12:33 PM\r\n\nAffected westbound trips:\r\ndeparting MOA Transit Station Gate G at 8:26 AM\r\ndeparting MOA Transit Station Gate G at 10:56 AM"
+      "updatedAt": "2026-12-23T19:36:05.000Z",
+      "rawHeader": "Route 540 trip departing MOA Transit Station Gate G at 1:26 PM and two other trips canceled today",
+      "rawDescription": "Affected westbound trips:\r\ndeparting MOA Transit Station Gate G at 1:26 PM\r\ndeparting MOA Transit Station Gate G at 2:56 PM\r\ndeparting MOA Transit Station Gate G at 4:25 PM"
     },
     {
-      "id": "56615",
+      "id": "56643",
       "agency": "Metro Transit",
       "severity": "Critical",
       "title": "Route 542: Service Canceled",
-      "summary": "Route 542 trip departing American Blvd & Social Security Admin at 8:59 AM and three other trips canceled today",
+      "summary": "Route 542 trips departing American Blvd & Social Security Admin at 1:58 PM and departing American Blvd & Social Security Admin at 3:30 PM canceled today",
       "affectedRoutes": [
         "Route 542"
+      ],
+      "direction": "All",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-23T19:58:00.000Z",
+        "end": "2026-12-23T22:58:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/542",
+      "updatedAt": "2026-12-23T19:37:32.000Z",
+      "rawHeader": "Route 542 trips departing American Blvd & Social Security Admin at 1:58 PM and departing American Blvd & Social Security Admin at 3:30 PM canceled today",
+      "rawDescription": ""
+    },
+    {
+      "id": "56656",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 721: Service Canceled",
+      "summary": "Route 721 trips departing Brooklyn Ctr Transit Ctr Gate A at 3:00 PM and departing Hennepin Technical College & Main Door at 3:27 PM canceled today due to weather",
+      "affectedRoutes": [
+        "Route 721"
       ],
       "direction": "Both Directions",
       "intersections": [],
@@ -744,15 +1051,15 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-23T15:34:00.000Z",
-        "end": "2026-12-23T19:32:00.000Z"
+        "start": "2026-12-23T21:38:00.000Z",
+        "end": "2026-12-23T22:53:00.000Z"
       },
-      "cause": "UNKNOWN_CAUSE",
+      "cause": "WEATHER",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/542",
-      "updatedAt": "2026-12-23T15:34:21.000Z",
-      "rawHeader": "Route 542 trip departing American Blvd & Social Security Admin at 8:59 AM and three other trips canceled today",
-      "rawDescription": "Updated at 9:34 AM to cancel additional trips.\r\n\nAffected eastbound trips:\r\ndeparting American Blvd & Social Security Admin at 8:59 AM\r\ndeparting American Blvd & Social Security Admin at 11:28 AM\r\n\nAffected westbound trips:\r\ndeparting MOA Transit Station Gate G at 9:40 AM\r\ndeparting MOA Transit Station Gate G at 12:10 PM"
+      "url": "https://www.metrotransit.org/route/721",
+      "updatedAt": "2026-12-23T21:39:12.000Z",
+      "rawHeader": "Route 721 trips departing Brooklyn Ctr Transit Ctr Gate A at 3:00 PM and departing Hennepin Technical College & Main Door at 3:27 PM canceled today due to weather",
+      "rawDescription": ""
     },
     {
       "id": "56625",
@@ -782,9 +1089,87 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/725",
-      "updatedAt": "2026-12-23T16:31:49.000Z",
+      "updatedAt": "2026-12-23T19:52:01.000Z",
       "rawHeader": "Route 725 trip departing 5th St NW & 1st Ave NW at 2:22 PM and seven other trips canceled today",
       "rawDescription": "Affected eastbound trips:\r\ndeparting 5th St NW & 1st Ave NW at 2:22 PM\r\ndeparting 5th St NW & 1st Ave NW at 4:16 PM\r\ndeparting 5th St NW & 1st Ave NW at 6:21 PM\r\ndeparting 5th St NW & 1st Ave NW at 8:26 PM\r\n\nAffected westbound trips:\r\ndeparting Northtown Transit Ctr Gate D at 3:15 PM\r\ndeparting Northtown Transit Ctr Gate D at 5:15 PM\r\ndeparting Northtown Transit Ctr Gate D at 7:15 PM\r\ndeparting Northtown Transit Ctr Gate D at 9:15 PM"
+    },
+    {
+      "id": "56653",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 760: Northbound 3:36 PM Trip Canceled (12th St S & Hennepin Ave S)",
+      "summary": "Northbound Route 760 trip departing 12th St S & Hennepin Ave S at 3:36 PM canceled today",
+      "affectedRoutes": [
+        "Route 760"
+      ],
+      "direction": "Northbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-23T21:36:00.000Z",
+        "end": "2026-12-23T23:01:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/760",
+      "updatedAt": "2026-12-23T21:26:15.000Z",
+      "rawHeader": "Northbound Route 760 trip departing 12th St S & Hennepin Ave S at 3:36 PM canceled today",
+      "rawDescription": ""
+    },
+    {
+      "id": "56650",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 765: Southbound 3:36 PM Trip Canceled (Target Bldg E/F & Target West Lot)",
+      "summary": "Southbound Route 765 trip departing Target Bldg E/F & Target West Lot at 3:36 PM canceled today due to medical emergency",
+      "affectedRoutes": [
+        "Route 765"
+      ],
+      "direction": "Southbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-23T21:36:00.000Z",
+        "end": "2026-12-23T23:11:00.000Z"
+      },
+      "cause": "MEDICAL_EMERGENCY",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/765",
+      "updatedAt": "2026-12-23T21:06:02.000Z",
+      "rawHeader": "Southbound Route 765 trip departing Target Bldg E/F & Target West Lot at 3:36 PM canceled today due to medical emergency",
+      "rawDescription": ""
+    },
+    {
+      "id": "56651",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 768: Northbound 4:35 PM Trip Canceled (2nd Ave S & 10th St - Stop Group H)",
+      "summary": "Northbound Route 768 trip departing 2nd Ave S & 10th St - Stop Group H at 4:35 PM canceled today due to medical emergency",
+      "affectedRoutes": [
+        "Route 768"
+      ],
+      "direction": "Northbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-23T22:35:00.000Z",
+        "end": "2026-12-24T00:04:00.000Z"
+      },
+      "cause": "MEDICAL_EMERGENCY",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/768",
+      "updatedAt": "2026-12-23T22:05:01.000Z",
+      "rawHeader": "Northbound Route 768 trip departing 2nd Ave S & 10th St - Stop Group H at 4:35 PM canceled today due to medical emergency",
+      "rawDescription": ""
     },
     {
       "id": "56623",
@@ -843,6 +1228,58 @@
       "updatedAt": "2026-12-23T17:08:02.000Z",
       "rawHeader": "Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today",
       "rawDescription": "Affected northbound trips:\r\ndeparting Northtown Transit Ctr Gate D at 12:34 PM\r\ndeparting Northtown Transit Ctr Gate D at 2:34 PM\r\ndeparting Northtown Transit Ctr Gate D at 4:34 PM\r\n\nAffected southbound trips:\r\ndeparting 1st Ave S & Monroe St at 11:38 AM\r\ndeparting 1st Ave S & Monroe St at 1:38 PM\r\ndeparting 1st Ave S & Monroe St at 3:36 PM\r\ndeparting 1st Ave S & Monroe St at 5:38 PM"
+    },
+    {
+      "id": "56654",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 827: Northbound 4:42 PM Trip Canceled (2nd Ave S & 11th St - Stop Group G)",
+      "summary": "Northbound Route 827 trip departing 2nd Ave S & 11th St - Stop Group G at 4:42 PM canceled today",
+      "affectedRoutes": [
+        "Route 827"
+      ],
+      "direction": "Northbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-23T22:42:00.000Z",
+        "end": "2026-12-24T00:28:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/827",
+      "updatedAt": "2026-12-23T22:12:01.000Z",
+      "rawHeader": "Northbound Route 827 trip departing 2nd Ave S & 11th St - Stop Group G at 4:42 PM canceled today",
+      "rawDescription": ""
+    },
+    {
+      "id": "56655",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 850: Northbound 4:08 PM Trip Canceled (2nd Ave S & 11th St - Stop Group G)",
+      "summary": "Northbound Route 850 trip departing 2nd Ave S & 11th St - Stop Group G at 4:08 PM canceled today",
+      "affectedRoutes": [
+        "Route 850"
+      ],
+      "direction": "Northbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-23T22:08:00.000Z",
+        "end": "2026-12-23T23:38:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/850",
+      "updatedAt": "2026-12-23T21:38:02.000Z",
+      "rawHeader": "Northbound Route 850 trip departing 2nd Ave S & 11th St - Stop Group G at 4:08 PM canceled today",
+      "rawDescription": ""
     },
     {
       "id": "54762",
@@ -3245,9 +3682,9 @@
       },
       "cause": "HOLIDAY",
       "effect": "OTHER_EFFECT",
-      "updatedAt": "2026-12-23T09:01:01.000Z",
+      "updatedAt": "2026-12-23T18:39:13.000Z",
       "rawHeader": "Service advisory on Fri Dec 25: refer to Sunday schedules for the holiday",
-      "rawDescription": "On Friday December 25, online schedules may not reflect all service that is actually running. Customers should refer to Sunday/Holiday schedules to verify Christmas Day service."
+      "rawDescription": "On Friday December 25, online schedules and Nextrip may not reflect all service that is actually running. Customers should refer to Sunday/Holiday schedules to verify Christmas Day service."
     }
   ]
 }
