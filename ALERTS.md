@@ -3,54 +3,33 @@
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
 [![Alerts](https://img.shields.io/badge/Total%20Alerts-87-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-24-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-26-orange)](#-moderate-detours--changes)
-[![Minor](https://img.shields.io/badge/Minor-37-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-66-brightgreen)](#-routes-index)
+[![Critical](https://img.shields.io/badge/Critical-21-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-28-orange)](#-moderate-detours--changes)
+[![Minor](https://img.shields.io/badge/Minor-38-lightgrey)](#-minor-advisories)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-65-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-22T21:51:50.651Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-23T02:04:42.324Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (1) • **METRO Blue Line** (2) • **METRO D Line** (1) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 10** (1) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (2) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (1) • **Route 68** (2) • **Route 71** (1) • **Route 72** (2) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (3) • **Route 542** (2) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1) • **Systemwide** (1)
+**METRO A Line** (1) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **METRO Red Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 27** (2) • **Route 30** (3) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (1) • **Route 68** (2) • **Route 71** (1) • **Route 72** (4) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (2) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1) • **Systemwide** (1)
 
 ## 🚨 Critical Disruptions
 
-### 🚨 METRO D Line: Service Advisory
+### 🚨 METRO Red Line: Service Canceled
 
-- **Affected Routes**: `METRO D Line`
-- **Direction**: Northbound
+- **Affected Routes**: `METRO Red Line`
+- **Direction**: Both Directions
 - **Severity**: `Critical`
-- **Closed Stops**: Stop #47447, Stop #620, Stop #639, Stop #643, Stop #737, Stop #775, Stop #779, Stop #784 *(+9 more)*
 
-**Summary**: Northbound D Line trip departing MOA Transit Station Gate A at 2:21 PM will operate from Chicago & Lake at 2:53 PM today due to traffic
+**Summary**: Red Line trips departing Apple Valley Transit Station Gate A at 7:21 PM and departing MOA Transit Station Gate B at 7:56 PM canceled today
 
-[Official Agency Advisory](https://www.metrotransit.org/route/dline)
+[Official Agency Advisory](https://www.metrotransit.org/route/red)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Northbound D Line trip departing MOA Transit Station Gate A at 2:21 PM will operate from Chicago & Lake at 2:53 PM today due to traffic
-
-</details>
-
----
-
-### 🚨 Route 10: Southbound 2:45 PM Trip Canceled (Northtown Transit Ctr Gate A)
-
-- **Affected Routes**: `Route 10`
-- **Direction**: Southbound
-- **Severity**: `Critical`
-- **Closed Stops**: Stop #19250, Stop #19308, Stop #19327, Stop #19337, Stop #12282, Stop #17145, Stop #17146, Stop #17150 *(+33 more)*
-
-**Summary**: Southbound Route 10 trip departing Northtown Transit Ctr Gate A at 2:45 PM canceled from Central & 50th at 3:02 PM today due to police activity
-
-[Official Agency Advisory](https://www.metrotransit.org/route/10)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Southbound Route 10 trip departing Northtown Transit Ctr Gate A at 2:45 PM canceled from Central & 50th at 3:02 PM today due to police activity
+**Header**: Red Line trips departing Apple Valley Transit Station Gate A at 7:21 PM and departing MOA Transit Station Gate B at 7:56 PM canceled today
 
 </details>
 
@@ -90,6 +69,25 @@ departing Westgate Station - Gate B at 6:40 PM
 departing Westgate Station - Gate B at 8:11 PM
 departing Westgate Station - Gate B at 9:41 PM
 ```
+
+</details>
+
+---
+
+### 🚨 Route 30: Service Canceled
+
+- **Affected Routes**: `Route 30`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 30 trips departing Westgate Station - Gate B at 7:41 PM and departing Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/30)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 30 trips departing Westgate Station - Gate B at 7:41 PM and departing Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM canceled today
 
 </details>
 
@@ -554,93 +552,6 @@ Please review the affected trips and check your route schedule for alternative t
 MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
 
 Please review the affected trips and check your route schedule for alternative travel options.
-```
-
-</details>
-
----
-
-### 🚨 Route 540: Service Canceled
-
-- **Affected Routes**: `Route 540`
-- **Direction**: Westbound
-- **Severity**: `Critical`
-
-**Summary**: Route 540 trip departing MOA Transit Station Gate G at 2:56 PM and two other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/540)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 540 trip departing MOA Transit Station Gate G at 2:56 PM and two other trips canceled today
-
-```text
-Affected westbound trips:
-departing MOA Transit Station Gate G at 2:56 PM
-departing MOA Transit Station Gate G at 4:25 PM
-departing MOA Transit Station Gate G at 5:55 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 542: Service Canceled
-
-- **Affected Routes**: `Route 542`
-- **Direction**: Eastbound
-- **Severity**: `Critical`
-
-**Summary**: Route 542 trip departing American Blvd & Social Security Admin at 3:30 PM and two other trips canceled today due to mechanical issue
-
-[Official Agency Advisory](https://www.metrotransit.org/route/542)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 542 trip departing American Blvd & Social Security Admin at 3:30 PM and two other trips canceled today due to mechanical issue
-
-```text
-Affected eastbound trips:
-departing American Blvd & Social Security Admin at 3:30 PM
-departing American Blvd & Social Security Admin at 5:01 PM
-departing American Blvd & Social Security Admin at 6:28 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 805: Service Canceled
-
-- **Affected Routes**: `Route 805`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-- **Corridors & Intersections**: departing 1st Ave S & Monroe St; 08 PM
-departing 1st Ave S & Monroe St; 06 PM
-departing 1st Ave S & Monroe St
-
-**Summary**: Route 805 trip departing Northtown Transit Ctr Gate D at 12:04 PM and six other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/805)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 805 trip departing Northtown Transit Ctr Gate D at 12:04 PM and six other trips canceled today
-
-```text
-Affected northbound trips:
-departing Northtown Transit Ctr Gate D at 12:04 PM
-departing Northtown Transit Ctr Gate D at 2:04 PM
-departing Northtown Transit Ctr Gate D at 4:04 PM
-departing Northtown Transit Ctr Gate D at 6:04 PM
-
-Affected southbound trips:
-departing 1st Ave S & Monroe St at 1:08 PM
-departing 1st Ave S & Monroe St at 3:06 PM
-departing 1st Ave S & Monroe St at 5:08 PM
 ```
 
 </details>
@@ -1158,6 +1069,96 @@ Timberlake Rd S & #1479 - Stop #43773 (westbound)
 
 ---
 
+### ⚠️ Route 72: Detour via Pacific St & Cypress St
+
+- **Affected Routes**: `Route 72`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Schedule**: Beginning Tue Dec 29 at 6:00 AM until further notice
+- **Corridors & Intersections**: Pacific St & Cypress St; Earl St & Suburban Ave; Burns Ave & Earl St; left on Pacific St & resume regular route.
+
+Affected st; Pacific St & Earl St
+- **Closed Stops**: Pacific St & Earl St (Stop #13735), Earl St & Pacific St (Stop #51199), Stop #13734, Stop #13748, Stop #13709, Stop #13725
+
+**Summary**: Route 72 detoured off Pacific St from Cypress St to Earl St beginning Tue Dec 29 at 6:00 AM until further notice due to construction. Board at: Pacific St & Cypress St - Stop #13734 (eastbound); Earl St & Suburban Ave - Stop #13748 (southbound).
+
+> 💡 **Rider Action**: Board at: Pacific St & Cypress St - Stop #13734 (eastbound); Earl St & Suburban Ave - Stop #13748 (southbound)
+
+> 🔄 **Detour Path**: Eastbound buses will travel regular route on Pacific St to Cypress St, right on Cypress St, left on Mclean Ave, right on Earl St and resume regular route.
+
+[Official Agency Advisory](https://www.metrotransit.org/route/72)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 72 detoured off Pacific St from Cypress St to Earl St beginning Tue Dec 29 at 6:00 AM until further notice due to construction
+
+```text
+For eastbound Route 72 get on/off buses at:
+Pacific St & Cypress St - Stop #13734 (eastbound)
+Earl St & Suburban Ave - Stop #13748 (southbound)
+
+For westbound Route 72 get on/off buses at:
+Burns Ave & Earl St - Stop #13709 (westbound)
+Pacific St & Cypress St - Stop #13725 (westbound)
+
+Eastbound buses will travel regular route on Pacific St to Cypress St, right on Cypress St, left on Mclean Ave, right on Earl St and resume regular route.
+
+Westbound buses will travel regular route on Earl St to Mclean Ave, left on Mclean Ave, right on Cypress St, left on Pacific St and resume regular route.
+
+Affected stops:
+Pacific St & Earl St - Stop #13735 (eastbound)
+Earl St & Pacific St - Stop #51199 (northbound)
+```
+
+</details>
+
+---
+
+### ⚠️ Route 72: Detour via Pacific St & Cypress St
+
+- **Affected Routes**: `Route 72`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Schedule**: Beginning Tue Dec 29 at 6:00 AM until further notice
+- **Corridors & Intersections**: Pacific St & Cypress St; Earl St & Suburban Ave; Burns Ave & Earl St; Pacific St & Earl St; Earl St & Pacific St
+- **Closed Stops**: Pacific St & Earl St (Stop #13735), Earl St & Pacific St (Stop #51199), Stop #13734, Stop #13748, Stop #13709, Stop #13725
+
+**Summary**: Route 72 detoured off Pacific St from Cypress St to Earl St and off Earl St from Pacific St to Mclean Ave beginning Tue Dec 29 at 6:00 AM until further notice due to construction. Board at: Pacific St & Cypress St - Stop #13734 (eastbound); Earl St & Suburban Ave - Stop #13748 (southbound).
+
+> 💡 **Rider Action**: Board at: Pacific St & Cypress St - Stop #13734 (eastbound); Earl St & Suburban Ave - Stop #13748 (southbound)
+
+> 🔄 **Detour Path**: Eastbound buses will travel regular route on Pacific St to Cypress St, right on Cypress, left on Mclean Ave, right on Earl St, and resume regular route.
+
+[Official Agency Advisory](https://www.metrotransit.org/route/72)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 72 detoured off Pacific St from Cypress St to Earl St and off Earl St from Pacific St to Mclean Ave beginning Tue Dec 29 at 6:00 AM until further notice due to construction
+
+```text
+For eastbound Route 72 get on/off buses at:
+Pacific St & Cypress St - Stop #13734 (eastbound)
+Earl St & Suburban Ave - Stop #13748 (southbound)
+
+For westbound Route 72 get on/off buses at:
+Burns Ave & Earl St - Stop #13709 (westbound)
+Pacific St & Cypress St - Stop #13725 (westbound)
+
+Eastbound buses will travel regular route on Pacific St to Cypress St, right on Cypress, left on Mclean Ave, right on Earl St, and resume regular route.
+
+Westbound buses will travel regular route on Earl St to Mclean Ave, left on Mclean, right on Cypress St, left on Pacific St, and resume regular route.
+
+Affected stops:
+Pacific St & Earl St - Stop #13735 (eastbound)
+Earl St & Pacific St - Stop #51199 (northbound)
+```
+
+</details>
+
+---
+
 ### ⚠️ Route 156, Route 578, Route 824, Route 827, Route 850, Route 882, Route 888: Stop Closed at 2nd Ave S & 9th St
 
 - **Affected Routes**: `Route 156` `Route 578` `Route 824` `Route 827` `Route 850` `Route 882` `Route 888`
@@ -1598,6 +1599,38 @@ Effective Saturday, Dec. 5 the following service changes begin for the METRO E L
 Northbound weekday trips will depart Southdale Transit Center 2-6 minutes earlier between 9:50 a.m. and 6:30 p.m.
 
 View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
+```
+
+</details>
+
+---
+
+### ℹ️ METRO Green Line: Service Advisory
+
+- **Affected Routes**: `METRO Green Line`
+- **Direction**: Westbound
+- **Severity**: `Minor`
+- **Closed Stops**: Stop #56036, Stop #56037, Stop #56038, Stop #56039, Stop #56040, Stop #56041
+
+**Summary**: Green Line service advisory: expect delays westbound until later today due to car on tracks
+
+[Official Agency Advisory](https://www.metrotransit.org/route/green)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Green Line service advisory: expect delays westbound until later today due to car on tracks
+
+```text
+Thank you for your patience. We apologize for any inconvenience caused.
+
+Affected stops:
+Snelling Ave Station (westbound)
+Fairview Ave Station (westbound)
+Raymond Ave Station (westbound)
+Westgate Station (westbound)
+Prospect Park Station (westbound)
+Stadium Village Station (westbound)
 ```
 
 </details>
