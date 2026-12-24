@@ -2,36 +2,54 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-82-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-18-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-27-orange)](#-moderate-detours--changes)
-[![Minor](https://img.shields.io/badge/Minor-37-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-65-brightgreen)](#-routes-index)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-54-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-21-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-26-orange)](#-moderate-detours--changes)
+[![Minor](https://img.shields.io/badge/Minor-7-lightgrey)](#-minor-advisories)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-48-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-24T11:19:39.106Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-24T18:37:24.213Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO A Line** (1) • **METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (1) • **METRO Orange Line** (1) • **Route 2** (1) • **Route 7** (1) • **Route 9** (2) • **Route 11** (3) • **Route 14** (1) • **Route 18** (6) • **Route 22** (1) • **Route 25** (1) • **Route 27** (2) • **Route 30** (1) • **Route 32** (1) • **Route 38** (2) • **Route 54** (2) • **Route 61** (2) • **Route 62** (1) • **Route 63** (2) • **Route 64** (4) • **Route 65** (1) • **Route 67** (1) • **Route 68** (1) • **Route 71** (1) • **Route 72** (3) • **Route 74** (2) • **Route 83** (1) • **Route 87** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 225** (1) • **Route 227** (2) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 645** (1) • **Route 686** (1) • **Route 724** (1) • **Route 801** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1) • **Systemwide** (1)
+**METRO Blue Line** (2) • **METRO E Line** (1) • **METRO Gold Line** (2) • **Route 9** (1) • **Route 11** (3) • **Route 14** (1) • **Route 18** (5) • **Route 25** (1) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (1) • **Route 542** (2) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1) • **Systemwide** (1)
 
 ## 🚨 Critical Disruptions
 
-### 🚨 METRO Orange Line: Service Advisory
+### 🚨 METRO E Line: Service Advisory
 
-- **Affected Routes**: `METRO Orange Line`
+- **Affected Routes**: `METRO E Line`
 - **Direction**: Northbound
 - **Severity**: `Critical`
-- **Corridors & Intersections**: 37 AM will operate from Knox Ave & American Blvd S
-- **Closed Stops**: Stop #56829, Stop #56830, Stop #56831
+- **Closed Stops**: Stop #42216, Stop #4369, Stop #1250, Stop #1255, Stop #1259, Stop #1287, Stop #1290, Stop #1316 *(+6 more)*
 
-**Summary**: Northbound Orange Line trip departing Burnsville Heart of the City Station at 4:37 AM will operate from Knox Ave & American Blvd Station at 4:48 AM today
+**Summary**: Northbound E Line trip departing Southdale Transit Center - Gate A at 12:37 PM will start from Uptown Transit Station - Gate B at 12:59 PM today. Previous stops will be missed
 
-[Official Agency Advisory](https://www.metrotransit.org/route/orange)
+[Official Agency Advisory](https://www.metrotransit.org/route/eline)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Northbound Orange Line trip departing Burnsville Heart of the City Station at 4:37 AM will operate from Knox Ave & American Blvd Station at 4:48 AM today
+**Header**: Northbound E Line trip departing Southdale Transit Center - Gate A at 12:37 PM will start from Uptown Transit Station - Gate B at 12:59 PM today. Previous stops will be missed
+
+</details>
+
+---
+
+### 🚨 METRO Gold Line: Eastbound 11:26 AM Trip Canceled (Smith & 5th St Station)
+
+- **Affected Routes**: `METRO Gold Line`
+- **Direction**: Eastbound
+- **Severity**: `Critical`
+
+**Summary**: Eastbound Gold Line trip departing Smith & 5th St Station at 11:26 AM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/gold)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Eastbound Gold Line trip departing Smith & 5th St Station at 11:26 AM canceled today
 
 </details>
 
@@ -463,6 +481,55 @@ MVTA will be temporarily removing a limited number of morning and afternoon trip
 
 Please review the affected trips and check your route schedule for alternative travel options.
 ```
+
+</details>
+
+---
+
+### 🚨 Route 540: Service Canceled
+
+- **Affected Routes**: `Route 540`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: departing Normandale Lake Blvd & 83rd St; 03 AM
+departing Normandale Lake Blvd & 83rd St
+
+**Summary**: Route 540 trip departing Normandale Lake Blvd & 83rd St / 84th St at 10:03 AM and two other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/540)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 540 trip departing Normandale Lake Blvd & 83rd St / 84th St at 10:03 AM and two other trips canceled today
+
+```text
+Affected eastbound trips:
+departing Normandale Lake Blvd & 83rd St / 84th St at 10:03 AM
+departing Normandale Lake Blvd & 83rd St / 84th St at 12:33 PM
+
+Affected westbound trips:
+departing MOA Transit Station Gate G at 10:56 AM
+```
+
+</details>
+
+---
+
+### 🚨 Route 542: Service Canceled
+
+- **Affected Routes**: `Route 542`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 542 trips departing American Blvd & Social Security Admin at 11:28 AM and departing MOA Transit Station Gate G at 12:10 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/542)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 542 trips departing American Blvd & Social Security Admin at 11:28 AM and departing MOA Transit Station Gate G at 12:10 PM canceled today
 
 </details>
 
@@ -1028,50 +1095,6 @@ Earl St & Pacific St - Stop #51199 (northbound)
 
 ---
 
-### ⚠️ Route 72: Detour via Pacific St & Cypress St
-
-- **Affected Routes**: `Route 72`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Schedule**: Beginning Tue Dec 29 at 6:00 AM until further notice
-- **Corridors & Intersections**: Pacific St & Cypress St; Earl St & Suburban Ave; Burns Ave & Earl St; Pacific St & Earl St; Earl St & Pacific St
-- **Closed Stops**: Pacific St & Earl St (Stop #13735), Earl St & Pacific St (Stop #51199), Stop #13734, Stop #13748, Stop #13709, Stop #13725
-
-**Summary**: Route 72 detoured off Pacific St from Cypress St to Earl St and off Earl St from Pacific St to Mclean Ave beginning Tue Dec 29 at 6:00 AM until further notice due to construction. Board at: Pacific St & Cypress St - Stop #13734 (eastbound); Earl St & Suburban Ave - Stop #13748 (southbound).
-
-> 💡 **Rider Action**: Board at: Pacific St & Cypress St - Stop #13734 (eastbound); Earl St & Suburban Ave - Stop #13748 (southbound)
-
-> 🔄 **Detour Path**: Eastbound buses will travel regular route on Pacific St to Cypress St, right on Cypress, left on Mclean Ave, right on Earl St, and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/72)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 72 detoured off Pacific St from Cypress St to Earl St and off Earl St from Pacific St to Mclean Ave beginning Tue Dec 29 at 6:00 AM until further notice due to construction
-
-```text
-For eastbound Route 72 get on/off buses at:
-Pacific St & Cypress St - Stop #13734 (eastbound)
-Earl St & Suburban Ave - Stop #13748 (southbound)
-
-For westbound Route 72 get on/off buses at:
-Burns Ave & Earl St - Stop #13709 (westbound)
-Pacific St & Cypress St - Stop #13725 (westbound)
-
-Eastbound buses will travel regular route on Pacific St to Cypress St, right on Cypress, left on Mclean Ave, right on Earl St, and resume regular route.
-
-Westbound buses will travel regular route on Earl St to Mclean Ave, left on Mclean, right on Cypress St, left on Pacific St, and resume regular route.
-
-Affected stops:
-Pacific St & Earl St - Stop #13735 (eastbound)
-Earl St & Pacific St - Stop #51199 (northbound)
-```
-
-</details>
-
----
-
 ### ⚠️ Route 156, Route 578, Route 824, Route 827, Route 850, Route 882, Route 888: Stop Closed at 2nd Ave S & 9th St
 
 - **Affected Routes**: `Route 156` `Route 578` `Route 824` `Route 827` `Route 850` `Route 882` `Route 888`
@@ -1421,137 +1444,6 @@ Wacouta St & 5th St / 6th St - Stop #11842 (northbound)
 
 ## ℹ️ Minor Advisories
 
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on the METRO A Line
-
-- **Affected Routes**: `METRO A Line`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on the METRO A Line
-
-[Official Agency Advisory](https://www.metrotransit.org/route/aline)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on the METRO A Line
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for the METRO A Line: 
-Schedule will be adjusted due to completion of 46th St. SE & Hiawatha Ave. construction.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on the METRO E Line
-
-- **Affected Routes**: `METRO E Line`
-- **Direction**: Northbound
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on the METRO E Line
-
-[Official Agency Advisory](https://www.metrotransit.org/route/eline)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on the METRO E Line
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for the METRO E Line: 
-Northbound weekday trips will depart Southdale Transit Center 2-6 minutes earlier between 9:50 a.m. and 6:30 p.m.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 2
-
-- **Affected Routes**: `Route 2`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 2
-
-[Official Agency Advisory](https://www.metrotransit.org/route/2)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 2
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 2: 
-Schedule will be adjusted due to the completion of Franklin Ave. construction.
-Buses will return to Franklin Ave. between Lyndale Ave. and Chicago Ave.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 7
-
-- **Affected Routes**: `Route 7`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 7
-
-[Official Agency Advisory](https://www.metrotransit.org/route/7)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 7
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 7: 
-Schedule will be adjusted due to completion of 46th St. E & Hiawatha Ave. construction and to better reflect current travel time.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 9
-
-- **Affected Routes**: `Route 9`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 9
-
-[Official Agency Advisory](https://www.metrotransit.org/route/9)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 9
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 9: 
-Schedule will be adjusted due to completion of 46th St. E & Hiawatha Ave. construction.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
 ### ℹ️ Route 11: Service Advisory
 
 - **Affected Routes**: `Route 11`
@@ -1591,34 +1483,6 @@ View a preview of the updated schedule by selecting "Schedule effective Dec. 5" 
 Public-facing maps for Route 14 were updated on August 22, 2026, to reflect the new permanent routing along Richfield Parkway between 63rd Street and 66th Street.
 
 However, due to delays in installing ADA-accessible bus stops along Richfield Parkway, Route 14 buses will continue to operate along Bloomington Avenue between 63rd Street and 66th Street until the new stops are installed and ready for service.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 18
-
-- **Affected Routes**: `Route 18`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 18
-
-> 🔄 **Detour Path**: Buses will travel on Nicollet Ave. between 31st St. and 29th St./Cecil Newman Ln.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/18)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 18
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 18: 
-Buses will travel on Nicollet Ave. between 31st St. and 29th St./Cecil Newman Ln.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
 ```
 
 </details>
@@ -1676,32 +1540,6 @@ This bus stop is being permanently eliminated, please get on/off buses at the ne
 
 ---
 
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 22
-
-- **Affected Routes**: `Route 22`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 22
-
-[Official Agency Advisory](https://www.metrotransit.org/route/22)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 22
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 22: 
-Schedule will be adjusted due to the suspension of construction of Cedar Ave. between Lake St. E. and Franklin Ave. E. during winter.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
 ### ℹ️ Route 27: Service Advisory
 
 - **Affected Routes**: `Route 27`
@@ -1734,493 +1572,6 @@ Lake St W & Blaisdell Ave S - Stop #16845 (eastbound)
 
 ---
 
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 27
-
-- **Affected Routes**: `Route 27`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 27
-
-> 🔄 **Detour Path**: Buses will travel on Nicollet Ave from Lake St. to 26th/28th St.
-Buses will no longer travel on 1st Ave S, Blaisdell Ave, or W 29th St.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/27)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 27
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 27: 
-Buses will travel on Nicollet Ave from Lake St. to 26th/28th St.
-Buses will no longer travel on 1st Ave S, Blaisdell Ave, or W 29th St.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 30
-
-- **Affected Routes**: `Route 30`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 30
-
-[Official Agency Advisory](https://www.metrotransit.org/route/30)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 30
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 30: 
-Schedule will be adjusted due to completion of Hwy 280 construction.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 32
-
-- **Affected Routes**: `Route 32`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 32
-
-[Official Agency Advisory](https://www.metrotransit.org/route/32)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 32
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 32: 
-Schedule will be adjusted due to completion of Rosedale Transit Center construction.
-Same service, simpler name - "B" and "F" route letters will be removed.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 38
-
-- **Affected Routes**: `Route 38`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 38
-
-[Official Agency Advisory](https://www.metrotransit.org/route/38)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 38
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 38: 
-Schedule will be adjusted to better reflect travel time
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 54
-
-- **Affected Routes**: `Route 54`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 54
-
-[Official Agency Advisory](https://www.metrotransit.org/route/54)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 54
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 54: 
-Schedule will be adjusted due to completion of E. 7th St. and Arcade St. construction.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 61
-
-- **Affected Routes**: `Route 61`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 61
-
-[Official Agency Advisory](https://www.metrotransit.org/route/61)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 61
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 61: 
-Schedule will be adjusted due to completion of E. 7th St. and Arcade St. construction.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 62
-
-- **Affected Routes**: `Route 62`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 62
-
-[Official Agency Advisory](https://www.metrotransit.org/route/62)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 62
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 62: 
-Schedule will be adjusted due to completion of Rice St. construction.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 63
-
-- **Affected Routes**: `Route 63`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 63
-
-[Official Agency Advisory](https://www.metrotransit.org/route/63)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 63
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 63: 
-Schedule will be adjusted due to completion of E. 7th St. construction.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 64
-
-- **Affected Routes**: `Route 64`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 64
-
-[Official Agency Advisory](https://www.metrotransit.org/route/63)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 64
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 64: 
-Schedule will be adjusted due to completion of E. 7th St. construction.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Route 64: Service Advisory
-
-- **Affected Routes**: `Route 64`
-- **Direction**: Both Directions
-- **Severity**: `Minor`
-- **Schedule**: Beginning Sat Dec 19 at 4:00 AM
-- **Corridors & Intersections**: Larpenteur Ave & Birmingham St; and Larpenteur Ave & Birmingham St; Larpenteur Ave & Barclay St; Larpenteur Ave & Clarence St
-- **Closed Stops**: Stop #42002, Stop #5376, Stop #5374, Stop #5377, Stop #42001, Stop #42004
-
-**Summary**: Larpenteur Ave & Birmingham St - Stop #42002 (eastbound) and Larpenteur Ave & Birmingham St - Stop #5376 (westbound) are permanently eliminated for Route 64 beginning Sat Dec 19 at 4:00 AM. Board at: Larpenteur Ave & Barclay St - Stop #5374 (westbound); Larpenteur Ave & Clarence St - Stop #5377 (westbound).
-
-> 💡 **Rider Action**: Board at: Larpenteur Ave & Barclay St - Stop #5374 (westbound); Larpenteur Ave & Clarence St - Stop #5377 (westbound)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Larpenteur Ave & Birmingham St - Stop #42002 (eastbound) and Larpenteur Ave & Birmingham St - Stop #5376 (westbound) are permanently eliminated for Route 64 beginning Sat Dec 19 at 4:00 AM
-
-```text
-For eastbound Route 64 get on/off buses at:
-Larpenteur Ave & Barclay St - Stop #5374 (westbound)
-Larpenteur Ave & Clarence St - Stop #5377 (westbound)
-
-For westbound Route 64 get on/off buses at:
-Larpenteur Ave & Clarence St - Stop #42001 (eastbound)
-Larpenteur Ave & Barclay St - Stop #42004 (eastbound)
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 65
-
-- **Affected Routes**: `Route 65`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 65
-
-[Official Agency Advisory](https://www.metrotransit.org/route/65)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 65
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 65: 
-Route will begin running every 30 minutes on Sundays.
-
-Schedule will be adjusted due to completion of both the Rosedale Transit Center and Dale St. construction projects.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 67
-
-- **Affected Routes**: `Route 67`
-- **Direction**: Westbound
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 67
-
-[Official Agency Advisory](https://www.metrotransit.org/route/67)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 67
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 67: 
-    Schedule will be adjusted to better reflect travel time.
-
-    All westbound trips will depart 5 minutes earlier.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 68
-
-- **Affected Routes**: `Route 68`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 68
-
-> 🔄 **Detour Path**: Buses will travel on L'Orient St. between Pennsylvania Ave. and Cayuga St.
-A new stop will be added at L'Orient St. and Cayuga St.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/68)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 68
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 68: 
-Buses will travel on L'Orient St. between Pennsylvania Ave. and Cayuga St.
-A new stop will be added at L'Orient St. and Cayuga St.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 71
-
-- **Affected Routes**: `Route 71`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 71
-
-[Official Agency Advisory](https://www.metrotransit.org/route/71)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 71
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 71: 
-71K trips will be replaced by new 71E with service to Co. Rd. E Park & Ride via Edgerton St.
-
-Buses will no longer travel along Little Canada Rd.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 72
-
-- **Affected Routes**: `Route 72`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 72
-
-[Official Agency Advisory](https://www.metrotransit.org/route/72)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 72
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 72: 
-Schedule will be adjusted due to completion of E. 7th St. construction.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 74
-
-- **Affected Routes**: `Route 74`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 74
-
-[Official Agency Advisory](https://www.metrotransit.org/route/74)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 74
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 74: 
-Schedule will be adjusted due to completion of 46th St. & Hiawatha Ave. and E. 7th St. construction projects.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 83
-
-- **Affected Routes**: `Route 83`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 83
-
-[Official Agency Advisory](https://www.metrotransit.org/route/83)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 83
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 83: 
-Schedule will be adjusted for better connections at Rosedale Transit Center.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 87
-
-- **Affected Routes**: `Route 87`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 87
-
-[Official Agency Advisory](https://www.metrotransit.org/route/87)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 87
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 87: 
-Route will begin running every 30 minutes on Sundays.
-Schedule will be adjusted due to completion of Rosedale Transit Center construction.
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
 ### ℹ️ Route 94, METRO Gold Line: Service Advisory
 
 - **Affected Routes**: `Route 94` `METRO Gold Line`
@@ -2245,144 +1596,6 @@ Concordia Ave & Asbury St (eastbound)
 
 Get on/off westbound buses at:
 St Anthony Ave & Fry St (westbound)
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 225
-
-- **Affected Routes**: `Route 225`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 225
-
-[Official Agency Advisory](https://www.metrotransit.org/route/225)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 225
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 225: 
-Schedule will be adjusted for better connections at Rosedale Transit Center.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 227
-
-- **Affected Routes**: `Route 227`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 227
-
-[Official Agency Advisory](https://www.metrotransit.org/route/227)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 227
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 227: 
-Schedule will be adjusted for better connections at Rosedale Transit Center.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 540/542
-
-- **Affected Routes**: `Route 540`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 540/542
-
-> 🔄 **Detour Path**: buses will travel via American Blvd./Norman Center Dr. to W. 83rd St. to Normandale Lake Blvd.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/540)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 540/542
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 540: 
-Schedule will be adjusted to better reflect travel time.
-
-In Normandale Office Park, buses will travel via American Blvd./Norman Center Dr. to W. 83rd St. to Normandale Lake Blvd.
-
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 645
-
-- **Affected Routes**: `Route 645`
-- **Direction**: Eastbound
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 645
-
-> 🔄 **Detour Path**: Eastbound buses will travel on Wayzata Blvd. between General Mills Blvd. and Louisiana Ave. Park & Ride.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/645)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 645
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 645: 
-Eastbound buses will travel on Wayzata Blvd. between General Mills Blvd. and Louisiana Ave. Park & Ride.
-
-Stops will be added along Wayzata Blvd.
-
-Timepoint at Wayzata Blvd. & General Mills Blvd. will be removed.
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
-```
-
-</details>
-
----
-
-### ℹ️ Effective Saturday, Dec. 5, Service Changes Begin on Route 801
-
-- **Affected Routes**: `Route 801`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Effective Saturday, Dec. 5, service changes begin on Route 801
-
-[Official Agency Advisory](https://www.metrotransit.org/route/801)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Effective Saturday, Dec. 5, service changes begin on Route 801
-
-```text
-Effective Saturday, Dec. 5 the following service changes begin for Route 801: 
-Schedule will be adjusted for better connections at Rosedale Transit Center.
-View a preview of the updated schedule by selecting "Schedule effective Dec. 5" at the link shown.
 ```
 
 </details>
