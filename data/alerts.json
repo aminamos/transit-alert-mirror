@@ -1,252 +1,16 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-24T23:24:22.689Z",
-    "totalAlerts": 56,
-    "criticalCount": 23,
-    "moderateCount": 26,
+    "generatedAt": "2026-12-25T05:40:02.140Z",
+    "totalAlerts": 52,
+    "criticalCount": 18,
+    "moderateCount": 27,
     "minorCount": 7,
-    "affectedRoutesCount": 51,
+    "affectedRoutesCount": 47,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
-    {
-      "id": "56723",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO D Line: Northbound 4:53 PM Trip Canceled (MOA Transit Station Gate A)",
-      "summary": "Northbound D Line trip departing MOA Transit Station Gate A at 4:53 PM canceled today",
-      "affectedRoutes": [
-        "METRO D Line"
-      ],
-      "direction": "Northbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-24T23:13:00.000Z",
-        "end": "2026-12-25T01:07:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/dline",
-      "updatedAt": "2026-12-24T23:13:21.000Z",
-      "rawHeader": "Northbound D Line trip departing MOA Transit Station Gate A at 4:53 PM canceled today",
-      "rawDescription": ""
-    },
-    {
-      "id": "56715",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO E Line: Service Canceled",
-      "summary": "E Line trips departing Westgate Station - Gate A at 2:33 PM and departing Southdale Transit Center - Gate A at 3:47 PM canceled today",
-      "affectedRoutes": [
-        "METRO E Line"
-      ],
-      "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-24T20:40:00.000Z",
-        "end": "2026-12-24T23:46:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/eline",
-      "updatedAt": "2026-12-24T20:40:12.000Z",
-      "rawHeader": "E Line trips departing Westgate Station - Gate A at 2:33 PM and departing Southdale Transit Center - Gate A at 3:47 PM canceled today",
-      "rawDescription": ""
-    },
-    {
-      "id": "56721",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO E Line: Service Advisory",
-      "summary": "Southbound E Line trip departing Westgate Station - Gate A at 4:09 PM will start from Uptown Transit Station - Gate A at 4:45 PM today. Previous stops will be missed",
-      "affectedRoutes": [
-        "METRO E Line"
-      ],
-      "direction": "Southbound",
-      "intersections": [],
-      "closedStopIds": [
-        "1096",
-        "1100",
-        "17919",
-        "17921",
-        "17922",
-        "17923",
-        "17925",
-        "17927",
-        "17932",
-        "56521",
-        "15562",
-        "15881",
-        "15884",
-        "16112",
-        "16116",
-        "16119",
-        "16124",
-        "16154",
-        "16569"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "1096"
-        },
-        {
-          "id": "1100"
-        },
-        {
-          "id": "17919"
-        },
-        {
-          "id": "17921"
-        },
-        {
-          "id": "17922"
-        },
-        {
-          "id": "17923"
-        },
-        {
-          "id": "17925"
-        },
-        {
-          "id": "17927"
-        },
-        {
-          "id": "17932"
-        },
-        {
-          "id": "56521"
-        },
-        {
-          "id": "15562"
-        },
-        {
-          "id": "15881"
-        },
-        {
-          "id": "15884"
-        },
-        {
-          "id": "16112"
-        },
-        {
-          "id": "16116"
-        },
-        {
-          "id": "16119"
-        },
-        {
-          "id": "16124"
-        },
-        {
-          "id": "16154"
-        },
-        {
-          "id": "16569"
-        }
-      ],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-24T22:34:00.000Z",
-        "end": "2026-12-25T00:09:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/eline",
-      "updatedAt": "2026-12-24T22:35:33.000Z",
-      "rawHeader": "Southbound E Line trip departing Westgate Station - Gate A at 4:09 PM will start from Uptown Transit Station - Gate A at 4:45 PM today. Previous stops will be missed",
-      "rawDescription": ""
-    },
-    {
-      "id": "56719",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 14: Southbound 3:30 PM Trip Canceled (Robbinsdale Transit Center & Gate A)",
-      "summary": "Southbound Route 14 trip departing Robbinsdale Transit Center & Gate A at 3:30 PM canceled today due to medical emergency",
-      "affectedRoutes": [
-        "Route 14"
-      ],
-      "direction": "Southbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-24T21:50:00.000Z",
-        "end": "2026-12-24T23:35:00.000Z"
-      },
-      "cause": "MEDICAL_EMERGENCY",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/14",
-      "updatedAt": "2026-12-24T21:50:47.000Z",
-      "rawHeader": "Southbound Route 14 trip departing Robbinsdale Transit Center & Gate A at 3:30 PM canceled today due to medical emergency",
-      "rawDescription": ""
-    },
-    {
-      "id": "56722",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 25, Route 25A: Northbound 4:05 PM Trip Canceled (Leamington Ramp & Lower - Gate #7)",
-      "summary": "Northbound Route 25A trip departing Leamington Ramp & Lower - Gate #7 at 4:05 PM canceled today",
-      "affectedRoutes": [
-        "Route 25",
-        "Route 25A"
-      ],
-      "direction": "Northbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-24T22:36:00.000Z",
-        "end": "2026-12-24T23:54:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/25",
-      "updatedAt": "2026-12-24T22:36:24.000Z",
-      "rawHeader": "Northbound Route 25A trip departing Leamington Ramp & Lower - Gate #7 at 4:05 PM canceled today",
-      "rawDescription": ""
-    },
-    {
-      "id": "56720",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 71, Route 71B: Southbound 3:39 PM Trip Canceled (Interstate 35E Co Rd E Park & Ride & Walmart)",
-      "summary": "Southbound Route 71B trip departing Interstate 35E Co Rd E Park & Ride & Walmart at 3:39 PM canceled",
-      "affectedRoutes": [
-        "Route 71",
-        "Route 71B"
-      ],
-      "direction": "Southbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-24T21:58:00.000Z",
-        "end": "2026-12-24T23:31:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/71",
-      "updatedAt": "2026-12-24T21:58:45.000Z",
-      "rawHeader": "Southbound Route 71B trip departing Interstate 35E Co Rd E P&R & Walmart at 3:39 PM canceled",
-      "rawDescription": ""
-    },
     {
       "id": "55857",
       "agency": "Metro Transit",
@@ -445,13 +209,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-24T21:42:00.000Z",
-        "end": "2026-12-24T23:41:00.000Z"
+        "start": "2026-12-28T21:42:00.000Z",
+        "end": "2026-12-28T23:41:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-24T21:12:01.000Z",
+      "updatedAt": "2026-12-24T23:56:01.000Z",
       "rawHeader": "Southbound Route 470 trip departing Gateway Ramp & Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -471,13 +235,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-24T22:45:00.000Z",
-        "end": "2026-12-25T00:43:00.000Z"
+        "start": "2026-12-28T22:45:00.000Z",
+        "end": "2026-12-29T00:43:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "OTHER_EFFECT",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-24T22:15:00.000Z",
+      "updatedAt": "2026-12-25T00:58:01.000Z",
       "rawHeader": "Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -523,13 +287,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-24T22:31:00.000Z",
-        "end": "2026-12-25T00:25:00.000Z"
+        "start": "2026-12-25T22:31:00.000Z",
+        "end": "2026-12-26T00:25:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-24T22:01:01.000Z",
+      "updatedAt": "2026-12-25T00:40:01.000Z",
       "rawHeader": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -549,13 +313,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-24T21:27:00.000Z",
-        "end": "2026-12-24T23:34:00.000Z"
+        "start": "2026-12-28T21:27:00.000Z",
+        "end": "2026-12-28T23:34:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-24T20:57:01.000Z",
+      "updatedAt": "2026-12-24T23:49:01.000Z",
       "rawHeader": "Southbound Route 477 trips departing Gateway Ramp & Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -603,13 +367,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-24T21:45:00.000Z",
-        "end": "2026-12-24T23:34:00.000Z"
+        "start": "2026-12-28T21:45:00.000Z",
+        "end": "2026-12-28T23:34:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-24T21:15:01.000Z",
+      "updatedAt": "2026-12-24T23:49:01.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -629,13 +393,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-24T22:15:00.000Z",
-        "end": "2026-12-25T00:08:00.000Z"
+        "start": "2026-12-25T22:15:00.000Z",
+        "end": "2026-12-26T00:08:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-24T21:45:01.000Z",
+      "updatedAt": "2026-12-25T00:23:00.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -655,13 +419,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-24T21:13:00.000Z",
-        "end": "2026-12-25T01:42:00.000Z"
+        "start": "2026-12-28T21:13:00.000Z",
+        "end": "2026-12-29T01:42:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-24T20:43:01.000Z",
+      "updatedAt": "2026-12-25T01:57:01.000Z",
       "rawHeader": "Southbound Route 490 trips departing Oak St SE & 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -681,15 +445,44 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-24T22:33:00.000Z",
-        "end": "2026-12-25T00:57:00.000Z"
+        "start": "2026-12-25T22:33:00.000Z",
+        "end": "2026-12-26T00:57:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-24T22:03:01.000Z",
+      "updatedAt": "2026-12-25T01:12:01.000Z",
       "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
+    },
+    {
+      "id": "56725",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 540: Service Canceled",
+      "summary": "Route 540 trip departing MOA Transit Station Gate G at 5:25 PM and six other trips canceled today",
+      "affectedRoutes": [
+        "Route 540"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "departing Normandale Lake Blvd & 83rd St",
+        "05 PM\ndeparting Normandale Lake Blvd & 83rd St"
+      ],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-25T00:06:00.000Z",
+        "end": "2026-12-25T06:07:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/540",
+      "updatedAt": "2026-12-25T00:06:32.000Z",
+      "rawHeader": "Route 540 trip departing MOA Transit Station Gate G at 5:25 PM and six other trips canceled today",
+      "rawDescription": "Updated at 6:06 PM to cancel additional trips.\r\n\nAffected eastbound trips:\r\ndeparting Normandale Lake Blvd & 83rd St / 84th St at 9:05 PM\r\ndeparting Normandale Lake Blvd & 83rd St / 84th St at 10:35 PM\r\n\nAffected westbound trips:\r\ndeparting MOA Transit Station Gate G at 5:25 PM\r\ndeparting MOA Transit Station Gate G at 5:55 PM\r\ndeparting MOA Transit Station Gate G at 6:56 PM\r\ndeparting MOA Transit Station Gate G at 8:27 PM\r\ndeparting MOA Transit Station Gate G at 9:57 PM"
     },
     {
       "id": "54762",
@@ -761,6 +554,108 @@
       "updatedAt": "2026-12-21T08:30:02.000Z",
       "rawHeader": "METRO Blue Line: Fort Snelling Station Park & Ride North Lot closed temporarily beginning Mon Dec 21 until further notice due to staging of construction materials",
       "rawDescription": "Beginning Monday, Dec. 21, the Fort Snelling North Park & Ride lot will be closed until further notice to accommodate the staging of construction materials for the 2027 Renew the Blue project.\r\n\nAlternate Parking\r\n- Fort Snelling Park & Ride South Lot\r\n- 30th Avenue Park & Ride"
+    },
+    {
+      "id": "56732",
+      "agency": "Metro Transit",
+      "severity": "Moderate",
+      "title": "Buses Replacing Blue Line Between Fort Snelling Station and U.s. Bank Stadium Station",
+      "summary": "Buses replacing Blue Line between Fort Snelling Station and U.S. Bank Stadium Station",
+      "affectedRoutes": [
+        "METRO Blue Line"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "50th St & Minnehaha Park St"
+      ],
+      "closedStopIds": [
+        "56330",
+        "51428",
+        "51429",
+        "51430",
+        "51431",
+        "51432",
+        "51433",
+        "51426",
+        "51427",
+        "51413",
+        "51414",
+        "51415",
+        "51416",
+        "51417",
+        "51418",
+        "51411",
+        "51412",
+        "56338"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "56330"
+        },
+        {
+          "id": "51428"
+        },
+        {
+          "id": "51429"
+        },
+        {
+          "id": "51430"
+        },
+        {
+          "id": "51431"
+        },
+        {
+          "id": "51432"
+        },
+        {
+          "id": "51433"
+        },
+        {
+          "id": "51426"
+        },
+        {
+          "id": "51427"
+        },
+        {
+          "id": "51413"
+        },
+        {
+          "id": "51414"
+        },
+        {
+          "id": "51415"
+        },
+        {
+          "id": "51416"
+        },
+        {
+          "id": "51417"
+        },
+        {
+          "id": "51418"
+        },
+        {
+          "id": "51411"
+        },
+        {
+          "id": "51412"
+        },
+        {
+          "id": "56338"
+        }
+      ],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-25T02:09:00.000Z",
+        "end": "2026-12-25T07:39:18.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "DETOUR",
+      "url": "https://www.metrotransit.org/route/blue",
+      "updatedAt": "2026-12-25T05:36:13.000Z",
+      "rawHeader": "Buses replacing Blue Line between Fort Snelling Station and U.S. Bank Stadium Station",
+      "rawDescription": "In order to reduce delays and better serve customers we are extending the replacement bus service between Fort Snelling Station and U.S. Bank Stadium Station. We appreciate your patience as we work to restore light rail service. Information about boarding locations for replacement bus service can be found at: https://www.metrotransit.org/routes-services/closures/#BLU.\r\n\nAffected stops:\r\nFort Snelling Station (northbound)\r\nVA Medical Center Station (northbound)\r\n50th St / Minnehaha Park Station (northbound)\r\n46th St Station (northbound)\r\n38th St Station (northbound)\r\nLake St - Midtown Station (northbound)\r\nFranklin Ave Station (northbound)\r\nCedar Riverside Station (northbound)\r\nU.S. Bank Stadium Station (northbound)\r\nU.S. Bank Stadium Station (southbound)\r\nCedar Riverside Station (southbound)\r\nFranklin Ave Station (southbound)\r\nLake St Midtown Station (southbound)\r\n38th St Station (southbound)\r\n46th St Station (southbound)\r\n50th St / Minnehaha Park Station (southbound)\r\nVA Medical Center Station (southbound)\r\nFort Snelling Station (southbound)"
     },
     {
       "id": "45065",

@@ -2,134 +2,19 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-56-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-23-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-26-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-52-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-18-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-27-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-7-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-51-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-47-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-24T23:24:22.689Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-25T05:40:02.140Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO Blue Line** (2) • **METRO D Line** (1) • **METRO E Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (3) • **Route 14** (2) • **Route 18** (5) • **Route 25** (2) • **Route 25A** (1) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 71** (1) • **Route 71B** (1) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1) • **Systemwide** (1)
+**METRO Blue Line** (3) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (3) • **Route 14** (1) • **Route 18** (5) • **Route 25** (1) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1) • **Systemwide** (1)
 
 ## 🚨 Critical Disruptions
-
-### 🚨 METRO D Line: Northbound 4:53 PM Trip Canceled (MOA Transit Station Gate A)
-
-- **Affected Routes**: `METRO D Line`
-- **Direction**: Northbound
-- **Severity**: `Critical`
-
-**Summary**: Northbound D Line trip departing MOA Transit Station Gate A at 4:53 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/dline)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Northbound D Line trip departing MOA Transit Station Gate A at 4:53 PM canceled today
-
-</details>
-
----
-
-### 🚨 METRO E Line: Service Canceled
-
-- **Affected Routes**: `METRO E Line`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: E Line trips departing Westgate Station - Gate A at 2:33 PM and departing Southdale Transit Center - Gate A at 3:47 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/eline)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: E Line trips departing Westgate Station - Gate A at 2:33 PM and departing Southdale Transit Center - Gate A at 3:47 PM canceled today
-
-</details>
-
----
-
-### 🚨 METRO E Line: Service Advisory
-
-- **Affected Routes**: `METRO E Line`
-- **Direction**: Southbound
-- **Severity**: `Critical`
-- **Closed Stops**: Stop #1096, Stop #1100, Stop #17919, Stop #17921, Stop #17922, Stop #17923, Stop #17925, Stop #17927 *(+11 more)*
-
-**Summary**: Southbound E Line trip departing Westgate Station - Gate A at 4:09 PM will start from Uptown Transit Station - Gate A at 4:45 PM today. Previous stops will be missed
-
-[Official Agency Advisory](https://www.metrotransit.org/route/eline)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Southbound E Line trip departing Westgate Station - Gate A at 4:09 PM will start from Uptown Transit Station - Gate A at 4:45 PM today. Previous stops will be missed
-
-</details>
-
----
-
-### 🚨 Route 14: Southbound 3:30 PM Trip Canceled (Robbinsdale Transit Center & Gate A)
-
-- **Affected Routes**: `Route 14`
-- **Direction**: Southbound
-- **Severity**: `Critical`
-
-**Summary**: Southbound Route 14 trip departing Robbinsdale Transit Center & Gate A at 3:30 PM canceled today due to medical emergency
-
-[Official Agency Advisory](https://www.metrotransit.org/route/14)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Southbound Route 14 trip departing Robbinsdale Transit Center & Gate A at 3:30 PM canceled today due to medical emergency
-
-</details>
-
----
-
-### 🚨 Route 25, Route 25A: Northbound 4:05 PM Trip Canceled (Leamington Ramp & Lower - Gate #7)
-
-- **Affected Routes**: `Route 25` `Route 25A`
-- **Direction**: Northbound
-- **Severity**: `Critical`
-
-**Summary**: Northbound Route 25A trip departing Leamington Ramp & Lower - Gate #7 at 4:05 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/25)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Northbound Route 25A trip departing Leamington Ramp & Lower - Gate #7 at 4:05 PM canceled today
-
-</details>
-
----
-
-### 🚨 Route 71, Route 71B: Southbound 3:39 PM Trip Canceled (Interstate 35E Co Rd E Park & Ride & Walmart)
-
-- **Affected Routes**: `Route 71` `Route 71B`
-- **Direction**: Southbound
-- **Severity**: `Critical`
-
-**Summary**: Southbound Route 71B trip departing Interstate 35E Co Rd E Park & Ride & Walmart at 3:39 PM canceled
-
-[Official Agency Advisory](https://www.metrotransit.org/route/71)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Southbound Route 71B trip departing Interstate 35E Co Rd E P&R & Walmart at 3:39 PM canceled
-
-</details>
-
----
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
@@ -562,6 +447,42 @@ Please review the affected trips and check your route schedule for alternative t
 
 ---
 
+### 🚨 Route 540: Service Canceled
+
+- **Affected Routes**: `Route 540`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: departing Normandale Lake Blvd & 83rd St; 05 PM
+departing Normandale Lake Blvd & 83rd St
+
+**Summary**: Route 540 trip departing MOA Transit Station Gate G at 5:25 PM and six other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/540)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 540 trip departing MOA Transit Station Gate G at 5:25 PM and six other trips canceled today
+
+```text
+Updated at 6:06 PM to cancel additional trips.
+
+Affected eastbound trips:
+departing Normandale Lake Blvd & 83rd St / 84th St at 9:05 PM
+departing Normandale Lake Blvd & 83rd St / 84th St at 10:35 PM
+
+Affected westbound trips:
+departing MOA Transit Station Gate G at 5:25 PM
+departing MOA Transit Station Gate G at 5:55 PM
+departing MOA Transit Station Gate G at 6:56 PM
+departing MOA Transit Station Gate G at 8:27 PM
+departing MOA Transit Station Gate G at 9:57 PM
+```
+
+</details>
+
+---
+
 ## ⚠️ Moderate Detours & Changes
 
 ### ⚠️ METRO Blue Line: Service Advisory
@@ -611,6 +532,51 @@ Beginning Monday, Dec. 21, the Fort Snelling North Park & Ride lot will be close
 Alternate Parking
 - Fort Snelling Park & Ride South Lot
 - 30th Avenue Park & Ride
+```
+
+</details>
+
+---
+
+### ⚠️ Buses Replacing Blue Line Between Fort Snelling Station and U.s. Bank Stadium Station
+
+- **Affected Routes**: `METRO Blue Line`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Corridors & Intersections**: 50th St & Minnehaha Park St
+- **Closed Stops**: Stop #56330, Stop #51428, Stop #51429, Stop #51430, Stop #51431, Stop #51432, Stop #51433, Stop #51426 *(+10 more)*
+
+**Summary**: Buses replacing Blue Line between Fort Snelling Station and U.S. Bank Stadium Station
+
+[Official Agency Advisory](https://www.metrotransit.org/route/blue)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Buses replacing Blue Line between Fort Snelling Station and U.S. Bank Stadium Station
+
+```text
+In order to reduce delays and better serve customers we are extending the replacement bus service between Fort Snelling Station and U.S. Bank Stadium Station. We appreciate your patience as we work to restore light rail service. Information about boarding locations for replacement bus service can be found at: https://www.metrotransit.org/routes-services/closures/#BLU.
+
+Affected stops:
+Fort Snelling Station (northbound)
+VA Medical Center Station (northbound)
+50th St / Minnehaha Park Station (northbound)
+46th St Station (northbound)
+38th St Station (northbound)
+Lake St - Midtown Station (northbound)
+Franklin Ave Station (northbound)
+Cedar Riverside Station (northbound)
+U.S. Bank Stadium Station (northbound)
+U.S. Bank Stadium Station (southbound)
+Cedar Riverside Station (southbound)
+Franklin Ave Station (southbound)
+Lake St Midtown Station (southbound)
+38th St Station (southbound)
+46th St Station (southbound)
+50th St / Minnehaha Park Station (southbound)
+VA Medical Center Station (southbound)
+Fort Snelling Station (southbound)
 ```
 
 </details>
