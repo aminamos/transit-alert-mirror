@@ -1,16 +1,102 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-25T13:29:53.698Z",
+    "generatedAt": "2026-12-25T19:41:59.666Z",
     "totalAlerts": 50,
-    "criticalCount": 17,
-    "moderateCount": 26,
+    "criticalCount": 18,
+    "moderateCount": 25,
     "minorCount": 7,
-    "affectedRoutesCount": 46,
+    "affectedRoutesCount": 47,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
+    {
+      "id": "56743",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 4: Service Advisory",
+      "summary": "Northbound Route 4 trip departing 81st St W & Humboldt Ave S at 1:23 PM will start from Lyndale Ave S & 66th St W at 1:34 PM today due to mechanical issue. Previous stops will be missed",
+      "affectedRoutes": [
+        "Route 4"
+      ],
+      "direction": "Northbound",
+      "intersections": [
+        "23 PM will start from Lyndale Ave S & 66th St W"
+      ],
+      "closedStopIds": [
+        "49080",
+        "42083",
+        "42086",
+        "42088",
+        "3357",
+        "3361",
+        "3363",
+        "3365",
+        "50070",
+        "50231",
+        "57159",
+        "51868",
+        "51974",
+        "51975"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "49080"
+        },
+        {
+          "id": "42083"
+        },
+        {
+          "id": "42086"
+        },
+        {
+          "id": "42088"
+        },
+        {
+          "id": "3357"
+        },
+        {
+          "id": "3361"
+        },
+        {
+          "id": "3363"
+        },
+        {
+          "id": "3365"
+        },
+        {
+          "id": "50070"
+        },
+        {
+          "id": "50231"
+        },
+        {
+          "id": "57159"
+        },
+        {
+          "id": "51868"
+        },
+        {
+          "id": "51974"
+        },
+        {
+          "id": "51975"
+        }
+      ],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-25T19:23:00.000Z",
+        "end": "2026-12-25T21:16:00.000Z"
+      },
+      "cause": "TECHNICAL_PROBLEM",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/4",
+      "updatedAt": "2026-12-25T19:23:35.000Z",
+      "rawHeader": "Northbound Route 4 trip departing 81st St W & Humboldt Ave S at 1:23 PM will start from Lyndale Ave S & 66th St W at 1:34 PM today due to mechanical issue. Previous stops will be missed",
+      "rawDescription": ""
+    },
     {
       "id": "55857",
       "agency": "Metro Transit",
@@ -27,13 +113,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-25T13:01:00.000Z",
-        "end": "2026-12-25T14:49:00.000Z"
+        "start": "2026-12-28T13:01:00.000Z",
+        "end": "2026-12-28T14:49:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/440",
-      "updatedAt": "2026-12-25T12:31:01.000Z",
+      "updatedAt": "2026-12-25T15:04:01.000Z",
       "rawHeader": "Northbound Route 440 trip departing Cedar Ave & Apple Valley Stn NB Platform at 7:01 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -53,13 +139,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-25T12:26:00.000Z",
-        "end": "2026-12-25T14:11:00.000Z"
+        "start": "2026-12-28T12:26:00.000Z",
+        "end": "2026-12-28T14:11:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-25T11:56:00.000Z",
+      "updatedAt": "2026-12-25T14:26:00.000Z",
       "rawHeader": "Northbound Route 446 trip departing Diffley Rd & Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -79,13 +165,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-25T13:40:00.000Z",
-        "end": "2026-12-25T15:08:00.000Z"
+        "start": "2026-12-28T13:40:00.000Z",
+        "end": "2026-12-28T15:08:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-25T13:10:01.000Z",
+      "updatedAt": "2026-12-25T15:23:01.000Z",
       "rawHeader": "Southbound Route 446 trip departing 46th St Station & Gate J at 7:40 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -105,13 +191,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-25T13:08:00.000Z",
-        "end": "2026-12-25T14:56:00.000Z"
+        "start": "2026-12-28T13:08:00.000Z",
+        "end": "2026-12-28T14:56:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-25T12:38:01.000Z",
+      "updatedAt": "2026-12-25T15:11:01.000Z",
       "rawHeader": "Northbound Route 460 trip departing Savage P&R & Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -261,13 +347,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-25T12:35:00.000Z",
-        "end": "2026-12-25T14:12:00.000Z"
+        "start": "2026-12-28T12:35:00.000Z",
+        "end": "2026-12-28T14:12:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/475",
-      "updatedAt": "2026-12-25T12:05:01.000Z",
+      "updatedAt": "2026-12-25T14:27:00.000Z",
       "rawHeader": "Northbound Route 475 trip departing Cedar Ave & Apple Valley Stn NB Platform at 6:35 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -341,13 +427,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-25T11:54:00.000Z",
-        "end": "2026-12-25T15:03:00.000Z"
+        "start": "2026-12-28T11:54:00.000Z",
+        "end": "2026-12-28T15:03:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-25T11:24:01.000Z",
+      "updatedAt": "2026-12-25T15:18:01.000Z",
       "rawHeader": "Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave & Apple Valley Stn NB Platform at 7:19 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -635,52 +721,6 @@
       "updatedAt": "2026-12-15T21:55:37.000Z",
       "rawHeader": "Route 11 detoured off 2nd St NE from 13th Ave NE to 16th Ave NE from 12:30 PM to 2:00 PM on Fri Jan 1 due to Our Lady of the Cloud Parade",
       "rawDescription": "For northbound Route 11 get on/off buses at:\r\n2nd St NE & Broadway St - Stop #14672 (northbound)\r\n2nd St NE & 17th Ave NE - Stop #14660 (northbound)\r\n\nFor southbound Route 11 get on/off buses at:\r\n2nd St NE & 17th Ave NE - Stop #14661 (southbound)\r\n2nd St NE & 12th Ave NE - Stop #14669 (southbound)\r\n\nNorthbound buses will travel the regular route on 2nd St NE to 13th Ave NE, left on 13th Ave NE, right on Main St NE, right on 16th Ave NE, left on 2nd St NE, and resume the regular route.\r\n\nSouthbound buses will travel the regular route on 2nd St NE to 16th Ave NE, right on 16th Ave NE, left on Main St NE, left on 13th Ave NE, right on 2nd St NE, and resume the regular route.\r\n\nAffected stops:\r\n2nd St NE & 13th Ave NE - Stop #14668 (northbound)\r\n2nd St NE & 15th Ave NE - Stop #14664 (northbound)\r\n2nd St NE & 15th Ave NE - Stop #14665 (southbound)"
-    },
-    {
-      "id": "56346",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 11: Detour via 2nd St NE & 13th Ave N",
-      "summary": "Route 11 detoured off 2nd St NE from 13th Ave NE to 15th Ave NE from 11:00 AM to 1:00 PM on Fri Dec 25 due to St Cyril's Christmas Parade. Board at: 2nd St NE & 13th Ave NE - Stop #14668 (northbound); 2nd St NE & 17th Ave NE - Stop #14660 (northbound).",
-      "affectedRoutes": [
-        "Route 11"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "2nd St NE & 13th Ave N",
-        "2nd St NE & 17th Ave N",
-        "2nd St NE & 15th Ave N"
-      ],
-      "closedStopIds": [
-        "14664",
-        "14668",
-        "14660"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "14664",
-          "name": "2nd St NE & 15th Ave NE",
-          "direction": "northbound"
-        },
-        {
-          "id": "14668"
-        },
-        {
-          "id": "14660"
-        }
-      ],
-      "riderAlternative": "Board at: 2nd St NE & 13th Ave NE - Stop #14668 (northbound); 2nd St NE & 17th Ave NE - Stop #14660 (northbound)",
-      "detourDetails": "Northbound buses will travel the regular route on 2nd St NE to 13th Ave NE, left on 13th Ave NE, right on Main St NE, right on 15th Ave NE, left on 2nd St NE, and resume the regular route.",
-      "activePeriod": {
-        "start": "2026-12-25T17:00:00.000Z",
-        "end": "2026-12-25T19:00:00.000Z"
-      },
-      "cause": "OTHER_CAUSE",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/11",
-      "updatedAt": "2026-12-25T06:00:01.000Z",
-      "rawHeader": "Route 11 detoured off 2nd St NE from 13th Ave NE to 15th Ave NE from 11:00 AM to 1:00 PM on Fri Dec 25 due to St Cyril's Christmas Parade",
-      "rawDescription": "Get on/off northbound buses at:\r\n2nd St NE & 13th Ave NE - Stop #14668 (northbound)\r\n2nd St NE & 17th Ave NE - Stop #14660 (northbound)\r\n\nNo southbound stops are missed.\r\n\nNorthbound buses will travel the regular route on 2nd St NE to 13th Ave NE, left on 13th Ave NE, right on Main St NE, right on 15th Ave NE, left on 2nd St NE, and resume the regular route.\r\n\nSouthbound buses will travel the regular route on 2nd St NE to 15th Ave NE, right on 15th Ave NE, left on Main St NE, left on 13th Ave NE, right on 2nd St NE, and resume the regular route.\r\n\nAffected stops:\r\n2nd St NE & 15th Ave NE - Stop #14664 (northbound)"
     },
     {
       "id": "48754",
@@ -1204,7 +1244,7 @@
       "cause": "CONSTRUCTION",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/64",
-      "updatedAt": "2026-12-18T13:30:01.000Z",
+      "updatedAt": "2026-12-25T14:00:02.000Z",
       "rawHeader": "Beebe Rd & Mounds Park Academy - Stop #48194 (southbound) is closed for Route 64 beginning Fri Dec 18 at 8:00 AM until further notice due to construction",
       "rawDescription": "Get on/off buses at:\r\nBeebe Rd & Maple Pond Homes - Stop #5337 (southbound)\r\nBeebe Rd & Larpenteur Ave - Stop #5338 (southbound)"
     },
