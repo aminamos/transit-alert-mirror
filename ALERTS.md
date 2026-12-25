@@ -2,40 +2,19 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-50-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-18-red)](#-critical-disruptions)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-49-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
 [![Moderate](https://img.shields.io/badge/Moderate-25-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-7-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-47-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-46-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-25T19:41:59.666Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-25T23:50:29.155Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 4** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (5) • **Route 25** (1) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1) • **Systemwide** (1)
+**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (5) • **Route 25** (1) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1) • **Systemwide** (1)
 
 ## 🚨 Critical Disruptions
-
-### 🚨 Route 4: Service Advisory
-
-- **Affected Routes**: `Route 4`
-- **Direction**: Northbound
-- **Severity**: `Critical`
-- **Corridors & Intersections**: 23 PM will start from Lyndale Ave S & 66th St W
-- **Closed Stops**: Stop #49080, Stop #42083, Stop #42086, Stop #42088, Stop #3357, Stop #3361, Stop #3363, Stop #3365 *(+6 more)*
-
-**Summary**: Northbound Route 4 trip departing 81st St W & Humboldt Ave S at 1:23 PM will start from Lyndale Ave S & 66th St W at 1:34 PM today due to mechanical issue. Previous stops will be missed
-
-[Official Agency Advisory](https://www.metrotransit.org/route/4)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Northbound Route 4 trip departing 81st St W & Humboldt Ave S at 1:23 PM will start from Lyndale Ave S & 66th St W at 1:34 PM today due to mechanical issue. Previous stops will be missed
-
-</details>
-
----
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 

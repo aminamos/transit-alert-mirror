@@ -1,102 +1,16 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-25T19:41:59.666Z",
-    "totalAlerts": 50,
-    "criticalCount": 18,
+    "generatedAt": "2026-12-25T23:50:29.155Z",
+    "totalAlerts": 49,
+    "criticalCount": 17,
     "moderateCount": 25,
     "minorCount": 7,
-    "affectedRoutesCount": 47,
+    "affectedRoutesCount": 46,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
-    {
-      "id": "56743",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 4: Service Advisory",
-      "summary": "Northbound Route 4 trip departing 81st St W & Humboldt Ave S at 1:23 PM will start from Lyndale Ave S & 66th St W at 1:34 PM today due to mechanical issue. Previous stops will be missed",
-      "affectedRoutes": [
-        "Route 4"
-      ],
-      "direction": "Northbound",
-      "intersections": [
-        "23 PM will start from Lyndale Ave S & 66th St W"
-      ],
-      "closedStopIds": [
-        "49080",
-        "42083",
-        "42086",
-        "42088",
-        "3357",
-        "3361",
-        "3363",
-        "3365",
-        "50070",
-        "50231",
-        "57159",
-        "51868",
-        "51974",
-        "51975"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "49080"
-        },
-        {
-          "id": "42083"
-        },
-        {
-          "id": "42086"
-        },
-        {
-          "id": "42088"
-        },
-        {
-          "id": "3357"
-        },
-        {
-          "id": "3361"
-        },
-        {
-          "id": "3363"
-        },
-        {
-          "id": "3365"
-        },
-        {
-          "id": "50070"
-        },
-        {
-          "id": "50231"
-        },
-        {
-          "id": "57159"
-        },
-        {
-          "id": "51868"
-        },
-        {
-          "id": "51974"
-        },
-        {
-          "id": "51975"
-        }
-      ],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-25T19:23:00.000Z",
-        "end": "2026-12-25T21:16:00.000Z"
-      },
-      "cause": "TECHNICAL_PROBLEM",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/4",
-      "updatedAt": "2026-12-25T19:23:35.000Z",
-      "rawHeader": "Northbound Route 4 trip departing 81st St W & Humboldt Ave S at 1:23 PM will start from Lyndale Ave S & 66th St W at 1:34 PM today due to mechanical issue. Previous stops will be missed",
-      "rawDescription": ""
-    },
     {
       "id": "55857",
       "agency": "Metro Transit",
@@ -379,7 +293,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-25T06:00:01.000Z",
+      "updatedAt": "2026-12-25T22:01:01.000Z",
       "rawHeader": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -485,7 +399,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-25T06:00:01.000Z",
+      "updatedAt": "2026-12-25T21:45:02.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -537,7 +451,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-25T06:00:01.000Z",
+      "updatedAt": "2026-12-25T22:03:01.000Z",
       "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
