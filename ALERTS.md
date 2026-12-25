@@ -2,17 +2,17 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-52-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-18-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-27-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-50-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-26-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-7-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-47-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-46-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-25T05:40:02.140Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-25T13:29:53.698Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO Blue Line** (3) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (3) • **Route 14** (1) • **Route 18** (5) • **Route 25** (1) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1) • **Systemwide** (1)
+**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (3) • **Route 14** (1) • **Route 18** (5) • **Route 25** (1) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1) • **Systemwide** (1)
 
 ## 🚨 Critical Disruptions
 
@@ -447,42 +447,6 @@ Please review the affected trips and check your route schedule for alternative t
 
 ---
 
-### 🚨 Route 540: Service Canceled
-
-- **Affected Routes**: `Route 540`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-- **Corridors & Intersections**: departing Normandale Lake Blvd & 83rd St; 05 PM
-departing Normandale Lake Blvd & 83rd St
-
-**Summary**: Route 540 trip departing MOA Transit Station Gate G at 5:25 PM and six other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/540)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 540 trip departing MOA Transit Station Gate G at 5:25 PM and six other trips canceled today
-
-```text
-Updated at 6:06 PM to cancel additional trips.
-
-Affected eastbound trips:
-departing Normandale Lake Blvd & 83rd St / 84th St at 9:05 PM
-departing Normandale Lake Blvd & 83rd St / 84th St at 10:35 PM
-
-Affected westbound trips:
-departing MOA Transit Station Gate G at 5:25 PM
-departing MOA Transit Station Gate G at 5:55 PM
-departing MOA Transit Station Gate G at 6:56 PM
-departing MOA Transit Station Gate G at 8:27 PM
-departing MOA Transit Station Gate G at 9:57 PM
-```
-
-</details>
-
----
-
 ## ⚠️ Moderate Detours & Changes
 
 ### ⚠️ METRO Blue Line: Service Advisory
@@ -532,51 +496,6 @@ Beginning Monday, Dec. 21, the Fort Snelling North Park & Ride lot will be close
 Alternate Parking
 - Fort Snelling Park & Ride South Lot
 - 30th Avenue Park & Ride
-```
-
-</details>
-
----
-
-### ⚠️ Buses Replacing Blue Line Between Fort Snelling Station and U.s. Bank Stadium Station
-
-- **Affected Routes**: `METRO Blue Line`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: 50th St & Minnehaha Park St
-- **Closed Stops**: Stop #56330, Stop #51428, Stop #51429, Stop #51430, Stop #51431, Stop #51432, Stop #51433, Stop #51426 *(+10 more)*
-
-**Summary**: Buses replacing Blue Line between Fort Snelling Station and U.S. Bank Stadium Station
-
-[Official Agency Advisory](https://www.metrotransit.org/route/blue)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Buses replacing Blue Line between Fort Snelling Station and U.S. Bank Stadium Station
-
-```text
-In order to reduce delays and better serve customers we are extending the replacement bus service between Fort Snelling Station and U.S. Bank Stadium Station. We appreciate your patience as we work to restore light rail service. Information about boarding locations for replacement bus service can be found at: https://www.metrotransit.org/routes-services/closures/#BLU.
-
-Affected stops:
-Fort Snelling Station (northbound)
-VA Medical Center Station (northbound)
-50th St / Minnehaha Park Station (northbound)
-46th St Station (northbound)
-38th St Station (northbound)
-Lake St - Midtown Station (northbound)
-Franklin Ave Station (northbound)
-Cedar Riverside Station (northbound)
-U.S. Bank Stadium Station (northbound)
-U.S. Bank Stadium Station (southbound)
-Cedar Riverside Station (southbound)
-Franklin Ave Station (southbound)
-Lake St Midtown Station (southbound)
-38th St Station (southbound)
-46th St Station (southbound)
-50th St / Minnehaha Park Station (southbound)
-VA Medical Center Station (southbound)
-Fort Snelling Station (southbound)
 ```
 
 </details>

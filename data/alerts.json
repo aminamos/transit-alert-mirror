@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-25T05:40:02.140Z",
-    "totalAlerts": 52,
-    "criticalCount": 18,
-    "moderateCount": 27,
+    "generatedAt": "2026-12-25T13:29:53.698Z",
+    "totalAlerts": 50,
+    "criticalCount": 17,
+    "moderateCount": 26,
     "minorCount": 7,
-    "affectedRoutesCount": 47,
+    "affectedRoutesCount": 46,
     "agencies": [
       "Metro Transit"
     ]
@@ -33,7 +33,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/440",
-      "updatedAt": "2026-12-24T15:04:01.000Z",
+      "updatedAt": "2026-12-25T12:31:01.000Z",
       "rawHeader": "Northbound Route 440 trip departing Cedar Ave & Apple Valley Stn NB Platform at 7:01 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -59,7 +59,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-24T14:26:01.000Z",
+      "updatedAt": "2026-12-25T11:56:00.000Z",
       "rawHeader": "Northbound Route 446 trip departing Diffley Rd & Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -85,7 +85,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-24T15:23:00.000Z",
+      "updatedAt": "2026-12-25T13:10:01.000Z",
       "rawHeader": "Southbound Route 446 trip departing 46th St Station & Gate J at 7:40 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -111,7 +111,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-24T15:11:00.000Z",
+      "updatedAt": "2026-12-25T12:38:01.000Z",
       "rawHeader": "Northbound Route 460 trip departing Savage P&R & Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -157,13 +157,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-24T09:00:00.000Z",
-        "end": "2026-12-25T08:30:00.000Z"
+        "start": "2026-12-28T09:00:00.000Z",
+        "end": "2026-12-29T08:30:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-24T08:30:01.000Z",
+      "updatedAt": "2026-12-25T08:45:01.000Z",
       "rawHeader": "Southbound Route 460 trip departing Gateway Ramp & Platform at 3:36 PM, at 4:15 PM, and at 4:50 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "Affected southbound trips:\r\ndeparting Gateway Ramp & Platform at 3:36 PM\r\ndeparting Gateway Ramp & Platform at 4:15 PM\r\ndeparting Gateway Ramp & Platform at 4:50 PM\r\n\nMVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -267,7 +267,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/475",
-      "updatedAt": "2026-12-24T14:27:01.000Z",
+      "updatedAt": "2026-12-25T12:05:01.000Z",
       "rawHeader": "Northbound Route 475 trip departing Cedar Ave & Apple Valley Stn NB Platform at 6:35 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -293,7 +293,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-25T00:40:01.000Z",
+      "updatedAt": "2026-12-25T06:00:01.000Z",
       "rawHeader": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -347,7 +347,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-24T15:18:00.000Z",
+      "updatedAt": "2026-12-25T11:24:01.000Z",
       "rawHeader": "Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave & Apple Valley Stn NB Platform at 7:19 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -399,7 +399,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-25T00:23:00.000Z",
+      "updatedAt": "2026-12-25T06:00:01.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -451,38 +451,9 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-25T01:12:01.000Z",
+      "updatedAt": "2026-12-25T06:00:01.000Z",
       "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
-    },
-    {
-      "id": "56725",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 540: Service Canceled",
-      "summary": "Route 540 trip departing MOA Transit Station Gate G at 5:25 PM and six other trips canceled today",
-      "affectedRoutes": [
-        "Route 540"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "departing Normandale Lake Blvd & 83rd St",
-        "05 PM\ndeparting Normandale Lake Blvd & 83rd St"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-25T00:06:00.000Z",
-        "end": "2026-12-25T06:07:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/540",
-      "updatedAt": "2026-12-25T00:06:32.000Z",
-      "rawHeader": "Route 540 trip departing MOA Transit Station Gate G at 5:25 PM and six other trips canceled today",
-      "rawDescription": "Updated at 6:06 PM to cancel additional trips.\r\n\nAffected eastbound trips:\r\ndeparting Normandale Lake Blvd & 83rd St / 84th St at 9:05 PM\r\ndeparting Normandale Lake Blvd & 83rd St / 84th St at 10:35 PM\r\n\nAffected westbound trips:\r\ndeparting MOA Transit Station Gate G at 5:25 PM\r\ndeparting MOA Transit Station Gate G at 5:55 PM\r\ndeparting MOA Transit Station Gate G at 6:56 PM\r\ndeparting MOA Transit Station Gate G at 8:27 PM\r\ndeparting MOA Transit Station Gate G at 9:57 PM"
     },
     {
       "id": "54762",
@@ -554,108 +525,6 @@
       "updatedAt": "2026-12-21T08:30:02.000Z",
       "rawHeader": "METRO Blue Line: Fort Snelling Station Park & Ride North Lot closed temporarily beginning Mon Dec 21 until further notice due to staging of construction materials",
       "rawDescription": "Beginning Monday, Dec. 21, the Fort Snelling North Park & Ride lot will be closed until further notice to accommodate the staging of construction materials for the 2027 Renew the Blue project.\r\n\nAlternate Parking\r\n- Fort Snelling Park & Ride South Lot\r\n- 30th Avenue Park & Ride"
-    },
-    {
-      "id": "56732",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Buses Replacing Blue Line Between Fort Snelling Station and U.s. Bank Stadium Station",
-      "summary": "Buses replacing Blue Line between Fort Snelling Station and U.S. Bank Stadium Station",
-      "affectedRoutes": [
-        "METRO Blue Line"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "50th St & Minnehaha Park St"
-      ],
-      "closedStopIds": [
-        "56330",
-        "51428",
-        "51429",
-        "51430",
-        "51431",
-        "51432",
-        "51433",
-        "51426",
-        "51427",
-        "51413",
-        "51414",
-        "51415",
-        "51416",
-        "51417",
-        "51418",
-        "51411",
-        "51412",
-        "56338"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "56330"
-        },
-        {
-          "id": "51428"
-        },
-        {
-          "id": "51429"
-        },
-        {
-          "id": "51430"
-        },
-        {
-          "id": "51431"
-        },
-        {
-          "id": "51432"
-        },
-        {
-          "id": "51433"
-        },
-        {
-          "id": "51426"
-        },
-        {
-          "id": "51427"
-        },
-        {
-          "id": "51413"
-        },
-        {
-          "id": "51414"
-        },
-        {
-          "id": "51415"
-        },
-        {
-          "id": "51416"
-        },
-        {
-          "id": "51417"
-        },
-        {
-          "id": "51418"
-        },
-        {
-          "id": "51411"
-        },
-        {
-          "id": "51412"
-        },
-        {
-          "id": "56338"
-        }
-      ],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-25T02:09:00.000Z",
-        "end": "2026-12-25T07:39:18.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/blue",
-      "updatedAt": "2026-12-25T05:36:13.000Z",
-      "rawHeader": "Buses replacing Blue Line between Fort Snelling Station and U.S. Bank Stadium Station",
-      "rawDescription": "In order to reduce delays and better serve customers we are extending the replacement bus service between Fort Snelling Station and U.S. Bank Stadium Station. We appreciate your patience as we work to restore light rail service. Information about boarding locations for replacement bus service can be found at: https://www.metrotransit.org/routes-services/closures/#BLU.\r\n\nAffected stops:\r\nFort Snelling Station (northbound)\r\nVA Medical Center Station (northbound)\r\n50th St / Minnehaha Park Station (northbound)\r\n46th St Station (northbound)\r\n38th St Station (northbound)\r\nLake St - Midtown Station (northbound)\r\nFranklin Ave Station (northbound)\r\nCedar Riverside Station (northbound)\r\nU.S. Bank Stadium Station (northbound)\r\nU.S. Bank Stadium Station (southbound)\r\nCedar Riverside Station (southbound)\r\nFranklin Ave Station (southbound)\r\nLake St Midtown Station (southbound)\r\n38th St Station (southbound)\r\n46th St Station (southbound)\r\n50th St / Minnehaha Park Station (southbound)\r\nVA Medical Center Station (southbound)\r\nFort Snelling Station (southbound)"
     },
     {
       "id": "45065",
@@ -809,7 +678,7 @@
       "cause": "OTHER_CAUSE",
       "effect": "DETOUR",
       "url": "https://www.metrotransit.org/route/11",
-      "updatedAt": "2026-12-24T06:00:01.000Z",
+      "updatedAt": "2026-12-25T06:00:01.000Z",
       "rawHeader": "Route 11 detoured off 2nd St NE from 13th Ave NE to 15th Ave NE from 11:00 AM to 1:00 PM on Fri Dec 25 due to St Cyril's Christmas Parade",
       "rawDescription": "Get on/off northbound buses at:\r\n2nd St NE & 13th Ave NE - Stop #14668 (northbound)\r\n2nd St NE & 17th Ave NE - Stop #14660 (northbound)\r\n\nNo southbound stops are missed.\r\n\nNorthbound buses will travel the regular route on 2nd St NE to 13th Ave NE, left on 13th Ave NE, right on Main St NE, right on 15th Ave NE, left on 2nd St NE, and resume the regular route.\r\n\nSouthbound buses will travel the regular route on 2nd St NE to 15th Ave NE, right on 15th Ave NE, left on Main St NE, left on 13th Ave NE, right on 2nd St NE, and resume the regular route.\r\n\nAffected stops:\r\n2nd St NE & 15th Ave NE - Stop #14664 (northbound)"
     },
@@ -2114,7 +1983,7 @@
       },
       "cause": "HOLIDAY",
       "effect": "OTHER_EFFECT",
-      "updatedAt": "2026-12-24T09:01:01.000Z",
+      "updatedAt": "2026-12-25T09:01:01.000Z",
       "rawHeader": "Service advisory on Fri Dec 25: refer to Sunday schedules for the holiday",
       "rawDescription": "On Friday December 25, online schedules and Nextrip may not reflect all service that is actually running. Customers should refer to Sunday/Holiday schedules to verify Christmas Day service."
     }
