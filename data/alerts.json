@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-26T12:48:34.735Z",
-    "totalAlerts": 48,
-    "criticalCount": 17,
+    "generatedAt": "2026-12-26T17:58:57.139Z",
+    "totalAlerts": 50,
+    "criticalCount": 19,
     "moderateCount": 25,
     "minorCount": 6,
     "affectedRoutesCount": 45,
@@ -11,6 +11,58 @@
     ]
   },
   "alerts": [
+    {
+      "id": "56756",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 14: Northbound 10:25 AM Trip Canceled (66th St E & Richfield Pkwy / 16th Ave)",
+      "summary": "Northbound Route 14 trip departing 66th St E & Richfield Pkwy / 16th Ave at 10:25 AM canceled today due to mechanical issue",
+      "affectedRoutes": [
+        "Route 14"
+      ],
+      "direction": "Northbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-26T16:29:00.000Z",
+        "end": "2026-12-26T18:29:00.000Z"
+      },
+      "cause": "TECHNICAL_PROBLEM",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/14",
+      "updatedAt": "2026-12-26T16:29:24.000Z",
+      "rawHeader": "Northbound Route 14 trip departing 66th St E & Richfield Pkwy / 16th Ave at 10:25 AM canceled today due to mechanical issue",
+      "rawDescription": ""
+    },
+    {
+      "id": "56757",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 74: Westbound 11:19 AM Trip Canceled (Sun Ray Transit Center & Gate D)",
+      "summary": "Westbound Route 74 trip departing Sun Ray Transit Center & Gate D at 11:19 AM canceled today due to medical emergency",
+      "affectedRoutes": [
+        "Route 74"
+      ],
+      "direction": "Westbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-26T17:44:00.000Z",
+        "end": "2026-12-26T19:17:00.000Z"
+      },
+      "cause": "MEDICAL_EMERGENCY",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/74",
+      "updatedAt": "2026-12-26T17:44:42.000Z",
+      "rawHeader": "Westbound Route 74 trip departing Sun Ray Transit Center & Gate D at 11:19 AM canceled today due to medical emergency",
+      "rawDescription": ""
+    },
     {
       "id": "55857",
       "agency": "Metro Transit",
