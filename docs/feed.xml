@@ -4,26 +4,35 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Sat, 26 Dec 2026 17:58:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:41:03 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] Route 14: Northbound 10:25 AM Trip Canceled (66th St E &amp; Richfield Pkwy / 16th Ave)</title>
+      <title>[Critical] Route 14: Southbound 2:53 PM Trip Canceled (Bloomington Ave S &amp; Lake St E)</title>
       <link>https://www.metrotransit.org/route/14</link>
-      <guid isPermaLink="false">Metro Transit-56756-2026-12-26T16:29:24.000Z</guid>
-      <pubDate>Sat, 26 Dec 2026 16:29:24 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-56768-2026-12-26T21:15:16.000Z</guid>
+      <pubDate>Sat, 26 Dec 2026 21:15:16 GMT</pubDate>
       <category>Critical</category>
       <category>Route 14</category>
-      <description>Northbound Route 14 trip departing 66th St E &amp; Richfield Pkwy / 16th Ave at 10:25 AM canceled today due to mechanical issue</description>
+      <description>Southbound Route 14 trip departing Bloomington Ave S &amp; Lake St E at 2:53 PM canceled today</description>
     </item>
     <item>
-      <title>[Critical] Route 74: Westbound 11:19 AM Trip Canceled (Sun Ray Transit Center &amp; Gate D)</title>
-      <link>https://www.metrotransit.org/route/74</link>
-      <guid isPermaLink="false">Metro Transit-56757-2026-12-26T17:44:42.000Z</guid>
-      <pubDate>Sat, 26 Dec 2026 17:44:42 GMT</pubDate>
+      <title>[Critical] Route 63: Eastbound 2:50 PM Trip Canceled (Cretin Ave &amp; Marshall Ave)</title>
+      <link>https://www.metrotransit.org/route/63</link>
+      <guid isPermaLink="false">Metro Transit-56767-2026-12-26T21:11:51.000Z</guid>
+      <pubDate>Sat, 26 Dec 2026 21:11:51 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 74</category>
-      <description>Westbound Route 74 trip departing Sun Ray Transit Center &amp; Gate D at 11:19 AM canceled today due to medical emergency</description>
+      <category>Route 63</category>
+      <description>Eastbound Route 63 trip departing Cretin Ave &amp; Marshall Ave at 2:50 PM canceled today</description>
+    </item>
+    <item>
+      <title>[Critical] Route 219: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/219</link>
+      <guid isPermaLink="false">Metro Transit-56758-2026-12-26T18:46:01.000Z</guid>
+      <pubDate>Sat, 26 Dec 2026 18:46:01 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 219</category>
+      <description>Route 219 trip departing Sun Ray Transit Center &amp; Gate B at 1:16 PM and two other trips canceled today</description>
     </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
@@ -195,6 +204,15 @@
       <category>Moderate</category>
       <category>METRO Blue Line</category>
       <description>METRO Blue Line: Fort Snelling Station Park &amp; Ride North Lot closed temporarily beginning Mon Dec 21 until further notice due to staging of construction materials</description>
+    </item>
+    <item>
+      <title>[Moderate] METRO Blue Line, METRO Green Line: Service Advisory</title>
+      <link>https://github.com/aminamos/transit-alert-mirror</link>
+      <guid isPermaLink="false">Metro Transit-56766-2026-12-26T20:14:58.000Z</guid>
+      <pubDate>Sat, 26 Dec 2026 20:14:58 GMT</pubDate>
+      <category>Moderate</category>
+      <category>METRO Blue Line, METRO Green Line</category>
+      <description>METRO Blue Line and Green Line service advisory: Transfer between trains at Government Plaza Station during the Vikings game on 12/26 from 4pm - 11:30pm</description>
     </item>
     <item>
       <title>[Moderate] Route 9: Stop Closed at Cedar Lake Rd &amp; Ridge Dr</title>
