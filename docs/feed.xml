@@ -4,7 +4,7 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Sat, 26 Dec 2026 05:35:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:48:34 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
@@ -190,8 +190,8 @@
     <item>
       <title>[Moderate] Route 11: Detour via 2nd St NE &amp; Broadway St</title>
       <link>https://www.metrotransit.org/route/11</link>
-      <guid isPermaLink="false">Metro Transit-56143-2026-12-15T21:55:37.000Z</guid>
-      <pubDate>Tue, 15 Dec 2026 21:55:37 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-56143-2026-12-26T06:00:01.000Z</guid>
+      <pubDate>Sat, 26 Dec 2026 06:00:01 GMT</pubDate>
       <category>Moderate</category>
       <category>Route 11</category>
       <description>Route 11 detoured off 2nd St NE from 13th Ave NE to 16th Ave NE from 12:30 PM to 2:00 PM on Fri Jan 1 due to Our Lady of the Cloud Parade. Board at: 2nd St NE &amp; Broadway St - Stop #14672 (northbound); 2nd St NE &amp; 17th Ave NE - Stop #14660 (northbound). | Action: Board at: 2nd St NE &amp; Broadway St - Stop #14672 (northbound); 2nd St NE &amp; 17th Ave NE - Stop #14660 (northbound)</description>
@@ -438,15 +438,6 @@
       <category>Minor</category>
       <category>Route 94, METRO Gold Line</category>
       <description>Concordia Ave &amp; Snelling Ave - Stop #18665 (eastbound) and St Anthony Ave &amp; Snelling Ave N - Stop #57088 (westbound) are temporarily moving for Route 94 beginning Fri Jul 31 at 4:00 AM until further notice due to Gold Line Extension construction. Board at: Concordia Ave &amp; Asbury St (eastbound). | Action: Board at: Concordia Ave &amp; Asbury St (eastbound)</description>
-    </item>
-    <item>
-      <title>[Minor] Service Advisory on Fri Dec 25: Refer to Sunday Schedules for the Holiday</title>
-      <link>https://github.com/aminamos/transit-alert-mirror</link>
-      <guid isPermaLink="false">Metro Transit-56578-2026-12-25T09:01:01.000Z</guid>
-      <pubDate>Fri, 25 Dec 2026 09:01:01 GMT</pubDate>
-      <category>Minor</category>
-      <category>Systemwide</category>
-      <description>Service advisory on Fri Dec 25: refer to Sunday schedules for the holiday</description>
     </item>
   </channel>
 </rss>

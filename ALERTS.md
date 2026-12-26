@@ -2,17 +2,17 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-49-blue)](#)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-48-blue)](#)
 [![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
 [![Moderate](https://img.shields.io/badge/Moderate-25-orange)](#-moderate-detours--changes)
-[![Minor](https://img.shields.io/badge/Minor-7-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-46-brightgreen)](#-routes-index)
+[![Minor](https://img.shields.io/badge/Minor-6-lightgrey)](#-minor-advisories)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-45-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-26T05:35:24.221Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-26T12:48:34.735Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (5) • **Route 25** (1) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1) • **Systemwide** (1)
+**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (5) • **Route 25** (1) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
 
@@ -1468,27 +1468,6 @@ Concordia Ave & Asbury St (eastbound)
 
 Get on/off westbound buses at:
 St Anthony Ave & Fry St (westbound)
-```
-
-</details>
-
----
-
-### ℹ️ Service Advisory on Fri Dec 25: Refer to Sunday Schedules for the Holiday
-
-- **Affected Routes**: `Systemwide`
-- **Direction**: All
-- **Severity**: `Minor`
-
-**Summary**: Service advisory on Fri Dec 25: refer to Sunday schedules for the holiday
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Service advisory on Fri Dec 25: refer to Sunday schedules for the holiday
-
-```text
-On Friday December 25, online schedules and Nextrip may not reflect all service that is actually running. Customers should refer to Sunday/Holiday schedules to verify Christmas Day service.
 ```
 
 </details>
