@@ -4,9 +4,27 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Sun, 27 Dec 2026 08:36:46 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:59:21 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
+    <item>
+      <title>[Critical] METRO Orange Line: Northbound 9:50 AM Trip Canceled (Burnsville Heart of the City Station)</title>
+      <link>https://www.metrotransit.org/route/orange</link>
+      <guid isPermaLink="false">Metro Transit-56780-2026-12-27T15:42:53.000Z</guid>
+      <pubDate>Sun, 27 Dec 2026 15:42:53 GMT</pubDate>
+      <category>Critical</category>
+      <category>METRO Orange Line</category>
+      <description>Northbound Orange Line trip departing Burnsville Heart of the City Station at 9:50 AM canceled today due to mechanical issue</description>
+    </item>
+    <item>
+      <title>[Critical] Route 323: Eastbound 10:05 AM Trip Canceled (Sun Ray Transit Center &amp; Gate C)</title>
+      <link>https://www.metrotransit.org/route/323</link>
+      <guid isPermaLink="false">Metro Transit-56779-2026-12-27T15:35:01.000Z</guid>
+      <pubDate>Sun, 27 Dec 2026 15:35:01 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 323</category>
+      <description>Eastbound Route 323 trip departing Sun Ray Transit Center &amp; Gate C at 10:05 AM canceled today due to maintenance work</description>
+    </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
       <link>https://www.metrotransit.org/route/440</link>
