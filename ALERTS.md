@@ -2,58 +2,19 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-51-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-19-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-26-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-48-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-25-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-6-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-46-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-45-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-27T01:20:06.903Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-27T08:36:46.085Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO Blue Line** (3) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (5) • **Route 25** (1) • **Route 27** (2) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (3) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (5) • **Route 25** (1) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
-
-### 🚨 Route 27: Service Canceled
-
-- **Affected Routes**: `Route 27`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 27 trips departing Uptown Transit Station - Gates D/E at 6:00 PM and departing Aldi Driveway & Wendys at 6:45 PM canceled today due to mechanical issue
-
-[Official Agency Advisory](https://www.metrotransit.org/route/27)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 27 trips departing Uptown Transit Station - Gates D/E at 6:00 PM and departing Aldi Driveway & Wendys at 6:45 PM canceled today due to mechanical issue
-
-</details>
-
----
-
-### 🚨 Route 64: Westbound 6:10 PM Trip Canceled (Maplewood Mall Transit Center & Gate D/E)
-
-- **Affected Routes**: `Route 64`
-- **Direction**: Westbound
-- **Severity**: `Critical`
-- **Closed Stops**: Stop #11798, Stop #11799, Stop #11800, Stop #11801, Stop #11803, Stop #11804, Stop #11806, Stop #11807 *(+45 more)*
-
-**Summary**: Westbound Route 64 trip departing Maplewood Mall Transit Center & Gate D/E at 6:10 PM canceled from White Bear & Larpenteur at 6:28 PM today due to traffic
-
-[Official Agency Advisory](https://www.metrotransit.org/route/64)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Westbound Route 64 trip departing Maplewood Mall Transit Center & Gate D/E at 6:10 PM canceled from White Bear & Larpenteur at 6:28 PM today due to traffic
-
-</details>
-
----
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
@@ -535,28 +496,6 @@ Beginning Monday, Dec. 21, the Fort Snelling North Park & Ride lot will be close
 Alternate Parking
 - Fort Snelling Park & Ride South Lot
 - 30th Avenue Park & Ride
-```
-
-</details>
-
----
-
-### ⚠️ METRO Blue Line, METRO Green Line: Service Advisory
-
-- **Affected Routes**: `METRO Blue Line` `METRO Green Line`
-- **Direction**: All
-- **Severity**: `Moderate`
-- **Closed Stops**: Stop #56330, Stop #56338
-
-**Summary**: METRO Blue Line and Green Line service advisory: Transfer between trains at Government Plaza Station during the Vikings game on 12/26 from 4pm - 11:30pm
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: METRO Blue Line and Green Line service advisory: Transfer between trains at Government Plaza Station during the Vikings game on 12/26 from 4pm - 11:30pm
-
-```text
-Due to street closures around U.S. Bank Stadium Station during the Vikings game, please transfer between the METRO Blue and Green lines at Government Plaza Station instead.
 ```
 
 </details>
