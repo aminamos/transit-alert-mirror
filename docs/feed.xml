@@ -4,35 +4,26 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Sat, 26 Dec 2026 21:41:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:20:06 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] Route 14: Southbound 2:53 PM Trip Canceled (Bloomington Ave S &amp; Lake St E)</title>
-      <link>https://www.metrotransit.org/route/14</link>
-      <guid isPermaLink="false">Metro Transit-56768-2026-12-26T21:15:16.000Z</guid>
-      <pubDate>Sat, 26 Dec 2026 21:15:16 GMT</pubDate>
+      <title>[Critical] Route 27: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/27</link>
+      <guid isPermaLink="false">Metro Transit-56770-2026-12-27T00:18:27.000Z</guid>
+      <pubDate>Sun, 27 Dec 2026 00:18:27 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 14</category>
-      <description>Southbound Route 14 trip departing Bloomington Ave S &amp; Lake St E at 2:53 PM canceled today</description>
+      <category>Route 27</category>
+      <description>Route 27 trips departing Uptown Transit Station - Gates D/E at 6:00 PM and departing Aldi Driveway &amp; Wendys at 6:45 PM canceled today due to mechanical issue</description>
     </item>
     <item>
-      <title>[Critical] Route 63: Eastbound 2:50 PM Trip Canceled (Cretin Ave &amp; Marshall Ave)</title>
-      <link>https://www.metrotransit.org/route/63</link>
-      <guid isPermaLink="false">Metro Transit-56767-2026-12-26T21:11:51.000Z</guid>
-      <pubDate>Sat, 26 Dec 2026 21:11:51 GMT</pubDate>
+      <title>[Critical] Route 64: Westbound 6:10 PM Trip Canceled (Maplewood Mall Transit Center &amp; Gate D/E)</title>
+      <link>https://www.metrotransit.org/route/64</link>
+      <guid isPermaLink="false">Metro Transit-56771-2026-12-27T00:49:53.000Z</guid>
+      <pubDate>Sun, 27 Dec 2026 00:49:53 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 63</category>
-      <description>Eastbound Route 63 trip departing Cretin Ave &amp; Marshall Ave at 2:50 PM canceled today</description>
-    </item>
-    <item>
-      <title>[Critical] Route 219: Service Canceled</title>
-      <link>https://www.metrotransit.org/route/219</link>
-      <guid isPermaLink="false">Metro Transit-56758-2026-12-26T18:46:01.000Z</guid>
-      <pubDate>Sat, 26 Dec 2026 18:46:01 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 219</category>
-      <description>Route 219 trip departing Sun Ray Transit Center &amp; Gate B at 1:16 PM and two other trips canceled today</description>
+      <category>Route 64</category>
+      <description>Westbound Route 64 trip departing Maplewood Mall Transit Center &amp; Gate D/E at 6:10 PM canceled from White Bear &amp; Larpenteur at 6:28 PM today due to traffic</description>
     </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>

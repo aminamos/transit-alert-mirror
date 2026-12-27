@@ -2,83 +2,54 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-52-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-20-red)](#-critical-disruptions)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-51-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-19-red)](#-critical-disruptions)
 [![Moderate](https://img.shields.io/badge/Moderate-26-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-6-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-47-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-46-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-26T21:41:03.234Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-27T01:20:06.903Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO Blue Line** (3) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (2) • **Route 18** (5) • **Route 25** (1) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (2) • **Route 64** (2) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 219** (1) • **Route 223** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO Blue Line** (3) • **METRO Gold Line** (1) • **METRO Green Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (5) • **Route 25** (1) • **Route 27** (2) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (3) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
 
-### 🚨 Route 14: Southbound 2:53 PM Trip Canceled (Bloomington Ave S & Lake St E)
+### 🚨 Route 27: Service Canceled
 
-- **Affected Routes**: `Route 14`
-- **Direction**: Southbound
-- **Severity**: `Critical`
-- **Closed Stops**: Stop #15391, Stop #15393, Stop #15395, Stop #15397, Stop #15399, Stop #15401, Stop #15567, Stop #15571 *(+27 more)*
-
-**Summary**: Southbound Route 14 trip departing Bloomington Ave S & Lake St E at 2:53 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/14)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Southbound Route 14 trip departing Bloomington Ave S & Lake St E at 2:53 PM canceled today
-
-</details>
-
----
-
-### 🚨 Route 63: Eastbound 2:50 PM Trip Canceled (Cretin Ave & Marshall Ave)
-
-- **Affected Routes**: `Route 63`
-- **Direction**: Eastbound
-- **Severity**: `Critical`
-- **Closed Stops**: Stop #11859, Stop #11861, Stop #15874, Stop #15876, Stop #15877, Stop #3078, Stop #3081, Stop #3084 *(+104 more)*
-
-**Summary**: Eastbound Route 63 trip departing Cretin Ave & Marshall Ave at 2:50 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/63)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Eastbound Route 63 trip departing Cretin Ave & Marshall Ave at 2:50 PM canceled today
-
-</details>
-
----
-
-### 🚨 Route 219: Service Canceled
-
-- **Affected Routes**: `Route 219`
+- **Affected Routes**: `Route 27`
 - **Direction**: Both Directions
 - **Severity**: `Critical`
 
-**Summary**: Route 219 trip departing Sun Ray Transit Center & Gate B at 1:16 PM and two other trips canceled today
+**Summary**: Route 27 trips departing Uptown Transit Station - Gates D/E at 6:00 PM and departing Aldi Driveway & Wendys at 6:45 PM canceled today due to mechanical issue
 
-[Official Agency Advisory](https://www.metrotransit.org/route/219)
+[Official Agency Advisory](https://www.metrotransit.org/route/27)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 219 trip departing Sun Ray Transit Center & Gate B at 1:16 PM and two other trips canceled today
+**Header**: Route 27 trips departing Uptown Transit Station - Gates D/E at 6:00 PM and departing Aldi Driveway & Wendys at 6:45 PM canceled today due to mechanical issue
 
-```text
-Affected northbound trips:
-departing Sun Ray Transit Center & Gate B at 1:16 PM
-departing Sun Ray Transit Center & Gate B at 3:16 PM
+</details>
 
-Affected southbound trips:
-departing Maplewood Mall Transit Center & Gate A at 2:15 PM
-```
+---
+
+### 🚨 Route 64: Westbound 6:10 PM Trip Canceled (Maplewood Mall Transit Center & Gate D/E)
+
+- **Affected Routes**: `Route 64`
+- **Direction**: Westbound
+- **Severity**: `Critical`
+- **Closed Stops**: Stop #11798, Stop #11799, Stop #11800, Stop #11801, Stop #11803, Stop #11804, Stop #11806, Stop #11807 *(+45 more)*
+
+**Summary**: Westbound Route 64 trip departing Maplewood Mall Transit Center & Gate D/E at 6:10 PM canceled from White Bear & Larpenteur at 6:28 PM today due to traffic
+
+[Official Agency Advisory](https://www.metrotransit.org/route/64)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Westbound Route 64 trip departing Maplewood Mall Transit Center & Gate D/E at 6:10 PM canceled from White Bear & Larpenteur at 6:28 PM today due to traffic
 
 </details>
 
