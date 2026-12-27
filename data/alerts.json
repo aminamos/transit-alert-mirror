@@ -1,68 +1,16 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-27T15:59:21.915Z",
-    "totalAlerts": 50,
-    "criticalCount": 19,
+    "generatedAt": "2026-12-27T20:34:35.977Z",
+    "totalAlerts": 48,
+    "criticalCount": 17,
     "moderateCount": 25,
     "minorCount": 6,
-    "affectedRoutesCount": 47,
+    "affectedRoutesCount": 45,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
-    {
-      "id": "56780",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO Orange Line: Northbound 9:50 AM Trip Canceled (Burnsville Heart of the City Station)",
-      "summary": "Northbound Orange Line trip departing Burnsville Heart of the City Station at 9:50 AM canceled today due to mechanical issue",
-      "affectedRoutes": [
-        "METRO Orange Line"
-      ],
-      "direction": "Northbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-27T15:50:00.000Z",
-        "end": "2026-12-27T17:23:00.000Z"
-      },
-      "cause": "TECHNICAL_PROBLEM",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/orange",
-      "updatedAt": "2026-12-27T15:42:53.000Z",
-      "rawHeader": "Northbound Orange Line trip departing Burnsville Heart of the City Station at 9:50 AM canceled today due to mechanical issue",
-      "rawDescription": ""
-    },
-    {
-      "id": "56779",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 323: Eastbound 10:05 AM Trip Canceled (Sun Ray Transit Center & Gate C)",
-      "summary": "Eastbound Route 323 trip departing Sun Ray Transit Center & Gate C at 10:05 AM canceled today due to maintenance work",
-      "affectedRoutes": [
-        "Route 323"
-      ],
-      "direction": "Eastbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-27T16:05:00.000Z",
-        "end": "2026-12-27T17:23:00.000Z"
-      },
-      "cause": "MAINTENANCE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/323",
-      "updatedAt": "2026-12-27T15:35:01.000Z",
-      "rawHeader": "Eastbound Route 323 trip departing Sun Ray Transit Center & Gate C at 10:05 AM canceled today due to maintenance work",
-      "rawDescription": ""
-    },
     {
       "id": "55857",
       "agency": "Metro Transit",
