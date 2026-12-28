@@ -2,19 +2,38 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-48-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-25-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-50-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-18-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-26-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-6-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-45-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-46-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-28T07:55:50.327Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-28T18:52:25.114Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (5) • **Route 25** (1) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (1) • **Route 363** (1) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO A Line** (1) • **METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (5) • **Route 25** (1) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 363** (2) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
+
+### 🚨 METRO A Line: Southbound 11:23 AM Trip Canceled (Rosedale Transit Center Gate A)
+
+- **Affected Routes**: `METRO A Line`
+- **Direction**: Southbound
+- **Severity**: `Critical`
+
+**Summary**: Southbound A Line trip departing Rosedale Transit Center Gate A at 11:23 AM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/aline)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Southbound A Line trip departing Rosedale Transit Center Gate A at 11:23 AM canceled today
+
+</details>
+
+---
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
@@ -1153,6 +1172,40 @@ Wacouta St & 5th St / 6th St - Stop #11842 (northbound)
 Get on/off buses at:
 6th St & Minnesota St - Stop #52097 (westbound)
 6th St & Washington St / 7th St - Stop #3264 (westbound)
+```
+
+</details>
+
+---
+
+### ⚠️ Route 294, Route 363: Service Advisory
+
+- **Affected Routes**: `Route 294` `Route 363`
+- **Direction**: Southbound
+- **Severity**: `Moderate`
+- **Corridors & Intersections**: 5th St E & Sibley St; Kellogg Blvd & Broadway St
+- **Closed Stops**: Union Depot & Wacouta Station (Stop #57420), Kellogg Blvd & Broadway St (Stop #11928), Stop #11839
+
+**Summary**: Routes 294(eastbound) and 363(southbound) have incorrect routing in our trip planning tools. Board at: 5th St E & Sibley St - Stop #11839 (eastbound).
+
+> 💡 **Rider Action**: Board at: 5th St E & Sibley St - Stop #11839 (eastbound)
+
+> 🔄 **Detour Path**: buses will travel regular route on 5th St to Wacouta St, continue on 5th St to Broadway St, left on Broadway St, right on I-94 and resume regular route
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Routes 294(eastbound) and 363(southbound) have incorrect routing in our trip planning tools
+
+```text
+Get on/off buses at:
+5th St E & Sibley St - Stop #11839 (eastbound)
+
+Eastbound 294 buses and 363 buses will travel regular route on 5th St to Wacouta St, continue on 5th St to Broadway St, left on Broadway St, right on I-94 and resume regular route
+
+Affected stops:
+Union Depot & Wacouta Station - Stop #57420 (southbound)
+Kellogg Blvd & Broadway St - Stop #11928 (eastbound)
 ```
 
 </details>
