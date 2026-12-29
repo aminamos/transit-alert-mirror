@@ -4,14 +4,23 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Tue, 29 Dec 2026 10:43:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:41:32 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
+      <title>[Critical] Route 30: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/30</link>
+      <guid isPermaLink="false">Metro Transit-56799-2026-12-29T11:25:15.000Z</guid>
+      <pubDate>Tue, 29 Dec 2026 11:25:15 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 30</category>
+      <description>Route 30 trip departing Westgate Station - Gate B at 5:42 AM and twelve other trips canceled today</description>
+    </item>
+    <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
       <link>https://www.metrotransit.org/route/440</link>
-      <guid isPermaLink="false">Metro Transit-55857-2026-12-29T06:00:01.000Z</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55857-2026-12-29T15:04:01.000Z</guid>
+      <pubDate>Tue, 29 Dec 2026 15:04:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 440</category>
       <description>Northbound Route 440 trip departing Cedar Ave &amp; Apple Valley Station Northbound Platform at 7:01 AM canceled on weekdays through Fri Jan 1</description>
@@ -19,8 +28,8 @@
     <item>
       <title>[Critical] Route 446: Northbound 6:26 AM Trip Canceled (Diffley Rd &amp; Braddock Tr)</title>
       <link>https://www.metrotransit.org/route/446</link>
-      <guid isPermaLink="false">Metro Transit-55858-2026-12-29T06:00:01.000Z</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55858-2026-12-29T14:26:01.000Z</guid>
+      <pubDate>Tue, 29 Dec 2026 14:26:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 446</category>
       <description>Northbound Route 446 trip departing Diffley Rd &amp; Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1</description>
@@ -28,8 +37,8 @@
     <item>
       <title>[Critical] Route 446: Southbound 7:40 AM Trip Canceled (46th St Station &amp; Gate J)</title>
       <link>https://www.metrotransit.org/route/446</link>
-      <guid isPermaLink="false">Metro Transit-55859-2026-12-29T06:00:01.000Z</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55859-2026-12-29T15:23:01.000Z</guid>
+      <pubDate>Tue, 29 Dec 2026 15:23:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 446</category>
       <description>Southbound Route 446 trip departing 46th St Station &amp; Gate J at 7:40 AM canceled on weekdays through Fri Jan 1</description>
@@ -37,8 +46,8 @@
     <item>
       <title>[Critical] Route 460: Northbound 7:08 AM Trip Canceled (Savage Park &amp; Ride &amp; Huntington Ave)</title>
       <link>https://www.metrotransit.org/route/460</link>
-      <guid isPermaLink="false">Metro Transit-55861-2026-12-29T06:00:01.000Z</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55861-2026-12-29T15:11:01.000Z</guid>
+      <pubDate>Tue, 29 Dec 2026 15:11:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 460</category>
       <description>Northbound Route 460 trip departing Savage Park &amp; Ride &amp; Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1</description>
@@ -46,8 +55,8 @@
     <item>
       <title>[Critical] Route 460: Service Canceled</title>
       <link>https://www.metrotransit.org/route/460</link>
-      <guid isPermaLink="false">Metro Transit-55862-2026-12-29T06:00:01.000Z</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55862-2026-12-29T16:14:00.000Z</guid>
+      <pubDate>Tue, 29 Dec 2026 16:14:00 GMT</pubDate>
       <category>Critical</category>
       <category>Route 460</category>
       <description>Northbound Route 460 trips departing Burnsville Transit Station Bay C at 7:00 AM and departing Burnsville Transit Station Bay C at 8:30 AM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -64,8 +73,8 @@
     <item>
       <title>[Critical] Route 470: Northbound 7:25 AM Trip Canceled (Rosemount Transit Station &amp; Park &amp; Ride)</title>
       <link>https://www.metrotransit.org/route/470</link>
-      <guid isPermaLink="false">Metro Transit-55864-2026-12-29T06:00:01.000Z</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55864-2026-12-29T15:40:02.000Z</guid>
+      <pubDate>Tue, 29 Dec 2026 15:40:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 470</category>
       <description>Northbound Route 470 trip departing Rosemount Transit Station &amp; Park &amp; Ride at 7:25 AM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -91,8 +100,8 @@
     <item>
       <title>[Critical] Route 475: Northbound 6:35 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
       <link>https://www.metrotransit.org/route/475</link>
-      <guid isPermaLink="false">Metro Transit-55867-2026-12-29T06:00:01.000Z</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55867-2026-12-29T14:27:01.000Z</guid>
+      <pubDate>Tue, 29 Dec 2026 14:27:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 475</category>
       <description>Northbound Route 475 trip departing Cedar Ave &amp; Apple Valley Station Northbound Platform at 6:35 AM canceled weekdays through Fri Jan 1</description>
@@ -118,8 +127,8 @@
     <item>
       <title>[Critical] Route 480: Service Canceled</title>
       <link>https://www.metrotransit.org/route/480</link>
-      <guid isPermaLink="false">Metro Transit-55870-2026-12-29T06:00:01.000Z</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55870-2026-12-29T15:18:01.000Z</guid>
+      <pubDate>Tue, 29 Dec 2026 15:18:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 480</category>
       <description>Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave &amp; Apple Valley Station Northbound Platform at 7:19 AM canceled weekdays through Fri Jan 1</description>
@@ -280,8 +289,8 @@
     <item>
       <title>[Moderate] Route 72: Detour via Pacific St &amp; Cypress St</title>
       <link>https://www.metrotransit.org/route/72</link>
-      <guid isPermaLink="false">Metro Transit-56590-2026-12-29T06:00:01.000Z</guid>
-      <pubDate>Tue, 29 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-56590-2026-12-29T11:30:02.000Z</guid>
+      <pubDate>Tue, 29 Dec 2026 11:30:02 GMT</pubDate>
       <category>Moderate</category>
       <category>Route 72</category>
       <description>Route 72 detoured off Pacific St from Cypress St to Earl St beginning Tue Dec 29 at 6:00 AM until further notice due to construction. Board at: Pacific St &amp; Cypress St - Stop #13734 (eastbound); Earl St &amp; Suburban Ave - Stop #13748 (southbound). | Action: Board at: Pacific St &amp; Cypress St - Stop #13734 (eastbound); Earl St &amp; Suburban Ave - Stop #13748 (southbound)</description>
