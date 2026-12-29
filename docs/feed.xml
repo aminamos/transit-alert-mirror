@@ -4,17 +4,44 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Mon, 28 Dec 2026 18:52:25 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:17:38 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] METRO A Line: Southbound 11:23 AM Trip Canceled (Rosedale Transit Center Gate A)</title>
-      <link>https://www.metrotransit.org/route/aline</link>
-      <guid isPermaLink="false">Metro Transit-56783-2026-12-28T17:38:02.000Z</guid>
-      <pubDate>Mon, 28 Dec 2026 17:38:02 GMT</pubDate>
+      <title>[Critical] Route 30: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/30</link>
+      <guid isPermaLink="false">Metro Transit-56784-2026-12-28T21:51:15.000Z</guid>
+      <pubDate>Mon, 28 Dec 2026 21:51:15 GMT</pubDate>
       <category>Critical</category>
-      <category>METRO A Line</category>
-      <description>Southbound A Line trip departing Rosedale Transit Center Gate A at 11:23 AM canceled today</description>
+      <category>Route 30</category>
+      <description>Route 30 trip departing Knox Ave N &amp; Golden Valley Rd at 3:25 PM and nine other trips canceled today</description>
+    </item>
+    <item>
+      <title>[Critical] Route 72: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/72</link>
+      <guid isPermaLink="false">Metro Transit-56789-2026-12-28T21:55:33.000Z</guid>
+      <pubDate>Mon, 28 Dec 2026 21:55:33 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 72</category>
+      <description>Route 72 trip departing Pascal St N &amp; Central Ave W at 3:20 PM and six other trips canceled today</description>
+    </item>
+    <item>
+      <title>[Critical] Route 219: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/219</link>
+      <guid isPermaLink="false">Metro Transit-56786-2026-12-28T21:58:10.000Z</guid>
+      <pubDate>Mon, 28 Dec 2026 21:58:10 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 219</category>
+      <description>Route 219 trip departing Maplewood Mall Transit Center &amp; Gate A at 3:12 PM and ten other trips canceled today</description>
+    </item>
+    <item>
+      <title>[Critical] Route 323: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/323</link>
+      <guid isPermaLink="false">Metro Transit-56791-2026-12-29T00:16:01.000Z</guid>
+      <pubDate>Tue, 29 Dec 2026 00:16:01 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 323</category>
+      <description>Route 323 trip departing Sun Ray Transit Center &amp; Gate C at 6:46 PM and six other trips canceled today</description>
     </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
@@ -82,8 +109,8 @@
     <item>
       <title>[Critical] Route 470: Southbound 3:42 PM Trip Canceled (Gateway Ramp &amp; Platform)</title>
       <link>https://www.metrotransit.org/route/470</link>
-      <guid isPermaLink="false">Metro Transit-55866-2026-12-28T06:00:01.000Z</guid>
-      <pubDate>Mon, 28 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55866-2026-12-28T23:56:01.000Z</guid>
+      <pubDate>Mon, 28 Dec 2026 23:56:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 470</category>
       <description>Southbound Route 470 trip departing Gateway Ramp &amp; Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -91,8 +118,8 @@
     <item>
       <title>[Critical] Route 470: Southbound 4:45 PM Trip Canceled (4th Ave S &amp; 3rd St S)</title>
       <link>https://www.metrotransit.org/route/470</link>
-      <guid isPermaLink="false">Metro Transit-55988-2026-12-28T06:00:01.000Z</guid>
-      <pubDate>Mon, 28 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55988-2026-12-29T00:58:01.000Z</guid>
+      <pubDate>Tue, 29 Dec 2026 00:58:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 470</category>
       <description>Southbound Route 470 trip departing 4th Ave S &amp; 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -109,8 +136,8 @@
     <item>
       <title>[Critical] Route 477: Southbound 4:31 PM Trip Canceled (Gateway Ramp &amp; Platform)</title>
       <link>https://www.metrotransit.org/route/477</link>
-      <guid isPermaLink="false">Metro Transit-55868-2026-12-28T06:00:01.000Z</guid>
-      <pubDate>Mon, 28 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55868-2026-12-29T00:40:01.000Z</guid>
+      <pubDate>Tue, 29 Dec 2026 00:40:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 477</category>
       <description>Southbound Route 477 trip departing Gateway Ramp &amp; Platform at 4:31 PM canceled weekdays through Fri Jan 1</description>
@@ -118,8 +145,8 @@
     <item>
       <title>[Critical] Route 477: Service Canceled</title>
       <link>https://www.metrotransit.org/route/477</link>
-      <guid isPermaLink="false">Metro Transit-55869-2026-12-28T06:00:01.000Z</guid>
-      <pubDate>Mon, 28 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55869-2026-12-28T23:49:00.000Z</guid>
+      <pubDate>Mon, 28 Dec 2026 23:49:00 GMT</pubDate>
       <category>Critical</category>
       <category>Route 477</category>
       <description>Southbound Route 477 trips departing Gateway Ramp &amp; Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31</description>
@@ -136,8 +163,8 @@
     <item>
       <title>[Critical] Route 480: Southbound 3:45 PM Trip Canceled (Union Depot &amp; Gate A1)</title>
       <link>https://www.metrotransit.org/route/480</link>
-      <guid isPermaLink="false">Metro Transit-55871-2026-12-28T06:00:01.000Z</guid>
-      <pubDate>Mon, 28 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55871-2026-12-28T23:49:00.000Z</guid>
+      <pubDate>Mon, 28 Dec 2026 23:49:00 GMT</pubDate>
       <category>Critical</category>
       <category>Route 480</category>
       <description>Southbound Route 480 trip departing Union Depot &amp; Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -145,8 +172,8 @@
     <item>
       <title>[Critical] Route 480: Southbound 4:15 PM Trip Canceled (Union Depot &amp; Gate A1)</title>
       <link>https://www.metrotransit.org/route/480</link>
-      <guid isPermaLink="false">Metro Transit-55873-2026-12-28T06:00:01.000Z</guid>
-      <pubDate>Mon, 28 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55873-2026-12-29T00:23:01.000Z</guid>
+      <pubDate>Tue, 29 Dec 2026 00:23:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 480</category>
       <description>Southbound Route 480 trip departing Union Depot &amp; Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1</description>
@@ -154,8 +181,8 @@
     <item>
       <title>[Critical] Route 490: Service Canceled</title>
       <link>https://www.metrotransit.org/route/490</link>
-      <guid isPermaLink="false">Metro Transit-55874-2026-12-28T06:00:01.000Z</guid>
-      <pubDate>Mon, 28 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55874-2026-12-29T01:57:00.000Z</guid>
+      <pubDate>Tue, 29 Dec 2026 01:57:00 GMT</pubDate>
       <category>Critical</category>
       <category>Route 490</category>
       <description>Southbound Route 490 trips departing Oak St SE &amp; 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -163,11 +190,29 @@
     <item>
       <title>[Critical] Route 490: Southbound 4:33 PM Trip Canceled (Oak St SE &amp; 4th St SE)</title>
       <link>https://www.metrotransit.org/route/490</link>
-      <guid isPermaLink="false">Metro Transit-55875-2026-12-28T06:00:01.000Z</guid>
-      <pubDate>Mon, 28 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55875-2026-12-29T01:12:01.000Z</guid>
+      <pubDate>Tue, 29 Dec 2026 01:12:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 490</category>
       <description>Southbound Route 490 trip departing Oak St SE &amp; 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1</description>
+    </item>
+    <item>
+      <title>[Critical] Route 615: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/615</link>
+      <guid isPermaLink="false">Metro Transit-56785-2026-12-28T21:52:04.000Z</guid>
+      <pubDate>Mon, 28 Dec 2026 21:52:04 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 615</category>
+      <description>Route 615 trip departing Ridgedale Mall &amp; East Entrance at 3:51 PM and three other trips canceled today</description>
+    </item>
+    <item>
+      <title>[Critical] Route 725: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/725</link>
+      <guid isPermaLink="false">Metro Transit-56790-2026-12-28T21:59:25.000Z</guid>
+      <pubDate>Mon, 28 Dec 2026 21:59:25 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 725</category>
+      <description>Route 725 trip departing Northtown Transit Ctr Gate D at 3:15 PM and six other trips canceled today</description>
     </item>
     <item>
       <title>[Moderate] METRO Blue Line: Service Advisory</title>
