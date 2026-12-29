@@ -2,160 +2,19 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-55-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-23-red)](#-critical-disruptions)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-49-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
 [![Moderate](https://img.shields.io/badge/Moderate-26-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-6-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-49-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-45-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-29T02:17:38.093Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-29T10:43:15.329Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (5) • **Route 25** (1) • **Route 27** (1) • **Route 30** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 72** (2) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 219** (1) • **Route 223** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 323** (1) • **Route 363** (2) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (2) • **Route 686** (1) • **Route 724** (1) • **Route 725** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (5) • **Route 25** (1) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 363** (2) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
-
-### 🚨 Route 30: Service Canceled
-
-- **Affected Routes**: `Route 30`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-- **Corridors & Intersections**: Route 30 trip departing Knox Ave N & Golden Valley Rd; departing Knox Ave N & Golden Valley Rd; 25 PM
-departing Knox Ave N & Golden Valley Rd; 54 PM
-departing Knox Ave N & Golden Valley Rd
-
-**Summary**: Route 30 trip departing Knox Ave N & Golden Valley Rd at 3:25 PM and nine other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/30)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 30 trip departing Knox Ave N & Golden Valley Rd at 3:25 PM and nine other trips canceled today
-
-```text
-Affected eastbound trips:
-departing Knox Ave N & Golden Valley Rd at 3:25 PM
-departing Knox Ave N & Golden Valley Rd at 4:54 PM
-departing Knox Ave N & Golden Valley Rd at 6:26 PM
-departing Golden Valley Rd Turn & Xerxes Ave N at 7:55 PM
-departing Golden Valley Rd Turn & Xerxes Ave N at 9:25 PM
-
-Affected westbound trips:
-departing Westgate Station - Gate B at 4:09 PM
-departing Westgate Station - Gate B at 5:39 PM
-departing Westgate Station - Gate B at 7:10 PM
-departing Westgate Station - Gate B at 8:41 PM
-departing Westgate Station - Gate B at 10:11 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 72: Service Canceled
-
-- **Affected Routes**: `Route 72`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-- **Corridors & Intersections**: Route 72 trip departing Pascal St N & Central Ave W; departing Pascal St N & Central Ave W; 20 PM
-departing Pascal St N & Central Ave W; 23 PM
-departing Pascal St N & Central Ave W
-
-**Summary**: Route 72 trip departing Pascal St N & Central Ave W at 3:20 PM and six other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/72)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 72 trip departing Pascal St N & Central Ave W at 3:20 PM and six other trips canceled today
-
-```text
-Affected eastbound trips:
-departing Pascal St N & Central Ave W at 3:20 PM
-departing Pascal St N & Central Ave W at 5:20 PM
-departing Pascal St N & Central Ave W at 7:23 PM
-departing Pascal St N & Central Ave W at 9:23 PM
-
-Affected westbound trips:
-departing Sun Ray Transit Center & Gate D at 4:20 PM
-departing Sun Ray Transit Center & Gate D at 6:22 PM
-departing Sun Ray Transit Center & Gate D at 8:23 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 219: Service Canceled
-
-- **Affected Routes**: `Route 219`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 219 trip departing Maplewood Mall Transit Center & Gate A at 3:12 PM and ten other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/219)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 219 trip departing Maplewood Mall Transit Center & Gate A at 3:12 PM and ten other trips canceled today
-
-```text
-Affected northbound trips:
-departing Sun Ray Transit Center & Gate B at 3:43 PM
-departing Sun Ray Transit Center & Gate B at 4:13 PM
-departing Sun Ray Transit Center & Gate B at 5:43 PM
-departing Sun Ray Transit Center & Gate B at 6:13 PM
-departing Sun Ray Transit Center & Gate B at 8:13 PM
-
-Affected southbound trips:
-departing Maplewood Mall Transit Center & Gate A at 3:12 PM
-departing Maplewood Mall Transit Center & Gate A at 4:42 PM
-departing Maplewood Mall Transit Center & Gate A at 5:12 PM
-departing Maplewood Mall Transit Center & Gate A at 6:42 PM
-departing Maplewood Mall Transit Center & Gate A at 7:12 PM
-departing Maplewood Mall Transit Center & Gate A at 9:12 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 323: Service Canceled
-
-- **Affected Routes**: `Route 323`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 323 trip departing Sun Ray Transit Center & Gate C at 6:46 PM and six other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/323)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 323 trip departing Sun Ray Transit Center & Gate C at 6:46 PM and six other trips canceled today
-
-```text
-Affected eastbound trips:
-departing Sun Ray Transit Center & Gate C at 6:46 PM
-departing Sun Ray Transit Center & Gate C at 7:46 PM
-departing Sun Ray Transit Center & Gate C at 8:46 PM
-departing Sun Ray Transit Center & Gate C at 9:45 PM
-
-Affected westbound trips:
-departing Woodlane Dr Station Gate B at 7:14 PM
-departing Woodlane Dr Station Gate B at 8:14 PM
-departing Woodlane Dr Station Gate B at 9:14 PM
-```
-
-</details>
-
----
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
@@ -582,72 +441,6 @@ Please review the affected trips and check your route schedule for alternative t
 MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
 
 Please review the affected trips and check your route schedule for alternative travel options.
-```
-
-</details>
-
----
-
-### 🚨 Route 615: Service Canceled
-
-- **Affected Routes**: `Route 615`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-- **Corridors & Intersections**: departing Excelsior Blvd & Quentin Ave; 51 PM
-departing Excelsior Blvd & Quentin Ave
-
-**Summary**: Route 615 trip departing Ridgedale Mall & East Entrance at 3:51 PM and three other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/615)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 615 trip departing Ridgedale Mall & East Entrance at 3:51 PM and three other trips canceled today
-
-```text
-Affected eastbound trips:
-departing Ridgedale Mall & East Entrance at 3:51 PM
-departing Ridgedale Mall & East Entrance at 5:51 PM
-
-Affected westbound trips:
-departing Excelsior Blvd & Quentin Ave at 4:51 PM
-departing Excelsior Blvd & Quentin Ave at 6:51 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 725: Service Canceled
-
-- **Affected Routes**: `Route 725`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-- **Corridors & Intersections**: departing 5th St NW & 1st Ave N; 16 PM
-departing 5th St NW & 1st Ave N; 21 PM
-departing 5th St NW & 1st Ave N
-
-**Summary**: Route 725 trip departing Northtown Transit Ctr Gate D at 3:15 PM and six other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/725)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 725 trip departing Northtown Transit Ctr Gate D at 3:15 PM and six other trips canceled today
-
-```text
-Affected eastbound trips:
-departing 5th St NW & 1st Ave NW at 4:16 PM
-departing 5th St NW & 1st Ave NW at 6:21 PM
-departing 5th St NW & 1st Ave NW at 8:26 PM
-
-Affected westbound trips:
-departing Northtown Transit Ctr Gate D at 3:15 PM
-departing Northtown Transit Ctr Gate D at 5:15 PM
-departing Northtown Transit Ctr Gate D at 7:15 PM
-departing Northtown Transit Ctr Gate D at 9:15 PM
 ```
 
 </details>
