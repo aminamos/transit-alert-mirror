@@ -2,36 +2,55 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-46-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-18-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-24-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-50-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-23-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-23-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-4-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-43-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-47-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-30T15:57:21.299Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-30T21:58:21.013Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (4) • **Route 25** (1) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 363** (2) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 10** (1) • **Route 11** (2) • **Route 14** (1) • **Route 17** (1) • **Route 18** (3) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 363** (2) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (1) • **Route 542** (2) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 802** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
 
-### 🚨 Route 18: Service Advisory
+### 🚨 Route 10: Southbound 2:45 PM Trip Canceled (Northtown Transit Ctr Gate A)
 
-- **Affected Routes**: `Route 18`
-- **Direction**: Northbound
+- **Affected Routes**: `Route 10`
+- **Direction**: Southbound
 - **Severity**: `Critical`
-- **Corridors & Intersections**: 02 AM will start from Nicollet Ave S & 46th St E
-- **Closed Stops**: Stop #1405, Stop #1754, Stop #1756, Stop #1758, Stop #1759, Stop #1760, Stop #1762, Stop #1763 *(+51 more)*
+- **Closed Stops**: Stop #17162, Stop #17165, Stop #17166, Stop #17170, Stop #17175, Stop #17179, Stop #17180, Stop #17183 *(+27 more)*
 
-**Summary**: Northbound Route 18 trip departing 2nd Ave S Loop & American Blvd at 8:02 AM will start from Nicollet Ave S & 46th St E. No previous stops
+**Summary**: Southbound Route 10 trip departing Northtown Transit Ctr Gate A at 2:45 PM canceled from Central & 41st at 3:09 PM today due to traffic
 
-[Official Agency Advisory](https://www.metrotransit.org/route/18)
+[Official Agency Advisory](https://www.metrotransit.org/route/10)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Northbound Route 18 trip departing 2nd Ave S Loop & American Blvd at 8:02 AM will start from Nicollet Ave S & 46th St E. No previous stops
+**Header**: Southbound Route 10 trip departing Northtown Transit Ctr Gate A at 2:45 PM canceled from Central & 41st at 3:09 PM today due to traffic
+
+</details>
+
+---
+
+### 🚨 Route 17: Service Advisory
+
+- **Affected Routes**: `Route 17`
+- **Direction**: Westbound
+- **Severity**: `Critical`
+- **Closed Stops**: Stop #17192, Stop #17195, Stop #15515, Stop #15518, Stop #15520, Stop #15522, Stop #15531, Stop #15533 *(+18 more)*
+
+**Summary**: Westbound Route 17 trip departing Central Ave NE & 26th Ave NE at 3:28 PM will start from Grant & Nicollet. Previous stops missed due to mechanical issue
+
+[Official Agency Advisory](https://www.metrotransit.org/route/17)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Westbound Route 17 trip departing Central Ave NE & 26th Ave NE at 3:28 PM will start from Grant & Nicollet. Previous stops missed due to mechanical issue
 
 </details>
 
@@ -468,6 +487,112 @@ Please review the affected trips and check your route schedule for alternative t
 
 ---
 
+### 🚨 Route 540: Service Canceled
+
+- **Affected Routes**: `Route 540`
+- **Direction**: All
+- **Severity**: `Critical`
+
+**Summary**: Route 540 trips departing MOA Transit Station Gate G at 2:26 PM and departing MOA Transit Station Gate G at 3:55 PM canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/540)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 540 trips departing MOA Transit Station Gate G at 2:26 PM and departing MOA Transit Station Gate G at 3:55 PM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 542: Eastbound 2:59 PM Trip Canceled (American Blvd & Social Security Admin)
+
+- **Affected Routes**: `Route 542`
+- **Direction**: Eastbound
+- **Severity**: `Critical`
+
+**Summary**: Eastbound Route 542 trip departing American Blvd & Social Security Admin at 2:59 PM canceled
+
+[Official Agency Advisory](https://www.metrotransit.org/route/542)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Eastbound Route 542 trip departing American Blvd & Social Security Admin at 2:59 PM canceled
+
+</details>
+
+---
+
+### 🚨 Route 802: Service Canceled
+
+- **Affected Routes**: `Route 802`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/802)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today
+
+```text
+Affected northbound trips:
+departing Northtown Transit Ctr Gate E at 12:34 PM
+departing Northtown Transit Ctr Gate E at 2:34 PM
+departing Northtown Transit Ctr Gate E at 4:34 PM
+
+Affected southbound trips:
+departing Anoka Tech College & Main Entrance at 11:43 AM
+departing Anoka Tech College & Main Entrance at 1:42 PM
+departing Anoka Tech College & Main Entrance at 3:42 PM
+departing Anoka Tech College & Main Entrance at 5:45 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 805: Service Canceled
+
+- **Affected Routes**: `Route 805`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: Route 805 trip departing 1st Ave S & Monroe St; departing 1st Ave S & Monroe St; 38 AM
+departing 1st Ave S & Monroe St; 38 PM
+departing 1st Ave S & Monroe St; 36 PM
+departing 1st Ave S & Monroe St
+
+**Summary**: Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/805)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today
+
+```text
+Affected northbound trips:
+departing Northtown Transit Ctr Gate D at 12:34 PM
+departing Northtown Transit Ctr Gate D at 2:34 PM
+departing Northtown Transit Ctr Gate D at 4:34 PM
+
+Affected southbound trips:
+departing 1st Ave S & Monroe St at 11:38 AM
+departing 1st Ave S & Monroe St at 1:38 PM
+departing 1st Ave S & Monroe St at 3:36 PM
+departing 1st Ave S & Monroe St at 5:38 PM
+```
+
+</details>
+
+---
+
 ## ⚠️ Moderate Detours & Changes
 
 ### ⚠️ METRO Blue Line: Service Advisory
@@ -706,62 +831,6 @@ Get on/off buses at:
 Nicollet Ave S & 32nd St W - Stop #1212 (southbound)
 Temporary stop Nicollet Ave S & 34th St W (southbound)
 Nicollet Ave S & 35th St W - Stop #1216 (southbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 25: Detour via Silver Lake Rd & Woodale Dr
-
-- **Affected Routes**: `Route 25`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Schedule**: Beginning Mon Dec 28 at 6:00 AM until further notice
-- **Corridors & Intersections**: Silver Lake Rd & Woodale Dr; Silver Lake Rd & County Rd; County Rd H2 (Silver Lake Rd to Long Lake Rd)
-- **Closed Stops**: Co Rd H-2 & Silver Lake Rd (Stop #14045), Co Rd H-2 & Red Oak Dr (Stop #14046), Co Rd H-2 & Scotland Green Apts (W) (Stop #40135), Co Rd H-2 & Scotland Green Apts (E) (Stop #14050), Co Rd H-2 & Long Lake Rd (Stop #14053), Co Rd H-2 & Long Lake Rd (Stop #40107), Co Rd H-2 & Scotland Green Apts (E) (Stop #14052), Co Rd H-2 & Scotland Green Apts (W) (Stop #14051) *(+6 more)*
-
-**Summary**: Route 25 detoured off County Rd H2 from Silver Lake Rd to Long Lake Rd beginning Mon Dec 28 at 6:00 AM until further notice due to construction. Board at: Silver Lake Rd & Woodale Dr - Stop #57236 (northbound); Temporary stop on Silver Lake Rd & County Rd H2 (northbound); Temporary stop on County Rd H2 & Skiba Dr (eastbound).
-
-> 💡 **Rider Action**: Board at: Silver Lake Rd & Woodale Dr - Stop #57236 (northbound); Temporary stop on Silver Lake Rd & County Rd H2 (northbound); Temporary stop on County Rd H2 & Skiba Dr (eastbound)
-
-> 🔄 **Detour Path**: Northbound buses will travel regular route on Silver Lake Rd to County Rd H2, continue on Silver Lake Rd to County Rd I, right on County Rd I, right on Mounds View Blvd, right on Long Lake Rd, left on County Rd H2 and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/25)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 25 detoured off County Rd H2 from Silver Lake Rd to Long Lake Rd beginning Mon Dec 28 at 6:00 AM until further notice due to construction
-
-```text
-For northbound Route 25 get on/off buses at:
-Silver Lake Rd & Woodale Dr - Stop #57236 (northbound)
-Temporary stop on Silver Lake Rd & County Rd H2 (northbound)
-Temporary stop on County Rd H2 & Skiba Dr (eastbound)
-County Rd H2 & Edgewood Dr - Stop #57221 (eastbound)
-
-For southbound Route 25 get on/off buses at:
-County Rd H2 & Edgewood Dr - Stop #57234 (westbound)
-Temporary stop on County Rd H2 & Skiba Dr (westbound)
-Temporary stop on Silver Lake Rd & County Rd H2 (southbound)
-Silver Lake Rd & Woodale Dr - Stop #57237 (southbound)
-
-Northbound buses will travel regular route on Silver Lake Rd to County Rd H2, continue on Silver Lake Rd to County Rd I, right on County Rd I, right on Mounds View Blvd, right on Long Lake Rd, left on County Rd H2 and resume regular route.
-
-Southbound buses will travel regular route on County Rd H2 to Long Lake Rd, right on Long Lake Rd, left on Mounds View Blvd, left on Co Rd I, left on Silver Lake Rd, continue on Silver Lake Rd to County Rd H2 and resume regular route.
-
-Affected stops:
-Co Rd H-2 & Silver Lake Rd - Stop #14045 (eastbound)
-Co Rd H-2 & Red Oak Dr - Stop #14046 (eastbound)
-Co Rd H-2 & Scotland Green Apts (W) - Stop #40135 (eastbound)
-Co Rd H-2 & Scotland Green Apts (E) - Stop #14050 (eastbound)
-Co Rd H-2 & Long Lake Rd - Stop #14053 (eastbound)
-Co Rd H-2 & Long Lake Rd - Stop #40107 (westbound)
-Co Rd H-2 & Scotland Green Apts (E) - Stop #14052 (westbound)
-Co Rd H-2 & Scotland Green Apts (W) - Stop #14051 (westbound)
-Co Rd H-2 & Parkview Dr - Stop #14047 (westbound)
-Co Rd H-2 & Silver Lake Rd - Stop #14044 (westbound)
 ```
 
 </details>

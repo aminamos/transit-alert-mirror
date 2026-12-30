@@ -1,280 +1,314 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-30T15:57:21.299Z",
-    "totalAlerts": 46,
-    "criticalCount": 18,
-    "moderateCount": 24,
+    "generatedAt": "2026-12-30T21:58:21.013Z",
+    "totalAlerts": 50,
+    "criticalCount": 23,
+    "moderateCount": 23,
     "minorCount": 4,
-    "affectedRoutesCount": 43,
+    "affectedRoutesCount": 47,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
     {
-      "id": "56828",
+      "id": "56838",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 18: Service Advisory",
-      "summary": "Northbound Route 18 trip departing 2nd Ave S Loop & American Blvd at 8:02 AM will start from Nicollet Ave S & 46th St E. No previous stops",
+      "title": "Route 10: Southbound 2:45 PM Trip Canceled (Northtown Transit Ctr Gate A)",
+      "summary": "Southbound Route 10 trip departing Northtown Transit Ctr Gate A at 2:45 PM canceled from Central & 41st at 3:09 PM today due to traffic",
       "affectedRoutes": [
-        "Route 18"
+        "Route 10"
       ],
-      "direction": "Northbound",
-      "intersections": [
-        "02 AM will start from Nicollet Ave S & 46th St E"
-      ],
+      "direction": "Southbound",
+      "intersections": [],
       "closedStopIds": [
-        "1405",
-        "1754",
-        "1756",
-        "1758",
-        "1759",
-        "1760",
-        "1762",
-        "1763",
-        "1765",
-        "1770",
-        "1854",
-        "1863",
-        "1869",
-        "3393",
-        "3395",
-        "50026",
-        "41541",
-        "43664",
-        "43666",
-        "57131",
-        "57377",
-        "51631",
-        "51821",
-        "51852",
-        "51858",
-        "1406",
-        "1407",
-        "1417",
-        "1418",
-        "1419",
-        "1420",
-        "1421",
-        "1422",
-        "1423",
-        "1424",
-        "1425",
-        "1426",
-        "1427",
-        "1428",
-        "1429",
-        "1430",
-        "1431",
-        "1432",
-        "1433",
-        "1435",
-        "1436",
-        "1438",
-        "1440",
-        "1441",
-        "1443",
-        "1445",
-        "1349",
-        "1397",
-        "1399",
-        "1400",
-        "1401",
-        "1402",
-        "1403",
-        "1404"
+        "17162",
+        "17165",
+        "17166",
+        "17170",
+        "17175",
+        "17179",
+        "17180",
+        "17183",
+        "17187",
+        "17188",
+        "17192",
+        "17976",
+        "17978",
+        "17195",
+        "17200",
+        "17207",
+        "17212",
+        "17216",
+        "17220",
+        "17225",
+        "17227",
+        "46801",
+        "19250",
+        "17984",
+        "17986",
+        "17980",
+        "17982",
+        "12282",
+        "53966",
+        "56073",
+        "49303",
+        "19308",
+        "19327",
+        "19337",
+        "52344"
       ],
       "closedStopDetails": [
         {
-          "id": "1405"
+          "id": "17162"
         },
         {
-          "id": "1754"
+          "id": "17165"
         },
         {
-          "id": "1756"
+          "id": "17166"
         },
         {
-          "id": "1758"
+          "id": "17170"
         },
         {
-          "id": "1759"
+          "id": "17175"
         },
         {
-          "id": "1760"
+          "id": "17179"
         },
         {
-          "id": "1762"
+          "id": "17180"
         },
         {
-          "id": "1763"
+          "id": "17183"
         },
         {
-          "id": "1765"
+          "id": "17187"
         },
         {
-          "id": "1770"
+          "id": "17188"
         },
         {
-          "id": "1854"
+          "id": "17192"
         },
         {
-          "id": "1863"
+          "id": "17976"
         },
         {
-          "id": "1869"
+          "id": "17978"
         },
         {
-          "id": "3393"
+          "id": "17195"
         },
         {
-          "id": "3395"
+          "id": "17200"
         },
         {
-          "id": "50026"
+          "id": "17207"
         },
         {
-          "id": "41541"
+          "id": "17212"
         },
         {
-          "id": "43664"
+          "id": "17216"
         },
         {
-          "id": "43666"
+          "id": "17220"
         },
         {
-          "id": "57131"
+          "id": "17225"
         },
         {
-          "id": "57377"
+          "id": "17227"
         },
         {
-          "id": "51631"
+          "id": "46801"
         },
         {
-          "id": "51821"
+          "id": "19250"
         },
         {
-          "id": "51852"
+          "id": "17984"
         },
         {
-          "id": "51858"
+          "id": "17986"
         },
         {
-          "id": "1406"
+          "id": "17980"
         },
         {
-          "id": "1407"
+          "id": "17982"
         },
         {
-          "id": "1417"
+          "id": "12282"
         },
         {
-          "id": "1418"
+          "id": "53966"
         },
         {
-          "id": "1419"
+          "id": "56073"
         },
         {
-          "id": "1420"
+          "id": "49303"
         },
         {
-          "id": "1421"
+          "id": "19308"
         },
         {
-          "id": "1422"
+          "id": "19327"
         },
         {
-          "id": "1423"
+          "id": "19337"
         },
         {
-          "id": "1424"
-        },
-        {
-          "id": "1425"
-        },
-        {
-          "id": "1426"
-        },
-        {
-          "id": "1427"
-        },
-        {
-          "id": "1428"
-        },
-        {
-          "id": "1429"
-        },
-        {
-          "id": "1430"
-        },
-        {
-          "id": "1431"
-        },
-        {
-          "id": "1432"
-        },
-        {
-          "id": "1433"
-        },
-        {
-          "id": "1435"
-        },
-        {
-          "id": "1436"
-        },
-        {
-          "id": "1438"
-        },
-        {
-          "id": "1440"
-        },
-        {
-          "id": "1441"
-        },
-        {
-          "id": "1443"
-        },
-        {
-          "id": "1445"
-        },
-        {
-          "id": "1349"
-        },
-        {
-          "id": "1397"
-        },
-        {
-          "id": "1399"
-        },
-        {
-          "id": "1400"
-        },
-        {
-          "id": "1401"
-        },
-        {
-          "id": "1402"
-        },
-        {
-          "id": "1403"
-        },
-        {
-          "id": "1404"
+          "id": "52344"
         }
       ],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-30T14:06:00.000Z",
-        "end": "2026-12-30T15:57:00.000Z"
+        "start": "2026-12-30T21:23:00.000Z",
+        "end": "2026-12-30T22:50:00.000Z"
       },
-      "cause": "UNKNOWN_CAUSE",
+      "cause": "OTHER_CAUSE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/18",
-      "updatedAt": "2026-12-30T14:07:57.000Z",
-      "rawHeader": "Northbound Route 18 trip departing 2nd Ave S Loop & American Blvd at 8:02 AM will start from Nicollet Ave S & 46th St E. No previous stops",
+      "url": "https://www.metrotransit.org/route/10",
+      "updatedAt": "2026-12-30T21:24:41.000Z",
+      "rawHeader": "Southbound Route 10 trip departing Northtown Transit Ctr Gate A at 2:45 PM canceled from Central & 41st at 3:09 PM today due to traffic",
+      "rawDescription": ""
+    },
+    {
+      "id": "56839",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 17: Service Advisory",
+      "summary": "Westbound Route 17 trip departing Central Ave NE & 26th Ave NE at 3:28 PM will start from Grant & Nicollet. Previous stops missed due to mechanical issue",
+      "affectedRoutes": [
+        "Route 17"
+      ],
+      "direction": "Westbound",
+      "intersections": [],
+      "closedStopIds": [
+        "17192",
+        "17195",
+        "15515",
+        "15518",
+        "15520",
+        "15522",
+        "15531",
+        "15533",
+        "12282",
+        "52344",
+        "53966",
+        "56800",
+        "57310",
+        "57446",
+        "17982",
+        "17984",
+        "17986",
+        "12665",
+        "12813",
+        "19294",
+        "19308",
+        "46801",
+        "17227",
+        "17976",
+        "17978",
+        "17980"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "17192"
+        },
+        {
+          "id": "17195"
+        },
+        {
+          "id": "15515"
+        },
+        {
+          "id": "15518"
+        },
+        {
+          "id": "15520"
+        },
+        {
+          "id": "15522"
+        },
+        {
+          "id": "15531"
+        },
+        {
+          "id": "15533"
+        },
+        {
+          "id": "12282"
+        },
+        {
+          "id": "52344"
+        },
+        {
+          "id": "53966"
+        },
+        {
+          "id": "56800"
+        },
+        {
+          "id": "57310"
+        },
+        {
+          "id": "57446"
+        },
+        {
+          "id": "17982"
+        },
+        {
+          "id": "17984"
+        },
+        {
+          "id": "17986"
+        },
+        {
+          "id": "12665"
+        },
+        {
+          "id": "12813"
+        },
+        {
+          "id": "19294"
+        },
+        {
+          "id": "19308"
+        },
+        {
+          "id": "46801"
+        },
+        {
+          "id": "17227"
+        },
+        {
+          "id": "17976"
+        },
+        {
+          "id": "17978"
+        },
+        {
+          "id": "17980"
+        }
+      ],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-30T21:51:00.000Z",
+        "end": "2026-12-30T23:47:00.000Z"
+      },
+      "cause": "TECHNICAL_PROBLEM",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/17",
+      "updatedAt": "2026-12-30T21:51:54.000Z",
+      "rawHeader": "Westbound Route 17 trip departing Central Ave NE & 26th Ave NE at 3:28 PM will start from Grant & Nicollet. Previous stops missed due to mechanical issue",
       "rawDescription": ""
     },
     {
@@ -397,13 +431,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-30T13:00:00.000Z",
-        "end": "2026-12-30T15:59:00.000Z"
+        "start": "2026-12-31T13:00:00.000Z",
+        "end": "2026-12-31T15:59:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-30T12:30:01.000Z",
+      "updatedAt": "2026-12-30T16:14:01.000Z",
       "rawHeader": "Northbound Route 460 trips departing Burnsville Transit Station Bay C at 7:00 AM and departing Burnsville Transit Station Bay C at 8:30 AM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -481,7 +515,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-30T06:00:01.000Z",
+      "updatedAt": "2026-12-30T21:12:01.000Z",
       "rawHeader": "Southbound Route 470 trip departing Gateway Ramp & Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -585,7 +619,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-30T06:00:01.000Z",
+      "updatedAt": "2026-12-30T20:57:01.000Z",
       "rawHeader": "Southbound Route 477 trips departing Gateway Ramp & Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -639,7 +673,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-30T06:00:01.000Z",
+      "updatedAt": "2026-12-30T21:15:01.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -665,7 +699,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-30T06:00:01.000Z",
+      "updatedAt": "2026-12-30T21:45:01.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -691,7 +725,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-30T06:00:01.000Z",
+      "updatedAt": "2026-12-30T20:43:02.000Z",
       "rawHeader": "Southbound Route 490 trips departing Oak St SE & 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -720,6 +754,116 @@
       "updatedAt": "2026-12-30T06:00:01.000Z",
       "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
+    },
+    {
+      "id": "56836",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 540: Service Canceled",
+      "summary": "Route 540 trips departing MOA Transit Station Gate G at 2:26 PM and departing MOA Transit Station Gate G at 3:55 PM canceled today",
+      "affectedRoutes": [
+        "Route 540"
+      ],
+      "direction": "All",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-30T20:31:00.000Z",
+        "end": "2026-12-30T23:30:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/540",
+      "updatedAt": "2026-12-30T20:32:02.000Z",
+      "rawHeader": "Route 540 trips departing MOA Transit Station Gate G at 2:26 PM and departing MOA Transit Station Gate G at 3:55 PM canceled today",
+      "rawDescription": ""
+    },
+    {
+      "id": "56837",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 542: Eastbound 2:59 PM Trip Canceled (American Blvd & Social Security Admin)",
+      "summary": "Eastbound Route 542 trip departing American Blvd & Social Security Admin at 2:59 PM canceled",
+      "affectedRoutes": [
+        "Route 542"
+      ],
+      "direction": "Eastbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-30T20:59:00.000Z",
+        "end": "2026-12-30T22:26:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/542",
+      "updatedAt": "2026-12-30T20:32:34.000Z",
+      "rawHeader": "Eastbound Route 542 trip departing American Blvd & Social Security Admin at 2:59 PM canceled",
+      "rawDescription": ""
+    },
+    {
+      "id": "56830",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 802: Service Canceled",
+      "summary": "Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today",
+      "affectedRoutes": [
+        "Route 802"
+      ],
+      "direction": "Both Directions",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-30T17:43:00.000Z",
+        "end": "2026-12-31T01:24:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/802",
+      "updatedAt": "2026-12-30T17:13:00.000Z",
+      "rawHeader": "Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today",
+      "rawDescription": "Affected northbound trips:\r\ndeparting Northtown Transit Ctr Gate E at 12:34 PM\r\ndeparting Northtown Transit Ctr Gate E at 2:34 PM\r\ndeparting Northtown Transit Ctr Gate E at 4:34 PM\r\n\nAffected southbound trips:\r\ndeparting Anoka Tech College & Main Entrance at 11:43 AM\r\ndeparting Anoka Tech College & Main Entrance at 1:42 PM\r\ndeparting Anoka Tech College & Main Entrance at 3:42 PM\r\ndeparting Anoka Tech College & Main Entrance at 5:45 PM"
+    },
+    {
+      "id": "56829",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 805: Service Canceled",
+      "summary": "Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today",
+      "affectedRoutes": [
+        "Route 805"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "Route 805 trip departing 1st Ave S & Monroe St",
+        "departing 1st Ave S & Monroe St",
+        "38 AM\ndeparting 1st Ave S & Monroe St",
+        "38 PM\ndeparting 1st Ave S & Monroe St",
+        "36 PM\ndeparting 1st Ave S & Monroe St"
+      ],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-30T17:38:00.000Z",
+        "end": "2026-12-31T01:24:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/805",
+      "updatedAt": "2026-12-30T17:08:01.000Z",
+      "rawHeader": "Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today",
+      "rawDescription": "Affected northbound trips:\r\ndeparting Northtown Transit Ctr Gate D at 12:34 PM\r\ndeparting Northtown Transit Ctr Gate D at 2:34 PM\r\ndeparting Northtown Transit Ctr Gate D at 4:34 PM\r\n\nAffected southbound trips:\r\ndeparting 1st Ave S & Monroe St at 11:38 AM\r\ndeparting 1st Ave S & Monroe St at 1:38 PM\r\ndeparting 1st Ave S & Monroe St at 3:36 PM\r\ndeparting 1st Ave S & Monroe St at 5:38 PM"
     },
     {
       "id": "54762",
@@ -1089,114 +1233,6 @@
       "updatedAt": "2026-10-02T15:20:02.000Z",
       "rawHeader": "Nicollet Ave S & 33rd St W - Stop #1214 (southbound) is closed for Route 18 until further notice",
       "rawDescription": "Get on/off buses at:\r\nNicollet Ave S & 32nd St W - Stop #1212 (southbound)\r\nTemporary stop Nicollet Ave S & 34th St W (southbound)\r\nNicollet Ave S & 35th St W - Stop #1216 (southbound)"
-    },
-    {
-      "id": "56627",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 25: Detour via Silver Lake Rd & Woodale Dr",
-      "summary": "Route 25 detoured off County Rd H2 from Silver Lake Rd to Long Lake Rd beginning Mon Dec 28 at 6:00 AM until further notice due to construction. Board at: Silver Lake Rd & Woodale Dr - Stop #57236 (northbound); Temporary stop on Silver Lake Rd & County Rd H2 (northbound); Temporary stop on County Rd H2 & Skiba Dr (eastbound).",
-      "affectedRoutes": [
-        "Route 25"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Silver Lake Rd & Woodale Dr",
-        "Silver Lake Rd & County Rd",
-        "County Rd H2 (Silver Lake Rd to Long Lake Rd)"
-      ],
-      "closedStopIds": [
-        "14045",
-        "14046",
-        "40135",
-        "14050",
-        "14053",
-        "40107",
-        "14052",
-        "14051",
-        "14047",
-        "14044",
-        "57236",
-        "57221",
-        "57234",
-        "57237"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "14045",
-          "name": "Co Rd H-2 & Silver Lake Rd",
-          "direction": "eastbound"
-        },
-        {
-          "id": "14046",
-          "name": "Co Rd H-2 & Red Oak Dr",
-          "direction": "eastbound"
-        },
-        {
-          "id": "40135",
-          "name": "Co Rd H-2 & Scotland Green Apts (W)",
-          "direction": "eastbound"
-        },
-        {
-          "id": "14050",
-          "name": "Co Rd H-2 & Scotland Green Apts (E)",
-          "direction": "eastbound"
-        },
-        {
-          "id": "14053",
-          "name": "Co Rd H-2 & Long Lake Rd",
-          "direction": "eastbound"
-        },
-        {
-          "id": "40107",
-          "name": "Co Rd H-2 & Long Lake Rd",
-          "direction": "westbound"
-        },
-        {
-          "id": "14052",
-          "name": "Co Rd H-2 & Scotland Green Apts (E)",
-          "direction": "westbound"
-        },
-        {
-          "id": "14051",
-          "name": "Co Rd H-2 & Scotland Green Apts (W)",
-          "direction": "westbound"
-        },
-        {
-          "id": "14047",
-          "name": "Co Rd H-2 & Parkview Dr",
-          "direction": "westbound"
-        },
-        {
-          "id": "14044",
-          "name": "Co Rd H-2 & Silver Lake Rd",
-          "direction": "westbound"
-        },
-        {
-          "id": "57236"
-        },
-        {
-          "id": "57221"
-        },
-        {
-          "id": "57234"
-        },
-        {
-          "id": "57237"
-        }
-      ],
-      "riderAlternative": "Board at: Silver Lake Rd & Woodale Dr - Stop #57236 (northbound); Temporary stop on Silver Lake Rd & County Rd H2 (northbound); Temporary stop on County Rd H2 & Skiba Dr (eastbound)",
-      "detourDetails": "Northbound buses will travel regular route on Silver Lake Rd to County Rd H2, continue on Silver Lake Rd to County Rd I, right on County Rd I, right on Mounds View Blvd, right on Long Lake Rd, left on County Rd H2 and resume regular route.",
-      "activePeriod": {
-        "start": "2026-12-28T12:00:00.000Z",
-        "textDescription": "Beginning Mon Dec 28 at 6:00 AM until further notice"
-      },
-      "cause": "CONSTRUCTION",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/25",
-      "updatedAt": "2026-12-28T11:30:02.000Z",
-      "rawHeader": "Route 25 detoured off County Rd H2 from Silver Lake Rd to Long Lake Rd beginning Mon Dec 28 at 6:00 AM until further notice due to construction",
-      "rawDescription": "For northbound Route 25 get on/off buses at:\r\nSilver Lake Rd & Woodale Dr - Stop #57236 (northbound)\r\nTemporary stop on Silver Lake Rd & County Rd H2 (northbound)\r\nTemporary stop on County Rd H2 & Skiba Dr (eastbound)\r\nCounty Rd H2 & Edgewood Dr - Stop #57221 (eastbound)\r\n\nFor southbound Route 25 get on/off buses at:\r\nCounty Rd H2 & Edgewood Dr - Stop #57234 (westbound)\r\nTemporary stop on County Rd H2 & Skiba Dr (westbound)\r\nTemporary stop on Silver Lake Rd & County Rd H2 (southbound)\r\nSilver Lake Rd & Woodale Dr - Stop #57237 (southbound)\r\n\nNorthbound buses will travel regular route on Silver Lake Rd to County Rd H2, continue on Silver Lake Rd to County Rd I, right on County Rd I, right on Mounds View Blvd, right on Long Lake Rd, left on County Rd H2 and resume regular route.\r\n\nSouthbound buses will travel regular route on County Rd H2 to Long Lake Rd, right on Long Lake Rd, left on Mounds View Blvd, left on Co Rd I, left on Silver Lake Rd, continue on Silver Lake Rd to County Rd H2 and resume regular route.\r\n\nAffected stops:\r\nCo Rd H-2 & Silver Lake Rd - Stop #14045 (eastbound)\r\nCo Rd H-2 & Red Oak Dr - Stop #14046 (eastbound)\r\nCo Rd H-2 & Scotland Green Apts (W) - Stop #40135 (eastbound)\r\nCo Rd H-2 & Scotland Green Apts (E) - Stop #14050 (eastbound)\r\nCo Rd H-2 & Long Lake Rd - Stop #14053 (eastbound)\r\nCo Rd H-2 & Long Lake Rd - Stop #40107 (westbound)\r\nCo Rd H-2 & Scotland Green Apts (E) - Stop #14052 (westbound)\r\nCo Rd H-2 & Scotland Green Apts (W) - Stop #14051 (westbound)\r\nCo Rd H-2 & Parkview Dr - Stop #14047 (westbound)\r\nCo Rd H-2 & Silver Lake Rd - Stop #14044 (westbound)"
     },
     {
       "id": "55268",

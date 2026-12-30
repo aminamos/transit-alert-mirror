@@ -4,17 +4,26 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Wed, 30 Dec 2026 15:57:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:58:21 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] Route 18: Service Advisory</title>
-      <link>https://www.metrotransit.org/route/18</link>
-      <guid isPermaLink="false">Metro Transit-56828-2026-12-30T14:07:57.000Z</guid>
-      <pubDate>Wed, 30 Dec 2026 14:07:57 GMT</pubDate>
+      <title>[Critical] Route 10: Southbound 2:45 PM Trip Canceled (Northtown Transit Ctr Gate A)</title>
+      <link>https://www.metrotransit.org/route/10</link>
+      <guid isPermaLink="false">Metro Transit-56838-2026-12-30T21:24:41.000Z</guid>
+      <pubDate>Wed, 30 Dec 2026 21:24:41 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 18</category>
-      <description>Northbound Route 18 trip departing 2nd Ave S Loop &amp; American Blvd at 8:02 AM will start from Nicollet Ave S &amp; 46th St E. No previous stops</description>
+      <category>Route 10</category>
+      <description>Southbound Route 10 trip departing Northtown Transit Ctr Gate A at 2:45 PM canceled from Central &amp; 41st at 3:09 PM today due to traffic</description>
+    </item>
+    <item>
+      <title>[Critical] Route 17: Service Advisory</title>
+      <link>https://www.metrotransit.org/route/17</link>
+      <guid isPermaLink="false">Metro Transit-56839-2026-12-30T21:51:54.000Z</guid>
+      <pubDate>Wed, 30 Dec 2026 21:51:54 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 17</category>
+      <description>Westbound Route 17 trip departing Central Ave NE &amp; 26th Ave NE at 3:28 PM will start from Grant &amp; Nicollet. Previous stops missed due to mechanical issue</description>
     </item>
     <item>
       <title>[Critical] Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave &amp; Apple Valley Station Northbound Platform)</title>
@@ -55,8 +64,8 @@
     <item>
       <title>[Critical] Route 460: Service Canceled</title>
       <link>https://www.metrotransit.org/route/460</link>
-      <guid isPermaLink="false">Metro Transit-55862-2026-12-30T12:30:01.000Z</guid>
-      <pubDate>Wed, 30 Dec 2026 12:30:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55862-2026-12-30T16:14:01.000Z</guid>
+      <pubDate>Wed, 30 Dec 2026 16:14:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 460</category>
       <description>Northbound Route 460 trips departing Burnsville Transit Station Bay C at 7:00 AM and departing Burnsville Transit Station Bay C at 8:30 AM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -82,8 +91,8 @@
     <item>
       <title>[Critical] Route 470: Southbound 3:42 PM Trip Canceled (Gateway Ramp &amp; Platform)</title>
       <link>https://www.metrotransit.org/route/470</link>
-      <guid isPermaLink="false">Metro Transit-55866-2026-12-30T06:00:01.000Z</guid>
-      <pubDate>Wed, 30 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55866-2026-12-30T21:12:01.000Z</guid>
+      <pubDate>Wed, 30 Dec 2026 21:12:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 470</category>
       <description>Southbound Route 470 trip departing Gateway Ramp &amp; Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -118,8 +127,8 @@
     <item>
       <title>[Critical] Route 477: Service Canceled</title>
       <link>https://www.metrotransit.org/route/477</link>
-      <guid isPermaLink="false">Metro Transit-55869-2026-12-30T06:00:01.000Z</guid>
-      <pubDate>Wed, 30 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55869-2026-12-30T20:57:01.000Z</guid>
+      <pubDate>Wed, 30 Dec 2026 20:57:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 477</category>
       <description>Southbound Route 477 trips departing Gateway Ramp &amp; Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31</description>
@@ -136,8 +145,8 @@
     <item>
       <title>[Critical] Route 480: Southbound 3:45 PM Trip Canceled (Union Depot &amp; Gate A1)</title>
       <link>https://www.metrotransit.org/route/480</link>
-      <guid isPermaLink="false">Metro Transit-55871-2026-12-30T06:00:01.000Z</guid>
-      <pubDate>Wed, 30 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55871-2026-12-30T21:15:01.000Z</guid>
+      <pubDate>Wed, 30 Dec 2026 21:15:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 480</category>
       <description>Southbound Route 480 trip departing Union Depot &amp; Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -145,8 +154,8 @@
     <item>
       <title>[Critical] Route 480: Southbound 4:15 PM Trip Canceled (Union Depot &amp; Gate A1)</title>
       <link>https://www.metrotransit.org/route/480</link>
-      <guid isPermaLink="false">Metro Transit-55873-2026-12-30T06:00:01.000Z</guid>
-      <pubDate>Wed, 30 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55873-2026-12-30T21:45:01.000Z</guid>
+      <pubDate>Wed, 30 Dec 2026 21:45:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 480</category>
       <description>Southbound Route 480 trip departing Union Depot &amp; Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1</description>
@@ -154,8 +163,8 @@
     <item>
       <title>[Critical] Route 490: Service Canceled</title>
       <link>https://www.metrotransit.org/route/490</link>
-      <guid isPermaLink="false">Metro Transit-55874-2026-12-30T06:00:01.000Z</guid>
-      <pubDate>Wed, 30 Dec 2026 06:00:01 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55874-2026-12-30T20:43:02.000Z</guid>
+      <pubDate>Wed, 30 Dec 2026 20:43:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 490</category>
       <description>Southbound Route 490 trips departing Oak St SE &amp; 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31</description>
@@ -168,6 +177,42 @@
       <category>Critical</category>
       <category>Route 490</category>
       <description>Southbound Route 490 trip departing Oak St SE &amp; 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1</description>
+    </item>
+    <item>
+      <title>[Critical] Route 540: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/540</link>
+      <guid isPermaLink="false">Metro Transit-56836-2026-12-30T20:32:02.000Z</guid>
+      <pubDate>Wed, 30 Dec 2026 20:32:02 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 540</category>
+      <description>Route 540 trips departing MOA Transit Station Gate G at 2:26 PM and departing MOA Transit Station Gate G at 3:55 PM canceled today</description>
+    </item>
+    <item>
+      <title>[Critical] Route 542: Eastbound 2:59 PM Trip Canceled (American Blvd &amp; Social Security Admin)</title>
+      <link>https://www.metrotransit.org/route/542</link>
+      <guid isPermaLink="false">Metro Transit-56837-2026-12-30T20:32:34.000Z</guid>
+      <pubDate>Wed, 30 Dec 2026 20:32:34 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 542</category>
+      <description>Eastbound Route 542 trip departing American Blvd &amp; Social Security Admin at 2:59 PM canceled</description>
+    </item>
+    <item>
+      <title>[Critical] Route 802: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/802</link>
+      <guid isPermaLink="false">Metro Transit-56830-2026-12-30T17:13:00.000Z</guid>
+      <pubDate>Wed, 30 Dec 2026 17:13:00 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 802</category>
+      <description>Route 802 trip departing Anoka Tech College &amp; Main Entrance at 11:43 AM and six other trips canceled today</description>
+    </item>
+    <item>
+      <title>[Critical] Route 805: Service Canceled</title>
+      <link>https://www.metrotransit.org/route/805</link>
+      <guid isPermaLink="false">Metro Transit-56829-2026-12-30T17:08:01.000Z</guid>
+      <pubDate>Wed, 30 Dec 2026 17:08:01 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 805</category>
+      <description>Route 805 trip departing 1st Ave S &amp; Monroe St at 11:38 AM and six other trips canceled today</description>
     </item>
     <item>
       <title>[Moderate] METRO Blue Line: Service Advisory</title>
@@ -231,15 +276,6 @@
       <category>Moderate</category>
       <category>Route 18</category>
       <description>Nicollet Ave S &amp; 33rd St W - Stop #1214 (southbound) is closed for Route 18 until further notice. Board at: Nicollet Ave S &amp; 32nd St W - Stop #1212 (southbound); Temporary stop Nicollet Ave S &amp; 34th St W (southbound); Nicollet Ave S &amp; 35th St W - Stop #1216 (southbound). | Action: Board at: Nicollet Ave S &amp; 32nd St W - Stop #1212 (southbound); Temporary stop Nicollet Ave S &amp; 34th St W (southbound); Nicollet Ave S &amp; 35th St W - Stop #1216 (southbound)</description>
-    </item>
-    <item>
-      <title>[Moderate] Route 25: Detour via Silver Lake Rd &amp; Woodale Dr</title>
-      <link>https://www.metrotransit.org/route/25</link>
-      <guid isPermaLink="false">Metro Transit-56627-2026-12-28T11:30:02.000Z</guid>
-      <pubDate>Mon, 28 Dec 2026 11:30:02 GMT</pubDate>
-      <category>Moderate</category>
-      <category>Route 25</category>
-      <description>Route 25 detoured off County Rd H2 from Silver Lake Rd to Long Lake Rd beginning Mon Dec 28 at 6:00 AM until further notice due to construction. Board at: Silver Lake Rd &amp; Woodale Dr - Stop #57236 (northbound); Temporary stop on Silver Lake Rd &amp; County Rd H2 (northbound); Temporary stop on County Rd H2 &amp; Skiba Dr (eastbound). | Action: Board at: Silver Lake Rd &amp; Woodale Dr - Stop #57236 (northbound); Temporary stop on Silver Lake Rd &amp; County Rd H2 (northbound); Temporary stop on County Rd H2 &amp; Skiba Dr (eastbound)</description>
     </item>
     <item>
       <title>[Moderate] Route 38: Stop Closed at 38th St E &amp; 3rd Ave S</title>
