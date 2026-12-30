@@ -1,16 +1,282 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-30T07:47:23.466Z",
-    "totalAlerts": 47,
-    "criticalCount": 17,
-    "moderateCount": 25,
-    "minorCount": 5,
-    "affectedRoutesCount": 44,
+    "generatedAt": "2026-12-30T15:57:21.299Z",
+    "totalAlerts": 46,
+    "criticalCount": 18,
+    "moderateCount": 24,
+    "minorCount": 4,
+    "affectedRoutesCount": 43,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
+    {
+      "id": "56828",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 18: Service Advisory",
+      "summary": "Northbound Route 18 trip departing 2nd Ave S Loop & American Blvd at 8:02 AM will start from Nicollet Ave S & 46th St E. No previous stops",
+      "affectedRoutes": [
+        "Route 18"
+      ],
+      "direction": "Northbound",
+      "intersections": [
+        "02 AM will start from Nicollet Ave S & 46th St E"
+      ],
+      "closedStopIds": [
+        "1405",
+        "1754",
+        "1756",
+        "1758",
+        "1759",
+        "1760",
+        "1762",
+        "1763",
+        "1765",
+        "1770",
+        "1854",
+        "1863",
+        "1869",
+        "3393",
+        "3395",
+        "50026",
+        "41541",
+        "43664",
+        "43666",
+        "57131",
+        "57377",
+        "51631",
+        "51821",
+        "51852",
+        "51858",
+        "1406",
+        "1407",
+        "1417",
+        "1418",
+        "1419",
+        "1420",
+        "1421",
+        "1422",
+        "1423",
+        "1424",
+        "1425",
+        "1426",
+        "1427",
+        "1428",
+        "1429",
+        "1430",
+        "1431",
+        "1432",
+        "1433",
+        "1435",
+        "1436",
+        "1438",
+        "1440",
+        "1441",
+        "1443",
+        "1445",
+        "1349",
+        "1397",
+        "1399",
+        "1400",
+        "1401",
+        "1402",
+        "1403",
+        "1404"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "1405"
+        },
+        {
+          "id": "1754"
+        },
+        {
+          "id": "1756"
+        },
+        {
+          "id": "1758"
+        },
+        {
+          "id": "1759"
+        },
+        {
+          "id": "1760"
+        },
+        {
+          "id": "1762"
+        },
+        {
+          "id": "1763"
+        },
+        {
+          "id": "1765"
+        },
+        {
+          "id": "1770"
+        },
+        {
+          "id": "1854"
+        },
+        {
+          "id": "1863"
+        },
+        {
+          "id": "1869"
+        },
+        {
+          "id": "3393"
+        },
+        {
+          "id": "3395"
+        },
+        {
+          "id": "50026"
+        },
+        {
+          "id": "41541"
+        },
+        {
+          "id": "43664"
+        },
+        {
+          "id": "43666"
+        },
+        {
+          "id": "57131"
+        },
+        {
+          "id": "57377"
+        },
+        {
+          "id": "51631"
+        },
+        {
+          "id": "51821"
+        },
+        {
+          "id": "51852"
+        },
+        {
+          "id": "51858"
+        },
+        {
+          "id": "1406"
+        },
+        {
+          "id": "1407"
+        },
+        {
+          "id": "1417"
+        },
+        {
+          "id": "1418"
+        },
+        {
+          "id": "1419"
+        },
+        {
+          "id": "1420"
+        },
+        {
+          "id": "1421"
+        },
+        {
+          "id": "1422"
+        },
+        {
+          "id": "1423"
+        },
+        {
+          "id": "1424"
+        },
+        {
+          "id": "1425"
+        },
+        {
+          "id": "1426"
+        },
+        {
+          "id": "1427"
+        },
+        {
+          "id": "1428"
+        },
+        {
+          "id": "1429"
+        },
+        {
+          "id": "1430"
+        },
+        {
+          "id": "1431"
+        },
+        {
+          "id": "1432"
+        },
+        {
+          "id": "1433"
+        },
+        {
+          "id": "1435"
+        },
+        {
+          "id": "1436"
+        },
+        {
+          "id": "1438"
+        },
+        {
+          "id": "1440"
+        },
+        {
+          "id": "1441"
+        },
+        {
+          "id": "1443"
+        },
+        {
+          "id": "1445"
+        },
+        {
+          "id": "1349"
+        },
+        {
+          "id": "1397"
+        },
+        {
+          "id": "1399"
+        },
+        {
+          "id": "1400"
+        },
+        {
+          "id": "1401"
+        },
+        {
+          "id": "1402"
+        },
+        {
+          "id": "1403"
+        },
+        {
+          "id": "1404"
+        }
+      ],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-30T14:06:00.000Z",
+        "end": "2026-12-30T15:57:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/18",
+      "updatedAt": "2026-12-30T14:07:57.000Z",
+      "rawHeader": "Northbound Route 18 trip departing 2nd Ave S Loop & American Blvd at 8:02 AM will start from Nicollet Ave S & 46th St E. No previous stops",
+      "rawDescription": ""
+    },
     {
       "id": "55857",
       "agency": "Metro Transit",
@@ -27,13 +293,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-30T13:01:00.000Z",
-        "end": "2026-12-30T14:49:00.000Z"
+        "start": "2026-12-31T13:01:00.000Z",
+        "end": "2026-12-31T14:49:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/440",
-      "updatedAt": "2026-12-30T06:00:01.000Z",
+      "updatedAt": "2026-12-30T15:04:01.000Z",
       "rawHeader": "Northbound Route 440 trip departing Cedar Ave & Apple Valley Stn NB Platform at 7:01 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -53,13 +319,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-30T12:26:00.000Z",
-        "end": "2026-12-30T14:11:00.000Z"
+        "start": "2026-12-31T12:26:00.000Z",
+        "end": "2026-12-31T14:11:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-30T06:00:01.000Z",
+      "updatedAt": "2026-12-30T14:26:02.000Z",
       "rawHeader": "Northbound Route 446 trip departing Diffley Rd & Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -79,13 +345,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-30T13:40:00.000Z",
-        "end": "2026-12-30T15:08:00.000Z"
+        "start": "2026-12-31T13:40:00.000Z",
+        "end": "2026-12-31T15:08:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-30T06:00:01.000Z",
+      "updatedAt": "2026-12-30T15:23:01.000Z",
       "rawHeader": "Southbound Route 446 trip departing 46th St Station & Gate J at 7:40 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -105,13 +371,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-30T13:08:00.000Z",
-        "end": "2026-12-30T14:56:00.000Z"
+        "start": "2026-12-31T13:08:00.000Z",
+        "end": "2026-12-31T14:56:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-30T06:00:01.000Z",
+      "updatedAt": "2026-12-30T15:11:01.000Z",
       "rawHeader": "Northbound Route 460 trip departing Savage P&R & Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -137,7 +403,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-30T06:00:01.000Z",
+      "updatedAt": "2026-12-30T12:30:01.000Z",
       "rawHeader": "Northbound Route 460 trips departing Burnsville Transit Station Bay C at 7:00 AM and departing Burnsville Transit Station Bay C at 8:30 AM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -157,8 +423,8 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-29T09:00:00.000Z",
-        "end": "2026-12-30T08:30:00.000Z"
+        "start": "2026-12-30T09:00:00.000Z",
+        "end": "2026-12-31T08:30:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
@@ -183,13 +449,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-30T13:25:00.000Z",
-        "end": "2026-12-30T15:25:00.000Z"
+        "start": "2026-12-31T13:25:00.000Z",
+        "end": "2026-12-31T15:25:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-30T06:00:01.000Z",
+      "updatedAt": "2026-12-30T15:40:01.000Z",
       "rawHeader": "Northbound Route 470 trip departing Rosemount Transit Station & P&R at 7:25 AM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -261,13 +527,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-30T12:35:00.000Z",
-        "end": "2026-12-30T14:12:00.000Z"
+        "start": "2026-12-31T12:35:00.000Z",
+        "end": "2026-12-31T14:12:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/475",
-      "updatedAt": "2026-12-30T06:00:01.000Z",
+      "updatedAt": "2026-12-30T14:27:01.000Z",
       "rawHeader": "Northbound Route 475 trip departing Cedar Ave & Apple Valley Stn NB Platform at 6:35 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -341,13 +607,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-30T11:54:00.000Z",
-        "end": "2026-12-30T15:03:00.000Z"
+        "start": "2026-12-31T11:54:00.000Z",
+        "end": "2026-12-31T15:03:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-30T06:00:01.000Z",
+      "updatedAt": "2026-12-30T15:18:01.000Z",
       "rawHeader": "Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave & Apple Valley Stn NB Platform at 7:19 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -1163,68 +1429,6 @@
       "rawDescription": "Get on/off buses at:\r\nBeebe Rd & Maple Pond Homes - Stop #5337 (southbound)\r\nBeebe Rd & Larpenteur Ave - Stop #5338 (southbound)"
     },
     {
-      "id": "56590",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 72: Detour via Pacific St & Cypress St",
-      "summary": "Route 72 detoured off Pacific St from Cypress St to Earl St beginning Tue Dec 29 at 6:00 AM until further notice due to construction. Board at: Pacific St & Cypress St - Stop #13734 (eastbound); Earl St & Suburban Ave - Stop #13748 (southbound).",
-      "affectedRoutes": [
-        "Route 72"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Pacific St & Cypress St",
-        "Earl St & Suburban Ave",
-        "Burns Ave & Earl St",
-        "left on Pacific St & resume regular route.\n\nAffected st",
-        "Pacific St & Earl St"
-      ],
-      "closedStopIds": [
-        "13735",
-        "51199",
-        "13734",
-        "13748",
-        "13709",
-        "13725"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "13735",
-          "name": "Pacific St & Earl St",
-          "direction": "eastbound"
-        },
-        {
-          "id": "51199",
-          "name": "Earl St & Pacific St",
-          "direction": "northbound"
-        },
-        {
-          "id": "13734"
-        },
-        {
-          "id": "13748"
-        },
-        {
-          "id": "13709"
-        },
-        {
-          "id": "13725"
-        }
-      ],
-      "riderAlternative": "Board at: Pacific St & Cypress St - Stop #13734 (eastbound); Earl St & Suburban Ave - Stop #13748 (southbound)",
-      "detourDetails": "Eastbound buses will travel regular route on Pacific St to Cypress St, right on Cypress St, left on Mclean Ave, right on Earl St and resume regular route.",
-      "activePeriod": {
-        "start": "2026-12-29T12:00:00.000Z",
-        "textDescription": "Beginning Tue Dec 29 at 6:00 AM until further notice"
-      },
-      "cause": "CONSTRUCTION",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/72",
-      "updatedAt": "2026-12-29T11:30:02.000Z",
-      "rawHeader": "Route 72 detoured off Pacific St from Cypress St to Earl St beginning Tue Dec 29 at 6:00 AM until further notice due to construction",
-      "rawDescription": "For eastbound Route 72 get on/off buses at:\r\nPacific St & Cypress St - Stop #13734 (eastbound)\r\nEarl St & Suburban Ave - Stop #13748 (southbound)\r\n\nFor westbound Route 72 get on/off buses at:\r\nBurns Ave & Earl St - Stop #13709 (westbound)\r\nPacific St & Cypress St - Stop #13725 (westbound)\r\n\nEastbound buses will travel regular route on Pacific St to Cypress St, right on Cypress St, left on Mclean Ave, right on Earl St and resume regular route.\r\n\nWestbound buses will travel regular route on Earl St to Mclean Ave, left on Mclean Ave, right on Cypress St, left on Pacific St and resume regular route.\r\n\nAffected stops:\r\nPacific St & Earl St - Stop #13735 (eastbound)\r\nEarl St & Pacific St - Stop #51199 (northbound)"
-    },
-    {
       "id": "41775",
       "agency": "Metro Transit",
       "severity": "Moderate",
@@ -1777,40 +1981,6 @@
       "updatedAt": "2026-11-25T19:54:01.000Z",
       "rawHeader": "Route 14 service advisory: Richfield Pkwy between 63rd St and 66th St",
       "rawDescription": "Public-facing maps for Route 14 were updated on August 22, 2026, to reflect the new permanent routing along Richfield Parkway between 63rd Street and 66th Street.\r\n\nHowever, due to delays in installing ADA-accessible bus stops along Richfield Parkway, Route 14 buses will continue to operate along Bloomington Avenue between 63rd Street and 66th Street until the new stops are installed and ready for service."
-    },
-    {
-      "id": "56345",
-      "agency": "Metro Transit",
-      "severity": "Minor",
-      "title": "Route 18: Service Advisory",
-      "summary": "Nicollet Ave S & Lake St W - Stop #52934 (southbound) is permanently eliminated for Route 18 beginning Mon Dec 21 due to stop consolidation",
-      "affectedRoutes": [
-        "Route 18"
-      ],
-      "direction": "Southbound",
-      "intersections": [
-        "Nicollet Ave S & Lake St W"
-      ],
-      "closedStopIds": [
-        "52934"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "52934"
-        }
-      ],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-21T09:00:00.000Z",
-        "textDescription": "Beginning Mon Dec 21"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "STOP_MOVED",
-      "url": "https://www.metrotransit.org/route/18",
-      "updatedAt": "2026-12-28T09:00:02.000Z",
-      "rawHeader": "Nicollet Ave S & Lake St W - Stop #52934 (southbound) is permanently eliminated for Route 18 beginning Mon Dec 21 due to stop consolidation",
-      "rawDescription": "This bus stop is being permanently eliminated, please get on/off buses at the new stop on Nicollet Ave between Lake St and 31st St."
     },
     {
       "id": "55469",

@@ -2,19 +2,40 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-47-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-25-orange)](#-moderate-detours--changes)
-[![Minor](https://img.shields.io/badge/Minor-5-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-44-brightgreen)](#-routes-index)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-46-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-18-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-24-orange)](#-moderate-detours--changes)
+[![Minor](https://img.shields.io/badge/Minor-4-lightgrey)](#-minor-advisories)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-43-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-30T07:47:23.466Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-30T15:57:21.299Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (4) • **Route 25** (1) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 363** (2) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (4) • **Route 25** (1) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 363** (2) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
+
+### 🚨 Route 18: Service Advisory
+
+- **Affected Routes**: `Route 18`
+- **Direction**: Northbound
+- **Severity**: `Critical`
+- **Corridors & Intersections**: 02 AM will start from Nicollet Ave S & 46th St E
+- **Closed Stops**: Stop #1405, Stop #1754, Stop #1756, Stop #1758, Stop #1759, Stop #1760, Stop #1762, Stop #1763 *(+51 more)*
+
+**Summary**: Northbound Route 18 trip departing 2nd Ave S Loop & American Blvd at 8:02 AM will start from Nicollet Ave S & 46th St E. No previous stops
+
+[Official Agency Advisory](https://www.metrotransit.org/route/18)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Northbound Route 18 trip departing 2nd Ave S Loop & American Blvd at 8:02 AM will start from Nicollet Ave S & 46th St E. No previous stops
+
+</details>
+
+---
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
@@ -921,52 +942,6 @@ Beebe Rd & Larpenteur Ave - Stop #5338 (southbound)
 
 ---
 
-### ⚠️ Route 72: Detour via Pacific St & Cypress St
-
-- **Affected Routes**: `Route 72`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Schedule**: Beginning Tue Dec 29 at 6:00 AM until further notice
-- **Corridors & Intersections**: Pacific St & Cypress St; Earl St & Suburban Ave; Burns Ave & Earl St; left on Pacific St & resume regular route.
-
-Affected st; Pacific St & Earl St
-- **Closed Stops**: Pacific St & Earl St (Stop #13735), Earl St & Pacific St (Stop #51199), Stop #13734, Stop #13748, Stop #13709, Stop #13725
-
-**Summary**: Route 72 detoured off Pacific St from Cypress St to Earl St beginning Tue Dec 29 at 6:00 AM until further notice due to construction. Board at: Pacific St & Cypress St - Stop #13734 (eastbound); Earl St & Suburban Ave - Stop #13748 (southbound).
-
-> 💡 **Rider Action**: Board at: Pacific St & Cypress St - Stop #13734 (eastbound); Earl St & Suburban Ave - Stop #13748 (southbound)
-
-> 🔄 **Detour Path**: Eastbound buses will travel regular route on Pacific St to Cypress St, right on Cypress St, left on Mclean Ave, right on Earl St and resume regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/72)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 72 detoured off Pacific St from Cypress St to Earl St beginning Tue Dec 29 at 6:00 AM until further notice due to construction
-
-```text
-For eastbound Route 72 get on/off buses at:
-Pacific St & Cypress St - Stop #13734 (eastbound)
-Earl St & Suburban Ave - Stop #13748 (southbound)
-
-For westbound Route 72 get on/off buses at:
-Burns Ave & Earl St - Stop #13709 (westbound)
-Pacific St & Cypress St - Stop #13725 (westbound)
-
-Eastbound buses will travel regular route on Pacific St to Cypress St, right on Cypress St, left on Mclean Ave, right on Earl St and resume regular route.
-
-Westbound buses will travel regular route on Earl St to Mclean Ave, left on Mclean Ave, right on Cypress St, left on Pacific St and resume regular route.
-
-Affected stops:
-Pacific St & Earl St - Stop #13735 (eastbound)
-Earl St & Pacific St - Stop #51199 (northbound)
-```
-
-</details>
-
----
-
 ### ⚠️ Route 156, Route 578, Route 824, Route 827, Route 850, Route 882, Route 888: Stop Closed at 2nd Ave S & 9th St
 
 - **Affected Routes**: `Route 156` `Route 578` `Route 824` `Route 827` `Route 850` `Route 882` `Route 888`
@@ -1361,32 +1336,6 @@ Wacouta St & 5th St / 6th St - Stop #11842 (northbound)
 Public-facing maps for Route 14 were updated on August 22, 2026, to reflect the new permanent routing along Richfield Parkway between 63rd Street and 66th Street.
 
 However, due to delays in installing ADA-accessible bus stops along Richfield Parkway, Route 14 buses will continue to operate along Bloomington Avenue between 63rd Street and 66th Street until the new stops are installed and ready for service.
-```
-
-</details>
-
----
-
-### ℹ️ Route 18: Service Advisory
-
-- **Affected Routes**: `Route 18`
-- **Direction**: Southbound
-- **Severity**: `Minor`
-- **Schedule**: Beginning Mon Dec 21
-- **Corridors & Intersections**: Nicollet Ave S & Lake St W
-- **Closed Stops**: Stop #52934
-
-**Summary**: Nicollet Ave S & Lake St W - Stop #52934 (southbound) is permanently eliminated for Route 18 beginning Mon Dec 21 due to stop consolidation
-
-[Official Agency Advisory](https://www.metrotransit.org/route/18)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Nicollet Ave S & Lake St W - Stop #52934 (southbound) is permanently eliminated for Route 18 beginning Mon Dec 21 due to stop consolidation
-
-```text
-This bus stop is being permanently eliminated, please get on/off buses at the new stop on Nicollet Ave between Lake St and 31st St.
 ```
 
 </details>
