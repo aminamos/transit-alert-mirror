@@ -1,94 +1,16 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-30T00:20:54.004Z",
-    "totalAlerts": 53,
-    "criticalCount": 23,
+    "generatedAt": "2026-12-30T07:47:23.466Z",
+    "totalAlerts": 47,
+    "criticalCount": 17,
     "moderateCount": 25,
     "minorCount": 5,
-    "affectedRoutesCount": 50,
+    "affectedRoutesCount": 44,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
-    {
-      "id": "56822",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO B Line: Eastbound 5:51 PM Trip Canceled (Lake St W & France Ave S)",
-      "summary": "Eastbound B Line trip departing Lake St W & France Ave S at 5:51 PM canceled today due to medical emergency",
-      "affectedRoutes": [
-        "METRO B Line"
-      ],
-      "direction": "Eastbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-30T00:08:00.000Z",
-        "end": "2026-12-30T02:00:00.000Z"
-      },
-      "cause": "MEDICAL_EMERGENCY",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/bline",
-      "updatedAt": "2026-12-30T00:08:59.000Z",
-      "rawHeader": "Eastbound B Line trip departing Lake St W & France Ave S at 5:51 PM canceled today due to medical emergency",
-      "rawDescription": ""
-    },
-    {
-      "id": "56821",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 30: Service Canceled",
-      "summary": "Route 30 trips departing Westgate Station - Gate B at 7:41 PM and departing Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM canceled today",
-      "affectedRoutes": [
-        "Route 30"
-      ],
-      "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-30T01:41:00.000Z",
-        "end": "2026-12-30T03:59:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/30",
-      "updatedAt": "2026-12-29T23:29:17.000Z",
-      "rawHeader": "Route 30 trips departing Westgate Station - Gate B at 7:41 PM and departing Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM canceled today",
-      "rawDescription": ""
-    },
-    {
-      "id": "56820",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 323: Service Canceled",
-      "summary": "Route 323 trip departing Sun Ray Transit Center & Gate C at 6:46 PM and six other trips canceled today",
-      "affectedRoutes": [
-        "Route 323"
-      ],
-      "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-30T00:46:00.000Z",
-        "end": "2026-12-30T05:04:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/323",
-      "updatedAt": "2026-12-30T00:16:01.000Z",
-      "rawHeader": "Route 323 trip departing Sun Ray Transit Center & Gate C at 6:46 PM and six other trips canceled today",
-      "rawDescription": "Affected eastbound trips:\r\ndeparting Sun Ray Transit Center & Gate C at 6:46 PM\r\ndeparting Sun Ray Transit Center & Gate C at 7:46 PM\r\ndeparting Sun Ray Transit Center & Gate C at 8:46 PM\r\ndeparting Sun Ray Transit Center & Gate C at 9:45 PM\r\n\nAffected westbound trips:\r\ndeparting Woodlane Dr Station Gate B at 7:14 PM\r\ndeparting Woodlane Dr Station Gate B at 8:14 PM\r\ndeparting Woodlane Dr Station Gate B at 9:14 PM"
-    },
     {
       "id": "55857",
       "agency": "Metro Transit",
@@ -111,7 +33,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/440",
-      "updatedAt": "2026-12-29T15:04:01.000Z",
+      "updatedAt": "2026-12-30T06:00:01.000Z",
       "rawHeader": "Northbound Route 440 trip departing Cedar Ave & Apple Valley Stn NB Platform at 7:01 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -137,7 +59,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-29T14:26:01.000Z",
+      "updatedAt": "2026-12-30T06:00:01.000Z",
       "rawHeader": "Northbound Route 446 trip departing Diffley Rd & Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -163,7 +85,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2026-12-29T15:23:01.000Z",
+      "updatedAt": "2026-12-30T06:00:01.000Z",
       "rawHeader": "Southbound Route 446 trip departing 46th St Station & Gate J at 7:40 AM canceled on weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -189,7 +111,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-29T15:11:01.000Z",
+      "updatedAt": "2026-12-30T06:00:01.000Z",
       "rawHeader": "Northbound Route 460 trip departing Savage P&R & Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -215,7 +137,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-29T16:14:00.000Z",
+      "updatedAt": "2026-12-30T06:00:01.000Z",
       "rawHeader": "Northbound Route 460 trips departing Burnsville Transit Station Bay C at 7:00 AM and departing Burnsville Transit Station Bay C at 8:30 AM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -267,7 +189,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-29T15:40:02.000Z",
+      "updatedAt": "2026-12-30T06:00:01.000Z",
       "rawHeader": "Northbound Route 470 trip departing Rosemount Transit Station & P&R at 7:25 AM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -293,7 +215,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-29T23:56:01.000Z",
+      "updatedAt": "2026-12-30T06:00:01.000Z",
       "rawHeader": "Southbound Route 470 trip departing Gateway Ramp & Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -313,13 +235,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-29T22:45:00.000Z",
-        "end": "2026-12-30T00:43:00.000Z"
+        "start": "2026-12-30T22:45:00.000Z",
+        "end": "2026-12-31T00:43:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "OTHER_EFFECT",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-29T22:15:01.000Z",
+      "updatedAt": "2026-12-30T06:00:01.000Z",
       "rawHeader": "Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -345,7 +267,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/475",
-      "updatedAt": "2026-12-29T14:27:01.000Z",
+      "updatedAt": "2026-12-30T06:00:01.000Z",
       "rawHeader": "Northbound Route 475 trip departing Cedar Ave & Apple Valley Stn NB Platform at 6:35 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -365,13 +287,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-29T22:31:00.000Z",
-        "end": "2026-12-30T00:25:00.000Z"
+        "start": "2026-12-30T22:31:00.000Z",
+        "end": "2026-12-31T00:25:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-29T22:01:01.000Z",
+      "updatedAt": "2026-12-30T06:00:01.000Z",
       "rawHeader": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -397,7 +319,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-29T23:49:01.000Z",
+      "updatedAt": "2026-12-30T06:00:01.000Z",
       "rawHeader": "Southbound Route 477 trips departing Gateway Ramp & Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -425,7 +347,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-29T15:18:01.000Z",
+      "updatedAt": "2026-12-30T06:00:01.000Z",
       "rawHeader": "Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave & Apple Valley Stn NB Platform at 7:19 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -451,7 +373,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-29T23:49:01.000Z",
+      "updatedAt": "2026-12-30T06:00:01.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -477,7 +399,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-29T21:45:01.000Z",
+      "updatedAt": "2026-12-30T06:00:01.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -497,13 +419,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-29T21:13:00.000Z",
-        "end": "2026-12-30T01:42:00.000Z"
+        "start": "2026-12-30T21:13:00.000Z",
+        "end": "2026-12-31T01:42:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-29T20:43:01.000Z",
+      "updatedAt": "2026-12-30T06:00:01.000Z",
       "rawHeader": "Southbound Route 490 trips departing Oak St SE & 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -523,102 +445,15 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-29T22:33:00.000Z",
-        "end": "2026-12-30T00:57:00.000Z"
+        "start": "2026-12-30T22:33:00.000Z",
+        "end": "2026-12-31T00:57:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-29T22:03:01.000Z",
+      "updatedAt": "2026-12-30T06:00:01.000Z",
       "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
-    },
-    {
-      "id": "56819",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 725: Service Canceled",
-      "summary": "Route 725 trip departing 5th St NW & 1st Ave NW at 6:21 PM and three other trips canceled today",
-      "affectedRoutes": [
-        "Route 725"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Route 725 trip departing 5th St NW & 1st Ave N",
-        "departing 5th St NW & 1st Ave N",
-        "21 PM\ndeparting 5th St NW & 1st Ave N"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-30T00:21:00.000Z",
-        "end": "2026-12-30T04:55:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/725",
-      "updatedAt": "2026-12-29T23:51:01.000Z",
-      "rawHeader": "Route 725 trip departing 5th St NW & 1st Ave NW at 6:21 PM and three other trips canceled today",
-      "rawDescription": "Affected eastbound trips:\r\ndeparting 5th St NW & 1st Ave NW at 6:21 PM\r\ndeparting 5th St NW & 1st Ave NW at 8:26 PM\r\n\nAffected westbound trips:\r\ndeparting Northtown Transit Ctr Gate D at 7:15 PM\r\ndeparting Northtown Transit Ctr Gate D at 9:15 PM"
-    },
-    {
-      "id": "56812",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 802: Service Canceled",
-      "summary": "Route 802 trip departing Anoka Tech College & Main Entrance at 1:42 PM and four other trips canceled today",
-      "affectedRoutes": [
-        "Route 802"
-      ],
-      "direction": "Both Directions",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-29T19:49:00.000Z",
-        "end": "2026-12-30T01:24:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/802",
-      "updatedAt": "2026-12-29T19:49:47.000Z",
-      "rawHeader": "Route 802 trip departing Anoka Tech College & Main Entrance at 1:42 PM and four other trips canceled today",
-      "rawDescription": "Affected northbound trips:\r\ndeparting Northtown Transit Ctr Gate E at 2:34 PM\r\ndeparting Northtown Transit Ctr Gate E at 4:34 PM\r\n\nAffected southbound trips:\r\ndeparting Anoka Tech College & Main Entrance at 1:42 PM\r\ndeparting Anoka Tech College & Main Entrance at 3:42 PM\r\ndeparting Anoka Tech College & Main Entrance at 5:45 PM"
-    },
-    {
-      "id": "56813",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 805: Service Canceled",
-      "summary": "Route 805 trip departing 1st Ave S & Monroe St at 1:38 PM and four other trips canceled today",
-      "affectedRoutes": [
-        "Route 805"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "Route 805 trip departing 1st Ave S & Monroe St",
-        "departing 1st Ave S & Monroe St",
-        "38 PM\ndeparting 1st Ave S & Monroe St",
-        "36 PM\ndeparting 1st Ave S & Monroe St"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-29T19:50:00.000Z",
-        "end": "2026-12-30T01:24:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/805",
-      "updatedAt": "2026-12-29T19:50:42.000Z",
-      "rawHeader": "Route 805 trip departing 1st Ave S & Monroe St at 1:38 PM and four other trips canceled today",
-      "rawDescription": "Affected northbound trips:\r\ndeparting Northtown Transit Ctr Gate D at 2:34 PM\r\ndeparting Northtown Transit Ctr Gate D at 4:34 PM\r\n\nAffected southbound trips:\r\ndeparting 1st Ave S & Monroe St at 1:38 PM\r\ndeparting 1st Ave S & Monroe St at 3:36 PM\r\ndeparting 1st Ave S & Monroe St at 5:38 PM"
     },
     {
       "id": "54762",
