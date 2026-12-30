@@ -1,45 +1,93 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-29T18:41:32.985Z",
-    "totalAlerts": 50,
-    "criticalCount": 18,
-    "moderateCount": 26,
-    "minorCount": 6,
-    "affectedRoutesCount": 46,
+    "generatedAt": "2026-12-30T00:20:54.004Z",
+    "totalAlerts": 53,
+    "criticalCount": 23,
+    "moderateCount": 25,
+    "minorCount": 5,
+    "affectedRoutesCount": 50,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
     {
-      "id": "56799",
+      "id": "56822",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 30: Service Canceled",
-      "summary": "Route 30 trip departing Westgate Station - Gate B at 5:42 AM and twelve other trips canceled today",
+      "title": "METRO B Line: Eastbound 5:51 PM Trip Canceled (Lake St W & France Ave S)",
+      "summary": "Eastbound B Line trip departing Lake St W & France Ave S at 5:51 PM canceled today due to medical emergency",
       "affectedRoutes": [
-        "Route 30"
+        "METRO B Line"
       ],
-      "direction": "Both Directions",
-      "intersections": [
-        "23 AM\ndeparting Knox Ave N & Golden Valley Rd",
-        "56 AM\ndeparting Knox Ave N & Golden Valley Rd",
-        "26 PM\ndeparting Knox Ave N & Golden Valley Rd"
-      ],
+      "direction": "Eastbound",
+      "intersections": [],
       "closedStopIds": [],
       "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-29T11:42:00.000Z",
-        "end": "2026-12-29T22:15:00.000Z"
+        "start": "2026-12-30T00:08:00.000Z",
+        "end": "2026-12-30T02:00:00.000Z"
+      },
+      "cause": "MEDICAL_EMERGENCY",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/bline",
+      "updatedAt": "2026-12-30T00:08:59.000Z",
+      "rawHeader": "Eastbound B Line trip departing Lake St W & France Ave S at 5:51 PM canceled today due to medical emergency",
+      "rawDescription": ""
+    },
+    {
+      "id": "56821",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 30: Service Canceled",
+      "summary": "Route 30 trips departing Westgate Station - Gate B at 7:41 PM and departing Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM canceled today",
+      "affectedRoutes": [
+        "Route 30"
+      ],
+      "direction": "Both Directions",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-30T01:41:00.000Z",
+        "end": "2026-12-30T03:59:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/30",
-      "updatedAt": "2026-12-29T11:25:15.000Z",
-      "rawHeader": "Route 30 trip departing Westgate Station - Gate B at 5:42 AM and twelve other trips canceled today",
-      "rawDescription": "Affected eastbound trips:\r\ndeparting Golden Valley Rd Turn & Xerxes Ave N at 6:23 AM\r\ndeparting Golden Valley Rd Turn & Xerxes Ave N at 7:53 AM\r\ndeparting Golden Valley Rd Turn & Xerxes Ave N at 9:23 AM\r\ndeparting Knox Ave N & Golden Valley Rd at 10:56 AM\r\ndeparting Knox Ave N & Golden Valley Rd at 12:26 PM\r\ndeparting Knox Ave N & Golden Valley Rd at 1:56 PM\r\n\nAffected westbound trips:\r\ndeparting Westgate Station - Gate B at 5:42 AM\r\ndeparting Westgate Station - Gate B at 7:12 AM\r\ndeparting Westgate Station - Gate B at 8:41 AM\r\ndeparting Westgate Station - Gate B at 10:11 AM\r\ndeparting Westgate Station - Gate B at 11:39 AM\r\ndeparting Westgate Station - Gate B at 1:09 PM\r\ndeparting Westgate Station - Gate B at 2:39 PM"
+      "updatedAt": "2026-12-29T23:29:17.000Z",
+      "rawHeader": "Route 30 trips departing Westgate Station - Gate B at 7:41 PM and departing Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM canceled today",
+      "rawDescription": ""
+    },
+    {
+      "id": "56820",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 323: Service Canceled",
+      "summary": "Route 323 trip departing Sun Ray Transit Center & Gate C at 6:46 PM and six other trips canceled today",
+      "affectedRoutes": [
+        "Route 323"
+      ],
+      "direction": "Both Directions",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-30T00:46:00.000Z",
+        "end": "2026-12-30T05:04:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/323",
+      "updatedAt": "2026-12-30T00:16:01.000Z",
+      "rawHeader": "Route 323 trip departing Sun Ray Transit Center & Gate C at 6:46 PM and six other trips canceled today",
+      "rawDescription": "Affected eastbound trips:\r\ndeparting Sun Ray Transit Center & Gate C at 6:46 PM\r\ndeparting Sun Ray Transit Center & Gate C at 7:46 PM\r\ndeparting Sun Ray Transit Center & Gate C at 8:46 PM\r\ndeparting Sun Ray Transit Center & Gate C at 9:45 PM\r\n\nAffected westbound trips:\r\ndeparting Woodlane Dr Station Gate B at 7:14 PM\r\ndeparting Woodlane Dr Station Gate B at 8:14 PM\r\ndeparting Woodlane Dr Station Gate B at 9:14 PM"
     },
     {
       "id": "55857",
@@ -239,13 +287,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-29T21:42:00.000Z",
-        "end": "2026-12-29T23:41:00.000Z"
+        "start": "2026-12-30T21:42:00.000Z",
+        "end": "2026-12-30T23:41:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-29T06:00:01.000Z",
+      "updatedAt": "2026-12-29T23:56:01.000Z",
       "rawHeader": "Southbound Route 470 trip departing Gateway Ramp & Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -271,7 +319,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "OTHER_EFFECT",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-29T06:00:01.000Z",
+      "updatedAt": "2026-12-29T22:15:01.000Z",
       "rawHeader": "Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -323,7 +371,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-29T06:00:01.000Z",
+      "updatedAt": "2026-12-29T22:01:01.000Z",
       "rawHeader": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -343,13 +391,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-29T21:27:00.000Z",
-        "end": "2026-12-29T23:34:00.000Z"
+        "start": "2026-12-30T21:27:00.000Z",
+        "end": "2026-12-30T23:34:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-29T06:00:01.000Z",
+      "updatedAt": "2026-12-29T23:49:01.000Z",
       "rawHeader": "Southbound Route 477 trips departing Gateway Ramp & Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -397,13 +445,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-29T21:45:00.000Z",
-        "end": "2026-12-29T23:34:00.000Z"
+        "start": "2026-12-30T21:45:00.000Z",
+        "end": "2026-12-30T23:34:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-29T06:00:01.000Z",
+      "updatedAt": "2026-12-29T23:49:01.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -423,13 +471,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-29T22:15:00.000Z",
-        "end": "2026-12-30T00:08:00.000Z"
+        "start": "2026-12-30T22:15:00.000Z",
+        "end": "2026-12-31T00:08:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-29T06:00:01.000Z",
+      "updatedAt": "2026-12-29T21:45:01.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -455,7 +503,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-29T06:00:01.000Z",
+      "updatedAt": "2026-12-29T20:43:01.000Z",
       "rawHeader": "Southbound Route 490 trips departing Oak St SE & 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -481,9 +529,96 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-29T06:00:01.000Z",
+      "updatedAt": "2026-12-29T22:03:01.000Z",
       "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
+    },
+    {
+      "id": "56819",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 725: Service Canceled",
+      "summary": "Route 725 trip departing 5th St NW & 1st Ave NW at 6:21 PM and three other trips canceled today",
+      "affectedRoutes": [
+        "Route 725"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "Route 725 trip departing 5th St NW & 1st Ave N",
+        "departing 5th St NW & 1st Ave N",
+        "21 PM\ndeparting 5th St NW & 1st Ave N"
+      ],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-30T00:21:00.000Z",
+        "end": "2026-12-30T04:55:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/725",
+      "updatedAt": "2026-12-29T23:51:01.000Z",
+      "rawHeader": "Route 725 trip departing 5th St NW & 1st Ave NW at 6:21 PM and three other trips canceled today",
+      "rawDescription": "Affected eastbound trips:\r\ndeparting 5th St NW & 1st Ave NW at 6:21 PM\r\ndeparting 5th St NW & 1st Ave NW at 8:26 PM\r\n\nAffected westbound trips:\r\ndeparting Northtown Transit Ctr Gate D at 7:15 PM\r\ndeparting Northtown Transit Ctr Gate D at 9:15 PM"
+    },
+    {
+      "id": "56812",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 802: Service Canceled",
+      "summary": "Route 802 trip departing Anoka Tech College & Main Entrance at 1:42 PM and four other trips canceled today",
+      "affectedRoutes": [
+        "Route 802"
+      ],
+      "direction": "Both Directions",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-29T19:49:00.000Z",
+        "end": "2026-12-30T01:24:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/802",
+      "updatedAt": "2026-12-29T19:49:47.000Z",
+      "rawHeader": "Route 802 trip departing Anoka Tech College & Main Entrance at 1:42 PM and four other trips canceled today",
+      "rawDescription": "Affected northbound trips:\r\ndeparting Northtown Transit Ctr Gate E at 2:34 PM\r\ndeparting Northtown Transit Ctr Gate E at 4:34 PM\r\n\nAffected southbound trips:\r\ndeparting Anoka Tech College & Main Entrance at 1:42 PM\r\ndeparting Anoka Tech College & Main Entrance at 3:42 PM\r\ndeparting Anoka Tech College & Main Entrance at 5:45 PM"
+    },
+    {
+      "id": "56813",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 805: Service Canceled",
+      "summary": "Route 805 trip departing 1st Ave S & Monroe St at 1:38 PM and four other trips canceled today",
+      "affectedRoutes": [
+        "Route 805"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "Route 805 trip departing 1st Ave S & Monroe St",
+        "departing 1st Ave S & Monroe St",
+        "38 PM\ndeparting 1st Ave S & Monroe St",
+        "36 PM\ndeparting 1st Ave S & Monroe St"
+      ],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-29T19:50:00.000Z",
+        "end": "2026-12-30T01:24:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/805",
+      "updatedAt": "2026-12-29T19:50:42.000Z",
+      "rawHeader": "Route 805 trip departing 1st Ave S & Monroe St at 1:38 PM and four other trips canceled today",
+      "rawDescription": "Affected northbound trips:\r\ndeparting Northtown Transit Ctr Gate D at 2:34 PM\r\ndeparting Northtown Transit Ctr Gate D at 4:34 PM\r\n\nAffected southbound trips:\r\ndeparting 1st Ave S & Monroe St at 1:38 PM\r\ndeparting 1st Ave S & Monroe St at 3:36 PM\r\ndeparting 1st Ave S & Monroe St at 5:38 PM"
     },
     {
       "id": "54762",
@@ -1303,41 +1438,6 @@
       "rawDescription": "Get on/off buses at:\r\n2nd Ave S & 11th St - Stop Group G - Stop #53315 (northbound)\r\n2nd Ave S & 7th St - Stop Group G - Stop #53317 (northbound)"
     },
     {
-      "id": "53322",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 223: Stop Closed at Selected Stop",
-      "summary": "Co Rd C & Victoria St - Stop #45337 (westbound) is closed for Route 223 until further notice due to construction. Board at: Temporary stop on Co Rd C just before Victoria St (westbound); Co Rd C & Avon St - Stop #45335 (westbound).",
-      "affectedRoutes": [
-        "Route 223"
-      ],
-      "direction": "Westbound",
-      "intersections": [],
-      "closedStopIds": [
-        "45337",
-        "45335"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "45337"
-        },
-        {
-          "id": "45335"
-        }
-      ],
-      "riderAlternative": "Board at: Temporary stop on Co Rd C just before Victoria St (westbound); Co Rd C & Avon St - Stop #45335 (westbound)",
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-09-25T15:54:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "OTHER_EFFECT",
-      "url": "https://www.metrotransit.org/route/223",
-      "updatedAt": "2026-10-02T15:54:01.000Z",
-      "rawHeader": "Co Rd C & Victoria St - Stop #45337 (westbound) is closed for Route 223 until further notice due to construction",
-      "rawDescription": "Get on/off buses at:\r\nTemporary stop on Co Rd C just before Victoria St (westbound)\r\nCo Rd C & Avon St - Stop #45335 (westbound)"
-    },
-    {
       "id": "56164",
       "agency": "Metro Transit",
       "severity": "Moderate",
@@ -1842,39 +1942,6 @@
       "updatedAt": "2026-11-25T19:54:01.000Z",
       "rawHeader": "Route 14 service advisory: Richfield Pkwy between 63rd St and 66th St",
       "rawDescription": "Public-facing maps for Route 14 were updated on August 22, 2026, to reflect the new permanent routing along Richfield Parkway between 63rd Street and 66th Street.\r\n\nHowever, due to delays in installing ADA-accessible bus stops along Richfield Parkway, Route 14 buses will continue to operate along Bloomington Avenue between 63rd Street and 66th Street until the new stops are installed and ready for service."
-    },
-    {
-      "id": "56328",
-      "agency": "Metro Transit",
-      "severity": "Minor",
-      "title": "Nicollet Ave S & 31st St W - Stop #1211 (southbound) Is Permanently Moving for Route 18",
-      "summary": "Nicollet Ave S & 31st St W - Stop #1211 (southbound) is permanently moving for Route 18",
-      "affectedRoutes": [
-        "Route 18"
-      ],
-      "direction": "Southbound",
-      "intersections": [
-        "Nicollet Ave S & 31st St W"
-      ],
-      "closedStopIds": [
-        "1211"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "1211"
-        }
-      ],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-15T22:26:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "STOP_MOVED",
-      "url": "https://www.metrotransit.org/route/18",
-      "updatedAt": "2026-12-22T22:26:01.000Z",
-      "rawHeader": "Nicollet Ave S & 31st St W - Stop #1211 (southbound) is permanently moving for Route 18",
-      "rawDescription": "This bus stop is being permanently relocated to a mid-block location on Nicollet Ave between Lake St and 31st St."
     },
     {
       "id": "56345",

@@ -2,56 +2,84 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-50-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-18-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-26-orange)](#-moderate-detours--changes)
-[![Minor](https://img.shields.io/badge/Minor-6-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-46-brightgreen)](#-routes-index)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-53-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-23-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-25-orange)](#-moderate-detours--changes)
+[![Minor](https://img.shields.io/badge/Minor-5-lightgrey)](#-minor-advisories)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-50-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-29T18:41:32.985Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-30T00:20:54.004Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (5) • **Route 25** (1) • **Route 27** (1) • **Route 30** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 223** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 363** (2) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO B Line** (1) • **METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (4) • **Route 25** (1) • **Route 27** (1) • **Route 30** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 323** (1) • **Route 363** (2) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 725** (1) • **Route 802** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
+
+### 🚨 METRO B Line: Eastbound 5:51 PM Trip Canceled (Lake St W & France Ave S)
+
+- **Affected Routes**: `METRO B Line`
+- **Direction**: Eastbound
+- **Severity**: `Critical`
+
+**Summary**: Eastbound B Line trip departing Lake St W & France Ave S at 5:51 PM canceled today due to medical emergency
+
+[Official Agency Advisory](https://www.metrotransit.org/route/bline)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Eastbound B Line trip departing Lake St W & France Ave S at 5:51 PM canceled today due to medical emergency
+
+</details>
+
+---
 
 ### 🚨 Route 30: Service Canceled
 
 - **Affected Routes**: `Route 30`
 - **Direction**: Both Directions
 - **Severity**: `Critical`
-- **Corridors & Intersections**: 23 AM
-departing Knox Ave N & Golden Valley Rd; 56 AM
-departing Knox Ave N & Golden Valley Rd; 26 PM
-departing Knox Ave N & Golden Valley Rd
 
-**Summary**: Route 30 trip departing Westgate Station - Gate B at 5:42 AM and twelve other trips canceled today
+**Summary**: Route 30 trips departing Westgate Station - Gate B at 7:41 PM and departing Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM canceled today
 
 [Official Agency Advisory](https://www.metrotransit.org/route/30)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Route 30 trip departing Westgate Station - Gate B at 5:42 AM and twelve other trips canceled today
+**Header**: Route 30 trips departing Westgate Station - Gate B at 7:41 PM and departing Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM canceled today
+
+</details>
+
+---
+
+### 🚨 Route 323: Service Canceled
+
+- **Affected Routes**: `Route 323`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 323 trip departing Sun Ray Transit Center & Gate C at 6:46 PM and six other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/323)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 323 trip departing Sun Ray Transit Center & Gate C at 6:46 PM and six other trips canceled today
 
 ```text
 Affected eastbound trips:
-departing Golden Valley Rd Turn & Xerxes Ave N at 6:23 AM
-departing Golden Valley Rd Turn & Xerxes Ave N at 7:53 AM
-departing Golden Valley Rd Turn & Xerxes Ave N at 9:23 AM
-departing Knox Ave N & Golden Valley Rd at 10:56 AM
-departing Knox Ave N & Golden Valley Rd at 12:26 PM
-departing Knox Ave N & Golden Valley Rd at 1:56 PM
+departing Sun Ray Transit Center & Gate C at 6:46 PM
+departing Sun Ray Transit Center & Gate C at 7:46 PM
+departing Sun Ray Transit Center & Gate C at 8:46 PM
+departing Sun Ray Transit Center & Gate C at 9:45 PM
 
 Affected westbound trips:
-departing Westgate Station - Gate B at 5:42 AM
-departing Westgate Station - Gate B at 7:12 AM
-departing Westgate Station - Gate B at 8:41 AM
-departing Westgate Station - Gate B at 10:11 AM
-departing Westgate Station - Gate B at 11:39 AM
-departing Westgate Station - Gate B at 1:09 PM
-departing Westgate Station - Gate B at 2:39 PM
+departing Woodlane Dr Station Gate B at 7:14 PM
+departing Woodlane Dr Station Gate B at 8:14 PM
+departing Woodlane Dr Station Gate B at 9:14 PM
 ```
 
 </details>
@@ -483,6 +511,100 @@ Please review the affected trips and check your route schedule for alternative t
 MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
 
 Please review the affected trips and check your route schedule for alternative travel options.
+```
+
+</details>
+
+---
+
+### 🚨 Route 725: Service Canceled
+
+- **Affected Routes**: `Route 725`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: Route 725 trip departing 5th St NW & 1st Ave N; departing 5th St NW & 1st Ave N; 21 PM
+departing 5th St NW & 1st Ave N
+
+**Summary**: Route 725 trip departing 5th St NW & 1st Ave NW at 6:21 PM and three other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/725)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 725 trip departing 5th St NW & 1st Ave NW at 6:21 PM and three other trips canceled today
+
+```text
+Affected eastbound trips:
+departing 5th St NW & 1st Ave NW at 6:21 PM
+departing 5th St NW & 1st Ave NW at 8:26 PM
+
+Affected westbound trips:
+departing Northtown Transit Ctr Gate D at 7:15 PM
+departing Northtown Transit Ctr Gate D at 9:15 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 802: Service Canceled
+
+- **Affected Routes**: `Route 802`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 802 trip departing Anoka Tech College & Main Entrance at 1:42 PM and four other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/802)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 802 trip departing Anoka Tech College & Main Entrance at 1:42 PM and four other trips canceled today
+
+```text
+Affected northbound trips:
+departing Northtown Transit Ctr Gate E at 2:34 PM
+departing Northtown Transit Ctr Gate E at 4:34 PM
+
+Affected southbound trips:
+departing Anoka Tech College & Main Entrance at 1:42 PM
+departing Anoka Tech College & Main Entrance at 3:42 PM
+departing Anoka Tech College & Main Entrance at 5:45 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 805: Service Canceled
+
+- **Affected Routes**: `Route 805`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: Route 805 trip departing 1st Ave S & Monroe St; departing 1st Ave S & Monroe St; 38 PM
+departing 1st Ave S & Monroe St; 36 PM
+departing 1st Ave S & Monroe St
+
+**Summary**: Route 805 trip departing 1st Ave S & Monroe St at 1:38 PM and four other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/805)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 805 trip departing 1st Ave S & Monroe St at 1:38 PM and four other trips canceled today
+
+```text
+Affected northbound trips:
+departing Northtown Transit Ctr Gate D at 2:34 PM
+departing Northtown Transit Ctr Gate D at 4:34 PM
+
+Affected southbound trips:
+departing 1st Ave S & Monroe St at 1:38 PM
+departing 1st Ave S & Monroe St at 3:36 PM
+departing 1st Ave S & Monroe St at 5:38 PM
 ```
 
 </details>
@@ -1036,34 +1158,6 @@ Get on/off buses at:
 
 ---
 
-### ⚠️ Route 223: Stop Closed at Selected Stop
-
-- **Affected Routes**: `Route 223`
-- **Direction**: Westbound
-- **Severity**: `Moderate`
-- **Closed Stops**: Stop #45337, Stop #45335
-
-**Summary**: Co Rd C & Victoria St - Stop #45337 (westbound) is closed for Route 223 until further notice due to construction. Board at: Temporary stop on Co Rd C just before Victoria St (westbound); Co Rd C & Avon St - Stop #45335 (westbound).
-
-> 💡 **Rider Action**: Board at: Temporary stop on Co Rd C just before Victoria St (westbound); Co Rd C & Avon St - Stop #45335 (westbound)
-
-[Official Agency Advisory](https://www.metrotransit.org/route/223)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Co Rd C & Victoria St - Stop #45337 (westbound) is closed for Route 223 until further notice due to construction
-
-```text
-Get on/off buses at:
-Temporary stop on Co Rd C just before Victoria St (westbound)
-Co Rd C & Avon St - Stop #45335 (westbound)
-```
-
-</details>
-
----
-
 ### ⚠️ Route 227: Detour via Terrace Dr & Hamline Ave
 
 - **Affected Routes**: `Route 227`
@@ -1431,31 +1525,6 @@ Wacouta St & 5th St / 6th St - Stop #11842 (northbound)
 Public-facing maps for Route 14 were updated on August 22, 2026, to reflect the new permanent routing along Richfield Parkway between 63rd Street and 66th Street.
 
 However, due to delays in installing ADA-accessible bus stops along Richfield Parkway, Route 14 buses will continue to operate along Bloomington Avenue between 63rd Street and 66th Street until the new stops are installed and ready for service.
-```
-
-</details>
-
----
-
-### ℹ️ Nicollet Ave S & 31st St W - Stop #1211 (southbound) Is Permanently Moving for Route 18
-
-- **Affected Routes**: `Route 18`
-- **Direction**: Southbound
-- **Severity**: `Minor`
-- **Corridors & Intersections**: Nicollet Ave S & 31st St W
-- **Closed Stops**: Stop #1211
-
-**Summary**: Nicollet Ave S & 31st St W - Stop #1211 (southbound) is permanently moving for Route 18
-
-[Official Agency Advisory](https://www.metrotransit.org/route/18)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Nicollet Ave S & 31st St W - Stop #1211 (southbound) is permanently moving for Route 18
-
-```text
-This bus stop is being permanently relocated to a mid-block location on Nicollet Ave between Lake St and 31st St.
 ```
 
 </details>
