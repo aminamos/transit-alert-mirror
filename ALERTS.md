@@ -2,17 +2,17 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-45-blue)](#)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-44-blue)](#)
 [![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-24-orange)](#-moderate-detours--changes)
+[![Moderate](https://img.shields.io/badge/Moderate-23-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-4-lightgrey)](#-minor-advisories)
 [![Routes](https://img.shields.io/badge/Affected%20Routes-42-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-31T02:28:43.026Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-31T10:30:14.793Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (3) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (3) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 363** (2) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (3) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 363** (2) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
 
@@ -859,47 +859,6 @@ Wacouta St & 5th St / 6th St - Stop #11842 (northbound)
 Get on/off buses at:
 Beebe Rd & Maple Pond Homes - Stop #5337 (southbound)
 Beebe Rd & Larpenteur Ave - Stop #5338 (southbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 64: Detour via White Bear Ave & 11th Ave
-
-- **Affected Routes**: `Route 64`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: White Bear Ave & 11th Ave; White Bear Ave & Co Rd; White Bear Ave & Cope Ave; County Rd B (Prosperity to White Bear Ave and off White Bear Ave from Country Rd B to Cope Ave)
-- **Closed Stops**: White Bear Ave & Co Rd B (Stop #5273), White Bear Ave & Cope Ave (Stop #5274), Stop #5271, Stop #5276
-
-**Summary**: Eastbound Route 64 detoured off County Rd B from Prosperity to White Bear Ave and off White Bear Ave from Country Rd B to Cope Ave until later today. Board at: Co Rd B & Prosperity Ave - Stop #5271 (eastbound); White Bear Ave & 11th Ave (Gervais Ave) - Stop #5276 (northbound).
-
-> 💡 **Rider Action**: Board at: Co Rd B & Prosperity Ave - Stop #5271 (eastbound); White Bear Ave & 11th Ave (Gervais Ave) - Stop #5276 (northbound)
-
-> 🔄 **Detour Path**: Eastbound buses will travel the regular route on Country Rd B to Prosperity Rd, left on Prosperity Rd, left on Lake Ave, right on Flandrau St, right on Cope Ave, left on White Bear Ave and resume the regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/64)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Eastbound Route 64 detoured off County Rd B from Prosperity to White Bear Ave and off White Bear Ave from Country Rd B to Cope Ave until later today
-
-```text
-Get on/off buses at:
-Co Rd B & Prosperity Ave - Stop #5271 (eastbound)
-White Bear Ave & 11th Ave (Gervais Ave) - Stop #5276 (northbound)
-
-Affected direction: Eastbound
-
-Eastbound buses will travel the regular route on Country Rd B to Prosperity Rd, left on Prosperity Rd, left on Lake Ave, right on Flandrau St, right on Cope Ave, left on White Bear Ave and resume the regular route.
-
-Westbound buses will travel the regular route.
-
-Affected stops:
-White Bear Ave & Co Rd B - Stop #5273 (northbound)
-White Bear Ave & Cope Ave - Stop #5274 (northbound)
 ```
 
 </details>
