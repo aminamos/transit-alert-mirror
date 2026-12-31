@@ -2,59 +2,19 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-50-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-23-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-23-orange)](#-moderate-detours--changes)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-45-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
+[![Moderate](https://img.shields.io/badge/Moderate-24-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-4-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-47-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-42-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-30T21:58:21.013Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-31T02:28:43.026Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 10** (1) • **Route 11** (2) • **Route 14** (1) • **Route 17** (1) • **Route 18** (3) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 363** (2) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 540** (1) • **Route 542** (2) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 802** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (3) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (3) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 363** (2) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
-
-### 🚨 Route 10: Southbound 2:45 PM Trip Canceled (Northtown Transit Ctr Gate A)
-
-- **Affected Routes**: `Route 10`
-- **Direction**: Southbound
-- **Severity**: `Critical`
-- **Closed Stops**: Stop #17162, Stop #17165, Stop #17166, Stop #17170, Stop #17175, Stop #17179, Stop #17180, Stop #17183 *(+27 more)*
-
-**Summary**: Southbound Route 10 trip departing Northtown Transit Ctr Gate A at 2:45 PM canceled from Central & 41st at 3:09 PM today due to traffic
-
-[Official Agency Advisory](https://www.metrotransit.org/route/10)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Southbound Route 10 trip departing Northtown Transit Ctr Gate A at 2:45 PM canceled from Central & 41st at 3:09 PM today due to traffic
-
-</details>
-
----
-
-### 🚨 Route 17: Service Advisory
-
-- **Affected Routes**: `Route 17`
-- **Direction**: Westbound
-- **Severity**: `Critical`
-- **Closed Stops**: Stop #17192, Stop #17195, Stop #15515, Stop #15518, Stop #15520, Stop #15522, Stop #15531, Stop #15533 *(+18 more)*
-
-**Summary**: Westbound Route 17 trip departing Central Ave NE & 26th Ave NE at 3:28 PM will start from Grant & Nicollet. Previous stops missed due to mechanical issue
-
-[Official Agency Advisory](https://www.metrotransit.org/route/17)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Westbound Route 17 trip departing Central Ave NE & 26th Ave NE at 3:28 PM will start from Grant & Nicollet. Previous stops missed due to mechanical issue
-
-</details>
-
----
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
@@ -487,112 +447,6 @@ Please review the affected trips and check your route schedule for alternative t
 
 ---
 
-### 🚨 Route 540: Service Canceled
-
-- **Affected Routes**: `Route 540`
-- **Direction**: All
-- **Severity**: `Critical`
-
-**Summary**: Route 540 trips departing MOA Transit Station Gate G at 2:26 PM and departing MOA Transit Station Gate G at 3:55 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/540)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 540 trips departing MOA Transit Station Gate G at 2:26 PM and departing MOA Transit Station Gate G at 3:55 PM canceled today
-
-</details>
-
----
-
-### 🚨 Route 542: Eastbound 2:59 PM Trip Canceled (American Blvd & Social Security Admin)
-
-- **Affected Routes**: `Route 542`
-- **Direction**: Eastbound
-- **Severity**: `Critical`
-
-**Summary**: Eastbound Route 542 trip departing American Blvd & Social Security Admin at 2:59 PM canceled
-
-[Official Agency Advisory](https://www.metrotransit.org/route/542)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Eastbound Route 542 trip departing American Blvd & Social Security Admin at 2:59 PM canceled
-
-</details>
-
----
-
-### 🚨 Route 802: Service Canceled
-
-- **Affected Routes**: `Route 802`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/802)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today
-
-```text
-Affected northbound trips:
-departing Northtown Transit Ctr Gate E at 12:34 PM
-departing Northtown Transit Ctr Gate E at 2:34 PM
-departing Northtown Transit Ctr Gate E at 4:34 PM
-
-Affected southbound trips:
-departing Anoka Tech College & Main Entrance at 11:43 AM
-departing Anoka Tech College & Main Entrance at 1:42 PM
-departing Anoka Tech College & Main Entrance at 3:42 PM
-departing Anoka Tech College & Main Entrance at 5:45 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 805: Service Canceled
-
-- **Affected Routes**: `Route 805`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-- **Corridors & Intersections**: Route 805 trip departing 1st Ave S & Monroe St; departing 1st Ave S & Monroe St; 38 AM
-departing 1st Ave S & Monroe St; 38 PM
-departing 1st Ave S & Monroe St; 36 PM
-departing 1st Ave S & Monroe St
-
-**Summary**: Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/805)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 805 trip departing 1st Ave S & Monroe St at 11:38 AM and six other trips canceled today
-
-```text
-Affected northbound trips:
-departing Northtown Transit Ctr Gate D at 12:34 PM
-departing Northtown Transit Ctr Gate D at 2:34 PM
-departing Northtown Transit Ctr Gate D at 4:34 PM
-
-Affected southbound trips:
-departing 1st Ave S & Monroe St at 11:38 AM
-departing 1st Ave S & Monroe St at 1:38 PM
-departing 1st Ave S & Monroe St at 3:36 PM
-departing 1st Ave S & Monroe St at 5:38 PM
-```
-
-</details>
-
----
-
 ## ⚠️ Moderate Detours & Changes
 
 ### ⚠️ METRO Blue Line: Service Advisory
@@ -1005,6 +859,47 @@ Wacouta St & 5th St / 6th St - Stop #11842 (northbound)
 Get on/off buses at:
 Beebe Rd & Maple Pond Homes - Stop #5337 (southbound)
 Beebe Rd & Larpenteur Ave - Stop #5338 (southbound)
+```
+
+</details>
+
+---
+
+### ⚠️ Route 64: Detour via White Bear Ave & 11th Ave
+
+- **Affected Routes**: `Route 64`
+- **Direction**: Both Directions
+- **Severity**: `Moderate`
+- **Corridors & Intersections**: White Bear Ave & 11th Ave; White Bear Ave & Co Rd; White Bear Ave & Cope Ave; County Rd B (Prosperity to White Bear Ave and off White Bear Ave from Country Rd B to Cope Ave)
+- **Closed Stops**: White Bear Ave & Co Rd B (Stop #5273), White Bear Ave & Cope Ave (Stop #5274), Stop #5271, Stop #5276
+
+**Summary**: Eastbound Route 64 detoured off County Rd B from Prosperity to White Bear Ave and off White Bear Ave from Country Rd B to Cope Ave until later today. Board at: Co Rd B & Prosperity Ave - Stop #5271 (eastbound); White Bear Ave & 11th Ave (Gervais Ave) - Stop #5276 (northbound).
+
+> 💡 **Rider Action**: Board at: Co Rd B & Prosperity Ave - Stop #5271 (eastbound); White Bear Ave & 11th Ave (Gervais Ave) - Stop #5276 (northbound)
+
+> 🔄 **Detour Path**: Eastbound buses will travel the regular route on Country Rd B to Prosperity Rd, left on Prosperity Rd, left on Lake Ave, right on Flandrau St, right on Cope Ave, left on White Bear Ave and resume the regular route.
+
+[Official Agency Advisory](https://www.metrotransit.org/route/64)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Eastbound Route 64 detoured off County Rd B from Prosperity to White Bear Ave and off White Bear Ave from Country Rd B to Cope Ave until later today
+
+```text
+Get on/off buses at:
+Co Rd B & Prosperity Ave - Stop #5271 (eastbound)
+White Bear Ave & 11th Ave (Gervais Ave) - Stop #5276 (northbound)
+
+Affected direction: Eastbound
+
+Eastbound buses will travel the regular route on Country Rd B to Prosperity Rd, left on Prosperity Rd, left on Lake Ave, right on Flandrau St, right on Cope Ave, left on White Bear Ave and resume the regular route.
+
+Westbound buses will travel the regular route.
+
+Affected stops:
+White Bear Ave & Co Rd B - Stop #5273 (northbound)
+White Bear Ave & Cope Ave - Stop #5274 (northbound)
 ```
 
 </details>
