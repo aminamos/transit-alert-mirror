@@ -2,19 +2,98 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-44-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-17-red)](#-critical-disruptions)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-47-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-20-red)](#-critical-disruptions)
 [![Moderate](https://img.shields.io/badge/Moderate-23-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-4-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-42-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-46-brightgreen)](#-routes-index)
 
-*Last synchronized: **2026-12-31T10:30:14.793Z** across **Metro Transit**.*
+*Last synchronized: **2026-12-31T18:34:36.139Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (3) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 363** (2) • **Route 440** (1) • **Route 446** (2) • **Route 460** (3) • **Route 470** (3) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO Blue Line** (2) • **METRO D Line** (1) • **METRO Gold Line** (2) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (3) • **Route 27** (1) • **Route 30** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 363** (2) • **Route 440** (1) • **Route 446** (2) • **Route 460** (2) • **Route 470** (2) • **Route 475** (1) • **Route 477** (2) • **Route 480** (4) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 802** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
+
+### 🚨 METRO D Line: Service Advisory
+
+- **Affected Routes**: `METRO D Line`
+- **Direction**: Northbound
+- **Severity**: `Critical`
+- **Closed Stops**: Stop #4513, Stop #47447, Stop #620, Stop #639, Stop #56873, Stop #56921, Stop #56922
+
+**Summary**: Northbound D Line trip departing MOA Transit Station Gate A at 10:25 AM will start from Portland & 66th St Station at 10:36 AM today due to mechanical issue. Previous stops will be missed
+
+[Official Agency Advisory](https://www.metrotransit.org/route/dline)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Northbound D Line trip departing MOA Transit Station Gate A at 10:25 AM will start from Portland & 66th St Station at 10:36 AM today due to mechanical issue. Previous stops will be missed
+
+</details>
+
+---
+
+### 🚨 METRO Gold Line: Service Canceled
+
+- **Affected Routes**: `METRO Gold Line`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Gold Line trips departing Woodlane Dr Station Gate A at 11:34 AM and departing Smith & 5th St Station at 12:21 PM canceled today due to mechanical issue
+
+[Official Agency Advisory](https://www.metrotransit.org/route/gold)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Gold Line trips departing Woodlane Dr Station Gate A at 11:34 AM and departing Smith & 5th St Station at 12:21 PM canceled today due to mechanical issue
+
+</details>
+
+---
+
+### 🚨 Route 30: Service Canceled
+
+- **Affected Routes**: `Route 30`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: 53 AM
+departing Knox Ave N & Golden Valley Rd; 26 AM
+departing Knox Ave N & Golden Valley Rd; 56 AM
+departing Knox Ave N & Golden Valley Rd
+
+**Summary**: Route 30 trip departing Westgate Station - Gate B at 6:42 AM and ten other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/30)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 30 trip departing Westgate Station - Gate B at 6:42 AM and ten other trips canceled today
+
+```text
+Affected eastbound trips:
+departing Golden Valley Rd Turn & Xerxes Ave N at 7:23 AM
+departing Golden Valley Rd Turn & Xerxes Ave N at 8:53 AM
+departing Knox Ave N & Golden Valley Rd at 10:26 AM
+departing Knox Ave N & Golden Valley Rd at 11:56 AM
+departing Knox Ave N & Golden Valley Rd at 1:26 PM
+
+Affected westbound trips:
+departing Westgate Station - Gate B at 6:42 AM
+departing Westgate Station - Gate B at 8:12 AM
+departing Westgate Station - Gate B at 9:41 AM
+departing Westgate Station - Gate B at 11:09 AM
+departing Westgate Station - Gate B at 12:39 PM
+departing Westgate Station - Gate B at 2:09 PM
+```
+
+</details>
+
+---
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
@@ -119,31 +198,6 @@ Please review the affected trips and check your route schedule for alternative t
 ### 🚨 Route 460: Service Canceled
 
 - **Affected Routes**: `Route 460`
-- **Direction**: Northbound
-- **Severity**: `Critical`
-
-**Summary**: Northbound Route 460 trips departing Burnsville Transit Station Bay C at 7:00 AM and departing Burnsville Transit Station Bay C at 8:30 AM canceled every Monday through Thursday through Thu Dec 31
-
-[Official Agency Advisory](https://www.metrotransit.org/route/460)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Northbound Route 460 trips departing Burnsville Transit Station Bay C at 7:00 AM and departing Burnsville Transit Station Bay C at 8:30 AM canceled every Monday through Thursday through Thu Dec 31
-
-```text
-MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
-
-Please review the affected trips and check your route schedule for alternative travel options.
-```
-
-</details>
-
----
-
-### 🚨 Route 460: Service Canceled
-
-- **Affected Routes**: `Route 460`
 - **Direction**: Southbound
 - **Severity**: `Critical`
 
@@ -162,31 +216,6 @@ departing Gateway Ramp & Platform at 3:36 PM
 departing Gateway Ramp & Platform at 4:15 PM
 departing Gateway Ramp & Platform at 4:50 PM
 
-MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
-
-Please review the affected trips and check your route schedule for alternative travel options.
-```
-
-</details>
-
----
-
-### 🚨 Route 470: Northbound 7:25 AM Trip Canceled (Rosemount Transit Station & Park & Ride)
-
-- **Affected Routes**: `Route 470`
-- **Direction**: Northbound
-- **Severity**: `Critical`
-
-**Summary**: Northbound Route 470 trip departing Rosemount Transit Station & Park & Ride at 7:25 AM canceled every Monday through Thursday through Thu Dec 31
-
-[Official Agency Advisory](https://www.metrotransit.org/route/470)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Northbound Route 470 trip departing Rosemount Transit Station & P&R at 7:25 AM canceled every Monday through Thursday through Thu Dec 31
-
-```text
 MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
 
 Please review the affected trips and check your route schedule for alternative travel options.
@@ -441,6 +470,73 @@ Please review the affected trips and check your route schedule for alternative t
 MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
 
 Please review the affected trips and check your route schedule for alternative travel options.
+```
+
+</details>
+
+---
+
+### 🚨 Route 802: Service Canceled
+
+- **Affected Routes**: `Route 802`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+
+**Summary**: Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/802)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today
+
+```text
+Affected northbound trips:
+departing Northtown Transit Ctr Gate E at 12:34 PM
+departing Northtown Transit Ctr Gate E at 2:34 PM
+departing Northtown Transit Ctr Gate E at 4:34 PM
+
+Affected southbound trips:
+departing Anoka Tech College & Main Entrance at 11:43 AM
+departing Anoka Tech College & Main Entrance at 1:42 PM
+departing Anoka Tech College & Main Entrance at 3:42 PM
+departing Anoka Tech College & Main Entrance at 5:45 PM
+```
+
+</details>
+
+---
+
+### 🚨 Route 805: Service Canceled
+
+- **Affected Routes**: `Route 805`
+- **Direction**: Both Directions
+- **Severity**: `Critical`
+- **Corridors & Intersections**: departing 1st Ave S & Monroe St; 38 PM
+departing 1st Ave S & Monroe St; 36 PM
+departing 1st Ave S & Monroe St
+
+**Summary**: Route 805 trip departing Northtown Transit Ctr Gate D at 11:34 AM and six other trips canceled today
+
+[Official Agency Advisory](https://www.metrotransit.org/route/805)
+
+<details>
+<summary>Raw Dispatcher Message</summary>
+
+**Header**: Route 805 trip departing Northtown Transit Ctr Gate D at 11:34 AM and six other trips canceled today
+
+```text
+Affected northbound trips:
+departing Northtown Transit Ctr Gate D at 11:34 AM
+departing Northtown Transit Ctr Gate D at 1:34 PM
+departing Northtown Transit Ctr Gate D at 3:34 PM
+departing Northtown Transit Ctr Gate D at 5:34 PM
+
+Affected southbound trips:
+departing 1st Ave S & Monroe St at 12:38 PM
+departing 1st Ave S & Monroe St at 2:36 PM
+departing 1st Ave S & Monroe St at 4:36 PM
 ```
 
 </details>
@@ -892,39 +988,32 @@ Get on/off buses at:
 
 ---
 
-### ⚠️ Route 227: Detour via Terrace Dr & Hamline Ave
+### ⚠️ Route 227: Detour via Hamline Ave (Terrace Dr to Co Rd C)
 
 - **Affected Routes**: `Route 227`
 - **Direction**: Both Directions
 - **Severity**: `Moderate`
-- **Schedule**: Beginning Fri Dec 11 at 6:00 AM until further notice
-- **Corridors & Intersections**: Terrace Dr & Hamline Ave; Woodhill Dr & Merrill St; Woodhill Dr & Huron St; Woodhill Dr (Hamline Ave to Huron St)
-- **Closed Stops**: Woodhill Dr & Huron St (Stop #49188), Stop #49186, Stop #49189
+- **Corridors & Intersections**: Hamline Ave (Terrace Dr to Co Rd C)
 
-**Summary**: Northbound Route 227 detoured off Woodhill Dr from Hamline Ave to Huron St beginning Fri Dec 11 at 6:00 AM until further notice due to construction. Board at: Terrace Dr & Hamline Ave - Stop #49186 (eastbound); Woodhill Dr & Merrill St - Stop #49189 (eastbound).
+**Summary**: Route 227 detoured off Hamline Ave from Terrace Dr to Co Rd C until further notice due to construction
 
-> 💡 **Rider Action**: Board at: Terrace Dr & Hamline Ave - Stop #49186 (eastbound); Woodhill Dr & Merrill St - Stop #49189 (eastbound)
-
-> 🔄 **Detour Path**: Northbound buses will travel regular route on Terrace Dr to Hamline Ave, left on Hamline Ave, right on Co Rd C2, right on Huron St, left on Woodhill Dr and resume regular route.
+> 🔄 **Detour Path**: Northbound buses will travel regular route.
 
 [Official Agency Advisory](https://www.metrotransit.org/route/227)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Northbound Route 227 detoured off Woodhill Dr from Hamline Ave to Huron St beginning Fri Dec 11 at 6:00 AM until further notice due to construction
+**Header**: Route 227 detoured off Hamline Ave from Terrace Dr to Co Rd C until further notice due to construction
 
 ```text
-Get on/off buses at:
-Terrace Dr & Hamline Ave - Stop #49186 (eastbound)
-Woodhill Dr & Merrill St - Stop #49189 (eastbound)
+No stops missed.
 
-Northbound buses will travel regular route on Terrace Dr to Hamline Ave, left on Hamline Ave, right on Co Rd C2, right on Huron St, left on Woodhill Dr and resume regular route.
+Northbound buses will travel regular route.
 
-Southbound buses will follow regular route.
+Southbound buses will travel regular route on Terrace Dr to Hamline Ave, left on Hamline Ave, right on Co Rd C2, right on Huron St, left on Woodhill Dr, right on Civic Center Dr, right on Co Rd C, left on Hamline Ave and resume regular route.
 
-Affected stops:
-Woodhill Dr & Huron St - Stop #49188 (eastbound)
+Affected direction: Southbound
 ```
 
 </details>
