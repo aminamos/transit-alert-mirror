@@ -1,127 +1,283 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-31T18:34:36.139Z",
-    "totalAlerts": 47,
-    "criticalCount": 20,
+    "generatedAt": "2027-01-01T00:13:49.133Z",
+    "totalAlerts": 51,
+    "criticalCount": 24,
     "moderateCount": 23,
     "minorCount": 4,
-    "affectedRoutesCount": 46,
+    "affectedRoutesCount": 52,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
     {
-      "id": "56857",
+      "id": "56876",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "METRO D Line: Service Advisory",
-      "summary": "Northbound D Line trip departing MOA Transit Station Gate A at 10:25 AM will start from Portland & 66th St Station at 10:36 AM today due to mechanical issue. Previous stops will be missed",
+      "title": "METRO B Line: Westbound 4:29 PM Trip Canceled (Union Depot & Gate A1)",
+      "summary": "Westbound B Line trip departing Union Depot & Gate A1 at 4:29 PM canceled",
       "affectedRoutes": [
-        "METRO D Line"
+        "METRO B Line"
       ],
-      "direction": "Northbound",
-      "intersections": [],
-      "closedStopIds": [
-        "4513",
-        "47447",
-        "620",
-        "639",
-        "56873",
-        "56921",
-        "56922"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "4513"
-        },
-        {
-          "id": "47447"
-        },
-        {
-          "id": "620"
-        },
-        {
-          "id": "639"
-        },
-        {
-          "id": "56873"
-        },
-        {
-          "id": "56921"
-        },
-        {
-          "id": "56922"
-        }
-      ],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-31T16:25:00.000Z",
-        "end": "2026-12-31T18:37:00.000Z"
-      },
-      "cause": "TECHNICAL_PROBLEM",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/dline",
-      "updatedAt": "2026-12-31T16:07:48.000Z",
-      "rawHeader": "Northbound D Line trip departing MOA Transit Station Gate A at 10:25 AM will start from Portland & 66th St Station at 10:36 AM today due to mechanical issue. Previous stops will be missed",
-      "rawDescription": ""
-    },
-    {
-      "id": "56860",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "METRO Gold Line: Service Canceled",
-      "summary": "Gold Line trips departing Woodlane Dr Station Gate A at 11:34 AM and departing Smith & 5th St Station at 12:21 PM canceled today due to mechanical issue",
-      "affectedRoutes": [
-        "METRO Gold Line"
-      ],
-      "direction": "Both Directions",
+      "direction": "Westbound",
       "intersections": [],
       "closedStopIds": [],
       "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-31T18:02:00.000Z",
-        "end": "2026-12-31T19:55:00.000Z"
+        "start": "2026-12-31T22:49:00.000Z",
+        "end": "2027-01-01T00:43:00.000Z"
       },
-      "cause": "TECHNICAL_PROBLEM",
+      "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/gold",
-      "updatedAt": "2026-12-31T18:03:06.000Z",
-      "rawHeader": "Gold Line trips departing Woodlane Dr Station Gate A at 11:34 AM and departing Smith & 5th St Station at 12:21 PM canceled today due to mechanical issue",
+      "url": "https://www.metrotransit.org/route/bline",
+      "updatedAt": "2026-12-31T22:49:59.000Z",
+      "rawHeader": "Westbound B Line trip departing Union Depot & Gate A1 at 4:29 PM canceled",
       "rawDescription": ""
     },
     {
-      "id": "56851",
+      "id": "56878",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "METRO C Line: Northbound 5:36 PM Trip Canceled (7th St & Park Station)",
+      "summary": "Northbound C Line trip departing 7th St & Park Station at 5:36 PM canceled today due to maintenance work",
+      "affectedRoutes": [
+        "METRO C Line"
+      ],
+      "direction": "Northbound",
+      "intersections": [
+        "Northbound C Line trip departing 7th St & Park St"
+      ],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-31T23:38:00.000Z",
+        "end": "2027-01-01T01:11:00.000Z"
+      },
+      "cause": "MAINTENANCE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/cline",
+      "updatedAt": "2026-12-31T23:38:41.000Z",
+      "rawHeader": "Northbound C Line trip departing 7th St & Park Station at 5:36 PM canceled today due to maintenance work",
+      "rawDescription": ""
+    },
+    {
+      "id": "56880",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "METRO E Line: Northbound 6:08 PM Trip Canceled (Southdale Transit Center - Gate A)",
+      "summary": "Northbound E Line trip departing Southdale Transit Center - Gate A at 6:08 PM canceled today due to medical emergency",
+      "affectedRoutes": [
+        "METRO E Line"
+      ],
+      "direction": "Northbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2027-01-01T00:08:00.000Z",
+        "end": "2027-01-01T02:07:00.000Z"
+      },
+      "cause": "MEDICAL_EMERGENCY",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/eline",
+      "updatedAt": "2027-01-01T00:05:54.000Z",
+      "rawHeader": "Northbound E Line trip departing Southdale Transit Center - Gate A at 6:08 PM canceled today due to medical emergency",
+      "rawDescription": ""
+    },
+    {
+      "id": "56879",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 4: Southbound 5:25 PM Trip Canceled (Silver Lk & Cub Foods Svc Rd / 39th Ave)",
+      "summary": "Southbound Route 4 trip departing Silver Lk & Cub Foods Svc Rd / 39th Ave at 5:25 PM canceled today due to police activity",
+      "affectedRoutes": [
+        "Route 4"
+      ],
+      "direction": "Southbound",
+      "intersections": [
+        "Cub Foods Svc Rd & 39th Ave"
+      ],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2027-01-01T00:03:00.000Z",
+        "end": "2027-01-01T01:44:00.000Z"
+      },
+      "cause": "POLICE_ACTIVITY",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/4",
+      "updatedAt": "2027-01-01T00:03:47.000Z",
+      "rawHeader": "Southbound Route 4 trip departing Silver Lk & Cub Foods Svc Rd / 39th Ave at 5:25 PM canceled today due to police activity",
+      "rawDescription": ""
+    },
+    {
+      "id": "56867",
       "agency": "Metro Transit",
       "severity": "Critical",
       "title": "Route 30: Service Canceled",
-      "summary": "Route 30 trip departing Westgate Station - Gate B at 6:42 AM and ten other trips canceled today",
+      "summary": "Route 30 trips departing Westgate Station - Gate B at 7:41 PM and departing Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM canceled today",
       "affectedRoutes": [
         "Route 30"
       ],
       "direction": "Both Directions",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2027-01-01T01:41:00.000Z",
+        "end": "2027-01-01T03:59:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/30",
+      "updatedAt": "2026-12-31T20:43:24.000Z",
+      "rawHeader": "Route 30 trips departing Westgate Station - Gate B at 7:41 PM and departing Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM canceled today",
+      "rawDescription": ""
+    },
+    {
+      "id": "56873",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 32: Service Canceled",
+      "summary": "Route 32 trips departing Robbinsdale Transit Center & Gate C at 3:51 PM and departing Rosedale Transit Center Gate D at 4:41 PM canceled today due to mechanical issue",
+      "affectedRoutes": [
+        "Route 32"
+      ],
+      "direction": "Both Directions",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-31T22:24:00.000Z",
+        "end": "2027-01-01T00:23:00.000Z"
+      },
+      "cause": "TECHNICAL_PROBLEM",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/32",
+      "updatedAt": "2026-12-31T22:25:12.000Z",
+      "rawHeader": "Route 32 trips departing Robbinsdale Transit Center & Gate C at 3:51 PM and departing Rosedale Transit Center Gate D at 4:41 PM canceled today due to mechanical issue",
+      "rawDescription": ""
+    },
+    {
+      "id": "56877",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 54: Westbound 5:07 PM Trip Canceled (Maplewood Mall Transit Center & Gate B)",
+      "summary": "Westbound Route 54 trip departing Maplewood Mall Transit Center & Gate B at 5:07 PM canceled today due to police activity",
+      "affectedRoutes": [
+        "Route 54"
+      ],
+      "direction": "Westbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-31T23:34:00.000Z",
+        "end": "2027-01-01T01:17:00.000Z"
+      },
+      "cause": "POLICE_ACTIVITY",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/54",
+      "updatedAt": "2026-12-31T23:34:53.000Z",
+      "rawHeader": "Westbound Route 54 trip departing Maplewood Mall Transit Center & Gate B at 5:07 PM canceled today due to police activity",
+      "rawDescription": ""
+    },
+    {
+      "id": "56874",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 63: Service Canceled",
+      "summary": "Route 63 trips departing Sun Ray Transit Center & Gate A at 5:16 PM and departing Westgate Station - Gate C at 6:27 PM canceled today",
+      "affectedRoutes": [
+        "Route 63"
+      ],
+      "direction": "Both Directions",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2026-12-31T23:16:00.000Z",
+        "end": "2027-01-01T02:22:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/63",
+      "updatedAt": "2026-12-31T22:46:01.000Z",
+      "rawHeader": "Route 63 trips departing Sun Ray Transit Center & Gate A at 5:16 PM and departing Westgate Station - Gate C at 6:27 PM canceled today",
+      "rawDescription": ""
+    },
+    {
+      "id": "56875",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 68: Service Canceled",
+      "summary": "Route 68 trip departing Jackson St & 14th St at 4:55 PM and two other trips canceled today",
+      "affectedRoutes": [
+        "Route 68"
+      ],
+      "direction": "Both Directions",
       "intersections": [
-        "53 AM\ndeparting Knox Ave N & Golden Valley Rd",
-        "26 AM\ndeparting Knox Ave N & Golden Valley Rd",
-        "56 AM\ndeparting Knox Ave N & Golden Valley Rd"
+        "Route 68 trip departing Jackson St & 14th St",
+        "departing South St & 5th Ave S",
+        "departing Jackson St & 14th St"
       ],
       "closedStopIds": [],
       "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-31T12:42:00.000Z",
-        "end": "2026-12-31T21:45:00.000Z"
+        "start": "2026-12-31T22:55:00.000Z",
+        "end": "2027-01-01T03:37:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/30",
-      "updatedAt": "2026-12-31T12:39:38.000Z",
-      "rawHeader": "Route 30 trip departing Westgate Station - Gate B at 6:42 AM and ten other trips canceled today",
-      "rawDescription": "Affected eastbound trips:\r\ndeparting Golden Valley Rd Turn & Xerxes Ave N at 7:23 AM\r\ndeparting Golden Valley Rd Turn & Xerxes Ave N at 8:53 AM\r\ndeparting Knox Ave N & Golden Valley Rd at 10:26 AM\r\ndeparting Knox Ave N & Golden Valley Rd at 11:56 AM\r\ndeparting Knox Ave N & Golden Valley Rd at 1:26 PM\r\n\nAffected westbound trips:\r\ndeparting Westgate Station - Gate B at 6:42 AM\r\ndeparting Westgate Station - Gate B at 8:12 AM\r\ndeparting Westgate Station - Gate B at 9:41 AM\r\ndeparting Westgate Station - Gate B at 11:09 AM\r\ndeparting Westgate Station - Gate B at 12:39 PM\r\ndeparting Westgate Station - Gate B at 2:09 PM"
+      "url": "https://www.metrotransit.org/route/68",
+      "updatedAt": "2026-12-31T22:43:38.000Z",
+      "rawHeader": "Route 68 trip departing Jackson St & 14th St at 4:55 PM and two other trips canceled today",
+      "rawDescription": "Affected northbound trips:\r\ndeparting South St & 5th Ave S at 6:11 PM\r\n\nAffected southbound trips:\r\ndeparting Jackson St & 14th St at 4:55 PM\r\ndeparting Hwy 36 & Rice St P&R & Shelter at 7:23 PM"
+    },
+    {
+      "id": "56868",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 72: Westbound 6:53 PM Trip Canceled (Sun Ray Transit Center & Gate D)",
+      "summary": "Westbound Route 72 trip departing Sun Ray Transit Center & Gate D at 6:53 PM canceled today",
+      "affectedRoutes": [
+        "Route 72"
+      ],
+      "direction": "Westbound",
+      "intersections": [],
+      "closedStopIds": [],
+      "closedStopDetails": [],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2027-01-01T00:53:00.000Z",
+        "end": "2027-01-01T02:35:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/72",
+      "updatedAt": "2026-12-31T20:43:55.000Z",
+      "rawHeader": "Westbound Route 72 trip departing Sun Ray Transit Center & Gate D at 6:53 PM canceled today",
+      "rawDescription": ""
     },
     {
       "id": "55857",
@@ -254,32 +410,6 @@
       "rawDescription": "Affected southbound trips:\r\ndeparting Gateway Ramp & Platform at 3:36 PM\r\ndeparting Gateway Ramp & Platform at 4:15 PM\r\ndeparting Gateway Ramp & Platform at 4:50 PM\r\n\nMVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
     {
-      "id": "55866",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 470: Southbound 3:42 PM Trip Canceled (Gateway Ramp & Platform)",
-      "summary": "Southbound Route 470 trip departing Gateway Ramp & Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31",
-      "affectedRoutes": [
-        "Route 470"
-      ],
-      "direction": "Southbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-31T21:42:00.000Z",
-        "end": "2026-12-31T23:41:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-31T06:00:01.000Z",
-      "rawHeader": "Southbound Route 470 trip departing Gateway Ramp & Platform at 3:42 PM canceled every Monday through Thursday through Thu Dec 31",
-      "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
-    },
-    {
       "id": "55988",
       "agency": "Metro Transit",
       "severity": "Critical",
@@ -301,7 +431,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "OTHER_EFFECT",
       "url": "https://www.metrotransit.org/route/470",
-      "updatedAt": "2026-12-31T06:00:01.000Z",
+      "updatedAt": "2026-12-31T22:15:01.000Z",
       "rawHeader": "Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -353,34 +483,8 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-31T06:00:01.000Z",
+      "updatedAt": "2026-12-31T22:01:01.000Z",
       "rawHeader": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
-      "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
-    },
-    {
-      "id": "55869",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 477: Service Canceled",
-      "summary": "Southbound Route 477 trips departing Gateway Ramp & Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31",
-      "affectedRoutes": [
-        "Route 477"
-      ],
-      "direction": "Southbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-31T21:27:00.000Z",
-        "end": "2026-12-31T23:34:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2026-12-31T06:00:01.000Z",
-      "rawHeader": "Southbound Route 477 trips departing Gateway Ramp & Platform at 3:27 PM and at 3:47 PM canceled every Monday through Thursday Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
     {
@@ -412,32 +516,6 @@
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
     {
-      "id": "55871",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 480: Southbound 3:45 PM Trip Canceled (Union Depot & Gate A1)",
-      "summary": "Southbound Route 480 trip departing Union Depot & Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31",
-      "affectedRoutes": [
-        "Route 480"
-      ],
-      "direction": "Southbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2026-12-31T21:45:00.000Z",
-        "end": "2026-12-31T23:34:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-31T06:00:01.000Z",
-      "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 3:45 PM canceled every Monday through Thursday through Thu Dec 31",
-      "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
-    },
-    {
       "id": "55873",
       "agency": "Metro Transit",
       "severity": "Critical",
@@ -453,13 +531,13 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-31T22:15:00.000Z",
-        "end": "2027-01-01T00:08:00.000Z"
+        "start": "2027-01-01T22:15:00.000Z",
+        "end": "2027-01-02T00:08:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2026-12-31T06:00:01.000Z",
+      "updatedAt": "2026-12-31T21:45:00.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -485,7 +563,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-31T06:00:01.000Z",
+      "updatedAt": "2026-12-31T20:43:01.000Z",
       "rawHeader": "Southbound Route 490 trips departing Oak St SE & 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -511,7 +589,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2026-12-31T06:00:01.000Z",
+      "updatedAt": "2026-12-31T22:03:00.000Z",
       "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
