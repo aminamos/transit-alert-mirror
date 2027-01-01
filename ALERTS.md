@@ -2,221 +2,19 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-51-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-24-red)](#-critical-disruptions)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-37-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-10-red)](#-critical-disruptions)
 [![Moderate](https://img.shields.io/badge/Moderate-23-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-4-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-52-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-41-brightgreen)](#-routes-index)
 
-*Last synchronized: **2027-01-01T00:13:49.133Z** across **Metro Transit**.*
+*Last synchronized: **2027-01-01T08:00:29.901Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO B Line** (1) • **METRO Blue Line** (2) • **METRO C Line** (1) • **METRO E Line** (1) • **METRO Gold Line** (1) • **Route 4** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (3) • **Route 27** (1) • **Route 30** (1) • **Route 32** (1) • **Route 38** (1) • **Route 54** (2) • **Route 61** (1) • **Route 63** (2) • **Route 64** (2) • **Route 68** (1) • **Route 72** (1) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 363** (2) • **Route 440** (1) • **Route 446** (2) • **Route 460** (2) • **Route 470** (1) • **Route 475** (1) • **Route 477** (1) • **Route 480** (3) • **Route 490** (2) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 802** (1) • **Route 805** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (3) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 363** (2) • **Route 440** (1) • **Route 446** (2) • **Route 460** (2) • **Route 475** (1) • **Route 477** (1) • **Route 480** (3) • **Route 490** (1) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
-
-### 🚨 METRO B Line: Westbound 4:29 PM Trip Canceled (Union Depot & Gate A1)
-
-- **Affected Routes**: `METRO B Line`
-- **Direction**: Westbound
-- **Severity**: `Critical`
-
-**Summary**: Westbound B Line trip departing Union Depot & Gate A1 at 4:29 PM canceled
-
-[Official Agency Advisory](https://www.metrotransit.org/route/bline)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Westbound B Line trip departing Union Depot & Gate A1 at 4:29 PM canceled
-
-</details>
-
----
-
-### 🚨 METRO C Line: Northbound 5:36 PM Trip Canceled (7th St & Park Station)
-
-- **Affected Routes**: `METRO C Line`
-- **Direction**: Northbound
-- **Severity**: `Critical`
-- **Corridors & Intersections**: Northbound C Line trip departing 7th St & Park St
-
-**Summary**: Northbound C Line trip departing 7th St & Park Station at 5:36 PM canceled today due to maintenance work
-
-[Official Agency Advisory](https://www.metrotransit.org/route/cline)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Northbound C Line trip departing 7th St & Park Station at 5:36 PM canceled today due to maintenance work
-
-</details>
-
----
-
-### 🚨 METRO E Line: Northbound 6:08 PM Trip Canceled (Southdale Transit Center - Gate A)
-
-- **Affected Routes**: `METRO E Line`
-- **Direction**: Northbound
-- **Severity**: `Critical`
-
-**Summary**: Northbound E Line trip departing Southdale Transit Center - Gate A at 6:08 PM canceled today due to medical emergency
-
-[Official Agency Advisory](https://www.metrotransit.org/route/eline)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Northbound E Line trip departing Southdale Transit Center - Gate A at 6:08 PM canceled today due to medical emergency
-
-</details>
-
----
-
-### 🚨 Route 4: Southbound 5:25 PM Trip Canceled (Silver Lk & Cub Foods Svc Rd / 39th Ave)
-
-- **Affected Routes**: `Route 4`
-- **Direction**: Southbound
-- **Severity**: `Critical`
-- **Corridors & Intersections**: Cub Foods Svc Rd & 39th Ave
-
-**Summary**: Southbound Route 4 trip departing Silver Lk & Cub Foods Svc Rd / 39th Ave at 5:25 PM canceled today due to police activity
-
-[Official Agency Advisory](https://www.metrotransit.org/route/4)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Southbound Route 4 trip departing Silver Lk & Cub Foods Svc Rd / 39th Ave at 5:25 PM canceled today due to police activity
-
-</details>
-
----
-
-### 🚨 Route 30: Service Canceled
-
-- **Affected Routes**: `Route 30`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 30 trips departing Westgate Station - Gate B at 7:41 PM and departing Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/30)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 30 trips departing Westgate Station - Gate B at 7:41 PM and departing Golden Valley Rd Turn & Xerxes Ave N at 8:25 PM canceled today
-
-</details>
-
----
-
-### 🚨 Route 32: Service Canceled
-
-- **Affected Routes**: `Route 32`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 32 trips departing Robbinsdale Transit Center & Gate C at 3:51 PM and departing Rosedale Transit Center Gate D at 4:41 PM canceled today due to mechanical issue
-
-[Official Agency Advisory](https://www.metrotransit.org/route/32)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 32 trips departing Robbinsdale Transit Center & Gate C at 3:51 PM and departing Rosedale Transit Center Gate D at 4:41 PM canceled today due to mechanical issue
-
-</details>
-
----
-
-### 🚨 Route 54: Westbound 5:07 PM Trip Canceled (Maplewood Mall Transit Center & Gate B)
-
-- **Affected Routes**: `Route 54`
-- **Direction**: Westbound
-- **Severity**: `Critical`
-
-**Summary**: Westbound Route 54 trip departing Maplewood Mall Transit Center & Gate B at 5:07 PM canceled today due to police activity
-
-[Official Agency Advisory](https://www.metrotransit.org/route/54)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Westbound Route 54 trip departing Maplewood Mall Transit Center & Gate B at 5:07 PM canceled today due to police activity
-
-</details>
-
----
-
-### 🚨 Route 63: Service Canceled
-
-- **Affected Routes**: `Route 63`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 63 trips departing Sun Ray Transit Center & Gate A at 5:16 PM and departing Westgate Station - Gate C at 6:27 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/63)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 63 trips departing Sun Ray Transit Center & Gate A at 5:16 PM and departing Westgate Station - Gate C at 6:27 PM canceled today
-
-</details>
-
----
-
-### 🚨 Route 68: Service Canceled
-
-- **Affected Routes**: `Route 68`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-- **Corridors & Intersections**: Route 68 trip departing Jackson St & 14th St; departing South St & 5th Ave S; departing Jackson St & 14th St
-
-**Summary**: Route 68 trip departing Jackson St & 14th St at 4:55 PM and two other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/68)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 68 trip departing Jackson St & 14th St at 4:55 PM and two other trips canceled today
-
-```text
-Affected northbound trips:
-departing South St & 5th Ave S at 6:11 PM
-
-Affected southbound trips:
-departing Jackson St & 14th St at 4:55 PM
-departing Hwy 36 & Rice St P&R & Shelter at 7:23 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 72: Westbound 6:53 PM Trip Canceled (Sun Ray Transit Center & Gate D)
-
-- **Affected Routes**: `Route 72`
-- **Direction**: Westbound
-- **Severity**: `Critical`
-
-**Summary**: Westbound Route 72 trip departing Sun Ray Transit Center & Gate D at 6:53 PM canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/72)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Westbound Route 72 trip departing Sun Ray Transit Center & Gate D at 6:53 PM canceled today
-
-</details>
-
----
 
 ### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
@@ -348,31 +146,6 @@ Please review the affected trips and check your route schedule for alternative t
 
 ---
 
-### 🚨 Route 470: Southbound 4:45 PM Trip Canceled (4th Ave S & 3rd St S)
-
-- **Affected Routes**: `Route 470`
-- **Direction**: Southbound
-- **Severity**: `Critical`
-
-**Summary**: Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31
-
-[Official Agency Advisory](https://www.metrotransit.org/route/470)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Southbound Route 470 trip departing 4th Ave S & 3rd St S at 4:45 PM canceled every Monday through Thursday through Thu Dec 31
-
-```text
-MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
-
-Please review the affected trips and check your route schedule for alternative travel options.
-```
-
-</details>
-
----
-
 ### 🚨 Route 475: Northbound 6:35 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
 
 - **Affected Routes**: `Route 475`
@@ -474,31 +247,6 @@ Please review the affected trips and check your route schedule for alternative t
 
 ---
 
-### 🚨 Route 490: Service Canceled
-
-- **Affected Routes**: `Route 490`
-- **Direction**: Southbound
-- **Severity**: `Critical`
-
-**Summary**: Southbound Route 490 trips departing Oak St SE & 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31
-
-[Official Agency Advisory](https://www.metrotransit.org/route/490)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Southbound Route 490 trips departing Oak St SE & 4th St SE at 3:13 PM and at 5:33 PM canceled every Monday through Thursday through Thu Dec 31
-
-```text
-MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
-
-Please review the affected trips and check your route schedule for alternative travel options.
-```
-
-</details>
-
----
-
 ### 🚨 Route 490: Southbound 4:33 PM Trip Canceled (Oak St SE & 4th St SE)
 
 - **Affected Routes**: `Route 490`
@@ -518,73 +266,6 @@ Please review the affected trips and check your route schedule for alternative t
 MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
 
 Please review the affected trips and check your route schedule for alternative travel options.
-```
-
-</details>
-
----
-
-### 🚨 Route 802: Service Canceled
-
-- **Affected Routes**: `Route 802`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-
-**Summary**: Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/802)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 802 trip departing Anoka Tech College & Main Entrance at 11:43 AM and six other trips canceled today
-
-```text
-Affected northbound trips:
-departing Northtown Transit Ctr Gate E at 12:34 PM
-departing Northtown Transit Ctr Gate E at 2:34 PM
-departing Northtown Transit Ctr Gate E at 4:34 PM
-
-Affected southbound trips:
-departing Anoka Tech College & Main Entrance at 11:43 AM
-departing Anoka Tech College & Main Entrance at 1:42 PM
-departing Anoka Tech College & Main Entrance at 3:42 PM
-departing Anoka Tech College & Main Entrance at 5:45 PM
-```
-
-</details>
-
----
-
-### 🚨 Route 805: Service Canceled
-
-- **Affected Routes**: `Route 805`
-- **Direction**: Both Directions
-- **Severity**: `Critical`
-- **Corridors & Intersections**: departing 1st Ave S & Monroe St; 38 PM
-departing 1st Ave S & Monroe St; 36 PM
-departing 1st Ave S & Monroe St
-
-**Summary**: Route 805 trip departing Northtown Transit Ctr Gate D at 11:34 AM and six other trips canceled today
-
-[Official Agency Advisory](https://www.metrotransit.org/route/805)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 805 trip departing Northtown Transit Ctr Gate D at 11:34 AM and six other trips canceled today
-
-```text
-Affected northbound trips:
-departing Northtown Transit Ctr Gate D at 11:34 AM
-departing Northtown Transit Ctr Gate D at 1:34 PM
-departing Northtown Transit Ctr Gate D at 3:34 PM
-departing Northtown Transit Ctr Gate D at 5:34 PM
-
-Affected southbound trips:
-departing 1st Ave S & Monroe St at 12:38 PM
-departing 1st Ave S & Monroe St at 2:36 PM
-departing 1st Ave S & Monroe St at 4:36 PM
 ```
 
 </details>
