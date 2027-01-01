@@ -4,17 +4,17 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Fri, 01 Jan 2027 17:15:36 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:27:37 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] Route 38, Route 38C: Eastbound 9:49 AM Trip Canceled (Bren Rd E &amp; Blue Circle Dr)</title>
-      <link>https://www.metrotransit.org/route/38</link>
-      <guid isPermaLink="false">Metro Transit-56892-2027-01-01T16:33:07.000Z</guid>
-      <pubDate>Fri, 01 Jan 2027 16:33:07 GMT</pubDate>
+      <title>[Critical] Route 2: Westbound 4:41 PM Trip Canceled (Ontario St SE &amp; Beacon St)</title>
+      <link>https://www.metrotransit.org/route/2</link>
+      <guid isPermaLink="false">Metro Transit-56899-2027-01-01T22:45:26.000Z</guid>
+      <pubDate>Fri, 01 Jan 2027 22:45:26 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 38, Route 38C</category>
-      <description>Eastbound Route 38C trip departing Bren Rd E &amp; Blue Circle Dr at 9:49 AM canceled today</description>
+      <category>Route 2</category>
+      <description>Westbound Route 2 trip departing Ontario St SE &amp; Beacon St at 4:41 PM canceled today due to maintenance work</description>
     </item>
     <item>
       <title>[Critical] Route 460: Service Canceled</title>
@@ -28,8 +28,8 @@
     <item>
       <title>[Critical] Route 477: Southbound 4:31 PM Trip Canceled (Gateway Ramp &amp; Platform)</title>
       <link>https://www.metrotransit.org/route/477</link>
-      <guid isPermaLink="false">Metro Transit-55868-2027-01-01T06:00:02.000Z</guid>
-      <pubDate>Fri, 01 Jan 2027 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55868-2027-01-01T22:01:01.000Z</guid>
+      <pubDate>Fri, 01 Jan 2027 22:01:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 477</category>
       <description>Southbound Route 477 trip departing Gateway Ramp &amp; Platform at 4:31 PM canceled weekdays through Fri Jan 1</description>
@@ -37,8 +37,8 @@
     <item>
       <title>[Critical] Route 480: Southbound 4:15 PM Trip Canceled (Union Depot &amp; Gate A1)</title>
       <link>https://www.metrotransit.org/route/480</link>
-      <guid isPermaLink="false">Metro Transit-55873-2027-01-01T06:00:02.000Z</guid>
-      <pubDate>Fri, 01 Jan 2027 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55873-2027-01-01T21:45:02.000Z</guid>
+      <pubDate>Fri, 01 Jan 2027 21:45:02 GMT</pubDate>
       <category>Critical</category>
       <category>Route 480</category>
       <description>Southbound Route 480 trip departing Union Depot &amp; Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1</description>
@@ -46,8 +46,8 @@
     <item>
       <title>[Critical] Route 490: Southbound 4:33 PM Trip Canceled (Oak St SE &amp; 4th St SE)</title>
       <link>https://www.metrotransit.org/route/490</link>
-      <guid isPermaLink="false">Metro Transit-55875-2027-01-01T06:00:02.000Z</guid>
-      <pubDate>Fri, 01 Jan 2027 06:00:02 GMT</pubDate>
+      <guid isPermaLink="false">Metro Transit-55875-2027-01-01T22:03:01.000Z</guid>
+      <pubDate>Fri, 01 Jan 2027 22:03:01 GMT</pubDate>
       <category>Critical</category>
       <category>Route 490</category>
       <description>Southbound Route 490 trip departing Oak St SE &amp; 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1</description>
@@ -78,15 +78,6 @@
       <category>Moderate</category>
       <category>Route 9</category>
       <description>Park Place Blvd &amp; Cedar Lake / Gamble Dr - Stop #3010 (northbound) is closed for Route 9 until further notice. Board at: Cedar Lake Rd &amp; Ridge Dr - Stop #3008 (eastbound); Park Place Blvd &amp; 16th St - Stop #3012 (northbound). | Action: Board at: Cedar Lake Rd &amp; Ridge Dr - Stop #3008 (eastbound); Park Place Blvd &amp; 16th St - Stop #3012 (northbound)</description>
-    </item>
-    <item>
-      <title>[Moderate] Route 11: Detour via 2nd St NE &amp; Broadway St</title>
-      <link>https://www.metrotransit.org/route/11</link>
-      <guid isPermaLink="false">Metro Transit-56143-2027-01-01T06:00:02.000Z</guid>
-      <pubDate>Fri, 01 Jan 2027 06:00:02 GMT</pubDate>
-      <category>Moderate</category>
-      <category>Route 11</category>
-      <description>Route 11 detoured off 2nd St NE from 13th Ave NE to 16th Ave NE from 12:30 PM to 2:00 PM on Fri Jan 1 due to Our Lady of the Cloud Parade. Board at: 2nd St NE &amp; Broadway St - Stop #14672 (northbound); 2nd St NE &amp; 17th Ave NE - Stop #14660 (northbound). | Action: Board at: 2nd St NE &amp; Broadway St - Stop #14672 (northbound); 2nd St NE &amp; 17th Ave NE - Stop #14660 (northbound)</description>
     </item>
     <item>
       <title>[Moderate] Route 18: Detour via Nicollet Ave S &amp; 56th St E</title>

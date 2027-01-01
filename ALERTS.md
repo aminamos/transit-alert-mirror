@@ -2,34 +2,34 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-32-blue)](#)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-31-blue)](#)
 [![Critical](https://img.shields.io/badge/Critical-5-red)](#-critical-disruptions)
-[![Moderate](https://img.shields.io/badge/Moderate-23-orange)](#-moderate-detours--changes)
+[![Moderate](https://img.shields.io/badge/Moderate-22-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-4-lightgrey)](#-minor-advisories)
 [![Routes](https://img.shields.io/badge/Affected%20Routes-39-brightgreen)](#-routes-index)
 
-*Last synchronized: **2027-01-01T17:15:36.000Z** across **Metro Transit**.*
+*Last synchronized: **2027-01-01T23:27:37.149Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (3) • **Route 27** (1) • **Route 38** (2) • **Route 38C** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 363** (2) • **Route 460** (1) • **Route 477** (1) • **Route 480** (2) • **Route 490** (1) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 2** (1) • **Route 9** (1) • **Route 11** (1) • **Route 14** (1) • **Route 18** (3) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 363** (2) • **Route 460** (1) • **Route 477** (1) • **Route 480** (2) • **Route 490** (1) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
 
-### 🚨 Route 38, Route 38C: Eastbound 9:49 AM Trip Canceled (Bren Rd E & Blue Circle Dr)
+### 🚨 Route 2: Westbound 4:41 PM Trip Canceled (Ontario St SE & Beacon St)
 
-- **Affected Routes**: `Route 38` `Route 38C`
-- **Direction**: Eastbound
+- **Affected Routes**: `Route 2`
+- **Direction**: Westbound
 - **Severity**: `Critical`
 
-**Summary**: Eastbound Route 38C trip departing Bren Rd E & Blue Circle Dr at 9:49 AM canceled today
+**Summary**: Westbound Route 2 trip departing Ontario St SE & Beacon St at 4:41 PM canceled today due to maintenance work
 
-[Official Agency Advisory](https://www.metrotransit.org/route/38)
+[Official Agency Advisory](https://www.metrotransit.org/route/2)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Eastbound Route 38C trip departing Bren Rd E & Blue Circle Dr at 9:49 AM canceled today
+**Header**: Westbound Route 2 trip departing Ontario St SE & Beacon St at 4:41 PM canceled today due to maintenance work
 
 </details>
 
@@ -218,50 +218,6 @@ Alternate Parking
 Get on/off buses at:
 Cedar Lake Rd & Ridge Dr - Stop #3008 (eastbound)
 Park Place Blvd & 16th St - Stop #3012 (northbound)
-```
-
-</details>
-
----
-
-### ⚠️ Route 11: Detour via 2nd St NE & Broadway St
-
-- **Affected Routes**: `Route 11`
-- **Direction**: Both Directions
-- **Severity**: `Moderate`
-- **Corridors & Intersections**: 2nd St NE & Broadway St; 2nd St NE & 17th Ave N; 2nd St NE & 12th Ave N; 2nd St NE & 13th Ave N; 2nd St NE & 15th Ave N
-- **Closed Stops**: 2nd St NE & 13th Ave NE (Stop #14668), 2nd St NE & 15th Ave NE (Stop #14664), 2nd St NE & 15th Ave NE (Stop #14665), Stop #14672, Stop #14660, Stop #14661, Stop #14669
-
-**Summary**: Route 11 detoured off 2nd St NE from 13th Ave NE to 16th Ave NE from 12:30 PM to 2:00 PM on Fri Jan 1 due to Our Lady of the Cloud Parade. Board at: 2nd St NE & Broadway St - Stop #14672 (northbound); 2nd St NE & 17th Ave NE - Stop #14660 (northbound).
-
-> 💡 **Rider Action**: Board at: 2nd St NE & Broadway St - Stop #14672 (northbound); 2nd St NE & 17th Ave NE - Stop #14660 (northbound)
-
-> 🔄 **Detour Path**: Northbound buses will travel the regular route on 2nd St NE to 13th Ave NE, left on 13th Ave NE, right on Main St NE, right on 16th Ave NE, left on 2nd St NE, and resume the regular route.
-
-[Official Agency Advisory](https://www.metrotransit.org/route/11)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Route 11 detoured off 2nd St NE from 13th Ave NE to 16th Ave NE from 12:30 PM to 2:00 PM on Fri Jan 1 due to Our Lady of the Cloud Parade
-
-```text
-For northbound Route 11 get on/off buses at:
-2nd St NE & Broadway St - Stop #14672 (northbound)
-2nd St NE & 17th Ave NE - Stop #14660 (northbound)
-
-For southbound Route 11 get on/off buses at:
-2nd St NE & 17th Ave NE - Stop #14661 (southbound)
-2nd St NE & 12th Ave NE - Stop #14669 (southbound)
-
-Northbound buses will travel the regular route on 2nd St NE to 13th Ave NE, left on 13th Ave NE, right on Main St NE, right on 16th Ave NE, left on 2nd St NE, and resume the regular route.
-
-Southbound buses will travel the regular route on 2nd St NE to 16th Ave NE, right on 16th Ave NE, left on Main St NE, left on 13th Ave NE, right on 2nd St NE, and resume the regular route.
-
-Affected stops:
-2nd St NE & 13th Ave NE - Stop #14668 (northbound)
-2nd St NE & 15th Ave NE - Stop #14664 (northbound)
-2nd St NE & 15th Ave NE - Stop #14665 (southbound)
 ```
 
 </details>

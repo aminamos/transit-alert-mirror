@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "generatedAt": "2027-01-01T17:15:36.000Z",
-    "totalAlerts": 32,
+    "generatedAt": "2027-01-01T23:27:37.149Z",
+    "totalAlerts": 31,
     "criticalCount": 5,
-    "moderateCount": 23,
+    "moderateCount": 22,
     "minorCount": 4,
     "affectedRoutesCount": 39,
     "agencies": [
@@ -12,30 +12,29 @@
   },
   "alerts": [
     {
-      "id": "56892",
+      "id": "56899",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 38, Route 38C: Eastbound 9:49 AM Trip Canceled (Bren Rd E & Blue Circle Dr)",
-      "summary": "Eastbound Route 38C trip departing Bren Rd E & Blue Circle Dr at 9:49 AM canceled today",
+      "title": "Route 2: Westbound 4:41 PM Trip Canceled (Ontario St SE & Beacon St)",
+      "summary": "Westbound Route 2 trip departing Ontario St SE & Beacon St at 4:41 PM canceled today due to maintenance work",
       "affectedRoutes": [
-        "Route 38",
-        "Route 38C"
+        "Route 2"
       ],
-      "direction": "Eastbound",
+      "direction": "Westbound",
       "intersections": [],
       "closedStopIds": [],
       "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2027-01-01T16:32:00.000Z",
-        "end": "2027-01-01T18:10:00.000Z"
+        "start": "2027-01-01T22:45:00.000Z",
+        "end": "2027-01-02T00:12:00.000Z"
       },
-      "cause": "UNKNOWN_CAUSE",
+      "cause": "MAINTENANCE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/38",
-      "updatedAt": "2027-01-01T16:33:07.000Z",
-      "rawHeader": "Eastbound Route 38C trip departing Bren Rd E & Blue Circle Dr at 9:49 AM canceled today",
+      "url": "https://www.metrotransit.org/route/2",
+      "updatedAt": "2027-01-01T22:45:26.000Z",
+      "rawHeader": "Westbound Route 2 trip departing Ontario St SE & Beacon St at 4:41 PM canceled today due to maintenance work",
       "rawDescription": ""
     },
     {
@@ -86,7 +85,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2027-01-01T06:00:02.000Z",
+      "updatedAt": "2027-01-01T22:01:01.000Z",
       "rawHeader": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -112,7 +111,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2027-01-01T06:00:02.000Z",
+      "updatedAt": "2027-01-01T21:45:02.000Z",
       "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -138,7 +137,7 @@
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2027-01-01T06:00:02.000Z",
+      "updatedAt": "2027-01-01T22:03:01.000Z",
       "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
@@ -254,74 +253,6 @@
       "updatedAt": "2026-03-19T20:12:01.000Z",
       "rawHeader": "Park Place Blvd & Cedar Lake / Gamble Dr - Stop #3010 (northbound) is closed for Route 9 until further notice",
       "rawDescription": "Get on/off buses at:\r\nCedar Lake Rd & Ridge Dr - Stop #3008 (eastbound)\r\nPark Place Blvd & 16th St - Stop #3012 (northbound)"
-    },
-    {
-      "id": "56143",
-      "agency": "Metro Transit",
-      "severity": "Moderate",
-      "title": "Route 11: Detour via 2nd St NE & Broadway St",
-      "summary": "Route 11 detoured off 2nd St NE from 13th Ave NE to 16th Ave NE from 12:30 PM to 2:00 PM on Fri Jan 1 due to Our Lady of the Cloud Parade. Board at: 2nd St NE & Broadway St - Stop #14672 (northbound); 2nd St NE & 17th Ave NE - Stop #14660 (northbound).",
-      "affectedRoutes": [
-        "Route 11"
-      ],
-      "direction": "Both Directions",
-      "intersections": [
-        "2nd St NE & Broadway St",
-        "2nd St NE & 17th Ave N",
-        "2nd St NE & 12th Ave N",
-        "2nd St NE & 13th Ave N",
-        "2nd St NE & 15th Ave N"
-      ],
-      "closedStopIds": [
-        "14668",
-        "14664",
-        "14665",
-        "14672",
-        "14660",
-        "14661",
-        "14669"
-      ],
-      "closedStopDetails": [
-        {
-          "id": "14668",
-          "name": "2nd St NE & 13th Ave NE",
-          "direction": "northbound"
-        },
-        {
-          "id": "14664",
-          "name": "2nd St NE & 15th Ave NE",
-          "direction": "northbound"
-        },
-        {
-          "id": "14665",
-          "name": "2nd St NE & 15th Ave NE",
-          "direction": "southbound"
-        },
-        {
-          "id": "14672"
-        },
-        {
-          "id": "14660"
-        },
-        {
-          "id": "14661"
-        },
-        {
-          "id": "14669"
-        }
-      ],
-      "riderAlternative": "Board at: 2nd St NE & Broadway St - Stop #14672 (northbound); 2nd St NE & 17th Ave NE - Stop #14660 (northbound)",
-      "detourDetails": "Northbound buses will travel the regular route on 2nd St NE to 13th Ave NE, left on 13th Ave NE, right on Main St NE, right on 16th Ave NE, left on 2nd St NE, and resume the regular route.",
-      "activePeriod": {
-        "start": "2027-01-01T18:30:00.000Z",
-        "end": "2027-01-01T20:00:00.000Z"
-      },
-      "cause": "OTHER_CAUSE",
-      "effect": "DETOUR",
-      "url": "https://www.metrotransit.org/route/11",
-      "updatedAt": "2027-01-01T06:00:02.000Z",
-      "rawHeader": "Route 11 detoured off 2nd St NE from 13th Ave NE to 16th Ave NE from 12:30 PM to 2:00 PM on Fri Jan 1 due to Our Lady of the Cloud Parade",
-      "rawDescription": "For northbound Route 11 get on/off buses at:\r\n2nd St NE & Broadway St - Stop #14672 (northbound)\r\n2nd St NE & 17th Ave NE - Stop #14660 (northbound)\r\n\nFor southbound Route 11 get on/off buses at:\r\n2nd St NE & 17th Ave NE - Stop #14661 (southbound)\r\n2nd St NE & 12th Ave NE - Stop #14669 (southbound)\r\n\nNorthbound buses will travel the regular route on 2nd St NE to 13th Ave NE, left on 13th Ave NE, right on Main St NE, right on 16th Ave NE, left on 2nd St NE, and resume the regular route.\r\n\nSouthbound buses will travel the regular route on 2nd St NE to 16th Ave NE, right on 16th Ave NE, left on Main St NE, left on 13th Ave NE, right on 2nd St NE, and resume the regular route.\r\n\nAffected stops:\r\n2nd St NE & 13th Ave NE - Stop #14668 (northbound)\r\n2nd St NE & 15th Ave NE - Stop #14664 (northbound)\r\n2nd St NE & 15th Ave NE - Stop #14665 (southbound)"
     },
     {
       "id": "48754",
