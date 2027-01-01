@@ -2,115 +2,34 @@
 
 > Automated plain-English enrichment engine for transit alerts, detours, and stop closures.
 
-[![Alerts](https://img.shields.io/badge/Total%20Alerts-37-blue)](#)
-[![Critical](https://img.shields.io/badge/Critical-10-red)](#-critical-disruptions)
+[![Alerts](https://img.shields.io/badge/Total%20Alerts-32-blue)](#)
+[![Critical](https://img.shields.io/badge/Critical-5-red)](#-critical-disruptions)
 [![Moderate](https://img.shields.io/badge/Moderate-23-orange)](#-moderate-detours--changes)
 [![Minor](https://img.shields.io/badge/Minor-4-lightgrey)](#-minor-advisories)
-[![Routes](https://img.shields.io/badge/Affected%20Routes-41-brightgreen)](#-routes-index)
+[![Routes](https://img.shields.io/badge/Affected%20Routes-39-brightgreen)](#-routes-index)
 
-*Last synchronized: **2027-01-01T08:00:29.901Z** across **Metro Transit**.*
+*Last synchronized: **2027-01-01T17:15:36.000Z** across **Metro Transit**.*
 
 ## 📋 Routes Index
 
-**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (3) • **Route 27** (1) • **Route 38** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 363** (2) • **Route 440** (1) • **Route 446** (2) • **Route 460** (2) • **Route 475** (1) • **Route 477** (1) • **Route 480** (3) • **Route 490** (1) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
+**METRO Blue Line** (2) • **METRO Gold Line** (1) • **Route 9** (1) • **Route 11** (2) • **Route 14** (1) • **Route 18** (3) • **Route 27** (1) • **Route 38** (2) • **Route 38C** (1) • **Route 54** (1) • **Route 61** (1) • **Route 63** (1) • **Route 64** (2) • **Route 74** (1) • **Route 94** (1) • **Route 156** (1) • **Route 227** (1) • **Route 250** (1) • **Route 264** (1) • **Route 270** (1) • **Route 275** (2) • **Route 294** (2) • **Route 363** (2) • **Route 460** (1) • **Route 477** (1) • **Route 480** (2) • **Route 490** (1) • **Route 537** (1) • **Route 542** (1) • **Route 578** (1) • **Route 615** (1) • **Route 686** (1) • **Route 724** (1) • **Route 824** (1) • **Route 827** (1) • **Route 850** (1) • **Route 860** (3) • **Route 882** (1) • **Route 888** (1)
 
 ## 🚨 Critical Disruptions
 
-### 🚨 Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
+### 🚨 Route 38, Route 38C: Eastbound 9:49 AM Trip Canceled (Bren Rd E & Blue Circle Dr)
 
-- **Affected Routes**: `Route 440`
-- **Direction**: Northbound
+- **Affected Routes**: `Route 38` `Route 38C`
+- **Direction**: Eastbound
 - **Severity**: `Critical`
 
-**Summary**: Northbound Route 440 trip departing Cedar Ave & Apple Valley Station Northbound Platform at 7:01 AM canceled on weekdays through Fri Jan 1
+**Summary**: Eastbound Route 38C trip departing Bren Rd E & Blue Circle Dr at 9:49 AM canceled today
 
-[Official Agency Advisory](https://www.metrotransit.org/route/440)
+[Official Agency Advisory](https://www.metrotransit.org/route/38)
 
 <details>
 <summary>Raw Dispatcher Message</summary>
 
-**Header**: Northbound Route 440 trip departing Cedar Ave & Apple Valley Stn NB Platform at 7:01 AM canceled on weekdays through Fri Jan 1
-
-```text
-MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
-
-Please review the affected trips and check your route schedule for alternative travel options.
-```
-
-</details>
-
----
-
-### 🚨 Route 446: Northbound 6:26 AM Trip Canceled (Diffley Rd & Braddock Tr)
-
-- **Affected Routes**: `Route 446`
-- **Direction**: Northbound
-- **Severity**: `Critical`
-
-**Summary**: Northbound Route 446 trip departing Diffley Rd & Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1
-
-[Official Agency Advisory](https://www.metrotransit.org/route/446)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Northbound Route 446 trip departing Diffley Rd & Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1
-
-```text
-MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
-
-Please review the affected trips and check your route schedule for alternative travel options.
-```
-
-</details>
-
----
-
-### 🚨 Route 446: Southbound 7:40 AM Trip Canceled (46th St Station & Gate J)
-
-- **Affected Routes**: `Route 446`
-- **Direction**: Southbound
-- **Severity**: `Critical`
-
-**Summary**: Southbound Route 446 trip departing 46th St Station & Gate J at 7:40 AM canceled on weekdays through Fri Jan 1
-
-[Official Agency Advisory](https://www.metrotransit.org/route/446)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Southbound Route 446 trip departing 46th St Station & Gate J at 7:40 AM canceled on weekdays through Fri Jan 1
-
-```text
-MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
-
-Please review the affected trips and check your route schedule for alternative travel options.
-```
-
-</details>
-
----
-
-### 🚨 Route 460: Northbound 7:08 AM Trip Canceled (Savage Park & Ride & Huntington Ave)
-
-- **Affected Routes**: `Route 460`
-- **Direction**: Northbound
-- **Severity**: `Critical`
-
-**Summary**: Northbound Route 460 trip departing Savage Park & Ride & Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1
-
-[Official Agency Advisory](https://www.metrotransit.org/route/460)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Northbound Route 460 trip departing Savage P&R & Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1
-
-```text
-MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
-
-Please review the affected trips and check your route schedule for alternative travel options.
-```
+**Header**: Eastbound Route 38C trip departing Bren Rd E & Blue Circle Dr at 9:49 AM canceled today
 
 </details>
 
@@ -146,31 +65,6 @@ Please review the affected trips and check your route schedule for alternative t
 
 ---
 
-### 🚨 Route 475: Northbound 6:35 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)
-
-- **Affected Routes**: `Route 475`
-- **Direction**: Northbound
-- **Severity**: `Critical`
-
-**Summary**: Northbound Route 475 trip departing Cedar Ave & Apple Valley Station Northbound Platform at 6:35 AM canceled weekdays through Fri Jan 1
-
-[Official Agency Advisory](https://www.metrotransit.org/route/475)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Northbound Route 475 trip departing Cedar Ave & Apple Valley Stn NB Platform at 6:35 AM canceled weekdays through Fri Jan 1
-
-```text
-MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
-
-Please review the affected trips and check your route schedule for alternative travel options.
-```
-
-</details>
-
----
-
 ### 🚨 Route 477: Southbound 4:31 PM Trip Canceled (Gateway Ramp & Platform)
 
 - **Affected Routes**: `Route 477`
@@ -185,32 +79,6 @@ Please review the affected trips and check your route schedule for alternative t
 <summary>Raw Dispatcher Message</summary>
 
 **Header**: Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1
-
-```text
-MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.
-
-Please review the affected trips and check your route schedule for alternative travel options.
-```
-
-</details>
-
----
-
-### 🚨 Route 480: Service Canceled
-
-- **Affected Routes**: `Route 480`
-- **Direction**: Northbound
-- **Severity**: `Critical`
-- **Corridors & Intersections**: 54 AM and departing Cedar Ave & Apple Valley St
-
-**Summary**: Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave & Apple Valley Station Northbound Platform at 7:19 AM canceled weekdays through Fri Jan 1
-
-[Official Agency Advisory](https://www.metrotransit.org/route/480)
-
-<details>
-<summary>Raw Dispatcher Message</summary>
-
-**Header**: Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave & Apple Valley Stn NB Platform at 7:19 AM canceled weekdays through Fri Jan 1
 
 ```text
 MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.

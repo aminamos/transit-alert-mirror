@@ -1,119 +1,42 @@
 {
   "metadata": {
-    "generatedAt": "2027-01-01T08:00:29.901Z",
-    "totalAlerts": 37,
-    "criticalCount": 10,
+    "generatedAt": "2027-01-01T17:15:36.000Z",
+    "totalAlerts": 32,
+    "criticalCount": 5,
     "moderateCount": 23,
     "minorCount": 4,
-    "affectedRoutesCount": 41,
+    "affectedRoutesCount": 39,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
     {
-      "id": "55857",
+      "id": "56892",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 440: Northbound 7:01 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)",
-      "summary": "Northbound Route 440 trip departing Cedar Ave & Apple Valley Station Northbound Platform at 7:01 AM canceled on weekdays through Fri Jan 1",
+      "title": "Route 38, Route 38C: Eastbound 9:49 AM Trip Canceled (Bren Rd E & Blue Circle Dr)",
+      "summary": "Eastbound Route 38C trip departing Bren Rd E & Blue Circle Dr at 9:49 AM canceled today",
       "affectedRoutes": [
-        "Route 440"
+        "Route 38",
+        "Route 38C"
       ],
-      "direction": "Northbound",
+      "direction": "Eastbound",
       "intersections": [],
       "closedStopIds": [],
       "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2027-01-01T13:01:00.000Z",
-        "end": "2027-01-01T14:49:00.000Z"
+        "start": "2027-01-01T16:32:00.000Z",
+        "end": "2027-01-01T18:10:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/440",
-      "updatedAt": "2027-01-01T06:00:01.000Z",
-      "rawHeader": "Northbound Route 440 trip departing Cedar Ave & Apple Valley Stn NB Platform at 7:01 AM canceled on weekdays through Fri Jan 1",
-      "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
-    },
-    {
-      "id": "55858",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 446: Northbound 6:26 AM Trip Canceled (Diffley Rd & Braddock Tr)",
-      "summary": "Northbound Route 446 trip departing Diffley Rd & Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1",
-      "affectedRoutes": [
-        "Route 446"
-      ],
-      "direction": "Northbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2027-01-01T12:26:00.000Z",
-        "end": "2027-01-01T14:11:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2027-01-01T06:00:01.000Z",
-      "rawHeader": "Northbound Route 446 trip departing Diffley Rd & Braddock Tr at 6:26 AM canceled on weekdays through Fri Jan 1",
-      "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
-    },
-    {
-      "id": "55859",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 446: Southbound 7:40 AM Trip Canceled (46th St Station & Gate J)",
-      "summary": "Southbound Route 446 trip departing 46th St Station & Gate J at 7:40 AM canceled on weekdays through Fri Jan 1",
-      "affectedRoutes": [
-        "Route 446"
-      ],
-      "direction": "Southbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2027-01-01T13:40:00.000Z",
-        "end": "2027-01-01T15:08:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/446",
-      "updatedAt": "2027-01-01T06:00:02.000Z",
-      "rawHeader": "Southbound Route 446 trip departing 46th St Station & Gate J at 7:40 AM canceled on weekdays through Fri Jan 1",
-      "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
-    },
-    {
-      "id": "55861",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 460: Northbound 7:08 AM Trip Canceled (Savage Park & Ride & Huntington Ave)",
-      "summary": "Northbound Route 460 trip departing Savage Park & Ride & Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1",
-      "affectedRoutes": [
-        "Route 460"
-      ],
-      "direction": "Northbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2027-01-01T13:08:00.000Z",
-        "end": "2027-01-01T14:56:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2027-01-01T06:00:02.000Z",
-      "rawHeader": "Northbound Route 460 trip departing Savage P&R & Huntington Ave at 7:08 AM canceled weekdays through Fri Jan 1",
-      "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
+      "url": "https://www.metrotransit.org/route/38",
+      "updatedAt": "2027-01-01T16:33:07.000Z",
+      "rawHeader": "Eastbound Route 38C trip departing Bren Rd E & Blue Circle Dr at 9:49 AM canceled today",
+      "rawDescription": ""
     },
     {
       "id": "56658",
@@ -131,41 +54,15 @@
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2026-12-31T09:00:00.000Z",
-        "end": "2027-01-01T08:30:00.000Z"
+        "start": "2027-01-04T09:00:00.000Z",
+        "end": "2027-01-05T08:30:00.000Z"
       },
       "cause": "UNKNOWN_CAUSE",
       "effect": "NO_SERVICE",
       "url": "https://www.metrotransit.org/route/460",
-      "updatedAt": "2026-12-28T08:30:01.000Z",
+      "updatedAt": "2027-01-01T08:45:01.000Z",
       "rawHeader": "Southbound Route 460 trip departing Gateway Ramp & Platform at 3:36 PM, at 4:15 PM, and at 4:50 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "Affected southbound trips:\r\ndeparting Gateway Ramp & Platform at 3:36 PM\r\ndeparting Gateway Ramp & Platform at 4:15 PM\r\ndeparting Gateway Ramp & Platform at 4:50 PM\r\n\nMVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
-    },
-    {
-      "id": "55867",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 475: Northbound 6:35 AM Trip Canceled (Cedar Ave & Apple Valley Station Northbound Platform)",
-      "summary": "Northbound Route 475 trip departing Cedar Ave & Apple Valley Station Northbound Platform at 6:35 AM canceled weekdays through Fri Jan 1",
-      "affectedRoutes": [
-        "Route 475"
-      ],
-      "direction": "Northbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2027-01-01T12:35:00.000Z",
-        "end": "2027-01-01T14:12:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/475",
-      "updatedAt": "2027-01-01T06:00:02.000Z",
-      "rawHeader": "Northbound Route 475 trip departing Cedar Ave & Apple Valley Stn NB Platform at 6:35 AM canceled weekdays through Fri Jan 1",
-      "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
     {
       "id": "55868",
@@ -191,34 +88,6 @@
       "url": "https://www.metrotransit.org/route/477",
       "updatedAt": "2027-01-01T06:00:02.000Z",
       "rawHeader": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
-      "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
-    },
-    {
-      "id": "55870",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 480: Service Canceled",
-      "summary": "Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave & Apple Valley Station Northbound Platform at 7:19 AM canceled weekdays through Fri Jan 1",
-      "affectedRoutes": [
-        "Route 480"
-      ],
-      "direction": "Northbound",
-      "intersections": [
-        "54 AM and departing Cedar Ave & Apple Valley St"
-      ],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2027-01-01T11:54:00.000Z",
-        "end": "2027-01-01T15:03:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2027-01-01T06:00:02.000Z",
-      "rawHeader": "Northbound Route 480 trips departing Burnsville Transit Station Bay D at 5:54 AM and departing Cedar Ave & Apple Valley Stn NB Platform at 7:19 AM canceled weekdays through Fri Jan 1",
       "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
     {
