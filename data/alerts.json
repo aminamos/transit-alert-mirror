@@ -1,41 +1,262 @@
 {
   "metadata": {
-    "generatedAt": "2027-01-01T23:27:37.149Z",
-    "totalAlerts": 31,
-    "criticalCount": 5,
-    "moderateCount": 22,
+    "generatedAt": "2027-01-02T05:49:34.212Z",
+    "totalAlerts": 32,
+    "criticalCount": 3,
+    "moderateCount": 25,
     "minorCount": 4,
-    "affectedRoutesCount": 39,
+    "affectedRoutesCount": 40,
     "agencies": [
       "Metro Transit"
     ]
   },
   "alerts": [
     {
-      "id": "56899",
+      "id": "56903",
       "agency": "Metro Transit",
       "severity": "Critical",
-      "title": "Route 2: Westbound 4:41 PM Trip Canceled (Ontario St SE & Beacon St)",
-      "summary": "Westbound Route 2 trip departing Ontario St SE & Beacon St at 4:41 PM canceled today due to maintenance work",
+      "title": "METRO Orange Line: Southbound 10:18 PM Trip Canceled (Marquette Ave & 3rd St - Stop Group C)",
+      "summary": "Southbound Orange Line trip departing Marquette Ave & 3rd St - Stop Group C at 10:18 PM canceled today due to maintenance work",
       "affectedRoutes": [
-        "Route 2"
+        "METRO Orange Line"
       ],
-      "direction": "Westbound",
+      "direction": "Southbound",
       "intersections": [],
       "closedStopIds": [],
       "closedStopDetails": [],
       "riderAlternative": null,
       "detourDetails": null,
       "activePeriod": {
-        "start": "2027-01-01T22:45:00.000Z",
-        "end": "2027-01-02T00:12:00.000Z"
+        "start": "2027-01-02T04:27:00.000Z",
+        "end": "2027-01-02T05:52:00.000Z"
       },
       "cause": "MAINTENANCE",
       "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/2",
-      "updatedAt": "2027-01-01T22:45:26.000Z",
-      "rawHeader": "Westbound Route 2 trip departing Ontario St SE & Beacon St at 4:41 PM canceled today due to maintenance work",
+      "url": "https://www.metrotransit.org/route/orange",
+      "updatedAt": "2027-01-02T04:27:18.000Z",
+      "rawHeader": "Southbound Orange Line trip departing Marquette Ave & 3rd St - Stop Group C at 10:18 PM canceled today due to maintenance work",
       "rawDescription": ""
+    },
+    {
+      "id": "56905",
+      "agency": "Metro Transit",
+      "severity": "Critical",
+      "title": "Route 17, Route 17W: Service Advisory",
+      "summary": "Eastbound Route 17W trip departing Blake Rd Station at 11:17 PM will start from Lake and France. No previous stops.",
+      "affectedRoutes": [
+        "Route 17",
+        "Route 17W"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "Excelsior Blvd & Jackson Ave N",
+        "2nd St NE & Van Buren Ave",
+        "Blake Rd N & 2nd St N",
+        "Blake Rd N & Cambridge St",
+        "37th St W & Aquila Ave S"
+      ],
+      "closedStopIds": [
+        "57458",
+        "3566",
+        "49499",
+        "57449",
+        "57462",
+        "43325",
+        "5763",
+        "5765",
+        "5767",
+        "5769",
+        "5771",
+        "5773",
+        "5775",
+        "5778",
+        "5781",
+        "5784",
+        "5788",
+        "5791",
+        "5795",
+        "5797",
+        "57291",
+        "51083",
+        "56138",
+        "4735",
+        "4736",
+        "4738",
+        "4739",
+        "57303",
+        "57309",
+        "5802",
+        "5804"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "57458",
+          "name": "Blake Rd Station",
+          "direction": "westbound"
+        },
+        {
+          "id": "3566",
+          "name": "Excelsior Blvd & Jackson Ave N",
+          "direction": "westbound"
+        },
+        {
+          "id": "49499",
+          "name": "2nd St NE & Van Buren Ave",
+          "direction": "eastbound"
+        },
+        {
+          "id": "57449",
+          "name": "Blake Rd N & 2nd St NE",
+          "direction": "northbound"
+        },
+        {
+          "id": "57462",
+          "name": "Blake Rd N & Cambridge St",
+          "direction": "northbound"
+        },
+        {
+          "id": "43325",
+          "name": "37th St W & Aquila Ave S",
+          "direction": "westbound"
+        },
+        {
+          "id": "5763",
+          "name": "Boone Ave & Aldi",
+          "direction": "northbound"
+        },
+        {
+          "id": "5765",
+          "name": "36th St W & Aquila Ave",
+          "direction": "eastbound"
+        },
+        {
+          "id": "5767",
+          "name": "36th St W & Wyoming Ave / Virginia Ave",
+          "direction": "eastbound"
+        },
+        {
+          "id": "5769",
+          "name": "Texas Ave S & Walker St (36th St)",
+          "direction": "northbound"
+        },
+        {
+          "id": "5771",
+          "name": "Texas Ave S & 34th St W",
+          "direction": "northbound"
+        },
+        {
+          "id": "5773",
+          "name": "Texas Ave S & 32nd 1/2 St W",
+          "direction": "northbound"
+        },
+        {
+          "id": "5775",
+          "name": "Texas Ave S & Minnetonka Blvd",
+          "direction": "northbound"
+        },
+        {
+          "id": "5778",
+          "name": "Minnetonka Blvd & Pennsylvania Ave",
+          "direction": "eastbound"
+        },
+        {
+          "id": "5781",
+          "name": "Minnetonka Blvd & Louisiana Ave",
+          "direction": "eastbound"
+        },
+        {
+          "id": "5784",
+          "name": "Minnetonka Blvd & Hampshire Ave",
+          "direction": "eastbound"
+        },
+        {
+          "id": "5788",
+          "name": "Minnetonka Blvd & Colorado Ave",
+          "direction": "eastbound"
+        },
+        {
+          "id": "5791",
+          "name": "Minnetonka Blvd & Zarthan Ave S",
+          "direction": "eastbound"
+        },
+        {
+          "id": "5795",
+          "name": "Minnetonka Blvd & Hwy 100",
+          "direction": "eastbound"
+        },
+        {
+          "id": "5797",
+          "name": "Minnetonka Blvd & Salem Ave/Raleigh Ave",
+          "direction": "eastbound"
+        },
+        {
+          "id": "57291",
+          "name": "Minnetonka Blvd & Ottawa Ave S",
+          "direction": "eastbound"
+        },
+        {
+          "id": "51083",
+          "name": "Brunswick Ave & 37th St W",
+          "direction": "southbound"
+        },
+        {
+          "id": "56138",
+          "name": "36th St W & Wooddale/Yosemite Ave S",
+          "direction": "eastbound"
+        },
+        {
+          "id": "4735",
+          "name": "36th St W & Park Center Blvd",
+          "direction": "eastbound"
+        },
+        {
+          "id": "4736",
+          "name": "36th St W & Raleigh Ave",
+          "direction": "eastbound"
+        },
+        {
+          "id": "4738",
+          "name": "Beltline Blvd & 35th St W",
+          "direction": "northbound"
+        },
+        {
+          "id": "4739",
+          "name": "Beltline Blvd & Park Glen Rd",
+          "direction": "northbound"
+        },
+        {
+          "id": "57303",
+          "name": "Beltline Blvd & Lynn Ave S",
+          "direction": "northbound"
+        },
+        {
+          "id": "57309",
+          "name": "Ottawa Ave S & Minnetonka Blvd",
+          "direction": "northbound"
+        },
+        {
+          "id": "5802",
+          "name": "Minnetonka Blvd & Lynn Ave",
+          "direction": "eastbound"
+        },
+        {
+          "id": "5804",
+          "name": "Minnetonka Blvd & Inglewood Ave",
+          "direction": "eastbound"
+        }
+      ],
+      "riderAlternative": null,
+      "detourDetails": null,
+      "activePeriod": {
+        "start": "2027-01-02T05:17:00.000Z",
+        "end": "2027-01-02T07:30:00.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "NO_SERVICE",
+      "url": "https://www.metrotransit.org/route/17",
+      "updatedAt": "2027-01-02T05:07:35.000Z",
+      "rawHeader": "Eastbound Route 17W trip departing Blake Rd Station at 11:17 PM will start from Lake and France. No previous stops.",
+      "rawDescription": "Affected stops:\r\nBlake Rd Station - Stop #57458 (westbound)\r\nExcelsior Blvd & Jackson Ave N - Stop #3566 (westbound)\r\n2nd St NE & Van Buren Ave - Stop #49499 (eastbound)\r\nBlake Rd N & 2nd St NE - Stop #57449 (northbound)\r\nBlake Rd N & Cambridge St - Stop #57462 (northbound)\r\n37th St W & Aquila Ave S - Stop #43325 (westbound)\r\nBoone Ave & Aldi - Stop #5763 (northbound)\r\n36th St W & Aquila Ave - Stop #5765 (eastbound)\r\n36th St W & Wyoming Ave / Virginia Ave - Stop #5767 (eastbound)\r\nTexas Ave S & Walker St (36th St) - Stop #5769 (northbound)\r\nTexas Ave S & 34th St W - Stop #5771 (northbound)\r\nTexas Ave S & 32nd 1/2 St W - Stop #5773 (northbound)\r\nTexas Ave S & Minnetonka Blvd - Stop #5775 (northbound)\r\nMinnetonka Blvd & Pennsylvania Ave - Stop #5778 (eastbound)\r\nMinnetonka Blvd & Louisiana Ave - Stop #5781 (eastbound)\r\nMinnetonka Blvd & Hampshire Ave - Stop #5784 (eastbound)\r\nMinnetonka Blvd & Colorado Ave - Stop #5788 (eastbound)\r\nMinnetonka Blvd & Zarthan Ave S - Stop #5791 (eastbound)\r\nMinnetonka Blvd & Hwy 100 - Stop #5795 (eastbound)\r\nMinnetonka Blvd & Salem Ave/Raleigh Ave - Stop #5797 (eastbound)\r\nMinnetonka Blvd & Ottawa Ave S - Stop #57291 (eastbound)\r\nBrunswick Ave & 37th St W - Stop #51083 (southbound)\r\n36th St W & Wooddale/Yosemite Ave S - Stop #56138 (eastbound)\r\n36th St W & Park Center Blvd - Stop #4735 (eastbound)\r\n36th St W & Raleigh Ave - Stop #4736 (eastbound)\r\nBeltline Blvd & 35th St W - Stop #4738 (northbound)\r\nBeltline Blvd & Park Glen Rd - Stop #4739 (northbound)\r\nBeltline Blvd & Lynn Ave S - Stop #57303 (northbound)\r\nOttawa Ave S & Minnetonka Blvd - Stop #57309 (northbound)\r\nMinnetonka Blvd & Lynn Ave - Stop #5802 (eastbound)\r\nMinnetonka Blvd & Inglewood Ave - Stop #5804 (eastbound)"
     },
     {
       "id": "56658",
@@ -62,84 +283,6 @@
       "updatedAt": "2027-01-01T08:45:01.000Z",
       "rawHeader": "Southbound Route 460 trip departing Gateway Ramp & Platform at 3:36 PM, at 4:15 PM, and at 4:50 PM canceled every Monday through Thursday through Thu Dec 31",
       "rawDescription": "Affected southbound trips:\r\ndeparting Gateway Ramp & Platform at 3:36 PM\r\ndeparting Gateway Ramp & Platform at 4:15 PM\r\ndeparting Gateway Ramp & Platform at 4:50 PM\r\n\nMVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
-    },
-    {
-      "id": "55868",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 477: Southbound 4:31 PM Trip Canceled (Gateway Ramp & Platform)",
-      "summary": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
-      "affectedRoutes": [
-        "Route 477"
-      ],
-      "direction": "Southbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2027-01-01T22:31:00.000Z",
-        "end": "2027-01-02T00:25:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/477",
-      "updatedAt": "2027-01-01T22:01:01.000Z",
-      "rawHeader": "Southbound Route 477 trip departing Gateway Ramp & Platform at 4:31 PM canceled weekdays through Fri Jan 1",
-      "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
-    },
-    {
-      "id": "55873",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 480: Southbound 4:15 PM Trip Canceled (Union Depot & Gate A1)",
-      "summary": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
-      "affectedRoutes": [
-        "Route 480"
-      ],
-      "direction": "Southbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2027-01-01T22:15:00.000Z",
-        "end": "2027-01-02T00:08:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/480",
-      "updatedAt": "2027-01-01T21:45:02.000Z",
-      "rawHeader": "Southbound Route 480 trip departing Union Depot & Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1",
-      "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
-    },
-    {
-      "id": "55875",
-      "agency": "Metro Transit",
-      "severity": "Critical",
-      "title": "Route 490: Southbound 4:33 PM Trip Canceled (Oak St SE & 4th St SE)",
-      "summary": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
-      "affectedRoutes": [
-        "Route 490"
-      ],
-      "direction": "Southbound",
-      "intersections": [],
-      "closedStopIds": [],
-      "closedStopDetails": [],
-      "riderAlternative": null,
-      "detourDetails": null,
-      "activePeriod": {
-        "start": "2027-01-01T22:33:00.000Z",
-        "end": "2027-01-02T00:57:00.000Z"
-      },
-      "cause": "UNKNOWN_CAUSE",
-      "effect": "NO_SERVICE",
-      "url": "https://www.metrotransit.org/route/490",
-      "updatedAt": "2027-01-01T22:03:01.000Z",
-      "rawHeader": "Southbound Route 490 trip departing Oak St SE & 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1",
-      "rawDescription": "MVTA will be temporarily removing a limited number of morning and afternoon trips on select routes.\r\n\nPlease review the affected trips and check your route schedule for alternative travel options."
     },
     {
       "id": "54762",
@@ -253,6 +396,68 @@
       "updatedAt": "2026-03-19T20:12:01.000Z",
       "rawHeader": "Park Place Blvd & Cedar Lake / Gamble Dr - Stop #3010 (northbound) is closed for Route 9 until further notice",
       "rawDescription": "Get on/off buses at:\r\nCedar Lake Rd & Ridge Dr - Stop #3008 (eastbound)\r\nPark Place Blvd & 16th St - Stop #3012 (northbound)"
+    },
+    {
+      "id": "56907",
+      "agency": "Metro Transit",
+      "severity": "Moderate",
+      "title": "Route 17: Detour via 24th St W & Nicollet Ave S",
+      "summary": "Route 17 detoured off Nicollet from 22nd St W to Franklin and off Nicollet from Franklin to 24th St W until later today. Board at: 24th St W & Nicollet Ave S - Stop #40340 (eastbound); Nicollet Ave S & 18th St E - Stop #1911 (northbound).",
+      "affectedRoutes": [
+        "Route 17"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "24th St W & Nicollet Ave S",
+        "Nicollet Ave S & 18th St E",
+        "Nicollet Ave S & Franklin Ave W",
+        "24th St W & Pleasant Ave S",
+        "Nicollet Ave S & 24th St W"
+      ],
+      "closedStopIds": [
+        "1905",
+        "1204",
+        "40340",
+        "1911",
+        "1202",
+        "4663"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "1905",
+          "name": "Nicollet Ave S & Franklin Ave W",
+          "direction": "northbound"
+        },
+        {
+          "id": "1204",
+          "name": "Nicollet Ave S & 24th St W",
+          "direction": "southbound"
+        },
+        {
+          "id": "40340"
+        },
+        {
+          "id": "1911"
+        },
+        {
+          "id": "1202"
+        },
+        {
+          "id": "4663"
+        }
+      ],
+      "riderAlternative": "Board at: 24th St W & Nicollet Ave S - Stop #40340 (eastbound); Nicollet Ave S & 18th St E - Stop #1911 (northbound)",
+      "detourDetails": "Northbound buses will travel regular route on Nicollet to 22nd St, right on 22nd St, left on 1st Ave A, left on Franklin, right on Nicollet and resume regular route.",
+      "activePeriod": {
+        "start": "2027-01-02T05:43:00.000Z",
+        "end": "2027-01-02T07:48:18.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "DETOUR",
+      "url": "https://www.metrotransit.org/route/17",
+      "updatedAt": "2027-01-02T05:43:23.000Z",
+      "rawHeader": "Route 17 detoured off Nicollet from 22nd St W to Franklin and off Nicollet from Franklin to 24th St W until later today",
+      "rawDescription": "For eastbound Route 17 get on/off buses at:\r\n24th St W & Nicollet Ave S - Stop #40340 (eastbound)\r\nNicollet Ave S & 18th St E - Stop #1911 (northbound)\r\n\nFor westbound Route 17 get on/off buses at:\r\nNicollet Ave S & Franklin Ave W - Stop #1202 (southbound)\r\n24th St W & Pleasant Ave S - Stop #4663 (westbound)\r\n\nAffected stops:\r\nNicollet Ave S & Franklin Ave W - Stop #1905 (northbound)\r\nNicollet Ave S & 24th St W - Stop #1204 (southbound)\r\n\nNorthbound buses will travel regular route on Nicollet to 22nd St, right on 22nd St, left on 1st Ave A, left on Franklin, right on Nicollet and resume regular route. \r\n\nSouthbound buses will travel regular route on Nicollet on to Franklin, right on Franklin, left on Blaisdell, right on 24th St and resume regular route."
     },
     {
       "id": "48754",
@@ -441,6 +646,53 @@
       "updatedAt": "2026-10-02T15:20:02.000Z",
       "rawHeader": "Nicollet Ave S & 33rd St W - Stop #1214 (southbound) is closed for Route 18 until further notice",
       "rawDescription": "Get on/off buses at:\r\nNicollet Ave S & 32nd St W - Stop #1212 (southbound)\r\nTemporary stop Nicollet Ave S & 34th St W (southbound)\r\nNicollet Ave S & 35th St W - Stop #1216 (southbound)"
+    },
+    {
+      "id": "56906",
+      "agency": "Metro Transit",
+      "severity": "Moderate",
+      "title": "Route 18: Detour via Nicollet Ave S & Franklin Ave W",
+      "summary": "Route 18 detoured off Nicollet from 22nd St E to Franklin and off Nicollet from Franklin to 24th St W until later today. Board at: Nicollet Ave S & Franklin Ave W - Stop #1202 (southbound); Nicollet Ave & 26th St E - Stop #81077 (southbound).",
+      "affectedRoutes": [
+        "Route 18"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "Nicollet Ave S & Franklin Ave W",
+        "Nicollet Ave & 26th St E",
+        "Nicollet Ave S & 24th St W",
+        "Nicollet (22nd St E to Franklin and off Nicollet from Franklin to 24th St W)"
+      ],
+      "closedStopIds": [
+        "1204",
+        "1202",
+        "81077"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "1204",
+          "name": "Nicollet Ave S & 24th St W",
+          "direction": "southbound"
+        },
+        {
+          "id": "1202"
+        },
+        {
+          "id": "81077"
+        }
+      ],
+      "riderAlternative": "Board at: Nicollet Ave S & Franklin Ave W - Stop #1202 (southbound); Nicollet Ave & 26th St E - Stop #81077 (southbound)",
+      "detourDetails": "Northbound buses will travel regular route on Nicollet to 22nd St, right on 22nd St, left on 1st Ave, left on Franklin, right on Nicollet and resume regular.",
+      "activePeriod": {
+        "start": "2027-01-02T05:20:00.000Z",
+        "end": "2027-01-02T07:48:18.000Z"
+      },
+      "cause": "UNKNOWN_CAUSE",
+      "effect": "DETOUR",
+      "url": "https://www.metrotransit.org/route/18",
+      "updatedAt": "2027-01-02T05:20:46.000Z",
+      "rawHeader": "Route 18 detoured off Nicollet from 22nd St E to Franklin and off Nicollet from Franklin to 24th St W until later today",
+      "rawDescription": "Get on/off buses at:\r\nNicollet Ave S & Franklin Ave W - Stop #1202 (southbound)\r\nNicollet Ave & 26th St E - Stop #81077 (southbound)\r\n\nAffected stops:\r\nNicollet Ave S & 24th St W - Stop #1204 (southbound)\r\n\nNorthbound buses will travel regular route on Nicollet to 22nd St, right on 22nd St, left on 1st Ave, left on Franklin, right on Nicollet and resume regular. \r\n\nSouthbound buses will travel regular route on Nicollet to Franklin, right Franklin, left Blaisdell, left on 24th St and resume regular route."
     },
     {
       "id": "55268",
@@ -671,6 +923,88 @@
       "updatedAt": "2026-12-25T14:00:02.000Z",
       "rawHeader": "Beebe Rd & Mounds Park Academy - Stop #48194 (southbound) is closed for Route 64 beginning Fri Dec 18 at 8:00 AM until further notice due to construction",
       "rawDescription": "Get on/off buses at:\r\nBeebe Rd & Maple Pond Homes - Stop #5337 (southbound)\r\nBeebe Rd & Larpenteur Ave - Stop #5338 (southbound)"
+    },
+    {
+      "id": "56902",
+      "agency": "Metro Transit",
+      "severity": "Moderate",
+      "title": "Route 68: Detour via Oakdale Ave & Westview Dr",
+      "summary": "Route 68 detoured off Marie and off Robert between Marie and Lothenbach until later today due to non-transit collision. Board at: Oakdale Ave & Westview Dr - Stop #9875 (northbound); Robert St S & Lothenbach Ave - Stop #425 (northbound).",
+      "affectedRoutes": [
+        "Route 68"
+      ],
+      "direction": "Both Directions",
+      "intersections": [
+        "Oakdale Ave & Westview Dr",
+        "Robert St S & Lothenbach Ave",
+        "Robert St S & Wentworth Ave",
+        "Oakdale Ave & Wentworth Ave",
+        "Marie Ave & Robert St S"
+      ],
+      "closedStopIds": [
+        "365",
+        "9909",
+        "9910",
+        "9911",
+        "9912",
+        "9914",
+        "9875",
+        "50100",
+        "9915"
+      ],
+      "closedStopDetails": [
+        {
+          "id": "365",
+          "name": "Robert St S & Lothenbach Ave",
+          "direction": "southbound"
+        },
+        {
+          "id": "9909",
+          "name": "Marie Ave & Robert St S",
+          "direction": "eastbound"
+        },
+        {
+          "id": "9910",
+          "name": "Marie Ave & #178 - Animal Hospital",
+          "direction": "eastbound"
+        },
+        {
+          "id": "9911",
+          "name": "Marie Ave & #220",
+          "direction": "eastbound"
+        },
+        {
+          "id": "9912",
+          "name": "Marie Ave & Kathleen Dr",
+          "direction": "eastbound"
+        },
+        {
+          "id": "9914",
+          "name": "Marie Ave & Oakdale Ave",
+          "direction": "eastbound"
+        },
+        {
+          "id": "9875"
+        },
+        {
+          "id": "50100"
+        },
+        {
+          "id": "9915"
+        }
+      ],
+      "riderAlternative": "Board at: Oakdale Ave & Westview Dr - Stop #9875 (northbound); Robert St S & Lothenbach Ave - Stop #425 (northbound)",
+      "detourDetails": "Northbound buses will travel north on Oakdale to Marie, continue to Lothenbach, left on Lothenbach, right on Robert and resume regular route",
+      "activePeriod": {
+        "start": "2027-01-02T03:35:00.000Z",
+        "end": "2027-01-02T07:48:18.000Z"
+      },
+      "cause": "ACCIDENT",
+      "effect": "DETOUR",
+      "url": "https://www.metrotransit.org/route/68",
+      "updatedAt": "2027-01-02T04:45:40.000Z",
+      "rawHeader": "Route 68 detoured off Marie and off Robert between Marie and Lothenbach until later today due to non-transit collision",
+      "rawDescription": "For northbound Route 68 get on/off buses at:\r\nOakdale Ave & Westview Dr - Stop #9875 (northbound)\r\nRobert St S & Lothenbach Ave - Stop #425 (northbound)\r\n\nFor southbound Route 68 get on/off buses at:\r\nRobert St S & Wentworth Ave - Stop #364 (southbound)\r\nOakdale Ave & Wentworth Ave - Stop #50100 (northbound)\r\nOakdale Ave & Westview Dr - Stop #9915 (southbound)\r\n\nNorthbound buses will travel north on Oakdale to Marie, continue to Lothenbach, left on Lothenbach, right on Robert and resume regular route\r\n\nSouthbound buses will travel south on Robert to Lothenbach, left on Lothenbach, turn on to Oakdale and resume regular route\r\n\nAffected stops:\r\nRobert St S & Lothenbach Ave - Stop #365 (southbound)\r\nMarie Ave & Robert St S - Stop #9909 (eastbound)\r\nMarie Ave & #178 - Animal Hospital - Stop #9910 (eastbound)\r\nMarie Ave & #220 - Stop #9911 (eastbound)\r\nMarie Ave & Kathleen Dr - Stop #9912 (eastbound)\r\nMarie Ave & Oakdale Ave - Stop #9914 (eastbound)"
     },
     {
       "id": "41775",

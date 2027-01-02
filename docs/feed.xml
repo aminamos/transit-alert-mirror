@@ -4,17 +4,26 @@
     <title>Transit Alert Mirror - Enriched Advisories</title>
     <link>https://github.com/aminamos/transit-alert-mirror</link>
     <description>Plain-English transit alert, detour, and service advisory enrichment mirror</description>
-    <lastBuildDate>Fri, 01 Jan 2027 23:27:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:49:34 GMT</lastBuildDate>
     <language>en-us</language>
     <generator>transit-alert-mirror</generator>
     <item>
-      <title>[Critical] Route 2: Westbound 4:41 PM Trip Canceled (Ontario St SE &amp; Beacon St)</title>
-      <link>https://www.metrotransit.org/route/2</link>
-      <guid isPermaLink="false">Metro Transit-56899-2027-01-01T22:45:26.000Z</guid>
-      <pubDate>Fri, 01 Jan 2027 22:45:26 GMT</pubDate>
+      <title>[Critical] METRO Orange Line: Southbound 10:18 PM Trip Canceled (Marquette Ave &amp; 3rd St - Stop Group C)</title>
+      <link>https://www.metrotransit.org/route/orange</link>
+      <guid isPermaLink="false">Metro Transit-56903-2027-01-02T04:27:18.000Z</guid>
+      <pubDate>Sat, 02 Jan 2027 04:27:18 GMT</pubDate>
       <category>Critical</category>
-      <category>Route 2</category>
-      <description>Westbound Route 2 trip departing Ontario St SE &amp; Beacon St at 4:41 PM canceled today due to maintenance work</description>
+      <category>METRO Orange Line</category>
+      <description>Southbound Orange Line trip departing Marquette Ave &amp; 3rd St - Stop Group C at 10:18 PM canceled today due to maintenance work</description>
+    </item>
+    <item>
+      <title>[Critical] Route 17, Route 17W: Service Advisory</title>
+      <link>https://www.metrotransit.org/route/17</link>
+      <guid isPermaLink="false">Metro Transit-56905-2027-01-02T05:07:35.000Z</guid>
+      <pubDate>Sat, 02 Jan 2027 05:07:35 GMT</pubDate>
+      <category>Critical</category>
+      <category>Route 17, Route 17W</category>
+      <description>Eastbound Route 17W trip departing Blake Rd Station at 11:17 PM will start from Lake and France. No previous stops.</description>
     </item>
     <item>
       <title>[Critical] Route 460: Service Canceled</title>
@@ -24,33 +33,6 @@
       <category>Critical</category>
       <category>Route 460</category>
       <description>Southbound Route 460 trip departing Gateway Ramp &amp; Platform at 3:36 PM, at 4:15 PM, and at 4:50 PM canceled every Monday through Thursday through Thu Dec 31</description>
-    </item>
-    <item>
-      <title>[Critical] Route 477: Southbound 4:31 PM Trip Canceled (Gateway Ramp &amp; Platform)</title>
-      <link>https://www.metrotransit.org/route/477</link>
-      <guid isPermaLink="false">Metro Transit-55868-2027-01-01T22:01:01.000Z</guid>
-      <pubDate>Fri, 01 Jan 2027 22:01:01 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 477</category>
-      <description>Southbound Route 477 trip departing Gateway Ramp &amp; Platform at 4:31 PM canceled weekdays through Fri Jan 1</description>
-    </item>
-    <item>
-      <title>[Critical] Route 480: Southbound 4:15 PM Trip Canceled (Union Depot &amp; Gate A1)</title>
-      <link>https://www.metrotransit.org/route/480</link>
-      <guid isPermaLink="false">Metro Transit-55873-2027-01-01T21:45:02.000Z</guid>
-      <pubDate>Fri, 01 Jan 2027 21:45:02 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 480</category>
-      <description>Southbound Route 480 trip departing Union Depot &amp; Gate A1 at 4:15 PM canceled weekdays through Fri Jan 1</description>
-    </item>
-    <item>
-      <title>[Critical] Route 490: Southbound 4:33 PM Trip Canceled (Oak St SE &amp; 4th St SE)</title>
-      <link>https://www.metrotransit.org/route/490</link>
-      <guid isPermaLink="false">Metro Transit-55875-2027-01-01T22:03:01.000Z</guid>
-      <pubDate>Fri, 01 Jan 2027 22:03:01 GMT</pubDate>
-      <category>Critical</category>
-      <category>Route 490</category>
-      <description>Southbound Route 490 trip departing Oak St SE &amp; 4th St SE at 4:33 PM canceled weekdays through Fri Jan 1</description>
     </item>
     <item>
       <title>[Moderate] METRO Blue Line: Service Advisory</title>
@@ -80,6 +62,15 @@
       <description>Park Place Blvd &amp; Cedar Lake / Gamble Dr - Stop #3010 (northbound) is closed for Route 9 until further notice. Board at: Cedar Lake Rd &amp; Ridge Dr - Stop #3008 (eastbound); Park Place Blvd &amp; 16th St - Stop #3012 (northbound). | Action: Board at: Cedar Lake Rd &amp; Ridge Dr - Stop #3008 (eastbound); Park Place Blvd &amp; 16th St - Stop #3012 (northbound)</description>
     </item>
     <item>
+      <title>[Moderate] Route 17: Detour via 24th St W &amp; Nicollet Ave S</title>
+      <link>https://www.metrotransit.org/route/17</link>
+      <guid isPermaLink="false">Metro Transit-56907-2027-01-02T05:43:23.000Z</guid>
+      <pubDate>Sat, 02 Jan 2027 05:43:23 GMT</pubDate>
+      <category>Moderate</category>
+      <category>Route 17</category>
+      <description>Route 17 detoured off Nicollet from 22nd St W to Franklin and off Nicollet from Franklin to 24th St W until later today. Board at: 24th St W &amp; Nicollet Ave S - Stop #40340 (eastbound); Nicollet Ave S &amp; 18th St E - Stop #1911 (northbound). | Action: Board at: 24th St W &amp; Nicollet Ave S - Stop #40340 (eastbound); Nicollet Ave S &amp; 18th St E - Stop #1911 (northbound)</description>
+    </item>
+    <item>
       <title>[Moderate] Route 18: Detour via Nicollet Ave S &amp; 56th St E</title>
       <link>https://www.metrotransit.org/route/18</link>
       <guid isPermaLink="false">Metro Transit-48754-2026-09-03T18:13:08.000Z</guid>
@@ -105,6 +96,15 @@
       <category>Moderate</category>
       <category>Route 18</category>
       <description>Nicollet Ave S &amp; 33rd St W - Stop #1214 (southbound) is closed for Route 18 until further notice. Board at: Nicollet Ave S &amp; 32nd St W - Stop #1212 (southbound); Temporary stop Nicollet Ave S &amp; 34th St W (southbound); Nicollet Ave S &amp; 35th St W - Stop #1216 (southbound). | Action: Board at: Nicollet Ave S &amp; 32nd St W - Stop #1212 (southbound); Temporary stop Nicollet Ave S &amp; 34th St W (southbound); Nicollet Ave S &amp; 35th St W - Stop #1216 (southbound)</description>
+    </item>
+    <item>
+      <title>[Moderate] Route 18: Detour via Nicollet Ave S &amp; Franklin Ave W</title>
+      <link>https://www.metrotransit.org/route/18</link>
+      <guid isPermaLink="false">Metro Transit-56906-2027-01-02T05:20:46.000Z</guid>
+      <pubDate>Sat, 02 Jan 2027 05:20:46 GMT</pubDate>
+      <category>Moderate</category>
+      <category>Route 18</category>
+      <description>Route 18 detoured off Nicollet from 22nd St E to Franklin and off Nicollet from Franklin to 24th St W until later today. Board at: Nicollet Ave S &amp; Franklin Ave W - Stop #1202 (southbound); Nicollet Ave &amp; 26th St E - Stop #81077 (southbound). | Action: Board at: Nicollet Ave S &amp; Franklin Ave W - Stop #1202 (southbound); Nicollet Ave &amp; 26th St E - Stop #81077 (southbound)</description>
     </item>
     <item>
       <title>[Moderate] Route 38: Stop Closed at 38th St E &amp; 3rd Ave S</title>
@@ -150,6 +150,15 @@
       <category>Moderate</category>
       <category>Route 64</category>
       <description>Beebe Rd &amp; Mounds Park Academy - Stop #48194 (southbound) is closed for Route 64 beginning Fri Dec 18 at 8:00 AM until further notice due to construction. Board at: Beebe Rd &amp; Maple Pond Homes - Stop #5337 (southbound); Beebe Rd &amp; Larpenteur Ave - Stop #5338 (southbound). | Action: Board at: Beebe Rd &amp; Maple Pond Homes - Stop #5337 (southbound); Beebe Rd &amp; Larpenteur Ave - Stop #5338 (southbound)</description>
+    </item>
+    <item>
+      <title>[Moderate] Route 68: Detour via Oakdale Ave &amp; Westview Dr</title>
+      <link>https://www.metrotransit.org/route/68</link>
+      <guid isPermaLink="false">Metro Transit-56902-2027-01-02T04:45:40.000Z</guid>
+      <pubDate>Sat, 02 Jan 2027 04:45:40 GMT</pubDate>
+      <category>Moderate</category>
+      <category>Route 68</category>
+      <description>Route 68 detoured off Marie and off Robert between Marie and Lothenbach until later today due to non-transit collision. Board at: Oakdale Ave &amp; Westview Dr - Stop #9875 (northbound); Robert St S &amp; Lothenbach Ave - Stop #425 (northbound). | Action: Board at: Oakdale Ave &amp; Westview Dr - Stop #9875 (northbound); Robert St S &amp; Lothenbach Ave - Stop #425 (northbound)</description>
     </item>
     <item>
       <title>[Moderate] Route 156, Route 578, Route 824, Route 827, Route 850, Route 882, Route 888: Stop Closed at 2nd Ave S &amp; 9th St</title>
